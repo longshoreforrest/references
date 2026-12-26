@@ -1,0 +1,1466 @@
+{
+ "teos": "aristoteles/nikomakhoksen-etiikka",
+ "nimi": {
+  "alku": "Ἠθικὰ Νικομάχεια",
+  "la": "Ethica Nicomachea",
+  "fi": "Nikomakhoksen etiikka",
+  "en": "Nicomachean Ethics",
+  "lyhenne": "Arist. EN",
+  "lyhenne_fi": "EN"
+ },
+ "tekijä": {
+  "alku": "Ἀριστοτέλης",
+  "la": "Aristoteles",
+  "fi": "Aristoteles",
+  "en": "Aristotle"
+ },
+ "alkukieli": "grc",
+ "lisenssi": "CC BY-SA 4.0",
+ "lähde": {
+  "editio": {
+   "nimi": "Aristotelis Ethica Nicomachea",
+   "toimittaja": "Ingram Bywater",
+   "kustantaja": "Clarendon Press",
+   "paikka": "Oxford",
+   "vuosi": "1894",
+   "sarja": "Oxford Classical Texts",
+   "nide": "ei tiedossa"
+  },
+  "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0086/tlg010/tlg0086.tlg010.perseus-grc2.xml",
+  "repo": "PerseusDL/canonical-greekLit",
+  "commit": "7d430e754771db61a4ae6dc3e79965bf937623e9",
+  "polku": "data/tlg0086/tlg010/tlg0086.tlg010.perseus-grc2.xml",
+  "urn": "urn:cts:greekLit:tlg0086.tlg010.perseus-grc2",
+  "haettu": "2026-12-23",
+  "lisenssi": "CC-BY-SA-4.0",
+  "sha256": "4c86c8f734876d2a19b0b58fa2aea08f002ce145c7c547d428b7662098a7bba8"
+ },
+ "luvut": [
+  {
+   "luku": "1.1",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 3,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "1094a1",
+     "viite": "EN 1094a1",
+     "alku": "πᾶσα τέχνη καὶ πᾶσα μέθοδος, ὁμοίως δὲ πρᾶξίς τε καὶ προαίρεσις, ἀγαθοῦ τινὸς ἐφίεσθαι δοκεῖ· διὸ καλῶς ἀπεφήναντο τἀγαθόν, οὗ πάντʼ ἐφίεται. διαφορὰ δέ τις φαίνεται τῶν τελῶν·",
+     "fi": "Jokainen taito (τέχνη) ja jokainen tutkimus (μέθοδος), samoin teko (πρᾶξις) ja valinta (προαίρεσις), näyttää tavoittelevan jotakin hyvää (ἀγαθόν); siksi on osuvasti lausuttu, että hyvä on se, mitä kaikki tavoittelee. Päämäärien (τέλος) välillä näkyy kuitenkin eräs ero:",
+     "en": "Every art (τέχνη) and every inquiry (μέθοδος), and likewise action (πρᾶξις) and choice (προαίρεσις), is thought to aim at some good (ἀγαθόν); hence people have rightly declared the good to be that at which all things aim. But a certain difference is apparent among the ends (τέλος):"
+    },
+    {
+     "id": "1094a5",
+     "viite": "EN 1094a5",
+     "alku": "τὰ μὲν γάρ εἰσιν ἐνέργειαι, τὰ δὲ παρʼ αὐτὰς ἔργα τινά. ὧν δʼ εἰσὶ τέλη τινὰ παρὰ τὰς πράξεις, ἐν τούτοις βελτίω πέφυκε τῶν ἐνεργειῶν τὰ ἔργα.",
+     "fi": "toiset niistä ovat näet toimintoja (ἐνέργεια), toiset taas toiminnoista erillisiä tuotoksia (ἔργον). Missä on joitakin teoista (πρᾶξις) erillisiä päämääriä (τέλος), siinä tuotokset ovat luonnostaan parempia kuin toiminnat.",
+     "en": "for some are activities (ἐνέργεια), while others are certain products (ἔργον) beyond the activities. And where there are certain ends (τέλος) beyond the actions (πρᾶξις), in those cases the products are by nature better than the activities."
+    },
+    {
+     "id": "1094a10",
+     "viite": "EN 1094a10",
+     "alku": "πολλῶν δὲ πράξεων οὐσῶν καὶ τεχνῶν καὶ ἐπιστημῶν πολλὰ γίνεται καὶ τὰ τέλη· ἰατρικῆς μὲν γὰρ ὑγίεια, ναυπηγικῆς δὲ πλοῖον, στρατηγικῆς δὲ νίκη, οἰκονομικῆς δὲ πλοῦτος. ὅσαι δʼ εἰσὶ τῶν τοιούτων ὑπὸ μίαν τινὰ δύναμιν, καθάπερ ὑπὸ τὴν ἱππικὴν χαλινοποιικὴ καὶ ὅσαι ἄλλαι τῶν ἱππικῶν ὀργάνων εἰσίν, αὕτη δὲ καὶ πᾶσα πολεμικὴ πρᾶξις ὑπὸ τὴν στρατηγικήν, κατὰ τὸν αὐτὸν δὴ τρόπον ἄλλαι ὑφʼ ἑτέρας·",
+     "fi": "Koska tekoja (πρᾶξις), taitoja (τέχνη) ja tiedonaloja (ἐπιστήμη) on monia, myös päämääriä (τέλος) tulee monta: lääkintätaidon päämäärä on terveys, laivanrakennustaidon laiva, sodanjohtotaidon voitto ja taloudenhoitotaidon rikkaus. Mutta kaikissa niissä tapauksissa, joissa tällaiset taidot ovat jonkin yhden kyvyn (δύναμις) alaisia – niin kuin ratsastustaidon alla on suitsientekotaito ja kaikki muut ratsuvarusteita valmistavat taidot, ja ratsastustaito ja jokainen sotaan kuuluva teko puolestaan sodanjohtotaidon alla, ja samalla tavoin toiset taas toisten alla –",
+     "en": "Since there are many actions (πρᾶξις) and arts (τέχνη) and sciences (ἐπιστήμη), the ends (τέλος) too turn out to be many: for the end of medicine is health, of shipbuilding a ship, of generalship victory, of household management wealth. But wherever such arts fall under some single capacity (δύναμις), as bridle-making and all the other arts concerned with the equipment of horses fall under horsemanship, while this and every action in war fall under generalship, and in the same way others under yet others,"
+    },
+    {
+     "id": "1094a15",
+     "viite": "EN 1094a15",
+     "alku": "ἐν ἁπάσαις δὲ τὰ τῶν ἀρχιτεκτονικῶν τέλη πάντων ἐστὶν αἱρετώτερα τῶν ὑπʼ αὐτά· τούτων γὰρ χάριν κἀκεῖνα διώκεται. διαφέρει δʼ οὐδὲν τὰς ἐνεργείας αὐτὰς εἶναι τὰ τέλη τῶν πράξεων ἢ παρὰ ταύτας ἄλλο τι, καθάπερ ἐπὶ τῶν λεχθεισῶν ἐπιστημῶν.",
+     "fi": "kaikissa niissä johtavien (ἀρχιτεκτονικός) taitojen päämäärät (τέλος) ovat valittavampia kuin kaikki niiden alaisten päämäärät, sillä näitäkin tavoitellaan noiden vuoksi. Eikä sillä ole mitään eroa, ovatko tekojen (πρᾶξις) päämäärinä toiminnat (ἐνέργεια) itse vai jokin muu niistä erillinen, niin kuin mainituissa tiedonaloissa.",
+     "en": "in all of them the ends (τέλος) of the architectonic (ἀρχιτεκτονικός) ones are more choiceworthy than all the ends that fall under them; for it is for the sake of the former that the latter too are pursued. And it makes no difference whether the activities (ἐνέργεια) themselves are the ends of the actions (πρᾶξις) or something else beyond these, as in the case of the sciences just mentioned."
+    }
+   ]
+  },
+  {
+   "luku": "1.2",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 3,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "1094a20",
+     "viite": "EN 1094a20",
+     "alku": "εἰ δή τι τέλος ἐστὶ τῶν πρακτῶν ὃ διʼ αὑτὸ βουλόμεθα, τἆλλα δὲ διὰ τοῦτο, καὶ μὴ πάντα διʼ ἕτερον αἱρούμεθα (πρόεισι γὰρ οὕτω γʼ εἰς ἄπειρον, ὥστʼ εἶναι κενὴν καὶ ματαίαν τὴν ὄρεξιν), δῆλον ὡς τοῦτʼ ἂν εἴη τἀγαθὸν καὶ τὸ ἄριστον.",
+     "fi": "Jos siis tehtävissä olevilla asioilla (πρακτόν) on jokin päämäärä (τέλος), jota toivomme (βούλεσθαι) sen itsensä vuoksi ja muuta sen vuoksi, emmekä valitse kaikkea jonkin muun vuoksi (sillä niin edettäisiin äärettömiin, jolloin pyrkimys (ὄρεξις) olisi tyhjä ja turha), on selvää, että juuri tämä olisi se hyvä (ἀγαθόν) ja paras.",
+     "en": "If, then, there is some end (τέλος) of the things achievable by action which we wish for (βούλεσθαι) on account of itself, and the rest on account of this, and we do not choose everything on account of something else (for in that way it will go on without limit, so that desire (ὄρεξις) is empty and futile), it is clear that this would be the good (ἀγαθόν) and the best."
+    },
+    {
+     "id": "1094a25",
+     "viite": "EN 1094a25",
+     "alku": "ἆρʼ οὖν καὶ πρὸς τὸν βίον ἡ γνῶσις αὐτοῦ μεγάλην ἔχει ῥοπήν, καὶ καθάπερ τοξόται σκοπὸν ἔχοντες μᾶλλον ἂν τυγχάνοιμεν τοῦ δέοντος; εἰ δʼ οὕτω, πειρατέον τύπῳ γε περιλαβεῖν αὐτὸ τί ποτʼ ἐστὶ καὶ τίνος τῶν ἐπιστημῶν ἢ δυνάμεων.",
+     "fi": "Eikö siis sen tunteminen paina paljon myös elämän kannalta, ja emmekö jousiampujien tavoin, kun meillä on maali, osuisi paremmin siihen, mikä on tarpeen? Jos näin on, on yritettävä ainakin pääpiirteissään käsittää, mikä se oikein on ja minkä tiedonalan (ἐπιστήμη) tai kyvyn (δύναμις) asia se on.",
+     "en": "Does not knowledge of it, then, have great weight for life as well, and would we not, like archers who have a target, be more likely to hit upon what is required? If so, we must try to grasp, in outline at least, what it is and to which of the sciences (ἐπιστήμη) or capacities (δύναμις) it belongs."
+    },
+    {
+     "id": "1094b1",
+     "viite": "EN 1094b1",
+     "alku": "δόξειε δʼ ἂν τῆς κυριωτάτης καὶ μάλιστα ἀρχιτεκτονικῆς. τοιαύτη δʼ ἡ πολιτικὴ φαίνεται· τίνας γὰρ εἶναι χρεὼν τῶν ἐπιστημῶν ἐν ταῖς πόλεσι, καὶ ποίας ἑκάστους μανθάνειν καὶ μέχρι τίνος, αὕτη διατάσσει·",
+     "fi": "Se näyttäisi kuuluvan määräävimmälle ja kaikkein johtavimmalle (ἀρχιτεκτονικός). Sellainen näyttää olevan valtiotaito (πολιτική): se näet säätää, mitä tiedonaloja (ἐπιστήμη) kaupungeissa (πόλις) pitää olla ja millaisia kunkin ryhmän on opittava ja mihin asti.",
+     "en": "It would seem to belong to the most authoritative and most architectonic (ἀρχιτεκτονικός) one. And political science (πολιτική) appears to be of this kind; for which of the sciences (ἐπιστήμη) there ought to be in cities (πόλις), and which kinds each group of people should learn and up to what point, it is this that ordains;"
+    },
+    {
+     "id": "1094b5",
+     "viite": "EN 1094b5",
+     "alku": "ὁρῶμεν δὲ καὶ τὰς ἐντιμοτάτας τῶν δυνάμεων ὑπὸ ταύτην οὔσας, οἷον στρατηγικὴν οἰκονομικὴν ῥητορικήν· χρωμένης δὲ ταύτης ταῖς λοιπαῖς [πρακτικαῖς] τῶν ἐπιστημῶν, ἔτι δὲ νομοθετούσης τί δεῖ πράττειν καὶ τίνων ἀπέχεσθαι, τὸ ταύτης τέλος περιέχοι ἂν τὰ τῶν ἄλλων, ὥστε τοῦτʼ ἂν εἴη τἀνθρώπινον ἀγαθόν.",
+     "fi": "Näemme myös, että arvostetuimmatkin kyvyt (δύναμις) ovat sen alaisia, esimerkiksi sodanjohtotaito, taloudenhoitotaito ja puhetaito (ῥητορική). Koska se käyttää muita [tekoja koskevia] tiedonaloja (ἐπιστήμη) ja lisäksi säätää lailla, mitä on tehtävä ja mistä pidättäydyttävä, sen päämäärä (τέλος) sisältänee muiden päämäärät, niin että tämä olisi ihmisen hyvä (ἀγαθόν).",
+     "en": "and we see that even the most highly honoured of the capacities (δύναμις) fall under it, such as generalship, household management, rhetoric (ῥητορική); and since it uses the rest of the [practical] sciences (ἐπιστήμη), and furthermore legislates what one must do and what one must abstain from, its end (τέλος) would embrace those of the others, so that this would be the human good (ἀγαθόν)."
+    },
+    {
+     "id": "1094b10",
+     "viite": "EN 1094b10",
+     "alku": "εἰ γὰρ καὶ ταὐτόν ἐστιν ἑνὶ καὶ πόλει, μεῖζόν γε καὶ τελειότερον τὸ τῆς πόλεως φαίνεται καὶ λαβεῖν καὶ σῴζειν· ἀγαπητὸν μὲν γὰρ καὶ ἑνὶ μόνῳ, κάλλιον δὲ καὶ θειότερον ἔθνει καὶ πόλεσιν. ἡ μὲν οὖν μέθοδος τούτων ἐφίεται, πολιτική τις οὖσα.",
+     "fi": "Sillä vaikka se onkin sama yhdelle ihmiselle ja kaupungille (πόλις), kaupungin hyvän saavuttaminen ja säilyttäminen näyttää ainakin suuremmalta ja täydellisemmältä: kelpaa toki sekin, että sen saa yksi ainoa, mutta kauniimpaa ja jumalallisempaa on, että sen saavat kansa ja kaupungit. Näitä siis tutkimuksemme (μέθοδος) tavoittelee, koska se on eräänlaista valtiotaitoa (πολιτική).",
+     "en": "For even if it is the same for one person and for a city (πόλις), that of the city appears at any rate a greater and more complete thing both to attain and to preserve; for it is something to be content with even for one person alone, but nobler and more divine for a nation and for cities. These, then, are the things at which the inquiry (μέθοδος) aims, being a kind of political science (πολιτική)."
+    }
+   ]
+  },
+  {
+   "luku": "1.3",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 3,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "1094b15",
+     "viite": "EN 1094b15",
+     "alku": "λέγοιτο δʼ ἂν ἱκανῶς, εἰ κατὰ τὴν ὑποκειμένην ὕλην διασαφηθείη· τὸ γὰρ ἀκριβὲς οὐχ ὁμοίως ἐν ἅπασι τοῖς λόγοις ἐπιζητητέον, ὥσπερ οὐδʼ ἐν τοῖς δημιουργουμένοις. τὰ δὲ καλὰ καὶ τὰ δίκαια, περὶ ὧν ἡ πολιτικὴ σκοπεῖται, πολλὴν ἔχει διαφορὰν καὶ πλάνην, ὥστε δοκεῖν νόμῳ μόνον εἶναι, φύσει δὲ μή.",
+     "fi": "Esitys on riittävä, jos asia selvitetään sen mukaan, mitä käsiteltävä aines sallii; tarkkuutta ei näet pidä vaatia samalla tavoin kaikissa esityksissä (λόγος), kuten ei käsityön tuotteissakaan. Kauniissa ja oikeudenmukaisissa asioissa, joita valtiotaito (πολιτική) tutkii, on niin paljon eroavuutta ja horjuvuutta, että niiden katsotaan olevan olemassa vain sopimuksesta (νόμος) eikä luonnostaan.",
+     "en": "It would be adequately stated if it were made clear to the degree that the underlying subject matter allows; for precision is not to be sought alike in all discussions (λόγος), any more than in the products of the crafts. Noble things and just things, which political science (πολιτική) investigates, involve much difference and fluctuation, so that they are thought to exist by convention (νόμος) only, and not by nature."
+    },
+    {
+     "id": "1094b20",
+     "viite": "EN 1094b20",
+     "alku": "τοιαύτην δέ τινα πλάνην ἔχει καὶ τἀγαθὰ διὰ τὸ πολλοῖς συμβαίνειν βλάβας ἀπʼ αὐτῶν· ἤδη γάρ τινες ἀπώλοντο διὰ πλοῦτον, ἕτεροι δὲ διʼ ἀνδρείαν. ἀγαπητὸν οὖν περὶ τοιούτων καὶ ἐκ τοιούτων λέγοντας παχυλῶς καὶ τύπῳ τἀληθὲς ἐνδείκνυσθαι, καὶ περὶ τῶν ὡς ἐπὶ τὸ πολὺ καὶ ἐκ τοιούτων λέγοντας τοιαῦτα καὶ συμπεραίνεσθαι.",
+     "fi": "Jokseenkin samanlaista horjuvuutta on myös hyvissä asioissa (ἀγαθόν), koska monille koituu niistä vahinkoa: jotkut ovat näet jo tuhoutuneet rikkauden vuoksi, toiset rohkeuden vuoksi. On siis tyydyttävä siihen, että kun puhutaan tällaisista asioista ja tällaisista lähtökohdista käsin, totuus osoitetaan karkeasti ja pääpiirteissään, ja että kun puhutaan useimmiten pätevistä asioista ja sellaisista lähtökohdista käsin, myös johtopäätökset ovat samanlaisia.",
+     "en": "And good things (ἀγαθόν) too involve a fluctuation of this kind, because harm comes to many people from them; for before now some have perished because of wealth, and others because of courage. We must be content, then, when speaking about such things and starting from such things, to indicate the truth roughly and in outline, and, when speaking about things that hold for the most part and starting from things of that kind, to reach conclusions of that kind as well."
+    },
+    {
+     "id": "1094b25",
+     "viite": "EN 1094b25",
+     "alku": "τὸν αὐτὸν δὴ τρόπον καὶ ἀποδέχεσθαι χρεὼν ἕκαστα τῶν λεγομένων· πεπαιδευμένου γάρ ἐστιν ἐπὶ τοσοῦτον τἀκριβὲς ἐπιζητεῖν καθʼ ἕκαστον γένος, ἐφʼ ὅσον ἡ τοῦ πράγματος φύσις ἐπιδέχεται·",
+     "fi": "Samalla tavoin on myös otettava vastaan kukin sanottu asia: sivistyneen (πεπαιδευμένος) ihmisen merkki on vaatia kullakin alalla tarkkuutta sen verran kuin asian luonne sallii;",
+     "en": "In the same way, then, each of the things said ought also to be received; for it belongs to an educated person (πεπαιδευμένος) to seek precision in each kind just so far as the nature of the matter admits;"
+    },
+    {
+     "id": "1095a1",
+     "viite": "EN 1095a1",
+     "alku": "παραπλήσιον γὰρ φαίνεται μαθηματικοῦ τε πιθανολογοῦντος ἀποδέχεσθαι καὶ ῥητορικὸν ἀποδείξεις ἀπαιτεῖν. ἕκαστος δὲ κρίνει καλῶς ἃ γινώσκει, καὶ τούτων ἐστὶν ἀγαθὸς κριτής. καθʼ ἕκαστον μὲν ἄρα ὁ πεπαιδευμένος, ἁπλῶς δʼ ὁ περὶ πᾶν πεπαιδευμένος.",
+     "fi": "näyttää näet olevan jokseenkin sama asia hyväksyä matemaatikolta pelkkää uskottavaa puhetta ja vaatia puhujalta todistuksia. Jokainen arvioi hyvin sen, minkä tuntee, ja siinä hän on hyvä arvioija. Kullakin alalla hyvä arvioija on siis sen alan sivistyksen saanut (πεπαιδευμένος), yleisesti taas se, joka on saanut sivistyksen kaikessa.",
+     "en": "for accepting merely plausible argument from a mathematician looks much the same as demanding demonstrations from a rhetorician. Each person judges well the things he knows, and of these he is a good judge. So in a particular field the good judge is the person educated (πεπαιδευμένος) in it, and without qualification the person educated about everything."
+    },
+    {
+     "id": "1095a5",
+     "viite": "EN 1095a5",
+     "alku": "διὸ τῆς πολιτικῆς οὐκ ἔστιν οἰκεῖος ἀκροατὴς ὁ νέος· ἄπειρος γὰρ τῶν κατὰ τὸν βίον πράξεων, οἱ λόγοι δʼ ἐκ τούτων καὶ περὶ τούτων· ἔτι δὲ τοῖς πάθεσιν ἀκολουθητικὸς ὢν ματαίως ἀκούσεται καὶ ἀνωφελῶς, ἐπειδὴ τὸ τέλος ἐστὶν οὐ γνῶσις ἀλλὰ πρᾶξις.",
+     "fi": "Siksi nuori ei ole sopiva valtiotaidon (πολιτική) kuulija: hänellä ei ole kokemusta elämän teoista (πρᾶξις), ja esitykset lähtevät niistä ja koskevat niitä. Lisäksi hän seurailee tunteitaan (πάθος) ja kuuntelee siksi turhaan ja hyödyttä, koska päämäärä (τέλος) ei ole tietäminen vaan teko.",
+     "en": "That is why the young man is not a suitable listener to political science (πολιτική); for he is inexperienced in the actions (πρᾶξις) of life, whereas the discussions start from these and are about these; and further, since he is inclined to follow his passions, he will listen in vain and without benefit, since the end (τέλος) is not knowledge but action."
+    },
+    {
+     "id": "1095a10",
+     "viite": "EN 1095a10",
+     "alku": "διαφέρει δʼ οὐδὲν νέος τὴν ἡλικίαν ἢ τὸ ἦθος νεαρός· οὐ γὰρ παρὰ τὸν χρόνον ἡ ἔλλειψις, ἀλλὰ διὰ τὸ κατὰ πάθος ζῆν καὶ διώκειν ἕκαστα. τοῖς γὰρ τοιούτοις ἀνόνητος ἡ γνῶσις γίνεται, καθάπερ τοῖς ἀκρατέσιν· τοῖς δὲ κατὰ λόγον τὰς ὀρέξεις ποιουμένοις καὶ πράττουσι πολυωφελὲς ἂν εἴη τὸ περὶ τούτων εἰδέναι. καὶ περὶ μὲν ἀκροατοῦ, καὶ πῶς ἀποδεκτέον, καὶ τί προτιθέμεθα, πεφροιμιάσθω ταῦτα.",
+     "fi": "Eikä ole mitään eroa sillä, onko joku iältään nuori vai luonteeltaan keskenkasvuinen; puute ei näet johdu ajasta vaan siitä, että hän elää ja tavoittelee kaikkea tunteen (πάθος) mukaan. Sellaisille tietämisestä ei tule hyötyä, kuten ei hillittömillekään (ἀκρατής); mutta niille, jotka muodostavat pyrkimyksensä (ὄρεξις) ja toimivat järjen (λόγος) mukaan, näiden asioiden tietäminen olisi erittäin hyödyllistä. Olkoon tämä johdannoksi sanottu kuulijasta, siitä, miten esitys on otettava vastaan, ja siitä, mitä aiomme käsitellä.",
+     "en": "And it makes no difference whether he is young in age or youthful in character; for the deficiency is not a matter of time, but is due to living and pursuing each thing according to passion. For to such people knowledge proves useless, just as to those who lack self-mastery (ἀκρατής); but for those who form their desires (ὄρεξις) and act in accordance with reason (λόγος), knowing about these things would be of great benefit. And about the listener, and how the discussion is to be received, and what we are proposing, let this stand as our preface."
+    }
+   ]
+  },
+  {
+   "luku": "1.4",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "1095a15",
+     "viite": "EN 1095a15",
+     "alku": "λέγωμεν δʼ ἀναλαβόντες, ἐπειδὴ πᾶσα γνῶσις καὶ προαίρεσις ἀγαθοῦ τινὸς ὀρέγεται, τί ἐστὶν οὗ λέγομεν τὴν πολιτικὴν ἐφίεσθαι καὶ τί τὸ πάντων ἀκρότατον τῶν πρακτῶν ἀγαθῶν.",
+     "fi": "Palataan asiaan ja sanotaan – koska kaikki tietäminen (γνῶσις) ja valinta (προαίρεσις) pyrkii johonkin hyvään (ἀγαθόν) –, mikä on se, mitä sanomme valtiotaidon (πολιτική) tavoittelevan, ja mikä on korkein kaikista tehtävissä olevista hyvistä.",
+     "en": "Let us take the matter up again and say, since all knowledge (γνῶσις) and choice (προαίρεσις) reaches for some good (ἀγαθόν), what it is that we say political science (πολιτική) aims at, and what is the highest of all the goods achievable by action."
+    },
+    {
+     "id": "1095a20",
+     "viite": "EN 1095a20",
+     "alku": "ὀνόματι μὲν οὖν σχεδὸν ὑπὸ τῶν πλείστων ὁμολογεῖται· τὴν γὰρ εὐδαιμονίαν καὶ οἱ πολλοὶ καὶ οἱ χαρίεντες λέγουσιν, τὸ δʼ εὖ ζῆν καὶ τὸ εὖ πράττειν ταὐτὸν ὑπολαμβάνουσι τῷ εὐδαιμονεῖν·",
+     "fi": "Nimestä useimmat ovat jokseenkin yhtä mieltä: sekä suuri joukko että hienostuneet (χαρίεις) sanovat sitä onnellisuudeksi (εὐδαιμονία), ja hyvin elämisen ja hyvin toimimisen he käsittävät samaksi kuin onnellisena olemisen (εὐδαιμονεῖν);",
+     "en": "As to its name, then, it is agreed upon by pretty well most people; for both the many and the refined (χαρίεις) say that it is happiness (εὐδαιμονία), and they suppose that living well and doing well are the same as being happy (εὐδαιμονεῖν);"
+    },
+    {
+     "id": "1095a25",
+     "viite": "EN 1095a25",
+     "alku": "περὶ δὲ τῆς εὐδαιμονίας, τί ἐστιν, ἀμφισβητοῦσι καὶ οὐχ ὁμοίως οἱ πολλοὶ τοῖς σοφοῖς ἀποδιδόασιν. οἳ μὲν γὰρ τῶν ἐναργῶν τι καὶ φανερῶν, οἷον ἡδονὴν ἢ πλοῦτον ἢ τιμήν, ἄλλοι δʼ ἄλλο—πολλάκις δὲ καὶ ὁ αὐτὸς ἕτερον· νοσήσας μὲν γὰρ ὑγίειαν, πενόμενος δὲ πλοῦτον·",
+     "fi": "mutta siitä, mitä onnellisuus (εὐδαιμονία) on, he kiistelevät, eikä suuri joukko selitä sitä samalla tavoin kuin viisaat. Toiset näet sanovat sen olevan jotakin ilmeistä ja näkyvää, kuten nautintoa (ἡδονή), rikkautta tai kunniaa (τιμή), toiset taas muuta – ja usein sama ihminenkin eri asiaa: sairastuttuaan terveyttä, köyhänä rikkautta;",
+     "en": "but about happiness (εὐδαιμονία), what it is, they dispute, and the many do not give the same account as the wise. For some say it is one of the plain and evident things, such as pleasure or wealth or honour, and others something else—and often even the same person says something different: when he has fallen ill, health, and when he is poor, wealth;"
+    },
+    {
+     "id": "1095a30",
+     "viite": "EN 1095a30",
+     "alku": "συνειδότες δʼ ἑαυτοῖς ἄγνοιαν τοὺς μέγα τι καὶ ὑπὲρ αὐτοὺς λέγοντας θαυμάζουσιν. ἔνιοι δʼ ᾤοντο παρὰ τὰ πολλὰ ταῦτα ἀγαθὰ ἄλλο τι καθʼ αὑτὸ εἶναι, ὃ καὶ τούτοις πᾶσιν αἴτιόν ἐστι τοῦ εἶναι ἀγαθά. ἁπάσας μὲν οὖν ἐξετάζειν τὰς δόξας ματαιότερον ἴσως ἐστίν, ἱκανὸν δὲ τὰς μάλιστα ἐπιπολαζούσας ἢ δοκούσας ἔχειν τινὰ λόγον.",
+     "fi": "ja kun he ovat tietoisia omasta tietämättömyydestään, he ihailevat niitä, jotka puhuvat jotakin suurta ja heidän ylitseen käyvää. Jotkut taas ajattelivat, että näiden monien hyvien (ἀγαθόν) ohella on jokin muu, itsessään oleva hyvä, joka on kaikille näillekin syynä siihen, että ne ovat hyviä. Kaikkien käsitysten (δόξα) tutkiminen on ehkä melko turhaa; riittää tutkia ne, jotka ovat eniten pinnalla tai joissa näyttää olevan jotakin perää (λόγος).",
+     "en": "and, conscious of their own ignorance, they admire those who say something grand and above their heads. And some used to think that beyond these many goods (ἀγαθόν) there is something else, existing by itself, which is also the cause for all of these of their being goods. Now to examine all the opinions (δόξα) is perhaps rather futile; it is enough to examine those that are most prevalent or that seem to have some reason (λόγος) in them."
+    },
+    {
+     "id": "1095b1",
+     "viite": "EN 1095b1",
+     "alku": "μὴ λανθανέτω δʼ ἡμᾶς ὅτι διαφέρουσιν οἱ ἀπὸ τῶν ἀρχῶν λόγοι καὶ οἱ ἐπὶ τὰς ἀρχάς. εὖ γὰρ καὶ ὁ Πλάτων ἠπόρει τοῦτο καὶ ἐζήτει, πότερον ἀπὸ τῶν ἀρχῶν ἢ ἐπὶ τὰς ἀρχάς ἐστιν ἡ ὁδός, ὥσπερ ἐν τῷ σταδίῳ ἀπὸ τῶν ἀθλοθετῶν ἐπὶ τὸ πέρας ἢ ἀνάπαλιν.",
+     "fi": "Älköön meiltä kuitenkaan jääkö huomaamatta, että lähtökohdista (ἀρχή) lähtevät ja lähtökohtiin johtavat päättelyt (λόγος) eroavat toisistaan. Hyvin teki näet Platonkin, kun hän oli tästä ymmällä ja tutki, kulkeeko tie lähtökohdista vai lähtökohtiin, niin kuin stadionilla kilpatuomarien luota radan päähän tai päinvastoin.",
+     "en": "And let it not escape us that arguments (λόγος) from the starting points (ἀρχή) and arguments to the starting points differ. For Plato too was right to be puzzled about this and to inquire whether the road is from the starting points or to the starting points, just as in the stadium it is from the judges of the games to the far end or the reverse."
+    },
+    {
+     "id": "1095b5",
+     "viite": "EN 1095b5",
+     "alku": "ἀρκτέον μὲν γὰρ ἀπὸ τῶν γνωρίμων, ταῦτα δὲ διττῶς· τὰ μὲν γὰρ ἡμῖν τὰ δʼ ἁπλῶς. ἴσως οὖν ἡμῖν γε ἀρκτέον ἀπὸ τῶν ἡμῖν γνωρίμων. διὸ δεῖ τοῖς ἔθεσιν ἦχθαι καλῶς τὸν περὶ καλῶν καὶ δικαίων καὶ ὅλως τῶν πολιτικῶν ἀκουσόμενον ἱκανῶς.",
+     "fi": "On näet aloitettava tunnetusta (γνώριμος), mutta tunnettua on kahdella tavalla: yhdet asiat ovat tunnettuja meille, toiset sinänsä (ἁπλῶς). Meidän ainakin on siis kai aloitettava siitä, mikä on meille tunnettua. Siksi sen, joka aikoo kuunnella pätevästi esitystä kauniista ja oikeudenmukaisista asioista ja yleensä valtiollisista asioista (πολιτικός), täytyy olla tottumuksiltaan hyvin kasvatettu.",
+     "en": "For one must begin from the things that are known (γνώριμος), and these are so in two ways: some to us, others without qualification (ἁπλῶς). Perhaps, then, we at any rate must begin from the things known to us. That is why one who is to listen adequately about noble and just things, and in general about political matters, must have been brought up well in his habits (ἔθος)."
+    },
+    {
+     "id": "1095b10",
+     "viite": "EN 1095b10",
+     "alku": "ἀρχὴ γὰρ τὸ ὅτι, καὶ εἰ τοῦτο φαίνοιτο ἀρκούντως, οὐδὲν προσδεήσει τοῦ διότι· ὁ δὲ τοιοῦτος ἔχει ἢ λάβοι ἂν ἀρχὰς ῥᾳδίως. ᾧ δὲ μηδέτερον ὑπάρχει τούτων, ἀκουσάτω τῶν Ἡσιόδου· οὗτος μὲν πανάριστος ὃς αὐτὸς πάντα νοήσῃ, / ἐσθλὸς δʼ αὖ κἀκεῖνος ὃς εὖ εἰπόντι πίθηται. / ὃς δέ κε μήτʼ αὐτὸς νοέῃ μήτʼ ἄλλου ἀκούων / ἐν θυμῷ βάλληται, ὃ δʼ αὖτʼ ἀχρήιος ἀνήρ.",
+     "fi": "Lähtökohta (ἀρχή) on näet se, että jokin on niin, ja jos tämä käy riittävän selväksi, ei lisäksi tarvita sitä, miksi on niin; sellaisella ihmisellä on lähtökohdat tai hän voisi saada ne helposti. Mutta se, jolla ei ole kumpaakaan näistä, kuulkoon Hesiodoksen sanat: ”Paras kaikista on se, joka itse oivaltaa kaiken, / ja kelpo on sekin, joka tottelee sitä, joka puhuu hyvin. / Mutta joka ei itse oivalla eikä toista kuunnellessaan / pane kuulemaansa sydämelleen, se on hyödytön mies.”",
+     "en": "For the ‘that’ is a starting point (ἀρχή), and if this should be sufficiently apparent, there will be no further need of the ‘why’; and a person of this kind has starting points or could easily get them. But let him to whom neither of these belongs listen to the words of Hesiod: ‘That man is best of all who thinks out everything himself, / and good in his turn is he too who heeds one who speaks well. / But he who neither thinks for himself nor, listening to another, / lays it to heart, he for his part is a useless man.’"
+    }
+   ]
+  },
+  {
+   "luku": "1.5",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "1095b15",
+     "viite": "EN 1095b15",
+     "alku": "ἡμεῖς δὲ λέγωμεν ὅθεν παρεξέβημεν. τὸ γὰρ ἀγαθὸν καὶ τὴν εὐδαιμονίαν οὐκ ἀλόγως ἐοίκασιν ἐκ τῶν βίων ὑπολαμβάνειν οἱ μὲν πολλοὶ καὶ φορτικώτατοι τὴν ἡδονήν·",
+     "fi": "Jatketaan me kuitenkin siitä, mistä poikkesimme. Ihmiset näyttävät näet – eikä perusteetta – muodostavan käsityksensä hyvästä (ἀγαθόν) ja onnellisuudesta (εὐδαιμονία) elämäntapojen (βίος) pohjalta: suuri joukko, kaikkein karkeimmat ihmiset, pitää sitä nautintona (ἡδονή);",
+     "en": "But let us speak from the point at which we digressed. For people seem, not unreasonably, to form their conception of the good (ἀγαθόν) and of happiness (εὐδαιμονία) from the lives they lead: the many, the most vulgar, suppose it to be pleasure;"
+    },
+    {
+     "id": "1095b20",
+     "viite": "EN 1095b20",
+     "alku": "διὸ καὶ τὸν βίον ἀγαπῶσι τὸν ἀπολαυστικόν. τρεῖς γάρ εἰσι μάλιστα οἱ προύχοντες, ὅ τε νῦν εἰρημένος καὶ ὁ πολιτικὸς καὶ τρίτος ὁ θεωρητικός. οἱ μὲν οὖν πολλοὶ παντελῶς ἀνδραποδώδεις φαίνονται βοσκημάτων βίον προαιρούμενοι, τυγχάνουσι δὲ λόγου διὰ τὸ πολλοὺς τῶν ἐν ταῖς ἐξουσίαις ὁμοιοπαθεῖν Σαρδαναπάλλῳ.",
+     "fi": "siksi he myös rakastavat nautiskelevaa elämää. Huomattavimpia elämäntapoja (βίος) on näet lähinnä kolme: juuri mainittu, valtiollinen (πολιτικός) ja kolmantena tarkasteleva (θεωρητικός). Suuri joukko osoittautuu täysin orjamaiseksi valitessaan (προαιρεῖσθαι) karjan elämän, mutta se saa kannalleen tukea siitä, että monilla vallanpitäjillä on samat mieltymykset kuin Sardanapalloksella.",
+     "en": "which is also why they are fond of the life of enjoyment. For there are three lives that are most prominent: the one just mentioned, the political (πολιτικός) life, and third the contemplative (θεωρητικός) life. Now the many appear utterly slavish in choosing (προαιρεῖσθαι) a life fit for grazing cattle, but they get a hearing because many of those in positions of power share the feelings of Sardanapalus."
+    },
+    {
+     "id": "1095b25",
+     "viite": "EN 1095b25",
+     "alku": "οἱ δὲ χαρίεντες καὶ πρακτικοὶ τιμήν· τοῦ γὰρ πολιτικοῦ βίου σχεδὸν τοῦτο τέλος. φαίνεται δʼ ἐπιπολαιότερον εἶναι τοῦ ζητουμένου· δοκεῖ γὰρ ἐν τοῖς τιμῶσι μᾶλλον εἶναι ἢ ἐν τῷ τιμωμένῳ, τἀγαθὸν δὲ οἰκεῖόν τι καὶ δυσαφαίρετον εἶναι μαντευόμεθα.",
+     "fi": "Hienostuneet, teon ihmiset (πρακτικός), taas pitävät sitä kunniana (τιμή); se on näet jokseenkin valtiollisen elämän päämäärä (τέλος). Se näyttää kuitenkin pinnallisemmalta kuin se, mitä etsimme: sen katsotaan näet olevan pikemminkin kunnioittajissa kuin kunnioitetussa, kun taas hyvän (ἀγαθόν) aavistamme olevan jotakin omaa ja vaikeasti pois otettavaa.",
+     "en": "The refined, people of action (πρακτικός), on the other hand, suppose it to be honour (τιμή); for this is pretty much the end (τέλος) of the political life. But it appears to be more superficial than what is being sought; for it seems to lie in those who honour rather than in the one honoured, whereas we divine that the good (ἀγαθόν) is something of one's own and hard to take away."
+    },
+    {
+     "id": "1095b30",
+     "viite": "EN 1095b30",
+     "alku": "ἔτι δʼ ἐοίκασι τὴν τιμὴν διώκειν ἵνα πιστεύσωσιν ἑαυτοὺς ἀγαθοὺς εἶναι· ζητοῦσι γοῦν ὑπὸ τῶν φρονίμων τιμᾶσθαι, καὶ παρʼ οἷς γινώσκονται, καὶ ἐπʼ ἀρετῇ· δῆλον οὖν ὅτι κατά γε τούτους ἡ ἀρετὴ κρείττων.",
+     "fi": "Lisäksi he näyttävät tavoittelevan kunniaa (τιμή) uskoakseen itse olevansa hyviä; ainakin he hakevat kunnioitusta käytännöllisesti järkeviltä (φρόνιμος) ja niiltä, jotka tuntevat heidät, ja hyveen (ἀρετή) perusteella. On siis selvää, että ainakin heidän mielestään hyve on parempi.",
+     "en": "Further, they seem to pursue honour (τιμή) in order to be convinced that they themselves are good; at any rate they seek to be honoured by people of practical wisdom (φρόνιμος), and among those by whom they are known, and for virtue (ἀρετή); it is clear, then, that according to these people at least, virtue is superior."
+    },
+    {
+     "id": "1096a1",
+     "viite": "EN 1096a1",
+     "alku": "τάχα δὲ καὶ μᾶλλον ἄν τις τέλος τοῦ πολιτικοῦ βίου ταύτην ὑπολάβοι. φαίνεται δὲ ἀτελεστέρα καὶ αὕτη· δοκεῖ γὰρ ἐνδέχεσθαι καὶ καθεύδειν ἔχοντα τὴν ἀρετὴν ἢ ἀπρακτεῖν διὰ βίου, καὶ πρὸς τούτοις κακοπαθεῖν καὶ ἀτυχεῖν τὰ μέγιστα· τὸν δʼ οὕτω ζῶντα οὐδεὶς ἂν εὐδαιμονίσειεν, εἰ μὴ θέσιν διαφυλάττων.",
+     "fi": "Ehkä tätä voisi pikemminkin pitää valtiollisen elämän päämääränä (τέλος). Mutta sekin näyttää liian epätäydelliseltä (ἀτελής): näyttää näet mahdolliselta, että se, jolla on hyve (ἀρετή), jopa nukkuu tai on tekemättä mitään koko elämänsä ja lisäksi kärsii ja kohtaa mitä suurimpia onnettomuuksia; eikä kukaan sanoisi näin elävää onnelliseksi (εὐδαιμονίζειν), ellei hän vain pidä kiinni väitteestään.",
+     "en": "And perhaps one might suppose that this, rather, is the end (τέλος) of the political life. But this too appears rather incomplete (ἀτελής); for it seems possible for one who has virtue (ἀρετή) even to be asleep, or to do nothing throughout life, and besides this to suffer evils and the greatest misfortunes; and no one would call a person living in this way happy (εὐδαιμονίζειν), unless he were defending a thesis."
+    },
+    {
+     "id": "1096a5",
+     "viite": "EN 1096a5",
+     "alku": "καὶ περὶ μὲν τούτων ἅλις· ἱκανῶς γὰρ καὶ ἐν τοῖς ἐγκυκλίοις εἴρηται περὶ αὐτῶν. τρίτος δʼ ἐστὶν ὁ θεωρητικός, ὑπὲρ οὗ τὴν ἐπίσκεψιν ἐν τοῖς ἑπομένοις ποιησόμεθα.",
+     "fi": "Mutta näistä riittää; niistä on näet puhuttu tarpeeksi myös yleisesti tunnetuissa (ἐγκύκλιος) kirjoituksissa. Kolmas on tarkasteleva (θεωρητικός) elämä, jota tutkimme myöhemmin.",
+     "en": "And about these matters, enough; for they have been adequately discussed in the works in general circulation (ἐγκύκλιος) as well. Third is the contemplative (θεωρητικός) life, about which we shall make our examination in what follows."
+    },
+    {
+     "id": "1096a10",
+     "viite": "EN 1096a10",
+     "alku": "ὁ δὲ χρηματιστὴς βίαιός τις ἐστίν, καὶ ὁ πλοῦτος δῆλον ὅτι οὐ τὸ ζητούμενον ἀγαθόν· χρήσιμον γὰρ καὶ ἄλλου χάριν. διὸ μᾶλλον τὰ πρότερον λεχθέντα τέλη τις ἂν ὑπολάβοι· διʼ αὑτὰ γὰρ ἀγαπᾶται. φαίνεται δʼ οὐδʼ ἐκεῖνα· καίτοι πολλοὶ λόγοι πρὸς αὐτὰ καταβέβληνται. ταῦτα μὲν οὖν ἀφείσθω.",
+     "fi": "Omaisuuden hankkijan (χρηματιστής) elämä taas on ⟦?: eräänlaista pakon sanelemaa elämää | jollakin tavoin väkinäistä ja luonnonvastaista⟧, ja rikkaus ei selvästikään ole se hyvä (ἀγαθόν), jota etsitään; se on näet käyttökelpoista (χρήσιμος) ja olemassa jonkin muun vuoksi. Siksi päämäärinä (τέλος) voisi pikemmin pitää aiemmin mainittuja, sillä niitä rakastetaan niiden itsensä vuoksi. Mutta nekään eivät näytä olevan päämääriä; ja kuitenkin ⟦?: niiden tueksi | niitä vastaan⟧ on esitetty monia perusteluja. Jätettäköön siis nämä sikseen.",
+     "en": "The life of the money-maker (χρηματιστής) is ⟦?: one lived under a kind of compulsion | something forced and contrary to nature⟧, and wealth is clearly not the good (ἀγαθόν) being sought; for it is useful, and for the sake of something else. That is why one might rather suppose the things mentioned earlier to be ends (τέλος); for they are cherished on account of themselves. But it appears that not even they are; and yet many arguments (λόγος) have been set down ⟦?: in support of them | against them⟧. Let these, then, be dismissed."
+    }
+   ]
+  },
+  {
+   "luku": "1.6",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 3,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 3,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "1096a15",
+     "viite": "EN 1096a15",
+     "alku": "τὸ δὲ καθόλου βέλτιον ἴσως ἐπισκέψασθαι καὶ διαπορῆσαι πῶς λέγεται, καίπερ προσάντους τῆς τοιαύτης ζητήσεως γινομένης διὰ τὸ φίλους ἄνδρας εἰσαγαγεῖν τὰ εἴδη. δόξειε δʼ ἂν ἴσως βέλτιον εἶναι καὶ δεῖν ἐπὶ σωτηρίᾳ γε τῆς ἀληθείας καὶ τὰ οἰκεῖα ἀναιρεῖν, ἄλλως τε καὶ φιλοσόφους ὄντας·",
+     "fi": "Hyvää yleisenä (καθόλου) on ehkä parempi tarkastella ja pohtia perin pohjin, missä mielessä siitä puhutaan, vaikka tällainen tutkimus onkin vastamäkeä, koska muodot (εἶδος) esittäneet miehet ovat ystäviämme. Lienee kuitenkin parempi, ja suorastaan velvollisuus, ainakin totuuden pelastamiseksi kumota sekin, mikä on itselle läheistä, varsinkin kun olemme filosofeja;",
+     "en": "As for the universal, it is perhaps better to examine it and to work through the difficulty of how it is spoken of, even though an inquiry of this kind becomes an uphill one because men who are our friends introduced the Forms (εἶδος). But it would perhaps seem better, and indeed necessary, at least for the preservation of the truth, to do away even with what is our own, especially as we are philosophers;"
+    },
+    {
+     "id": "1096a20",
+     "viite": "EN 1096a20",
+     "alku": "ἀμφοῖν γὰρ ὄντοιν φίλοιν ὅσιον προτιμᾶν τὴν ἀλήθειαν. οἱ δὴ κομίσαντες τὴν δόξαν ταύτην οὐκ ἐποίουν ἰδέας ἐν οἷς τὸ πρότερον καὶ ὕστερον ἔλεγον, διόπερ οὐδὲ τῶν ἀριθμῶν ἰδέαν κατεσκεύαζον· τὸ δʼ ἀγαθὸν λέγεται καὶ ἐν τῷ τί ἐστι καὶ ἐν τῷ ποιῷ καὶ ἐν τῷ πρός τι, τὸ δὲ καθʼ αὑτὸ καὶ ἡ οὐσία πρότερον τῇ φύσει τοῦ πρός τι (παραφυάδι γὰρ τοῦτʼ ἔοικε καὶ συμβεβηκότι τοῦ ὄντος)·",
+     "fi": "sillä vaikka molemmat ovat rakkaita, on hurskasta (ὅσιος) pitää totuutta arvokkaampana. Ne, jotka toivat tämän käsityksen (δόξα), eivät olettaneet ideoita (ἰδέα) sellaisille asioille, joissa he puhuivat aiemmasta ja myöhemmästä, ja siksi he eivät laatineet ideaa luvuillekaan. Hyvästä (ἀγαθόν) kuitenkin puhutaan sekä siinä, mikä jokin on, että laadussa ja suhteessa, ja se, mikä on itsessään, eli substanssi (οὐσία), on luonnostaan aiempi kuin suhteessa oleva (tämä näet muistuttaa olevan sivuversoa ja satunnaista ominaisuutta);",
+     "en": "for though both are dear, it is pious (ὅσιος) to honour the truth first. Now those who brought in this opinion (δόξα) did not posit Ideas (ἰδέα) in cases where they spoke of the prior and the posterior, which is why they did not construct an Idea of the numbers either; but the good (ἀγαθόν) is spoken of both in the what-it-is and in quality and in relation, and that which is by itself, namely substance (οὐσία), is prior by nature to the relative (for this is like an offshoot and an accident of what is);"
+    },
+    {
+     "id": "1096a25",
+     "viite": "EN 1096a25",
+     "alku": "ὥστʼ οὐκ ἂν εἴη κοινή τις ἐπὶ τούτοις ἰδέα. ἔτι δʼ ἐπεὶ τἀγαθὸν ἰσαχῶς λέγεται τῷ ὄντι (καὶ γὰρ ἐν τῷ τί λέγεται, οἷον ὁ θεὸς καὶ ὁ νοῦς, καὶ ἐν τῷ ποιῷ αἱ ἀρεταί, καὶ ἐν τῷ ποσῷ τὸ μέτριον, καὶ ἐν τῷ πρός τι τὸ χρήσιμον, καὶ ἐν χρόνῳ καιρός, καὶ ἐν τόπῳ δίαιτα καὶ ἕτερα τοιαῦτα), δῆλον ὡς οὐκ ἂν εἴη κοινόν τι καθόλου καὶ ἕν·",
+     "fi": "niinpä näillä ei voi olla mitään yhteistä ideaa (ἰδέα). Lisäksi, koska hyvästä (ἀγαθόν) puhutaan yhtä monella tavalla kuin olevasta (siitä näet puhutaan sekä siinä, mikä jokin on, esimerkiksi jumala ja järki (νοῦς), että laadussa: hyveet (ἀρετή), määrässä: kohtuullinen määrä, suhteessa: hyödyllinen, ajassa: oikea hetki (καιρός), paikassa: asuinsija, ja niin edelleen), on selvää, ettei se voi olla jotakin yhteistä, yleistä ja yhtä;",
+     "en": "so that there could not be some common Idea (ἰδέα) over these. Further, since the good (ἀγαθόν) is spoken of in as many ways as being (for it is spoken of in the what, as god and intellect (νοῦς), and in quality, as the virtues (ἀρετή), and in quantity, as the moderate amount, and in relation, as the useful, and in time, as the right moment (καιρός), and in place, as an abode, and other such things), it is clear that it could not be something common, universal and one;"
+    },
+    {
+     "id": "1096a30",
+     "viite": "EN 1096a30",
+     "alku": "οὐ γὰρ ἂν ἐλέγετʼ ἐν πάσαις ταῖς κατηγορίαις, ἀλλʼ ἐν μιᾷ μόνῃ. ἔτι δʼ ἐπεὶ τῶν κατὰ μίαν ἰδέαν μία καὶ ἐπιστήμη, καὶ τῶν ἀγαθῶν ἁπάντων ἦν ἂν μία τις ἐπιστήμη·",
+     "fi": "silloin siitä ei näet puhuttaisi kaikissa kategorioissa (κατηγορία) vaan ainoastaan yhdessä. Lisäksi, koska yhden idean (ἰδέα) alle kuuluvilla asioilla on myös yksi tiedonala (ἐπιστήμη), kaikilla hyvilläkin asioilla (ἀγαθόν) olisi jokin yksi tiedonala;",
+     "en": "for then it would not be spoken of in all the categories (κατηγορία), but in one only. Further, since of the things that fall under one Idea (ἰδέα) there is also one science (ἐπιστήμη), there would be some one science of all goods (ἀγαθόν) as well;"
+    },
+    {
+     "id": "1096a35",
+     "viite": "EN 1096a35–1096b1",
+     "alku": "νῦν δʼ εἰσὶ πολλαὶ καὶ τῶν ὑπὸ μίαν κατηγορίαν, οἷον καιροῦ, ἐν πολέμῳ μὲν γὰρ στρατηγικὴ ἐν νόσῳ δʼ ἰατρική, καὶ τοῦ μετρίου ἐν τροφῇ μὲν ἰατρικὴ ἐν πόνοις δὲ γυμναστική. ἀπορήσειε δʼ ἄν τις τί ποτε καὶ βούλονται λέγειν αὐτοέκαστον, εἴπερ ἔν τε αὐτοανθρώπῳ καὶ ἐν ἀνθρώπῳ εἷς καὶ ὁ αὐτὸς λόγος ἐστὶν ὁ τοῦ ἀνθρώπου.",
+     "fi": "todellisuudessa tiedonaloja (ἐπιστήμη) on kuitenkin monta jopa yhden kategorian (κατηγορία) alle kuuluvilla asioilla: esimerkiksi oikeaa hetkeä (καιρός) koskee näet sodassa sodanjohtotaito ja sairaudessa lääkintätaito, kohtuullista määrää taas ravinnossa lääkintätaito ja rasituksissa voimistelutaito. Voisi myös ihmetellä, mitä he oikein edes tarkoittavat puhuessaan ”kustakin itsestään”, jos kerran ”ihmisessä itsessään” ja ihmisessä on yksi ja sama määritelmä (λόγος), nimittäin ihmisen määritelmä.",
+     "en": "but as it is there are many sciences (ἐπιστήμη) even of the things under one category (κατηγορία): of the right moment (καιρός), for example, for in war it is generalship and in disease medicine; and of the moderate amount, in food it is medicine and in exertions gymnastics. And one might be puzzled what they even mean by ‘each-thing-itself’, if indeed in man-himself and in man there is one and the same account (λόγος), that of man."
+    },
+    {
+     "id": "1096b5",
+     "viite": "EN 1096b5",
+     "alku": "ᾗ γὰρ ἄνθρωπος, οὐδὲν διοίσουσιν· εἰ δʼ οὕτως, οὐδʼ ᾗ ἀγαθόν. ἀλλὰ μὴν οὐδὲ τῷ ἀίδιον εἶναι μᾶλλον ἀγαθὸν ἔσται, εἴπερ μηδὲ λευκότερον τὸ πολυχρόνιον τοῦ ἐφημέρου.",
+     "fi": "Siltä osin kuin kumpikin on ihminen, ne eivät näet eroa mitenkään; ja jos näin on, eroa ei ole siltäkään osin kuin jokin on hyvä (ἀγαθόν). Eikä se myöskään ole enemmän hyvä siksi, että se on ikuinen, jos kerran pitkäikäinen ei ole sen valkoisempi kuin päivän kestävä.",
+     "en": "For in so far as each is man, they will not differ at all; and if that is so, neither will there be any difference in so far as each is good (ἀγαθόν). Nor again will it be any more good by being eternal, if indeed what lasts a long time is no whiter than what lasts a day."
+    },
+    {
+     "id": "1096b10",
+     "viite": "EN 1096b10",
+     "alku": "πιθανώτερον δʼ ἐοίκασιν οἱ Πυθαγόρειοι λέγειν περὶ αὐτοῦ, τιθέντες ἐν τῇ τῶν ἀγαθῶν συστοιχίᾳ τὸ ἕν· οἷς δὴ καὶ Σπεύσιππος ἐπακολουθῆσαι δοκεῖ. ἀλλὰ περὶ μὲν τούτων ἄλλος ἔστω λόγος· τοῖς δὲ λεχθεῖσιν ἀμφισβήτησίς τις ὑποφαίνεται διὰ τὸ μὴ περὶ παντὸς ἀγαθοῦ τοὺς λόγους εἰρῆσθαι, λέγεσθαι δὲ καθʼ ἓν εἶδος τὰ καθʼ αὑτὰ διωκόμενα καὶ ἀγαπώμενα, τὰ δὲ ποιητικὰ τούτων ἢ φυλακτικά πως ἢ τῶν ἐναντίων κωλυτικὰ διὰ ταῦτα λέγεσθαι καὶ τρόπον ἄλλον.",
+     "fi": "Pythagoralaiset näyttävät puhuvan siitä uskottavammin, kun he sijoittavat ykseyden hyvien asioiden (ἀγαθόν) sarakkeeseen; heitä näyttää Speusipposkin seuranneen. Mutta näistä puhuttakoon toisessa yhteydessä. Sanottua vastaan häämöttää kuitenkin eräs vastaväite: noita perusteluja ei ole esitetty jokaisesta hyvästä, vaan yhden muodon (εἶδος) mukaisesti hyviksi sanotaan ne, joita tavoitellaan ja rakastetaan niiden itsensä vuoksi, kun taas niitä, jotka tuottavat näitä tai jollakin tavoin säilyttävät niitä tai estävät niiden vastakohtia, sanotaan hyviksi näiden vuoksi ja toisella tavalla.",
+     "en": "The Pythagoreans seem to speak more plausibly about it, placing the one in the column of goods (ἀγαθόν); and indeed Speusippus too is thought to have followed them. But let these matters be the subject of another discussion; against what has been said, however, a certain objection comes dimly into view, on the ground that the arguments were not stated about every good, but that the things pursued and cherished for their own sake are spoken of according to one form (εἶδος), whereas the things that produce these or somehow preserve them or prevent their contraries are so spoken of on account of these and in a different way."
+    },
+    {
+     "id": "1096b15",
+     "viite": "EN 1096b15",
+     "alku": "δῆλον οὖν ὅτι διττῶς λέγοιτʼ ἂν τἀγαθά, καὶ τὰ μὲν καθʼ αὑτά, θάτερα δὲ διὰ ταῦτα. χωρίσαντες οὖν ἀπὸ τῶν ὠφελίμων τὰ καθʼ αὑτὰ σκεψώμεθα εἰ λέγεται κατὰ μίαν ἰδέαν.",
+     "fi": "On siis selvää, että hyvistä asioista (ἀγαθόν) voidaan puhua kahdella tavalla: toiset ovat hyviä itsessään, toiset näiden vuoksi. Erotetaan siis itsessään hyvät hyödyllisistä ja tarkastellaan, sanotaanko niitä hyviksi yhden idean (ἰδέα) mukaisesti.",
+     "en": "It is clear, then, that goods (ἀγαθόν) would be spoken of in two ways, some as good in themselves, the others on account of these. Let us, then, separate the things good in themselves from the beneficial ones and consider whether they are spoken of according to a single Idea (ἰδέα)."
+    },
+    {
+     "id": "1096b20",
+     "viite": "EN 1096b20",
+     "alku": "καθʼ αὑτὰ δὲ ποῖα θείη τις ἄν; ἢ ὅσα καὶ μονούμενα διώκεται, οἷον τὸ φρονεῖν καὶ ὁρᾶν καὶ ἡδοναί τινες καὶ τιμαί; ταῦτα γὰρ εἰ καὶ διʼ ἄλλο τι διώκομεν, ὅμως τῶν καθʼ αὑτὰ ἀγαθῶν θείη τις ἄν. ἢ οὐδʼ ἄλλο οὐδὲν πλὴν τῆς ἰδέας;",
+     "fi": "Mutta millaisia voisi pitää itsessään hyvinä? Niitäkö, joita tavoitellaan yksinäänkin, kuten ymmärtämistä, näkemistä ja joitakin nautintoja ja kunnianosoituksia? Sillä vaikka tavoittelemmekin näitä myös jonkin muun vuoksi, ne voisi silti lukea itsessään hyviin (ἀγαθόν). Vai eikö mitään muuta kuin ideaa (ἰδέα)?",
+     "en": "And what sort of things would one posit as good in themselves? All those that are pursued even in isolation, such as being wise, seeing, and certain pleasures and honours? For even if we pursue these on account of something else as well, one would nevertheless place them among the things good (ἀγαθόν) in themselves. Or nothing else at all except the Idea (ἰδέα)?"
+    },
+    {
+     "id": "1096b25",
+     "viite": "EN 1096b25",
+     "alku": "ὥστε μάταιον ἔσται τὸ εἶδος. εἰ δὲ καὶ ταῦτʼ ἐστὶ τῶν καθʼ αὑτά, τὸν τἀγαθοῦ λόγον ἐν ἅπασιν αὐτοῖς τὸν αὐτὸν ἐμφαίνεσθαι δεήσει, καθάπερ ἐν χιόνι καὶ ψιμυθίῳ τὸν τῆς λευκότητος. τιμῆς δὲ καὶ φρονήσεως καὶ ἡδονῆς ἕτεροι καὶ διαφέροντες οἱ λόγοι ταύτῃ ᾗ ἀγαθά.",
+     "fi": "Silloin muoto (εἶδος) on turha. Mutta jos nämäkin kuuluvat itsessään hyviin, hyvän (ἀγαθόν) määritelmän (λόγος) täytyy ilmetä niissä kaikissa samana, niin kuin valkoisuuden määritelmä lumessa ja lyijyvalkoisessa. Kunnian, käytännöllisen järjen (φρόνησις) ja nautinnon määritelmät ovat kuitenkin toisia ja erilaisia juuri siltä osin kuin ne ovat hyviä.",
+     "en": "In that case the Form (εἶδος) will be futile. But if these too are among the things good in themselves, the account (λόγος) of the good (ἀγαθόν) will have to show itself as the same in all of them, just as that of whiteness does in snow and in white lead. But of honour, practical wisdom (φρόνησις) and pleasure the accounts are distinct and different in the very respect in which they are goods."
+    },
+    {
+     "id": "1096b30",
+     "viite": "EN 1096b30",
+     "alku": "οὐκ ἔστιν ἄρα τὸ ἀγαθὸν κοινόν τι κατὰ μίαν ἰδέαν. ἀλλὰ πῶς δὴ λέγεται; οὐ γὰρ ἔοικε τοῖς γε ἀπὸ τύχης ὁμωνύμοις. ἀλλʼ ἆρά γε τῷ ἀφʼ ἑνὸς εἶναι ἢ πρὸς ἓν ἅπαντα συντελεῖν, ἢ μᾶλλον κατʼ ἀναλογίαν; ὡς γὰρ ἐν σώματι ὄψις, ἐν ψυχῇ νοῦς, καὶ ἄλλο δὴ ἐν ἄλλῳ. ἀλλʼ ἴσως ταῦτα μὲν ἀφετέον τὸ νῦν·",
+     "fi": "Hyvä (ἀγαθόν) ei siis ole jotakin yhteistä, yhden idean (ἰδέα) mukaista. Mutta missä mielessä siitä sitten puhutaan? Se ei näet näytä kuuluvan niihin, joilla on sattumalta sama nimi. Olisiko syy siis se, että kaikki hyvät ovat peräisin yhdestä tai tähtäävät kaikki yhteen, vai puhutaanko niistä pikemminkin analogian mukaan? Sillä niin kuin näkö on ruumiissa, niin järki (νοῦς) on sielussa (ψυχή), ja toinen taas toisessa. Mutta nämä kysymykset on ehkä nyt jätettävä sikseen;",
+     "en": "The good (ἀγαθόν), therefore, is not something common according to a single Idea (ἰδέα). But how, then, is it spoken of? For it does not look like the things that share a name by chance. Is it, then, by all being derived from one thing, or by all contributing to one thing, or rather by analogy? For as sight is in the body, so intellect (νοῦς) is in the soul (ψυχή), and so another thing in another. But perhaps these matters should be left aside for now;"
+    },
+    {
+     "id": "1096b35",
+     "viite": "EN 1096b35",
+     "alku": "ἐξακριβοῦν γὰρ ὑπὲρ αὐτῶν ἄλλης ἂν εἴη φιλοσοφίας οἰκειότερον. ὁμοίως δὲ καὶ περὶ τῆς ἰδέας· εἰ γὰρ καὶ ἔστιν ἕν τι τὸ κοινῇ κατηγορούμενον ἀγαθὸν ἢ χωριστὸν αὐτό τι καθʼ αὑτό, δῆλον ὡς οὐκ ἂν εἴη πρακτὸν οὐδὲ κτητὸν ἀνθρώπῳ· νῦν δὲ τοιοῦτόν τι ζητεῖται.",
+     "fi": "niiden tarkka selvittäminen kuuluisi näet luontevammin toiseen filosofian alaan. Samoin on idean (ἰδέα) laita: vaikka asioista yhteisesti sanottu hyvä (ἀγαθόν) olisikin jokin yksi tai jokin erillinen, itse itsessään oleva, on selvää, ettei se olisi ihmisen tehtävissä (πρακτόν) eikä hankittavissa; nyt kuitenkin etsitään jotakin sellaista.",
+     "en": "for to work them out precisely would be more at home in another branch of philosophy. And likewise about the Idea (ἰδέα): for even if the good (ἀγαθόν) that is predicated in common is some one thing, or is something separate, itself by itself, it is clear that it could not be achieved by action or acquired by a human being; but as it is, something of that kind is what is being sought."
+    },
+    {
+     "id": "1097a1",
+     "viite": "EN 1097a1",
+     "alku": "τάχα δέ τῳ δόξειεν ἂν βέλτιον εἶναι γνωρίζειν αὐτὸ πρὸς τὰ κτητὰ καὶ πρακτὰ τῶν ἀγαθῶν· οἷον γὰρ παράδειγμα τοῦτʼ ἔχοντες μᾶλλον εἰσόμεθα καὶ τὰ ἡμῖν ἀγαθά, κἂν εἰδῶμεν, ἐπιτευξόμεθα αὐτῶν.",
+     "fi": "Joku voisi ehkä ajatella, että se on parempi tuntea niitä hyviä asioita (ἀγαθόν) silmällä pitäen, jotka ovat hankittavissa ja tehtävissä (πρακτόν): kun meillä näet on se ikään kuin mallina, tunnemme paremmin myös ne asiat, jotka ovat hyviä meille, ja jos tunnemme ne, saavutamme ne.",
+     "en": "But perhaps someone might think it better to come to know it with a view to those goods (ἀγαθόν) that can be acquired and achieved by action; for having this as a kind of pattern we shall also know better the things that are good for us, and if we know them, we shall attain them."
+    },
+    {
+     "id": "1097a5",
+     "viite": "EN 1097a5",
+     "alku": "πιθανότητα μὲν οὖν τινα ἔχει ὁ λόγος, ἔοικε δὲ ταῖς ἐπιστήμαις διαφωνεῖν· πᾶσαι γὰρ ἀγαθοῦ τινὸς ἐφιέμεναι καὶ τὸ ἐνδεὲς ἐπιζητοῦσαι παραλείπουσι τὴν γνῶσιν αὐτοῦ.",
+     "fi": "Tässä perustelussa (λόγος) on kyllä jotakin uskottavaa, mutta se näyttää olevan ristiriidassa tiedonalojen (ἐπιστήμη) kanssa: ne kaikki tavoittelevat jotakin hyvää (ἀγαθόν) ja etsivät sitä, mikä puuttuu, mutta jättävät tuon hyvän itsensä tuntemisen sikseen.",
+     "en": "The argument does have a certain plausibility, but it seems to be at odds with the sciences (ἐπιστήμη); for all of them, though they aim at some good (ἀγαθόν) and seek to supply what is lacking, leave aside the knowledge of it."
+    },
+    {
+     "id": "1097a10",
+     "viite": "EN 1097a10",
+     "alku": "καίτοι βοήθημα τηλικοῦτον τοὺς τεχνίτας ἅπαντας ἀγνοεῖν καὶ μηδʼ ἐπιζητεῖν οὐκ εὔλογον. ἄπορον δὲ καὶ τί ὠφεληθήσεται ὑφάντης ἢ τέκτων πρὸς τὴν αὑτοῦ τέχνην εἰδὼς τὸ αὐτὸ τοῦτο ἀγαθόν, ἢ πῶς ἰατρικώτερος ἢ στρατηγικώτερος ἔσται ὁ τὴν ἰδέαν αὐτὴν τεθεαμένος. φαίνεται μὲν γὰρ οὐδὲ τὴν ὑγίειαν οὕτως ἐπισκοπεῖν ὁ ἰατρός, ἀλλὰ τὴν ἀνθρώπου, μᾶλλον δʼ ἴσως τὴν τοῦδε· καθʼ ἕκαστον γὰρ ἰατρεύει. καὶ περὶ μὲν τούτων ἐπὶ τοσοῦτον εἰρήσθω.",
+     "fi": "Ei kuitenkaan ole järkeenkäypää, että kaikki taitajat olisivat tietämättömiä näin suuresta avusta eivätkä edes etsisi sitä. On myös vaikea nähdä, mitä hyötyä kutojalle tai kirvesmiehelle on omassa taidossaan (τέχνη) siitä, että hän tuntee tämän hyvän itsensä (ἀγαθόν), tai miten se, joka on katsellut ideaa (ἰδέα) itseään, olisi parempi lääkäri tai parempi sotapäällikkö. Lääkärikään ei näet näytä tarkastelevan terveyttä tällä tavoin, vaan ihmisen terveyttä, tai ehkä pikemminkin tämän tietyn ihmisen terveyttä, sillä hän parantaa yksittäisen ihmisen kerrallaan. Olkoon näistä asioista puhuttu tämän verran.",
+     "en": "And yet it is not reasonable that all the practitioners of the arts (τεχνίτης) should be ignorant of so great an aid and not even seek it. It is also hard to see what benefit a weaver or a carpenter will get for his own art (τέχνη) from knowing this good-itself (ἀγαθόν), or how one who has beheld the Idea (ἰδέα) itself will be more of a physician or more of a general. For the physician evidently does not even consider health in this way, but the health of a human being, or perhaps rather that of this particular one; for he treats individuals one by one. And about these matters let this much be said."
+    }
+   ]
+  },
+  {
+   "luku": "1.7",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "1097a15",
+     "viite": "EN 1097a15",
+     "alku": "πάλιν δʼ ἐπανέλθωμεν ἐπὶ τὸ ζητούμενον ἀγαθόν, τί ποτʼ ἂν εἴη. φαίνεται μὲν γὰρ ἄλλο ἐν ἄλλῃ πράξει καὶ τέχνῃ· ἄλλο γὰρ ἐν ἰατρικῇ καὶ στρατηγικῇ καὶ ταῖς λοιπαῖς ὁμοίως.",
+     "fi": "Palataan taas etsimäämme hyvään (ἀγαθόν) ja siihen, mitä se oikein voisi olla. Se näyttää näet olevan eri asia kussakin teossa (πρᾶξις) ja taidossa (τέχνη): se on yksi lääkintätaidossa, toinen sodanjohtotaidossa, ja samoin muissa.",
+     "en": "Let us go back once more to the good (ἀγαθόν) being sought, and ask what it might be. For it appears to be one thing in one action (πρᾶξις) and art (τέχνη) and another in another; for it is one thing in medicine and another in generalship, and likewise in the rest."
+    },
+    {
+     "id": "1097a20",
+     "viite": "EN 1097a20",
+     "alku": "τί οὖν ἑκάστης τἀγαθόν; ἢ οὗ χάριν τὰ λοιπὰ πράττεται; τοῦτο δʼ ἐν ἰατρικῇ μὲν ὑγίεια, ἐν στρατηγικῇ δὲ νίκη, ἐν οἰκοδομικῇ δʼ οἰκία, ἐν ἄλλῳ δʼ ἄλλο, ἐν ἁπάσῃ δὲ πράξει καὶ προαιρέσει τὸ τέλος·",
+     "fi": "Mikä siis on kunkin hyvä (ἀγαθόν)? Eikö se, jonka vuoksi muu tehdään? Lääkintätaidossa se on terveys, sodanjohtotaidossa voitto, rakennustaidossa talo, toisessa taas jokin toinen, ja jokaisessa teossa (πρᾶξις) ja valinnassa (προαίρεσις) päämäärä (τέλος);",
+     "en": "What, then, is the good (ἀγαθόν) of each? Is it not that for the sake of which the other things are done? In medicine this is health, in generalship victory, in housebuilding a house, in another something else, and in every action (πρᾶξις) and choice (προαίρεσις) the end (τέλος);"
+    },
+    {
+     "id": "1097a25",
+     "viite": "EN 1097a25",
+     "alku": "τούτου γὰρ ἕνεκα τὰ λοιπὰ πράττουσι πάντες. ὥστʼ εἴ τι τῶν πρακτῶν ἁπάντων ἐστὶ τέλος, τοῦτʼ ἂν εἴη τὸ πρακτὸν ἀγαθόν, εἰ δὲ πλείω, ταῦτα. μεταβαίνων δὴ ὁ λόγος εἰς ταὐτὸν ἀφῖκται· τοῦτο δʼ ἔτι μᾶλλον διασαφῆσαι πειρατέον.",
+     "fi": "sen vuoksi kaikki näet tekevät muun. Jos siis kaikella, mikä on tehtävissä (πρακτόν), on jokin päämäärä (τέλος), se olisi tehtävissä oleva hyvä (ἀγαθόν), ja jos niitä on useita, ne. Näin päättely (λόγος) on toista tietä kulkien tullut samaan kohtaan; tätä on kuitenkin yritettävä selventää vielä lisää.",
+     "en": "for it is for the sake of this that everyone does the other things. So if there is some end (τέλος) of all the things achievable by action (πρακτόν), this would be the good (ἀγαθόν) achievable by action, and if there are several, these. The argument (λόγος), then, shifting its ground, has arrived at the same point; but we must try to make this still clearer."
+    },
+    {
+     "id": "1097a30",
+     "viite": "EN 1097a30",
+     "alku": "ἐπεὶ δὲ πλείω φαίνεται τὰ τέλη, τούτων δʼ αἱρούμεθά τινα διʼ ἕτερον, οἷον πλοῦτον αὐλοὺς καὶ ὅλως τὰ ὄργανα, δῆλον ὡς οὐκ ἔστι πάντα τέλεια· τὸ δʼ ἄριστον τέλειόν τι φαίνεται. ὥστʼ εἰ μέν ἐστιν ἕν τι μόνον τέλειον, τοῦτʼ ἂν εἴη τὸ ζητούμενον, εἰ δὲ πλείω, τὸ τελειότατον τούτων.",
+     "fi": "Koska päämääriä (τέλος) näyttää olevan useita ja valitsemme joitakin niistä jonkin muun vuoksi, esimerkiksi rikkauden, huilut ja yleensä välineet, on selvää, etteivät kaikki ole täydellisiä (τέλειος); paras taas näyttää olevan jotakin täydellistä. Jos siis vain yksi on täydellinen, se olisi etsimämme, ja jos niitä on useita, täydellisin niistä.",
+     "en": "Since the ends (τέλος) appear to be several, and we choose some of these on account of something else, such as wealth, flutes, and instruments in general, it is clear that not all are complete (τέλειος); but the best appears to be something complete. So if only one thing is complete, this would be what is being sought, and if there are several, the most complete of these."
+    },
+    {
+     "id": "1097b1",
+     "viite": "EN 1097b1–1097b5",
+     "alku": "τελειότερον δὲ λέγομεν τὸ καθʼ αὑτὸ διωκτὸν τοῦ διʼ ἕτερον καὶ τὸ μηδέποτε διʼ ἄλλο αἱρετὸν τῶν ⟨καὶ⟩ καθʼ αὑτὰ καὶ διʼ αὐτὸ αἱρετῶν, καὶ ἁπλῶς δὴ τέλειον τὸ καθʼ αὑτὸ αἱρετὸν ἀεὶ καὶ μηδέποτε διʼ ἄλλο. τοιοῦτον δʼ ἡ εὐδαιμονία μάλιστʼ εἶναι δοκεῖ· ταύτην γὰρ αἱρούμεθα ἀεὶ διʼ αὐτὴν καὶ οὐδέποτε διʼ ἄλλο, τιμὴν δὲ καὶ ἡδονὴν καὶ νοῦν καὶ πᾶσαν ἀρετὴν αἱρούμεθα μὲν καὶ διʼ αὐτά (μηθενὸς γὰρ ἀποβαίνοντος ἑλοίμεθʼ ἂν ἕκαστον αὐτῶν), αἱρούμεθα δὲ καὶ τῆς εὐδαιμονίας χάριν, διὰ τούτων ὑπολαμβάνοντες εὐδαιμονήσειν.",
+     "fi": "Sanomme sitä, mitä tavoitellaan sen itsensä vuoksi, täydellisemmäksi (τέλειος) kuin sitä, mitä tavoitellaan muun vuoksi, ja sitä, mitä ei koskaan valita muun vuoksi, täydellisemmäksi kuin niitä, jotka valitaan sekä itsensä että sen vuoksi; ja sinänsä (ἁπλῶς) täydellinen on siis se, mikä valitaan aina sen itsensä vuoksi eikä koskaan muun vuoksi. Sellaiselta näyttää ennen muuta onnellisuus (εὐδαιμονία): sen valitsemme aina sen itsensä vuoksi emmekä koskaan muun vuoksi, kun taas kunnian, nautinnon, järjen ja jokaisen hyveen (ἀρετή) valitsemme kyllä niiden itsensäkin vuoksi (valitsisimme näet kunkin niistä, vaikkei siitä seuraisi mitään), mutta valitsemme ne myös onnellisuuden vuoksi, koska oletamme tulevamme niiden avulla onnellisiksi.",
+     "en": "We call that which is pursued in itself more complete (τέλειος) than that which is pursued on account of something else, and that which is never choiceworthy on account of something else more complete than the things that are choiceworthy both in themselves and on account of this; and so, complete without qualification (ἁπλῶς) is that which is always choiceworthy in itself and never on account of something else. Happiness (εὐδαιμονία) most of all seems to be of this kind; for this we choose always on account of itself and never on account of something else, whereas honour and pleasure and intellect and every virtue (ἀρετή) we do choose on account of themselves as well (for if nothing resulted from them we would still choose each of them), but we also choose them for the sake of happiness, supposing that through them we shall be happy."
+    },
+    {
+     "id": "1097b10",
+     "viite": "EN 1097b10",
+     "alku": "τὴν δʼ εὐδαιμονίαν οὐδεὶς αἱρεῖται τούτων χάριν, οὐδʼ ὅλως διʼ ἄλλο. φαίνεται δὲ καὶ ἐκ τῆς αὐταρκείας τὸ αὐτὸ συμβαίνειν· τὸ γὰρ τέλειον ἀγαθὸν αὔταρκες εἶναι δοκεῖ. τὸ δʼ αὔταρκες λέγομεν οὐκ αὐτῷ μόνῳ, τῷ ζῶντι βίον μονώτην, ἀλλὰ καὶ γονεῦσι καὶ τέκνοις καὶ γυναικὶ καὶ ὅλως τοῖς φίλοις καὶ πολίταις, ἐπειδὴ φύσει πολιτικὸν ὁ ἄνθρωπος.",
+     "fi": "Onnellisuutta (εὐδαιμονία) taas ei kukaan valitse näiden vuoksi eikä ylipäätään minkään muun vuoksi. Sama näyttää seuraavan myös itseriittoisuudesta (αὐτάρκεια): täydellisen (τέλειος) hyvän katsotaan näet olevan itseriittoinen. Itseriittoisella emme kuitenkaan tarkoita sitä, mikä riittää ihmiselle yksinään, yksinäistä elämää elävälle, vaan sitä, mikä riittää myös vanhemmille, lapsille, vaimolle ja yleensä ystäville ja kansalaisille, koska ihminen on luonnostaan valtiollinen (πολιτικός) olento.",
+     "en": "But happiness (εὐδαιμονία) no one chooses for the sake of these, nor in general on account of anything else. The same result appears to follow from self-sufficiency (αὐτάρκεια) too; for the complete (τέλειος) good is thought to be self-sufficient. And by ‘self-sufficient’ we do not mean self-sufficient for a person by himself alone, living a solitary life, but also for parents and children and wife and in general for friends and fellow citizens, since the human being is by nature political (πολιτικός)."
+    },
+    {
+     "id": "1097b15",
+     "viite": "EN 1097b15",
+     "alku": "τούτων δὲ ληπτέος ὅρος τις· ἐπεκτείνοντι γὰρ ἐπὶ τοὺς γονεῖς καὶ τοὺς ἀπογόνους καὶ τῶν φίλων τοὺς φίλους εἰς ἄπειρον πρόεισιν. ἀλλὰ τοῦτο μὲν εἰσαῦθις ἐπισκεπτέον· τὸ δʼ αὔταρκες τίθεμεν ὃ μονούμενον αἱρετὸν ποιεῖ τὸν βίον καὶ μηδενὸς ἐνδεᾶ·",
+     "fi": "Näille on kuitenkin asetettava jokin raja: jos piiriä laajennetaan vanhempiin ja jälkeläisiin ja ystävien ystäviin, se jatkuu äärettömiin. Mutta tätä on tarkasteltava toiste; itseriittoiseksi (αὐτάρκης) määritämme sen, mikä yksinään otettuna tekee elämästä valitsemisen arvoisen ja sellaisen, ettei siitä puutu mitään;",
+     "en": "But some limit must be set to these; for if one extends it to the parents and the descendants and the friends' friends, it goes on without limit. But this must be examined on another occasion; the self-sufficient (αὐτάρκης) we posit as that which, taken in isolation, makes life choiceworthy and lacking in nothing;"
+    },
+    {
+     "id": "1097b20",
+     "viite": "EN 1097b20",
+     "alku": "τοιοῦτον δὲ τὴν εὐδαιμονίαν οἰόμεθα εἶναι· ἔτι δὲ πάντων αἱρετωτάτην μὴ συναριθμουμένην—συναριθμουμένην δὲ δῆλον ὡς αἱρετωτέραν μετὰ τοῦ ἐλαχίστου τῶν ἀγαθῶν· ὑπεροχὴ γὰρ ἀγαθῶν γίνεται τὸ προστιθέμενον, ἀγαθῶν δὲ τὸ μεῖζον αἱρετώτερον ἀεί. τέλειον δή τι φαίνεται καὶ αὔταρκες ἡ εὐδαιμονία, τῶν πρακτῶν οὖσα τέλος.",
+     "fi": "ja sellaisena pidämme onnellisuutta (εὐδαιμονία). Lisäksi pidämme sitä kaikista valittavimpana, kun sitä ei lasketa mukaan muiden joukkoon – mukaan laskettuna se olisi selvästi valittavampi yhdessä pienimmänkin hyvän kanssa; lisätystä tulee näet hyvien enemmyys, ja hyvistä suurempi on aina valittavampi. Onnellisuus näyttää siis olevan jotakin täydellistä (τέλειος) ja itseriittoista (αὐτάρκης), tehtävissä olevien asioiden päämäärä (τέλος).",
+     "en": "and we think happiness (εὐδαιμονία) is of this kind; and further, that it is the most choiceworthy of all things, not being counted in with them—but if it were so counted, clearly it would be more choiceworthy together with the least of goods; for what is added becomes a surplus of goods, and of goods the greater is always more choiceworthy. Happiness, then, appears to be something complete (τέλειος) and self-sufficient (αὐτάρκης), being the end (τέλος) of the things achievable by action."
+    },
+    {
+     "id": "1097b25",
+     "viite": "EN 1097b25",
+     "alku": "ἀλλʼ ἴσως τὴν μὲν εὐδαιμονίαν τὸ ἄριστον λέγειν ὁμολογούμενόν τι φαίνεται, ποθεῖται δʼ ἐναργέστερον τί ἐστιν ἔτι λεχθῆναι. τάχα δὴ γένοιτʼ ἂν τοῦτʼ, εἰ ληφθείη τὸ ἔργον τοῦ ἀνθρώπου.",
+     "fi": "Mutta sen sanominen, että onnellisuus (εὐδαιμονία) on parasta, näyttää ehkä joltakin, mistä ollaan yhtä mieltä, ja kaivataan vielä selvempää selitystä siitä, mitä se on. Tämä kävisi kenties päinsä, jos saataisiin selville ihmisen tehtävä (ἔργον).",
+     "en": "But perhaps to say that happiness (εὐδαιμονία) is the best appears to be something agreed upon, and what is wanted is that it be stated still more plainly what it is. Perhaps, then, this would come about if the function (ἔργον) of the human being were grasped."
+    },
+    {
+     "id": "1097b30",
+     "viite": "EN 1097b30",
+     "alku": "ὥσπερ γὰρ αὐλητῇ καὶ ἀγαλματοποιῷ καὶ παντὶ τεχνίτῃ, καὶ ὅλως ὧν ἔστιν ἔργον τι καὶ πρᾶξις, ἐν τῷ ἔργῳ δοκεῖ τἀγαθὸν εἶναι καὶ τὸ εὖ, οὕτω δόξειεν ἂν καὶ ἀνθρώπῳ, εἴπερ ἔστι τι ἔργον αὐτοῦ. πότερον οὖν τέκτονος μὲν καὶ σκυτέως ἔστιν ἔργα τινὰ καὶ πράξεις, ἀνθρώπου δʼ οὐδέν ἐστιν, ἀλλʼ ἀργὸν πέφυκεν;",
+     "fi": "Niin kuin näet huilunsoittajalla, kuvanveistäjällä ja jokaisella taitajalla, ja yleensä kaikilla, joilla on jokin tehtävä (ἔργον) ja teko (πρᾶξις), hyvän (ἀγαθόν) ja hyvin tekemisen katsotaan olevan tehtävässä, niin näyttäisi olevan ihmisenkin laita, jos hänellä kerran on jokin tehtävä. Onko siis kirvesmiehellä ja suutarilla joitakin tehtäviä ja tekoja, mutta ihmisellä ei mitään, vaan hän on luonnostaan joutilas (ἀργός)?",
+     "en": "For just as for a flute-player and a sculptor and every craftsman, and in general for those who have some function (ἔργον) and action (πρᾶξις), the good (ἀγαθόν) and the ‘well’ are thought to lie in the function, so it would seem to be for a human being too, if indeed he has some function. Are there, then, certain functions and actions of a carpenter and of a shoemaker, while of a human being there is none, and he is by nature idle (ἀργός)?"
+    },
+    {
+     "id": "1098a1",
+     "viite": "EN 1098a1",
+     "alku": "ἢ καθάπερ ὀφθαλμοῦ καὶ χειρὸς καὶ ποδὸς καὶ ὅλως ἑκάστου τῶν μορίων φαίνεταί τι ἔργον, οὕτω καὶ ἀνθρώπου παρὰ πάντα ταῦτα θείη τις ἂν ἔργον τι; τί οὖν δὴ τοῦτʼ ἂν εἴη ποτέ; τὸ μὲν γὰρ ζῆν κοινὸν εἶναι φαίνεται καὶ τοῖς φυτοῖς, ζητεῖται δὲ τὸ ἴδιον. ἀφοριστέον ἄρα τήν τε θρεπτικὴν καὶ τὴν αὐξητικὴν ζωήν.",
+     "fi": "Vai voisiko olettaa, että niin kuin silmällä, kädellä, jalalla ja yleensä jokaisella ruumiinosalla näyttää olevan jokin tehtävä (ἔργον), samoin ihmiselläkin on jokin tehtävä kaikkien näiden ohella? Mikä se sitten oikein olisi? Eläminen näyttää näet olevan yhteistä kasveillekin, mutta etsitään ihmiselle ominaista (ἴδιος). On siis rajattava pois ravinnonoton (θρεπτικός) ja kasvun (αὐξητικός) elämä.",
+     "en": "Or, just as of an eye and a hand and a foot and in general of each of the parts there appears to be some function (ἔργον), so too might one posit some function of a human being beyond all these? What, then, might this be? For living appears to be common to plants as well, but what is being sought is what is peculiar (ἴδιος). We must therefore set aside the life of nutrition (θρεπτικός) and of growth (αὐξητικός)."
+    },
+    {
+     "id": "1098a5",
+     "viite": "EN 1098a5",
+     "alku": "ἑπομένη δὲ αἰσθητική τις ἂν εἴη, φαίνεται δὲ καὶ αὐτὴ κοινὴ καὶ ἵππῳ καὶ βοῒ καὶ παντὶ ζῴῳ. λείπεται δὴ πρακτική τις τοῦ λόγον ἔχοντος· τούτου δὲ τὸ μὲν ὡς ἐπιπειθὲς λόγῳ, τὸ δʼ ὡς ἔχον καὶ διανοούμενον.",
+     "fi": "Seuraavana olisi jonkinlainen aistiva (αἰσθητικός) elämä, mutta sekin näyttää olevan yhteistä hevoselle, härälle ja jokaiselle eläimelle. Jäljelle jää siis jonkinlainen tekoihin suuntautuva (πρακτικός) elämä, joka kuuluu sille, jolla on järki (λόγος); tästä taas toisella osalla on järki siinä mielessä, että se on järjelle kuuliainen, toisella siinä mielessä, että sillä on järki ja se ajattelee (διανοεῖσθαι).",
+     "en": "Next in order would be a kind of life of perception (αἰσθητικός), but this too appears to be common to the horse and the ox and every animal. There remains, then, a kind of practical (πρακτικός) life of that which has reason (λόγος); and of this, one part has it in the sense of being obedient to reason, the other in the sense of having it and thinking."
+    },
+    {
+     "id": "1098a10",
+     "viite": "EN 1098a10",
+     "alku": "διττῶς δὲ καὶ ταύτης λεγομένης τὴν κατʼ ἐνέργειαν θετέον· κυριώτερον γὰρ αὕτη δοκεῖ λέγεσθαι. εἰ δʼ ἐστὶν ἔργον ἀνθρώπου ψυχῆς ἐνέργεια κατὰ λόγον ἢ μὴ ἄνευ λόγου, τὸ δʼ αὐτό φαμεν ἔργον εἶναι τῷ γένει τοῦδε καὶ τοῦδε σπουδαίου, ὥσπερ κιθαριστοῦ καὶ σπουδαίου κιθαριστοῦ, καὶ ἁπλῶς δὴ τοῦτʼ ἐπὶ πάντων, προστιθεμένης τῆς κατὰ τὴν ἀρετὴν ὑπεροχῆς πρὸς τὸ ἔργον·",
+     "fi": "Koska tästäkin elämästä puhutaan kahdella tavalla, on otettava se, joka on elämää toimintana (ἐνέργεια); siitä näet näytetään puhuvan varsinaisemmassa merkityksessä. Jos ihmisen tehtävä (ἔργον) on sielun toiminta järjen (λόγος) mukaan tai ei ilman järkeä, ja jos sanomme, että tietyn tekijän ja tietyn kunnon (σπουδαῖος) tekijän tehtävä on lajiltaan sama, niin kuin kitharansoittajan ja kunnon kitharansoittajan, ja tämä pätee sinänsä kaikkiin tapauksiin, kun tehtävään lisätään hyveen mukainen etevämmyys:",
+     "en": "And since this life too is spoken of in two ways, we must posit the one in the sense of activity (ἐνέργεια); for this seems to be what is more strictly so called. Now if the function (ἔργον) of a human being is an activity of soul in accordance with reason (λόγος) or not without reason, and we say that the function of a so-and-so and of a good (σπουδαῖος) so-and-so is the same in kind, as of a kithara player and of a good kithara player, and this without qualification in all cases, the superiority in respect of virtue being added to the function:"
+    },
+    {
+     "id": "1098a15",
+     "viite": "EN 1098a15",
+     "alku": "κιθαριστοῦ μὲν γὰρ κιθαρίζειν, σπουδαίου δὲ τὸ εὖ· εἰ δʼ οὕτως, [ἀνθρώπου δὲ τίθεμεν ἔργον ζωήν τινα, ταύτην δὲ ψυχῆς ἐνέργειαν καὶ πράξεις μετὰ λόγου, σπουδαίου δʼ ἀνδρὸς εὖ ταῦτα καὶ καλῶς, ἕκαστον δʼ εὖ κατὰ τὴν οἰκείαν ἀρετὴν ἀποτελεῖται·",
+     "fi": "kitharansoittajan tehtävä on näet soittaa kitharaa, kunnon (σπουδαῖος) kitharansoittajan taas soittaa hyvin. Jos näin on, [ja jos asetamme ihmisen tehtäväksi (ἔργον) tietynlaisen elämän, ja tämän sielun toiminnaksi (ἐνέργεια) ja teoiksi, joihin liittyy järki, ja kunnon miehen tehtäväksi tehdä nämä hyvin ja kauniisti, ja jos kukin asia tulee hyvin suoritetuksi oman hyveensä (ἀρετή) mukaisesti;",
+     "en": "for the function of a kithara player is to play the kithara, and that of a good (σπουδαῖος) one to do it well; and if this is so, [and we posit the function (ἔργον) of a human being as a certain kind of life, and this as an activity (ἐνέργεια) of soul and actions accompanied by reason, and that of a good man as doing these things well and nobly, and each thing is brought to completion well in accordance with its own proper virtue (ἀρετή);"
+    },
+    {
+     "id": "1098a20",
+     "viite": "EN 1098a20",
+     "alku": "εἰ δʼ οὕτω,] τὸ ἀνθρώπινον ἀγαθὸν ψυχῆς ἐνέργεια γίνεται κατʼ ἀρετήν, εἰ δὲ πλείους αἱ ἀρεταί, κατὰ τὴν ἀρίστην καὶ τελειοτάτην. ἔτι δʼ ἐν βίῳ τελείῳ. μία γὰρ χελιδὼν ἔαρ οὐ ποιεῖ, οὐδὲ μία ἡμέρα· οὕτω δὲ οὐδὲ μακάριον καὶ εὐδαίμονα μία ἡμέρα οὐδʼ ὀλίγος χρόνος.",
+     "fi": "jos näin on,] ihmisen hyväksi osoittautuu sielun (ψυχή) toiminta (ἐνέργεια) hyveen (ἀρετή) mukaan, ja jos hyveitä on useita, parhaan ja täydellisimmän mukaan. Lisäksi vielä täydellisessä elämässä. Yksi pääskynen ei näet tee kevättä, eikä yksi päivä; samoin ei yksi päivä eikä lyhyt aikakaan tee ihmistä autuaaksi (μακάριος) ja onnelliseksi.",
+     "en": "and if this is so,] the human good turns out to be an activity (ἐνέργεια) of soul (ψυχή) in accordance with virtue (ἀρετή), and if the virtues are several, in accordance with the best and most complete. And further, in a complete life. For one swallow does not make a spring, nor does one day; and so too one day or a short time does not make a person blessed (μακάριος) and happy."
+    },
+    {
+     "id": "1098a25",
+     "viite": "EN 1098a25",
+     "alku": "περιγεγράφθω μὲν οὖν τἀγαθὸν ταύτῃ· δεῖ γὰρ ἴσως ὑποτυπῶσαι πρῶτον, εἶθʼ ὕστερον ἀναγράψαι. δόξειε δʼ ἂν παντὸς εἶναι προαγαγεῖν καὶ διαρθρῶσαι τὰ καλῶς ἔχοντα τῇ περιγραφῇ, καὶ ὁ χρόνος τῶν τοιούτων εὑρετὴς ἢ συνεργὸς ἀγαθὸς εἶναι· ὅθεν καὶ τῶν τεχνῶν γεγόνασιν αἱ ἐπιδόσεις·",
+     "fi": "Olkoon hyvä (ἀγαθόν) siis hahmoteltu tällä tavoin; ensin on näet kai luonnosteltava ja vasta myöhemmin piirrettävä yksityiskohdat. Näyttäisi siltä, että kuka tahansa pystyy viemään eteenpäin ja jäsentämään sen, mikä on ääriviivoiltaan kunnossa, ja että aika on tällaisten asioiden hyvä keksijä tai auttaja; siitä ovat taitojenkin (τέχνη) edistysaskeleet syntyneet,",
+     "en": "Let the good (ἀγαθόν), then, be outlined in this way; for perhaps one must first sketch it in and then later fill in the detail. And it would seem that anyone is able to carry forward and articulate the things that are well laid down in the outline, and that time is a good discoverer of such things, or fellow worker; and this is how the advances of the arts (τέχνη) too have come about;"
+    },
+    {
+     "id": "1098a30",
+     "viite": "EN 1098a30",
+     "alku": "παντὸς γὰρ προσθεῖναι τὸ ἐλλεῖπον. μεμνῆσθαι δὲ καὶ τῶν προειρημένων χρή, καὶ τὴν ἀκρίβειαν μὴ ὁμοίως ἐν ἅπασιν ἐπιζητεῖν, ἀλλʼ ἐν ἑκάστοις κατὰ τὴν ὑποκειμένην ὕλην καὶ ἐπὶ τοσοῦτον ἐφʼ ὅσον οἰκεῖον τῇ μεθόδῳ. καὶ γὰρ τέκτων καὶ γεωμέτρης διαφερόντως ἐπιζητοῦσι τὴν ὀρθήν·",
+     "fi": "sillä kuka tahansa pystyy lisäämään sen, mikä puuttuu. On myös muistettava aiemmin sanottu eikä vaadittava tarkkuutta samalla tavoin kaikessa, vaan kussakin asiassa käsiteltävän aineksen mukaan ja siinä määrin kuin tutkimukselle (μέθοδος) on ominaista. Kirvesmies ja geometrikkokin etsivät näet suoraa kulmaa eri tavoin:",
+     "en": "for anyone is able to add what is missing. We must also remember what was said before, and not seek precision alike in all things, but in each case in accordance with the underlying subject matter and to the extent that is proper to the inquiry (μέθοδος). For a carpenter and a geometer seek the right angle in different ways:"
+    },
+    {
+     "id": "1098b1",
+     "viite": "EN 1098b1",
+     "alku": "ὃ μὲν γὰρ ἐφʼ ὅσον χρησίμη πρὸς τὸ ἔργον, ὃ δὲ τί ἐστιν ἢ ποῖόν τι· θεατὴς γὰρ τἀληθοῦς. τὸν αὐτὸν δὴ τρόπον καὶ ἐν τοῖς ἄλλοις ποιητέον, ὅπως μὴ τὰ πάρεργα τῶν ἔργων πλείω γίνηται. οὐκ ἀπαιτητέον δʼ οὐδὲ τὴν αἰτίαν ἐν ἅπασιν ὁμοίως, ἀλλʼ ἱκανὸν ἔν τισι τὸ ὅτι δειχθῆναι καλῶς, οἷον καὶ περὶ τὰς ἀρχάς·",
+     "fi": "toinen siinä määrin kuin se on käyttökelpoinen (χρήσιμος) työn (ἔργον) kannalta, toinen taas sitä, mikä se on tai millainen se on, sillä hän on totuuden katselija. Samalla tavoin on meneteltävä muussakin, jotta sivutöitä ei kertyisi enemmän kuin varsinaisia töitä. Syytäkään (αἰτία) ei pidä vaatia kaikessa samalla tavoin, vaan joissakin asioissa riittää, että se, että jokin on niin, osoitetaan hyvin, kuten lähtökohtienkin (ἀρχή) kohdalla;",
+     "en": "the one so far as it is useful for his work (ἔργον), the other seeks what it is or what sort of thing it is; for he is a spectator of the truth. In the same way, then, we must act in other matters too, so that the side-works do not become more numerous than the works. Nor is the cause (αἰτία) to be demanded alike in all cases either; in some it is enough for the ‘that’ to be well shown, as is the case with starting points (ἀρχή) too;"
+    },
+    {
+     "id": "1098b5",
+     "viite": "EN 1098b5",
+     "alku": "τὸ δʼ ὅτι πρῶτον καὶ ἀρχή. τῶν ἀρχῶν δʼ αἳ μὲν ἐπαγωγῇ θεωροῦνται, αἳ δʼ αἰσθήσει, αἳ δʼ ἐθισμῷ τινί, καὶ ἄλλαι δʼ ἄλλως. μετιέναι δὲ πειρατέον ἑκάστας ᾗ πεφύκασιν, καὶ σπουδαστέον ὅπως διορισθῶσι καλῶς· μεγάλην γὰρ ἔχουσι ῥοπὴν πρὸς τὰ ἑπόμενα. δοκεῖ γὰρ πλεῖον ἢ ἥμισυ τοῦ παντὸς εἶναι ἡ ἀρχή, καὶ πολλὰ συμφανῆ γίνεσθαι διʼ αὐτῆς τῶν ζητουμένων.",
+     "fi": "se, että jokin on niin, on ensimmäinen ja lähtökohta (ἀρχή). Lähtökohdista toiset nähdään induktion (ἐπαγωγή), toiset havainnon (αἴσθησις), toiset jonkinlaisen totuttamisen (ἐθισμός) avulla, ja toiset taas muilla tavoin. Kutakin on yritettävä tavoitella sillä tavalla, joka on sen luonnon mukainen, ja on nähtävä vaivaa, jotta ne määritetään hyvin, sillä niillä on suuri paino sen kannalta, mikä seuraa. Alun katsotaan näet olevan enemmän kuin puolet kokonaisuudesta, ja sen ansiosta moni etsitty asia käy samalla selväksi.",
+     "en": "and the ‘that’ is primary and a starting point (ἀρχή). Of starting points, some are observed by induction (ἐπαγωγή), some by perception, some by a kind of habituation (ἐθισμός), and others in other ways. We must try to pursue each kind in the way natural to it, and must take pains that they be well defined; for they have great weight for what follows. For the beginning (ἀρχή) is thought to be more than half of the whole, and many of the things being sought are thought to become evident through it."
+    }
+   ]
+  },
+  {
+   "luku": "1.8",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "1098b10",
+     "viite": "EN 1098b10",
+     "alku": "σκεπτέον δὲ περὶ αὐτῆς οὐ μόνον ἐκ τοῦ συμπεράσματος καὶ ἐξ ὧν ὁ λόγος, ἀλλὰ καὶ ἐκ τῶν λεγομένων περὶ αὐτῆς· τῷ μὲν γὰρ ἀληθεῖ πάντα συνᾴδει τὰ ὑπάρχοντα, τῷ δὲ ψευδεῖ ταχὺ διαφωνεῖ τἀληθές.",
+     "fi": "Sitä on kuitenkin tarkasteltava paitsi johtopäätöksen ja sen pohjalta, mistä päättelymme (λόγος) lähtee, myös sen pohjalta, mitä siitä sanotaan: toden kanssa ovat näet sopusoinnussa kaikki tosiasiat, mutta väärän kanssa totuus joutuu pian riitasointuun.",
+     "en": "We must examine it not only from the conclusion and from the things on which the argument (λόγος) rests, but also from the things said about it; for with the truth all the facts are in harmony, whereas with what is false the truth is quickly in discord."
+    },
+    {
+     "id": "1098b15",
+     "viite": "EN 1098b15",
+     "alku": "νενεμημένων δὴ τῶν ἀγαθῶν τριχῇ, καὶ τῶν μὲν ἐκτὸς λεγομένων τῶν δὲ περὶ ψυχὴν καὶ σῶμα, τὰ περὶ ψυχὴν κυριώτατα λέγομεν καὶ μάλιστα ἀγαθά, τὰς δὲ πράξεις καὶ τὰς ἐνεργείας τὰς ψυχικὰς περὶ ψυχὴν τίθεμεν.",
+     "fi": "Kun hyvät (ἀγαθόν) on siis jaettu kolmia, ulkoisiksi sanottuihin sekä sielua (ψυχή) ja ruumista koskeviin, sanomme sielua koskevia varsinaisimmiksi ja eniten hyviksi, ja sielun teot (πρᾶξις) ja toiminnat (ἐνέργεια) luemme sielua koskeviin.",
+     "en": "Now goods (ἀγαθόν) have been divided into three, some being called external and the others goods of soul (ψυχή) and of body, and we call those of the soul goods in the strictest sense and most of all, and we place the actions (πρᾶξις) and activities (ἐνέργεια) of the soul among the things of the soul."
+    },
+    {
+     "id": "1098b20",
+     "viite": "EN 1098b20",
+     "alku": "ὥστε καλῶς ἂν λέγοιτο κατά γε ταύτην τὴν δόξαν παλαιὰν οὖσαν καὶ ὁμολογουμένην ὑπὸ τῶν φιλοσοφούντων. ὀρθῶς δὲ καὶ ὅτι πράξεις τινὲς λέγονται καὶ ἐνέργειαι τὸ τέλος· οὕτω γὰρ τῶν περὶ ψυχὴν ἀγαθῶν γίνεται καὶ οὐ τῶν ἐκτός.",
+     "fi": "Sanottu pitäisi siis paikkansa ainakin tämän käsityksen (δόξα) mukaan, joka on vanha ja filosofien yhteisesti hyväksymä. Oikein on sekin, että päämääräksi (τέλος) sanotaan jonkinlaisia tekoja (πρᾶξις) ja toimintoja (ἐνέργεια); näin se näet kuuluu sielua koskeviin hyviin eikä ulkoisiin.",
+     "en": "So our statement would be a sound one, at least according to this opinion (δόξα), which is ancient and agreed upon by those who philosophize. It is correct also in that certain actions (πρᾶξις) and activities (ἐνέργεια) are said to be the end (τέλος); for in this way it comes to be among the goods of the soul and not among the external ones."
+    },
+    {
+     "id": "1098b25",
+     "viite": "EN 1098b25",
+     "alku": "συνᾴδει δὲ τῷ λόγῳ καὶ τὸ εὖ ζῆν καὶ τὸ εὖ πράττειν τὸν εὐδαίμονα· σχεδὸν γὰρ εὐζωία τις εἴρηται καὶ εὐπραξία. φαίνεται δὲ καὶ τὰ ἐπιζητούμενα τὰ περὶ τὴν εὐδαιμονίαν ἅπανθʼ ὑπάρχειν τῷ λεχθέντι. τοῖς μὲν γὰρ ἀρετὴ τοῖς δὲ φρόνησις ἄλλοις δὲ σοφία τις εἶναι δοκεῖ, τοῖς δὲ ταῦτα ἢ τούτων τι μεθʼ ἡδονῆς ἢ οὐκ ἄνευ ἡδονῆς·",
+     "fi": "Määritelmäämme (λόγος) sopii sekin, että onnellinen elää hyvin ja toimii hyvin; onnellisuutta on näet sanottu jokseenkin eräänlaiseksi hyvin elämiseksi ja hyvin toimimiseksi. Näyttää myös siltä, että kaikki, mitä onnellisuudelta vaaditaan, kuuluu siihen, mitä olemme sanoneet. Toisten mielestä se on näet hyve (ἀρετή), toisten käytännöllinen järki (φρόνησις), toisten taas jonkinlainen viisaus (σοφία), ja toisten mielestä nämä tai jokin näistä yhdessä nautinnon kanssa tai ei ilman nautintoa;",
+     "en": "In harmony with the account (λόγος) is also the saying that the happy person lives well and does well; for it has been described as pretty much a kind of good living and good action. It appears too that all the things looked for in connection with happiness belong to what has been stated. For to some it seems to be virtue (ἀρετή), to others practical wisdom (φρόνησις), to others a kind of wisdom (σοφία), and to others these, or one of these, together with pleasure or not without pleasure;"
+    },
+    {
+     "id": "1098b30",
+     "viite": "EN 1098b30",
+     "alku": "ἕτεροι δὲ καὶ τὴν ἐκτὸς εὐετηρίαν συμπαραλαμβάνουσιν. τούτων δὲ τὰ μὲν πολλοὶ καὶ παλαιοὶ λέγουσιν, τὰ δὲ ὀλίγοι καὶ ἔνδοξοι ἄνδρες· οὐδετέρους δὲ τούτων εὔλογον διαμαρτάνειν τοῖς ὅλοις, ἀλλʼ ἕν γέ τι ἢ καὶ τὰ πλεῖστα κατορθοῦν. τοῖς μὲν οὖν λέγουσι τὴν ἀρετὴν ἢ ἀρετήν τινα συνῳδός ἐστιν ὁ λόγος·",
+     "fi": "toiset ottavat mukaan myös ulkoisen vaurauden. Näistä näkemyksistä toisia esittävät monet ja jo entisaikojen ihmiset, toisia harvat ja maineikkaat miehet; eikä ole järkeenkäypää, että kummatkaan heistä erehtyisivät kokonaan, vaan että he osuvat oikeaan ainakin yhdessä asiassa tai jopa useimmissa. Niiden kanssa, jotka sanovat sen olevan hyve (ἀρετή) tai jokin hyve, määritelmämme (λόγος) on sopusoinnussa:",
+     "en": "and others include external prosperity as well. Some of these things are said by many people and people of old, others by a few men of repute; and it is reasonable that neither of these should be wholly mistaken, but that they should be right in at least some one point, or even in most. Now with those who say that it is virtue (ἀρετή), or some particular virtue, the account (λόγος) is in harmony;"
+    },
+    {
+     "id": "1099a1",
+     "viite": "EN 1099a1",
+     "alku": "ταύτης γάρ ἐστιν ἡ κατʼ αὐτὴν ἐνέργεια. διαφέρει δὲ ἴσως οὐ μικρὸν ἐν κτήσει ἢ χρήσει τὸ ἄριστον ὑπολαμβάνειν, καὶ ἐν ἕξει ἢ ἐνεργείᾳ. τὴν μὲν γὰρ ἕξιν ἐνδέχεται μηδὲν ἀγαθὸν ἀποτελεῖν ὑπάρχουσαν, οἷον τῷ καθεύδοντι ἢ καὶ ἄλλως πως ἐξηργηκότι, τὴν δʼ ἐνέργειαν οὐχ οἷόν τε·",
+     "fi": "hyveeseen kuuluu näet sen mukainen toiminta (ἐνέργεια). Ei kuitenkaan liene vähäinen ero siinä, käsitetäänkö parhaan olevan omistamisessa vai käyttämisessä, pysyvässä tilassa (ἕξις) vai toiminnassa. Pysyvä tila voi näet olla olemassa saamatta aikaan mitään hyvää, esimerkiksi nukkuvassa tai muulla tavoin toimettomaksi jääneessä, mutta toiminta ei voi:",
+     "en": "for to virtue belongs the activity (ἐνέργεια) in accordance with it. But it makes, perhaps, no small difference whether one supposes the best to lie in possession or in use, and in a state (ἕξις) or in an activity. For the state may be present while accomplishing nothing good, as in one who is asleep or has become inactive in some other way, but the activity cannot;"
+    },
+    {
+     "id": "1099a5",
+     "viite": "EN 1099a5",
+     "alku": "πράξει γὰρ ἐξ ἀνάγκης, καὶ εὖ πράξει. ὥσπερ δʼ Ὀλυμπίασιν οὐχ οἱ κάλλιστοι καὶ ἰσχυρότατοι στεφανοῦνται ἀλλʼ οἱ ἀγωνιζόμενοι (τούτων γάρ τινες νικῶσιν), οὕτω καὶ τῶν ἐν τῷ βίῳ καλῶν κἀγαθῶν οἱ πράττοντες ὀρθῶς ἐπήβολοι γίνονται.",
+     "fi": "silloin toimitaan välttämättä, ja toimitaan hyvin. Niin kuin Olympian kisoissa ei seppelöidä kauneimpia ja vahvimpia vaan kilpailijat (näistä näet jotkut voittavat), samoin elämässäkin kauniit ja hyvät asiat saavuttavat ne, jotka toimivat oikein.",
+     "en": "for it will of necessity act, and act well. And just as at the Olympic Games it is not the finest and strongest who are crowned but those who compete (for it is some of these who win), so too it is those who act rightly who come to attain the noble and good things in life."
+    },
+    {
+     "id": "1099a10",
+     "viite": "EN 1099a10",
+     "alku": "ἔστι δὲ καὶ ὁ βίος αὐτῶν καθʼ αὑτὸν ἡδύς. τὸ μὲν γὰρ ἥδεσθαι τῶν ψυχικῶν, ἑκάστῳ δʼ ἐστὶν ἡδὺ πρὸς ὃ λέγεται φιλοτοιοῦτος, οἷον ἵππος μὲν τῷ φιλίππῳ, θέαμα δὲ τῷ φιλοθεώρῳ·",
+     "fi": "Heidän elämänsä on myös itsessään nautinnollista (ἡδύς). Nautinnon tunteminen kuuluu näet sielullisiin asioihin, ja kullekin on nautinnollista se, minkä ystäväksi häntä sanotaan: hevonen hevosten ystävälle, näytös näytösten ystävälle,",
+     "en": "Their life is also pleasant in itself. For being pleased is one of the things of the soul (ψυχή), and to each person that is pleasant in relation to which he is called a lover of such-and-such: a horse, for example, to the lover of horses, and a spectacle to the lover of spectacles;"
+    },
+    {
+     "id": "1099a15",
+     "viite": "EN 1099a15",
+     "alku": "τὸν αὐτὸν δὲ τρόπον καὶ τὰ δίκαια τῷ φιλοδικαίῳ καὶ ὅλως τὰ κατʼ ἀρετὴν τῷ φιλαρέτῳ. τοῖς μὲν οὖν πολλοῖς τὰ ἡδέα μάχεται διὰ τὸ μὴ φύσει τοιαῦτʼ εἶναι, τοῖς δὲ φιλοκάλοις ἐστὶν ἡδέα τὰ φύσει ἡδέα· τοιαῦται δʼ αἱ κατʼ ἀρετὴν πράξεις, ὥστε καὶ τούτοις εἰσὶν ἡδεῖαι καὶ καθʼ αὑτάς.",
+     "fi": "ja samalla tavoin oikeudenmukaiset teot oikeudenmukaisuuden ystävälle ja yleensä hyveen (ἀρετή) mukaiset teot hyveen ystävälle. Suurella joukolla nautinnolliset (ἡδύς) asiat ovat ristiriidassa keskenään, koska ne eivät ole sellaisia luonnostaan, mutta kauniin ystäville nautinnollista on se, mikä on luonnostaan nautinnollista. Sellaisia ovat hyveen mukaiset teot (πρᾶξις), joten ne ovat nautinnollisia sekä näille ihmisille että itsessään.",
+     "en": "and in the same way just things too to the lover of justice, and in general the things in accordance with virtue (ἀρετή) to the lover of virtue. Now for the many, the things that are pleasant are in conflict, because they are not such by nature, but for lovers of the noble the things that are pleasant are those pleasant by nature; and actions (πρᾶξις) in accordance with virtue are of this kind, so that they are pleasant both to these people and in themselves."
+    },
+    {
+     "id": "1099a20",
+     "viite": "EN 1099a20",
+     "alku": "οὐδὲν δὴ προσδεῖται τῆς ἡδονῆς ὁ βίος αὐτῶν ὥσπερ περιάπτου τινός, ἀλλʼ ἔχει τὴν ἡδονὴν ἐν ἑαυτῷ. πρὸς τοῖς εἰρημένοις γὰρ οὐδʼ ἐστὶν ἀγαθὸς ὁ μὴ χαίρων ταῖς καλαῖς πράξεσιν· οὔτε γὰρ δίκαιον οὐθεὶς ἂν εἴποι τὸν μὴ χαίροντα τῷ δικαιοπραγεῖν, οὔτʼ ἐλευθέριον τὸν μὴ χαίροντα ταῖς ἐλευθερίοις πράξεσιν·",
+     "fi": "Heidän elämänsä ei siis lainkaan tarvitse nautintoa (ἡδονή) lisäkseen ikään kuin jonkinlaista päälle ripustettavaa korua, vaan sillä on nautinto itsessään. Sanotun lisäksi ei näet ole edes hyvä se, joka ei iloitse kauniista teoista (πρᾶξις): kukaan ei sanoisi oikeudenmukaiseksi sitä, joka ei iloitse siitä, että toimii oikeudenmukaisesti, eikä anteliaaksi (ἐλευθέριος) sitä, joka ei iloitse anteliaista teoista;",
+     "en": "Their life, then, has no further need of pleasure as a kind of appendage, but has its pleasure within itself. For, in addition to what has been said, the person who does not delight in noble actions (πρᾶξις) is not even good (ἀγαθός); for no one would call a person just who did not delight in acting justly, nor generous (ἐλευθέριος) one who did not delight in generous actions;"
+    },
+    {
+     "id": "1099a25",
+     "viite": "EN 1099a25",
+     "alku": "ὁμοίως δὲ καὶ ἐπὶ τῶν ἄλλων. εἰ δʼ οὕτω, καθʼ αὑτὰς ἂν εἶεν αἱ κατʼ ἀρετὴν πράξεις ἡδεῖαι. ἀλλὰ μὴν καὶ ἀγαθαί γε καὶ καλαί, καὶ μάλιστα τούτων ἕκαστον, εἴπερ καλῶς κρίνει περὶ αὐτῶν ὁ σπουδαῖος· κρίνει δʼ ὡς εἴπομεν. ἄριστον ἄρα καὶ κάλλιστον καὶ ἥδιστον ἡ εὐδαιμονία, καὶ οὐ διώρισται ταῦτα κατὰ τὸ Δηλιακὸν ἐπίγραμμα·",
+     "fi": "ja samoin muissakin tapauksissa. Jos näin on, hyveen (ἀρετή) mukaiset teot olisivat itsessään nautinnollisia. Mutta ne ovat myös hyviä ja kauniita, ja kutakin näistä mitä suurimmassa määrin, jos kerran kunnon (σπουδαῖος) ihminen arvioi niitä hyvin; ja hän arvioi niin kuin sanoimme. Onnellisuus (εὐδαιμονία) on siis parasta, kauneinta ja nautinnollisinta, eivätkä nämä ole toisistaan erillään, kuten Deloksen piirtokirjoituksessa:",
+     "en": "and likewise in the other cases. If this is so, actions (πρᾶξις) in accordance with virtue (ἀρετή) would be pleasant in themselves. But they are certainly good and noble as well, and each of these in the highest degree, if indeed the excellent person (σπουδαῖος) judges well about them; and he judges as we have said. Happiness (εὐδαιμονία), therefore, is the best and noblest and most pleasant thing, and these are not separated as in the Delian inscription:"
+    },
+    {
+     "id": "1099a30",
+     "viite": "EN 1099a30",
+     "alku": "κάλλιστον τὸ δικαιότατον, λῷστον δʼ ὑγιαίνειν· / ἥδιστον δὲ πέφυχʼ οὗ τις ἐρᾷ τὸ τυχεῖν. ἅπαντα γὰρ ὑπάρχει ταῦτα ταῖς ἀρίσταις ἐνεργείαις· ταύτας δέ, ἢ μίαν τούτων τὴν ἀρίστην, φαμὲν εἶναι τὴν εὐδαιμονίαν.",
+     "fi": "”Kauneinta on oikeudenmukaisin, parasta terveenä olo, / mutta luonnostaan nautinnollisinta on saada se, mitä kukin halajaa.” Kaikki nämä näet kuuluvat parhaille toiminnoille (ἐνέργεια); ja nämä, tai yhden näistä, parhaan, sanomme olevan onnellisuus (εὐδαιμονία).",
+     "en": "‘Noblest is what is most just, and best is to be healthy; / but most pleasant by nature is to obtain what one longs for.’ For all these belong to the best activities (ἐνέργεια); and these, or one of them, the best, we say is happiness (εὐδαιμονία)."
+    },
+    {
+     "id": "1099b1",
+     "viite": "EN 1099b1",
+     "alku": "φαίνεται δʼ ὅμως καὶ τῶν ἐκτὸς ἀγαθῶν προσδεομένη, καθάπερ εἴπομεν· ἀδύνατον γὰρ ἢ οὐ ῥᾴδιον τὰ καλὰ πράττειν ἀχορήγητον ὄντα. πολλὰ μὲν γὰρ πράττεται, καθάπερ διʼ ὀργάνων, διὰ φίλων καὶ πλούτου καὶ πολιτικῆς δυνάμεως·",
+     "fi": "Silti se näyttää tarvitsevan lisäksi myös ulkoisia hyviä (ἀγαθόν), kuten sanoimme: on näet mahdotonta tai ei ainakaan helppoa tehdä kauniita tekoja ilman voimavaroja. Monet teot tehdään näet ikään kuin välineillä, ystävien, rikkauden ja valtiollisen vallan avulla;",
+     "en": "Nevertheless it evidently needs the external goods (ἀγαθόν) in addition, as we said; for it is impossible, or not easy, to do noble things if one is without resources. For many things are done, as if through instruments, through friends and wealth and political power;"
+    },
+    {
+     "id": "1099b5",
+     "viite": "EN 1099b5",
+     "alku": "ἐνίων δὲ τητώμενοι ῥυπαίνουσι τὸ μακάριον, οἷον εὐγενείας εὐτεκνίας κάλλους· οὐ πάνυ γὰρ εὐδαιμονικὸς ὁ τὴν ἰδέαν παναίσχης ἢ δυσγενὴς ἢ μονώτης καὶ ἄτεκνος, ἔτι δʼ ἴσως ἧττον, εἴ τῳ πάγκακοι παῖδες εἶεν ἢ φίλοι, ἢ ἀγαθοὶ ὄντες τεθνᾶσιν. καθάπερ οὖν εἴπομεν, ἔοικε προσδεῖσθαι καὶ τῆς τοιαύτης εὐημερίας· ὅθεν εἰς ταὐτὸ τάττουσιν ἔνιοι τὴν εὐτυχίαν τῇ εὐδαιμονίᾳ, ἕτεροι δὲ τὴν ἀρετήν.",
+     "fi": "ja joidenkin asioiden puuttuminen tahraa autuuden (μακάριος), esimerkiksi hyvän syntyperän, hyvien lasten tai kauneuden: ei näet juuri ole onnelliseksi sopiva (εὐδαιμονικός) se, joka on ulkomuodoltaan perin ruma tai halpasyntyinen tai yksinäinen ja lapseton, ja ehkä vielä vähemmän se, jolla on läpeensä kelvottomia lapsia tai ystäviä tai jonka hyvät lapset tai ystävät ovat kuolleet. Kuten siis sanoimme, onnellisuus näyttää tarvitsevan lisäkseen myös tällaista myötäkäymistä; siksi jotkut samastavat hyvän onnen (εὐτυχία) onnellisuuteen (εὐδαιμονία), toiset taas hyveen.",
+     "en": "and there are some things the lack of which tarnishes people's blessedness (μακάριος), such as good birth, good children, beauty; for a person who is utterly ugly in appearance or ill-born or solitary and childless is not altogether the sort to be happy (εὐδαιμονικός), and perhaps still less so if he should have thoroughly bad children or friends, or good ones who have died. As we said, then, it seems to need this sort of prosperity in addition; which is why some rank good fortune (εὐτυχία) with happiness (εὐδαιμονία), and others virtue."
+    }
+   ]
+  },
+  {
+   "luku": "1.9",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "1099b10",
+     "viite": "EN 1099b10",
+     "alku": "ὅθεν καὶ ἀπορεῖται πότερόν ἐστι μαθητὸν ἢ ἐθιστὸν ἢ καὶ ἄλλως πως ἀσκητόν, ἢ κατά τινα θείαν μοῖραν ἢ καὶ διὰ τύχην παραγίνεται. εἰ μὲν οὖν καὶ ἄλλο τί ἐστι θεῶν δώρημα ἀνθρώποις, εὔλογον καὶ τὴν εὐδαιμονίαν θεόσδοτον εἶναι, καὶ μάλιστα τῶν ἀνθρωπίνων ὅσῳ βέλτιστον.",
+     "fi": "Tästä syntyy myös kysymys, onko se opittavissa, totuttamalla saatavissa tai muulla tavoin harjoiteltavissa vai tuleeko se jonkin jumalallisen sallimuksen mukaan tai jopa onnen (τύχη) kautta. Jos jokin muukin on jumalten lahja ihmisille, on järkeenkäypää, että onnellisuuskin (εὐδαιμονία) on jumalten antama, ja inhimillisistä asioista kaikkein eniten juuri se, sikäli kuin se on niistä paras.",
+     "en": "Hence the puzzle is also raised whether it is something that can be learned or acquired by habituation or by some other kind of training, or whether it comes by some divine dispensation or even through fortune (τύχη). Now if anything else is a gift of the gods to human beings, it is reasonable that happiness (εὐδαιμονία) too should be god-given, and most of all among human things inasmuch as it is the best."
+    },
+    {
+     "id": "1099b15",
+     "viite": "EN 1099b15",
+     "alku": "ἀλλὰ τοῦτο μὲν ἴσως ἄλλης ἂν εἴη σκέψεως οἰκειότερον, φαίνεται δὲ κἂν εἰ μὴ θεόπεμπτός ἐστιν ἀλλὰ διʼ ἀρετὴν καί τινα μάθησιν ἢ ἄσκησιν παραγίνεται, τῶν θειοτάτων εἶναι·",
+     "fi": "Mutta tämä kuulunee paremmin toiseen tutkimukseen; näyttää kuitenkin siltä, että vaikka se ei olisikaan jumalten lähettämä vaan tulisi hyveen (ἀρετή) ja jonkinlaisen oppimisen tai harjoituksen kautta, se kuuluu jumalallisimpiin (θεῖος) asioihin:",
+     "en": "But this would perhaps be more at home in another investigation; yet it appears that, even if it is not god-sent but comes through virtue (ἀρετή) and some kind of learning or training, it is among the most divine things;"
+    },
+    {
+     "id": "1099b20",
+     "viite": "EN 1099b20",
+     "alku": "τὸ γὰρ τῆς ἀρετῆς ἆθλον καὶ τέλος ἄριστον εἶναι φαίνεται καὶ θεῖόν τι καὶ μακάριον. εἴη δʼ ἂν καὶ πολύκοινον· δυνατὸν γὰρ ὑπάρξαι πᾶσι τοῖς μὴ πεπηρωμένοις πρὸς ἀρετὴν διά τινος μαθήσεως καὶ ἐπιμελείας.",
+     "fi": "hyveen (ἀρετή) palkinto ja päämäärä (τέλος) näyttää näet olevan parasta ja jotakin jumalallista ja autuasta (μακάριος). Se olisi myös monien yhteistä: se voi näet tulla jonkinlaisen oppimisen ja huolellisuuden (ἐπιμέλεια) kautta kaikille, joiden kyky hyveeseen ei ole vioittunut.",
+     "en": "for the prize and end (τέλος) of virtue (ἀρετή) appears to be the best thing, and something divine and blessed (μακάριος). It would also be widely shared; for it can belong, through some kind of learning and diligence (ἐπιμέλεια), to all who are not maimed with respect to virtue."
+    },
+    {
+     "id": "1099b25",
+     "viite": "EN 1099b25",
+     "alku": "εἰ δʼ ἐστὶν οὕτω βέλτιον ἢ τὸ διὰ τύχην εὐδαιμονεῖν, εὔλογον ἔχειν οὕτως, εἴπερ τὰ κατὰ φύσιν, ὡς οἷόν τε κάλλιστα ἔχειν, οὕτω πέφυκεν, ὁμοίως δὲ καὶ τὰ κατὰ τέχνην καὶ πᾶσαν αἰτίαν, καὶ μάλιστα ⟨τὰ⟩ κατὰ τὴν ἀρίστην. τὸ δὲ μέγιστον καὶ κάλλιστον ἐπιτρέψαι τύχῃ λίαν πλημμελὲς ἂν εἴη.",
+     "fi": "Jos on parempi olla onnellinen (εὐδαιμονεῖν) näin kuin onnen (τύχη) kautta, on järkeenkäypää, että asia on näin, jos kerran luonnon mukaiset asiat ovat luonnostaan niin hyvin kuin ne suinkin voivat olla, ja samoin taidon (τέχνη) ja jokaisen syyn (αἰτία) mukaiset, ja eniten parhaan syyn mukaiset. Olisi aivan liian epävireistä jättää suurin ja kaunein onnen varaan.",
+     "en": "And if it is better to be happy (εὐδαιμονεῖν) in this way than through fortune (τύχη), it is reasonable that this is how things are, if indeed the things in accordance with nature are by nature in the finest condition they can be in, and likewise the things in accordance with art (τέχνη) and every cause (αἰτία), and most of all those in accordance with the best cause. To entrust the greatest and finest thing to fortune would be far too discordant."
+    },
+    {
+     "id": "1099b30",
+     "viite": "EN 1099b30",
+     "alku": "συμφανὲς δʼ ἐστὶ καὶ ἐκ τοῦ λόγου τὸ ζητούμενον· εἴρηται γὰρ ψυχῆς ἐνέργεια κατʼ ἀρετὴν ποιά τις. τῶν δὲ λοιπῶν ἀγαθῶν τὰ μὲν ὑπάρχειν ἀναγκαῖον, τὰ δὲ συνεργὰ καὶ χρήσιμα πέφυκεν ὀργανικῶς. ὁμολογούμενα δὲ ταῦτʼ ἂν εἴη καὶ τοῖς ἐν ἀρχῇ· τὸ γὰρ τῆς πολιτικῆς τέλος ἄριστον ἐτίθεμεν, αὕτη δὲ πλείστην ἐπιμέλειαν ποιεῖται τοῦ ποιούς τινας καὶ ἀγαθοὺς τοὺς πολίτας ποιῆσαι καὶ πρακτικοὺς τῶν καλῶν.",
+     "fi": "Etsitty käy selväksi myös määritelmästämme (λόγος): onnellisuus on näet sanottu tietynlaiseksi sielun toiminnaksi (ἐνέργεια) hyveen mukaan. Muista hyvistä toisten täytyy välttämättä olla mukana, toiset taas ovat luonnostaan avuksi ja käyttökelpoisia välineiden tavoin. Tämä olisi yhtäpitävää myös alussa sanotun kanssa: asetimme näet valtiotaidon (πολιτική) päämäärän parhaaksi, ja se kohdistaa suurimman huolenpitonsa (ἐπιμέλεια) siihen, että se tekee kansalaisista tietynlaisia, nimittäin hyviä ja kauniisiin tekoihin kykeneviä.",
+     "en": "What is being sought is also evident from the account (λόγος); for it has been said to be a certain kind of activity (ἐνέργεια) of soul in accordance with virtue. Of the remaining goods, some must necessarily be present, while others are by nature cooperative and useful as instruments. And these things would agree with what we said at the beginning as well; for we posited the end of political science (πολιτική) as the best, and it devotes the most care (ἐπιμέλεια) to making the citizens of a certain quality, that is, good and apt to do noble things."
+    },
+    {
+     "id": "1100a1",
+     "viite": "EN 1100a1",
+     "alku": "εἰκότως οὖν οὔτε βοῦν οὔτε ἵππον οὔτε ἄλλο τῶν ζῴων οὐδὲν εὔδαιμον λέγομεν· οὐδὲν γὰρ αὐτῶν οἷόν τε κοινωνῆσαι τοιαύτης ἐνεργείας. διὰ ταύτην δὲ τὴν αἰτίαν οὐδὲ παῖς εὐδαίμων ἐστίν·",
+     "fi": "On siis aiheellista, ettemme sano härkää, hevosta tai mitään muutakaan eläintä onnelliseksi (εὐδαίμων): mikään niistä ei näet voi osallistua tällaiseen toimintaan (ἐνέργεια). Samasta syystä lapsikaan ei ole onnellinen:",
+     "en": "With good reason, then, we do not call an ox or a horse or any other of the animals happy (εὐδαίμων); for none of them is able to share in such activity (ἐνέργεια). And for this reason a child is not happy either;"
+    },
+    {
+     "id": "1100a5",
+     "viite": "EN 1100a5",
+     "alku": "οὔπω γὰρ πρακτικὸς τῶν τοιούτων διὰ τὴν ἡλικίαν· οἱ δὲ λεγόμενοι διὰ τὴν ἐλπίδα μακαρίζονται. δεῖ γάρ, ὥσπερ εἴπομεν, καὶ ἀρετῆς τελείας καὶ βίου τελείου. πολλαὶ γὰρ μεταβολαὶ γίνονται καὶ παντοῖαι τύχαι κατὰ τὸν βίον, καὶ ἐνδέχεται τὸν μάλιστʼ εὐθηνοῦντα μεγάλαις συμφοραῖς περιπεσεῖν ἐπὶ γήρως, καθάπερ ἐν τοῖς Τρωικοῖς περὶ Πριάμου μυθεύεται· τὸν δὲ τοιαύταις χρησάμενον τύχαις καὶ τελευτήσαντα ἀθλίως οὐδεὶς εὐδαιμονίζει.",
+     "fi": "hän ei näet ikänsä vuoksi vielä kykene tällaisiin tekoihin, ja niitä lapsia, joita sanotaan onnellisiksi, ylistetään autuaiksi (μακαρίζειν) heihin kohdistuvan toivon vuoksi. Tarvitaan näet, kuten sanoimme, sekä täydellinen (τέλειος) hyve että täydellinen elämä. Elämän aikana sattuu näet monia muutoksia ja kaikenlaisia onnenvaiheita (τύχη), ja on mahdollista, että parhaiten kukoistava joutuu vanhoilla päivillään suuriin onnettomuuksiin, kuten Troijan taruissa kerrotaan Priamoksesta; eikä kukaan sano onnelliseksi (εὐδαιμονίζειν) sitä, joka on kokenut sellaiset onnenvaiheet ja kuollut kurjasti.",
+     "en": "for he is not yet apt to do such things, because of his age; and those who are called so are being called blessed (μακαρίζειν) because of the hope for them. For there is need, as we said, both of complete (τέλειος) virtue and of a complete life. For many changes and all sorts of fortunes (τύχη) occur in the course of life, and it is possible for the most flourishing person to fall into great disasters in old age, as the story is told of Priam in the Trojan tales; and one who has met with such fortunes and has ended wretchedly no one calls happy (εὐδαιμονίζειν)."
+    }
+   ]
+  },
+  {
+   "luku": "1.10",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "1100a10",
+     "viite": "EN 1100a10",
+     "alku": "πότερον οὖν οὐδʼ ἄλλον οὐδένα ἀνθρώπων εὐδαιμονιστέον ἕως ἂν ζῇ, κατὰ Σόλωνα δὲ χρεὼν τέλος ὁρᾶν; εἰ δὲ δὴ καὶ θετέον οὕτως, ἆρά γε καὶ ἔστιν εὐδαίμων τότε ἐπειδὰν ἀποθάνῃ;",
+     "fi": "Eikö siis ketään muutakaan ihmistä pidä sanoa onnelliseksi (εὐδαιμονίζειν) niin kauan kuin hän elää, vaan Solonin mukaan on katsottava loppua (τέλος)? Ja jos asia on todella näin asetettava, onko hän siis myös onnellinen silloin, kun hän on kuollut?",
+     "en": "Are we, then, to call no other human being happy (εὐδαιμονίζειν) either as long as he lives, and must we, as Solon says, look to the end (τέλος)? And if we really must lay it down so, is he then actually happy (εὐδαίμων) at the time when he has died?"
+    },
+    {
+     "id": "1100a15",
+     "viite": "EN 1100a15",
+     "alku": "ἢ τοῦτό γε παντελῶς ἄτοπον, ἄλλως τε καὶ τοῖς λέγουσιν ἡμῖν ἐνέργειάν τινα τὴν εὐδαιμονίαν; εἰ δὲ μὴ λέγομεν τὸν τεθνεῶτα εὐδαίμονα, μηδὲ Σόλων τοῦτο βούλεται, ἀλλʼ ὅτι τηνικαῦτα ἄν τις ἀσφαλῶς μακαρίσειεν ἄνθρωπον ὡς ἐκτὸς ἤδη τῶν κακῶν ὄντα καὶ τῶν δυστυχημάτων, ἔχει μὲν καὶ τοῦτʼ ἀμφισβήτησίν τινα·",
+     "fi": "Vai onko ainakin tämä täysin outoa, varsinkin meille, jotka sanomme onnellisuutta (εὐδαιμονία) eräänlaiseksi toiminnaksi (ἐνέργεια)? Mutta jos emme sano kuollutta onnelliseksi eikä Solonkaan tarkoita tätä, vaan sitä, että vasta silloin ihmistä voi turvallisesti ylistää autuaaksi (μακαρίζειν), koska hän on jo pahan ja vastoinkäymisten ulottumattomissa, tässäkin on jotakin kiistanalaista:",
+     "en": "Or is this, at least, utterly absurd, especially for us who say that happiness (εὐδαιμονία) is a kind of activity (ἐνέργεια)? But if we do not call the dead person happy (εὐδαίμων), and Solon does not mean this either, but rather that only then could one safely call a human being blessed (μακαρίζειν), as being by now beyond the reach of evils and misfortunes, this too admits of some dispute;"
+    },
+    {
+     "id": "1100a20",
+     "viite": "EN 1100a20",
+     "alku": "δοκεῖ γὰρ εἶναί τι τῷ τεθνεῶτι καὶ κακὸν καὶ ἀγαθόν, εἴπερ καὶ τῷ ζῶντι μὴ αἰσθανομένῳ δέ, οἷον τιμαὶ καὶ ἀτιμίαι καὶ τέκνων καὶ ὅλως ἀπογόνων εὐπραξίαι τε καὶ δυστυχίαι.",
+     "fi": "kuolleellakin katsotaan näet olevan jotakin pahaa ja hyvää, jos kerran elävälläkin on, vaikka tämä ei sitä havaitse, esimerkiksi kunnianosoitukset ja häväistykset sekä lasten ja yleensä jälkeläisten menestykset ja vastoinkäymiset.",
+     "en": "for it is thought that there is something both bad and good for the dead person, if indeed there is also for the living person who is not aware of it, such as honours and dishonours, and the successes and misfortunes of children and of descendants in general."
+    },
+    {
+     "id": "1100a25",
+     "viite": "EN 1100a25",
+     "alku": "ἀπορίαν δὲ καὶ ταῦτα παρέχει· τῷ γὰρ μακαρίως βεβιωκότι μέχρι γήρως καὶ τελευτήσαντι κατὰ λόγον ἐνδέχεται πολλὰς μεταβολὰς συμβαίνειν περὶ τοὺς ἐκγόνους, καὶ τοὺς μὲν αὐτῶν ἀγαθοὺς εἶναι καὶ τυχεῖν βίου τοῦ κατʼ ἀξίαν, τοὺς δʼ ἐξ ἐναντίας·",
+     "fi": "Mutta tämäkin tuottaa vaikeuden: sille, joka on elänyt autuaasti vanhuuteen asti ja kuollut sen mukaisesti, voi sattua monia muutoksia jälkeläisten kohdalla, niin että toiset heistä ovat hyviä ja saavat ansionsa mukaisen elämän, toiset päinvastoin;",
+     "en": "But these things too present a difficulty; for to one who has lived blessedly (μακαρίως) up to old age and has died in a manner to match, many changes may happen in connection with his descendants, and some of them may be good and obtain the life they deserve, while with others it is the opposite;"
+    },
+    {
+     "id": "1100a30",
+     "viite": "EN 1100a30",
+     "alku": "δῆλον δʼ ὅτι καὶ τοῖς ἀποστήμασι πρὸς τοὺς γονεῖς παντοδαπῶς ἔχειν αὐτοὺς ἐνδέχεται. ἄτοπον δὴ γίνοιτʼ ἄν, εἰ συμμεταβάλλοι καὶ ὁ τεθνεὼς καὶ γίνοιτο ὁτὲ μὲν εὐδαίμων πάλιν δʼ ἄθλιος· ἄτοπον δὲ καὶ τὸ μηδὲν μηδʼ ἐπί τινα χρόνον συνικνεῖσθαι τὰ τῶν ἐκγόνων τοῖς γονεῦσιν.",
+     "fi": "ja selvästi on myös mahdollista, että he ovat etäisyydeltään esivanhempiinsa nähden mitä erilaisimmissa asemissa. Olisi outoa, jos kuollutkin muuttuisi heidän mukanaan ja tulisi milloin onnelliseksi (εὐδαίμων), milloin taas kurjaksi (ἄθλιος); mutta outoa olisi sekin, etteivät jälkeläisten asiat ulottuisi esivanhempiin lainkaan, eivät edes joksikin aikaa.",
+     "en": "and clearly they may also stand in all sorts of relations to their ancestors in their degrees of distance from them. It would be absurd, then, if the dead person too were to change along with them and become at one time happy (εὐδαίμων) and then again wretched (ἄθλιος); but it would also be absurd for the affairs of the descendants not to reach the ancestors at all, not even for some time."
+    },
+    {
+     "id": "1100a35",
+     "viite": "EN 1100a35–1100b1",
+     "alku": "ἀλλʼ ἐπανιτέον ἐπὶ τὸ πρότερον ἀπορηθέν· τάχα γὰρ ἂν θεωρηθείη καὶ τὸ νῦν ἐπιζητούμενον ἐξ ἐκείνου. εἰ δὴ τὸ τέλος ὁρᾶν δεῖ καὶ τότε μακαρίζειν ἕκαστον οὐχ ὡς ὄντα μακάριον ἀλλʼ ὅτι πρότερον ἦν, πῶς οὐκ ἄτοπον, εἰ ὅτʼ ἔστιν εὐδαίμων, μὴ ἀληθεύσεται κατʼ αὐτοῦ τὸ ὑπάρχον διὰ τὸ μὴ βούλεσθαι τοὺς ζῶντας εὐδαιμονίζειν διὰ τὰς μεταβολάς, καὶ διὰ τὸ μόνιμόν τι τὴν εὐδαιμονίαν ὑπειληφέναι καὶ μηδαμῶς εὐμετάβολον, τὰς δὲ τύχας πολλάκις ἀνακυκλεῖσθαι περὶ τοὺς αὐτούς;",
+     "fi": "Mutta on palattava aiemmin esitettyyn vaikeuteen, sillä ehkä nyt etsittykin selviää siitä. Jos siis on katsottava loppua (τέλος) ja ylistettävä kutakin autuaaksi (μακαρίζειν) vasta silloin, ei sellaisena, joka on autuas, vaan koska hän oli sitä aiemmin, eikö ole outoa, jos silloin, kun hän on onnellinen (εὐδαίμων), hänestä ei voida sanoa totuudenmukaisesti sitä, mikä hänestä pitää paikkansa, koska eläviä ei haluta sanoa onnellisiksi muutosten vuoksi ja koska onnellisuus on oletettu joksikin pysyväksi eikä mitenkään helposti muuttuvaksi, kun taas onnenvaiheet (τύχη) pyörähtävät usein ympäri samojen ihmisten kohdalla?",
+     "en": "But we must go back to the difficulty raised earlier; for perhaps what is now being inquired into might also be seen from it. If, then, one must look to the end (τέλος) and at that time call each person blessed (μακαρίζειν), not as being blessed but because he was so before, how is it not absurd if, when he is happy, what belongs to him will not be truly said of him, because we do not wish to call the living happy on account of the changes, and because we have supposed happiness (εὐδαιμονία) to be something lasting and by no means easily changed, whereas fortunes (τύχη) often turn full circle around the same people?"
+    },
+    {
+     "id": "1100b5",
+     "viite": "EN 1100b5",
+     "alku": "δῆλον γὰρ ὡς εἰ συνακολουθοίημεν ταῖς τύχαις, τὸν αὐτὸν εὐδαίμονα καὶ πάλιν ἄθλιον ἐροῦμεν πολλάκις, χαμαιλέοντά τινα τὸν εὐδαίμονα ἀποφαίνοντες καὶ σαθρῶς ἱδρυμένον. ἢ τὸ μὲν ταῖς τύχαις ἐπακολουθεῖν οὐδαμῶς ὀρθόν;",
+     "fi": "On näet selvää, että jos seuraisimme onnenvaiheita (τύχη), sanoisimme samaa ihmistä usein onnelliseksi (εὐδαίμων) ja taas kurjaksi (ἄθλιος) ja tekisimme onnellisesta jonkinlaisen kameleontin ja hataralle pohjalle rakennetun. Vai eikö onnenvaiheiden seuraaminen ole lainkaan oikein?",
+     "en": "For it is clear that if we were to follow along with his fortunes (τύχη), we shall often call the same person happy (εὐδαίμων) and then again wretched (ἄθλιος), making the happy person out to be a kind of chameleon and insecurely based. Or is following a person's fortunes not right at all?"
+    },
+    {
+     "id": "1100b10",
+     "viite": "EN 1100b10",
+     "alku": "οὐ γὰρ ἐν ταύταις τὸ εὖ ἢ κακῶς, ἀλλὰ προσδεῖται τούτων ὁ ἀνθρώπινος βίος, καθάπερ εἴπομεν, κύριαι δʼ εἰσὶν αἱ κατʼ ἀρετὴν ἐνέργειαι τῆς εὐδαιμονίας, αἱ δʼ ἐναντίαι τοῦ ἐναντίου.",
+     "fi": "Hyvin tai huonosti eläminen ei näet ole niissä, vaan ihmiselämä tarvitsee niitä lisäksi, kuten sanoimme, kun taas onnellisuudesta (εὐδαιμονία) määräävät hyveen (ἀρετή) mukaiset toiminnat (ἐνέργεια) ja vastakkaiset toiminnat sen vastakohdasta.",
+     "en": "For it is not in these that doing well or badly lies; rather, human life needs them in addition, as we said, while it is the activities (ἐνέργεια) in accordance with virtue (ἀρετή) that are decisive (κύριος) for happiness (εὐδαιμονία), and the contrary activities for the contrary."
+    },
+    {
+     "id": "1100b15",
+     "viite": "EN 1100b15",
+     "alku": "μαρτυρεῖ δὲ τῷ λόγῳ καὶ τὸ νῦν διαπορηθέν. περὶ οὐδὲν γὰρ οὕτως ὑπάρχει τῶν ἀνθρωπίνων ἔργων βεβαιότης ὡς περὶ τὰς ἐνεργείας τὰς κατʼ ἀρετήν· μονιμώτεραι γὰρ καὶ τῶν ἐπιστημῶν αὗται δοκοῦσιν εἶναι· τούτων δʼ αὐτῶν αἱ τιμιώταται μονιμώτεραι διὰ τὸ μάλιστα καὶ συνεχέστατα καταζῆν ἐν αὐταῖς τοὺς μακαρίους·",
+     "fi": "Määritelmäämme (λόγος) tukee myös se vaikeus, jota juuri pohdimme. Mihinkään ihmisen töistä (ἔργον) ei näet liity sellaista vakautta kuin hyveen mukaisiin toimintoihin (ἐνέργεια): niitä pidetään pysyvämpinä kuin tiedonalojakin (ἐπιστήμη). Ja näistä itsestään arvokkaimmat ovat pysyvämpiä, koska autuaat elävät elämänsä eniten ja yhtäjaksoisimmin niissä;",
+     "en": "The difficulty just now worked through also bears witness to the account (λόγος). For in none of the works (ἔργον) of human beings is there such stability as in the activities (ἐνέργεια) in accordance with virtue; for these are thought to be more lasting even than the sciences (ἐπιστήμη); and of these themselves the most honourable are more lasting, because the blessed spend their lives in them most of all and most continuously;"
+    },
+    {
+     "id": "1100b20",
+     "viite": "EN 1100b20",
+     "alku": "τοῦτο γὰρ ἔοικεν αἰτίῳ τοῦ μὴ γίνεσθαι περὶ αὐτὰς λήθην. ὑπάρξει δὴ τὸ ζητούμενον τῷ εὐδαίμονι, καὶ ἔσται διὰ βίου τοιοῦτος· ἀεὶ γὰρ ἢ μάλιστα πάντων πράξει καὶ θεωρήσει τὰ κατʼ ἀρετήν, καὶ τὰς τύχας οἴσει κάλλιστα καὶ πάντῃ πάντως ἐμμελῶς ὅ γʼ ὡς ἀληθῶς ἀγαθὸς καὶ τετράγωνος ἄνευ ψόγου.",
+     "fi": "tämä näet näyttää olevan syynä siihen, ettei niitä unohdeta. Onnellisella (εὐδαίμων) on siis se, mitä etsimme, ja hän on sellainen läpi elämänsä: hän näet tekee ja tarkastelee aina tai kaikista eniten sitä, mikä on hyveen (ἀρετή) mukaista, ja kantaa onnenvaiheensa (τύχη) mitä kauneimmin ja joka suhteessa kaikin tavoin sopusointuisesti, ainakin hän, joka on ”todella hyvä” ja ”nelikulmainen, vailla moitetta”.",
+     "en": "for this seems to be the cause of forgetfulness not arising about them. What is being sought, then, will belong to the happy person (εὐδαίμων), and he will be such throughout life; for always, or most of all, he will do and contemplate (θεωρεῖν) the things in accordance with virtue (ἀρετή), and he will bear his fortunes (τύχη) most nobly and in every way altogether harmoniously, he at least who is ‘truly good’ and ‘foursquare without blame’."
+    },
+    {
+     "id": "1100b25",
+     "viite": "EN 1100b25",
+     "alku": "πολλῶν δὲ γινομένων κατὰ τύχην καὶ διαφερόντων μεγέθει καὶ μικρότητι, τὰ μὲν μικρὰ τῶν εὐτυχημάτων, ὁμοίως δὲ καὶ τῶν ἀντικειμένων, δῆλον ὡς οὐ ποιεῖ ῥοπὴν τῆς ζωῆς, τὰ δὲ μεγάλα καὶ πολλὰ γινόμενα μὲν εὖ μακαριώτερον τὸν βίον ποιήσει (καὶ γὰρ αὐτὰ συνεπικοσμεῖν πέφυκεν, καὶ ἡ χρῆσις αὐτῶν καλὴ καὶ σπουδαία γίνεται), ἀνάπαλιν δὲ συμβαίνοντα θλίβει καὶ λυμαίνεται τὸ μακάριον·",
+     "fi": "Moni asia tapahtuu onnen (τύχη) vaikutuksesta, ja nämä asiat eroavat suuruudeltaan ja pienuudeltaan. Pienet myötäkäymiset, ja samoin niiden vastakohdat, eivät selvästikään kallista elämän vaakaa, mutta suuret ja lukuisat tapahtumat tekevät hyvin käydessään elämästä autuaamman (μακάριος) (ne näet luonnostaan kaunistavat sitä osaltaan, ja niiden käyttö on kaunista ja kunnollista (σπουδαῖος)), kun taas päinvastoin käydessään ne ahdistavat ja turmelevat autuutta:",
+     "en": "Now many things happen by fortune (τύχη), differing in greatness and smallness; the small pieces of good fortune, and likewise of its opposite, clearly do not tip the balance of life, but great ones occurring in numbers will, if they turn out well, make life more blessed (μακάριος) (for they themselves are of a nature to help adorn it, and the use of them proves noble and good (σπουδαῖος)), whereas if they fall out the other way they crush and mar blessedness;"
+    },
+    {
+     "id": "1100b30",
+     "viite": "EN 1100b30",
+     "alku": "λύπας τε γὰρ ἐπιφέρει καὶ ἐμποδίζει πολλαῖς ἐνεργείαις. ὅμως δὲ καὶ ἐν τούτοις διαλάμπει τὸ καλόν, ἐπειδὰν φέρῃ τις εὐκόλως πολλὰς καὶ μεγάλας ἀτυχίας, μὴ διʼ ἀναλγησίαν, ἀλλὰ γεννάδας ὢν καὶ μεγαλόψυχος.",
+     "fi": "ne näet tuovat mukanaan tuskia ja estävät monia toimintoja (ἐνέργεια). Silti näissäkin loistaa läpi kauneus (καλός), kun joku kantaa tyynesti monia suuria onnettomuuksia, ei tunnottomuuttaan vaan koska hän on jaloluontoinen (γεννάδας) ja suurisieluinen (μεγαλόψυχος).",
+     "en": "for they both bring pains and impede many activities (ἐνέργεια). Yet even in these the noble (καλός) shines through, when someone bears many great misfortunes with good temper, not through insensibility to pain, but because he is noble-natured (γεννάδας) and great-souled (μεγαλόψυχος)."
+    },
+    {
+     "id": "1100b35",
+     "viite": "EN 1100b35–1101a5",
+     "alku": "εἰ δʼ εἰσὶν αἱ ἐνέργειαι κύριαι τῆς ζωῆς, καθάπερ εἴπομεν, οὐδεὶς ἂν γένοιτο τῶν μακαρίων ἄθλιος· οὐδέποτε γὰρ πράξει τὰ μισητὰ καὶ τὰ φαῦλα. τὸν γὰρ ὡς ἀληθῶς ἀγαθὸν καὶ ἔμφρονα πάσας οἰόμεθα τὰς τύχας εὐσχημόνως φέρειν καὶ ἐκ τῶν ὑπαρχόντων ἀεὶ τὰ κάλλιστα πράττειν, καθάπερ καὶ στρατηγὸν ἀγαθὸν τῷ παρόντι στρατοπέδῳ χρῆσθαι πολεμικώτατα καὶ σκυτοτόμον ἐκ τῶν δοθέντων σκυτῶν κάλλιστον ὑπόδημα ποιεῖν·",
+     "fi": "Jos toiminnat (ἐνέργεια) määräävät (κύριος) elämästä, kuten sanoimme, kenestäkään autuaasta (μακάριος) ei voi tulla kurjaa, sillä hän ei koskaan tee vihattavia ja kehnoja tekoja. Ajattelemme näet, että todella hyvä ja järkevä ihminen kantaa kaikki onnenvaiheet (τύχη) arvokkaasti ja tekee aina kauneimman, mitä käsillä olevista aineksista voi tehdä, niin kuin hyvä sotapäällikkökin käyttää käytettävissään olevaa sotajoukkoa sotataidollisesti parhaalla tavalla ja suutari tekee saamistaan nahoista kauneimman mahdollisen kengän;",
+     "en": "And if the activities (ἐνέργεια) are decisive (κύριος) for life, as we said, none of the blessed (μακάριος) could become wretched; for he will never do what is hateful and base. For we think that the truly good and sensible person bears all fortunes (τύχη) with dignity and always does the noblest things that the circumstances allow, just as a good general too uses the army at hand in the way most effective for war, and a shoemaker makes the finest shoe out of the hides given him;"
+    },
+    {
+     "id": "1101a10",
+     "viite": "EN 1101a10",
+     "alku": "τὸν αὐτὸν δὲ τρόπον καὶ τοὺς ἄλλους τεχνίτας ἅπαντας. εἰ δʼ οὕτως, ἄθλιος μὲν οὐδέποτε γένοιτʼ ἂν ὁ εὐδαίμων, οὐ μὴν μακάριός γε, ἂν Πριαμικαῖς τύχαις περιπέσῃ. οὐδὲ δὴ ποικίλος γε καὶ εὐμετάβολος· οὔτε γὰρ ἐκ τῆς εὐδαιμονίας κινηθήσεται ῥᾳδίως, οὐδʼ ὑπὸ τῶν τυχόντων ἀτυχημάτων ἀλλʼ ὑπὸ μεγάλων καὶ πολλῶν, ἔκ τε τῶν τοιούτων οὐκ ἂν γένοιτο πάλιν εὐδαίμων ἐν ὀλίγῳ χρόνῳ, ἀλλʼ εἴπερ, ἐν πολλῷ τινὶ καὶ τελείῳ, μεγάλων καὶ καλῶν ἐν αὐτῷ γενόμενος ἐπήβολος.",
+     "fi": "ja samalla tavoin kaikki muutkin taitajat. Jos näin on, onnellisesta (εὐδαίμων) ei voi koskaan tulla kurjaa (ἄθλιος), mutta autuas (μακάριος) hän ei kuitenkaan ole, jos hän joutuu Priamoksen kaltaisiin onnenvaiheisiin. Hän ei myöskään ole häilyvä eikä helposti muuttuva: häntä ei helposti horjuteta onnellisuudestaan, eivätkä sitä tee mitkä tahansa vastoinkäymiset vaan suuret ja lukuisat, eikä hän sellaisten jälkeen tule uudelleen onnelliseksi lyhyessä ajassa, vaan jos ylipäätään, niin pitkässä ja täydellisessä (τέλειος) ajassa, jonka kuluessa hän on saavuttanut suuria ja kauniita asioita.",
+     "en": "and in the same way all the other craftsmen as well. And if this is so, the happy person (εὐδαίμων) could never become wretched (ἄθλιος), though he will certainly not be blessed (μακάριος) if he falls into fortunes like Priam's. Nor indeed is he variable and easily changed; for he will not be easily moved from his happiness, nor by any chance misfortunes but by great and numerous ones, and after such he could not become happy again in a short time, but, if at all, in a long and complete (τέλειος) one, having come to attain great and noble things in it."
+    },
+    {
+     "id": "1101a15",
+     "viite": "EN 1101a15",
+     "alku": "τί οὖν κωλύει λέγειν εὐδαίμονα τὸν κατʼ ἀρετὴν τελείαν ἐνεργοῦντα καὶ τοῖς ἐκτὸς ἀγαθοῖς ἱκανῶς κεχορηγημένον μὴ τὸν τυχόντα χρόνον ἀλλὰ τέλειον βίον; ἢ προσθετέον καὶ βιωσόμενον οὕτω καὶ τελευτήσοντα κατὰ λόγον;",
+     "fi": "Mikä siis estää sanomasta onnelliseksi (εὐδαίμων) sitä, jonka toiminta (ἐνεργεῖν) on täydellisen (τέλειος) hyveen (ἀρετή) mukaista ja joka on riittävästi varustettu ulkoisilla hyvillä, ei minkä tahansa ajan vaan täydellisen elämän ajan? Vai onko lisättävä, että hän myös tulee elämään näin ja kuolemaan sen mukaisesti?",
+     "en": "What, then, prevents us from calling happy (εὐδαίμων) the person who is active in accordance with complete (τέλειος) virtue (ἀρετή) and is adequately furnished with external goods, not for any chance period of time but for a complete life? Or must we add ‘and who will go on living in this way and will die in a manner to match’?"
+    },
+    {
+     "id": "1101a20",
+     "viite": "EN 1101a20",
+     "alku": "ἐπειδὴ τὸ μέλλον ἀφανὲς ἡμῖν ἐστίν, τὴν εὐδαιμονίαν δὲ τέλος καὶ τέλειον τίθεμεν πάντῃ πάντως. εἰ δʼ οὕτω, μακαρίους ἐροῦμεν τῶν ζώντων οἷς ὑπάρχει καὶ ὑπάρξει τὰ λεχθέντα, μακαρίους δʼ ἀνθρώπους. καὶ περὶ μὲν τούτων ἐπὶ τοσοῦτον διωρίσθω.",
+     "fi": "Tulevaisuushan on meille näkymätön, ja onnellisuuden (εὐδαιμονία) taas asetamme päämääräksi (τέλος) ja joka suhteessa kaikin tavoin täydelliseksi (τέλειος). Jos näin on, sanomme elävistä autuaiksi (μακάριος) niitä, joilla on ja tulee olemaan mainitut asiat, mutta autuaiksi ihmisinä. Olkoon näistä asioista määritetty tämän verran.",
+     "en": "since the future is obscure to us, and we posit happiness (εὐδαιμονία) as an end (τέλος) and as complete (τέλειος) in every way altogether. And if this is so, we shall call blessed (μακάριος) those among the living to whom the things stated belong and will belong, but blessed as human beings. And about these matters let this much be determined."
+    }
+   ]
+  },
+  {
+   "luku": "1.11",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "1101a25",
+     "viite": "EN 1101a25",
+     "alku": "τὰς δὲ τῶν ἀπογόνων τύχας καὶ τῶν φίλων ἁπάντων τὸ μὲν μηδοτιοῦν συμβάλλεσθαι λίαν ἄφιλον φαίνεται καὶ ταῖς δόξαις ἐναντίον· πολλῶν δὲ καὶ παντοίας ἐχόντων διαφορὰς τῶν συμβαινόντων, καὶ τῶν μὲν μᾶλλον συνικνουμένων τῶν δʼ ἧττον, καθʼ ἕκαστον μὲν διαιρεῖν μακρὸν καὶ ἀπέραντον φαίνεται, καθόλου δὲ λεχθὲν καὶ τύπῳ τάχʼ ἂν ἱκανῶς ἔχοι.",
+     "fi": "Se, etteivät jälkeläisten ja kaikkien ystävien onnenvaiheet (τύχη) vaikuttaisi millään tavoin, näyttää liian tylyltä ystäviä kohtaan ja käsitysten (δόξα) vastaiselta. Mutta koska tapahtumia on monia ja niissä on kaikenlaisia eroja ja toiset niistä koskettavat enemmän, toiset vähemmän, niiden erittely yksi kerrallaan näyttää pitkältä ja loputtomalta; riittänee, jos asia sanotaan yleisesti ja pääpiirteissään.",
+     "en": "That the fortunes (τύχη) of one's descendants and of all one's friends should contribute nothing whatsoever appears too unfriendly and contrary to the opinions (δόξα) people hold; but since the things that happen are many and have all sorts of differences, and some of them touch more closely and others less, to distinguish them case by case appears a long and endless task, and it would perhaps be enough to speak of them universally and in outline."
+    },
+    {
+     "id": "1101a30",
+     "viite": "EN 1101a30–1101a35",
+     "alku": "εἰ δή, καθάπερ καὶ τῶν περὶ αὑτὸν ἀτυχημάτων τὰ μὲν ἔχει τι βρῖθος καὶ ῥοπὴν πρὸς τὸν βίον τὰ δʼ ἐλαφροτέροις ἔοικεν, οὕτω καὶ τὰ περὶ τοὺς φίλους ὁμοίως ἅπαντας, διαφέρει δὲ τῶν παθῶν ἕκαστον περὶ ζῶντας ἢ τελευτήσαντας συμβαίνειν πολὺ μᾶλλον ἢ τὰ παράνομα καὶ δεινὰ προϋπάρχειν ἐν ταῖς τραγῳδίαις ἢ πράττεσθαι, συλλογιστέον δὴ καὶ ταύτην τὴν διαφοράν, μᾶλλον δʼ ἴσως τὸ διαπορεῖσθαι περὶ τοὺς κεκμηκότας εἴ τινος ἀγαθοῦ κοινωνοῦσιν ἢ τῶν ἀντικειμένων.",
+     "fi": "Jos siis niin kuin ihmistä itseään koskevista vastoinkäymisistä toisilla on jotakin painoa ja vaikutusta elämään, toiset taas näyttävät kevyemmiltä, samoin on myös kaikkia ystäviä koskevien laita, ja jos kunkin kokemuksen (πάθος) kohdalla on paljon suurempi ero siinä, sattuuko se eläville vai kuolleille, kuin siinä, ovatko lainvastaiset ja kauheat teot tragedioissa tapahtuneet jo ennalta vai tehdäänkö ne, tämäkin ero on otettava laskuihin, tai pikemminkin ehkä se, että on epäselvää, onko vainajilla osaa mihinkään hyvään tai sen vastakohtiin.",
+     "en": "If, then, just as among the misfortunes that concern oneself some have a certain weight and influence on life while others seem lighter, so it is likewise with those that concern all one's friends, and if it makes a difference whether each of these experiences (πάθος) befalls the living or the dead, much more than whether the lawless and terrible deeds in tragedies are presupposed or are enacted, then this difference too must be taken into the reckoning, or rather, perhaps, the fact that it is a matter of puzzlement regarding the departed whether they share in any good (ἀγαθόν) or in the opposite."
+    },
+    {
+     "id": "1101b1",
+     "viite": "EN 1101b1–1101b5",
+     "alku": "ἔοικε γὰρ ἐκ τούτων εἰ καὶ διικνεῖται πρὸς αὐτοὺς ὁτιοῦν, εἴτʼ ἀγαθὸν εἴτε τοὐναντίον, ἀφαυρόν τι καὶ μικρὸν ἢ ἁπλῶς ἢ ἐκείνοις εἶναι, εἰ δὲ μή, τοσοῦτόν γε καὶ τοιοῦτον ὥστε μὴ ποιεῖν εὐδαίμονας τοὺς μὴ ὄντας μηδὲ τοὺς ὄντας ἀφαιρεῖσθαι τὸ μακάριον. συμβάλλεσθαι μὲν οὖν τι φαίνονται τοῖς κεκμηκόσιν αἱ εὐπραξίαι τῶν φίλων, ὁμοίως δὲ καὶ αἱ δυσπραξίαι, τοιαῦτα δὲ καὶ τηλικαῦτα ὥστε μήτε τοὺς εὐδαίμονας μὴ εὐδαίμονας ποιεῖν μήτʼ ἄλλο τῶν τοιούτων μηδέν.",
+     "fi": "Tämän perusteella näyttää näet siltä, että vaikka heihin asti ulottuisikin jotakin, hyvää tai sen vastakohtaa, se on jotakin heikkoa ja pientä joko sinänsä (ἁπλῶς) tai heille, ja ellei ole, niin ainakin sen suuruista ja sen laatuista, ettei se tee onnellisiksi (εὐδαίμων) niitä, jotka eivät ole onnellisia, eikä riistä autuutta (μακάριος) niiltä, jotka ovat. Ystävien menestykset näyttävät siis vaikuttavan jonkin verran vainajiin, ja samoin vastoinkäymiset, mutta sellaisella tavalla ja siinä määrin, etteivät ne tee onnellisista sellaisia, jotka eivät ole onnellisia, eivätkä saa aikaan muutakaan sellaista.",
+     "en": "For from these considerations it seems that, even if anything at all gets through to them, whether good or the contrary, it is something faint and small, either without qualification (ἁπλῶς) or for them, or if not, at least of such an amount and kind as not to make happy (εὐδαίμων) those who are not, nor to take away their blessedness (μακάριος) from those who are. The successes of their friends, then, do appear to contribute something to the departed, and likewise their failures, but in such a way and to such a degree as neither to make the happy not happy nor to do anything else of that kind."
+    }
+   ]
+  },
+  {
+   "luku": "1.12",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "1101b10",
+     "viite": "EN 1101b10",
+     "alku": "διωρισμένων δὲ τούτων ἐπισκεψώμεθα περὶ τῆς εὐδαιμονίας πότερα τῶν ἐπαινετῶν ἐστὶν ἢ μᾶλλον τῶν τιμίων· δῆλον γὰρ ὅτι τῶν γε δυνάμεων οὐκ ἔστιν. φαίνεται δὴ πᾶν τὸ ἐπαινετὸν τῷ ποιόν τι εἶναι καὶ πρός τι πῶς ἔχειν ἐπαινεῖσθαι·",
+     "fi": "Kun tämä on määritetty, tarkastellaan onnellisuudesta (εὐδαιμονία), kuuluuko se kiitettäviin (ἐπαινετός) vai pikemminkin arvokkaisiin (τίμιος) asioihin; on näet selvää, ettei se ainakaan kuulu kykyihin (δύναμις). Näyttää siltä, että kaikkea kiitettävää kiitetään siksi, että se on jonkinlaista ja on jossakin suhteessa johonkin:",
+     "en": "These matters having been determined, let us consider whether happiness (εὐδαιμονία) is among the praiseworthy (ἐπαινετός) things or rather among the honourable (τίμιος) ones; for it is clear that it is not, at any rate, among the capacities (δύναμις). Now everything praiseworthy appears to be praised for being of a certain quality and standing in a certain relation to something;"
+    },
+    {
+     "id": "1101b15",
+     "viite": "EN 1101b15",
+     "alku": "τὸν γὰρ δίκαιον καὶ τὸν ἀνδρεῖον καὶ ὅλως τὸν ἀγαθόν τε καὶ τὴν ἀρετὴν ἐπαινοῦμεν διὰ τὰς πράξεις καὶ τὰ ἔργα, καὶ τὸν ἰσχυρὸν δὲ καὶ τὸν δρομικὸν καὶ τῶν ἄλλων ἕκαστον τῷ ποιόν τινα πεφυκέναι καὶ ἔχειν πως πρὸς ἀγαθόν τι καὶ σπουδαῖον.",
+     "fi": "oikeudenmukaista, rohkeaa ja yleensä hyvää ihmistä sekä hyvettä kiitämme näet tekojen (πρᾶξις) ja aikaansaannosten (ἔργον) vuoksi, ja vahvaa, hyvää juoksijaa ja kutakin muuta siksi, että hän on luonnostaan jonkinlainen ja on jossakin suhteessa johonkin hyvään (ἀγαθός) ja kunnolliseen (σπουδαῖος).",
+     "en": "for we praise the just man and the courageous man, and in general the good man and virtue, on account of their actions (πρᾶξις) and works (ἔργον), and the strong man and the good runner and each of the others for being by nature of a certain quality and standing in some relation to something good (ἀγαθός) and excellent (σπουδαῖος)."
+    },
+    {
+     "id": "1101b20",
+     "viite": "EN 1101b20",
+     "alku": "δῆλον δὲ τοῦτο καὶ ἐκ τῶν περὶ τοὺς θεοὺς ἐπαίνων· γελοῖοι γὰρ φαίνονται πρὸς ἡμᾶς ἀναφερόμενοι, τοῦτο δὲ συμβαίνει διὰ τὸ γίνεσθαι τοὺς ἐπαίνους διʼ ἀναφορᾶς, ὥσπερ εἴπομεν.",
+     "fi": "Tämä käy selväksi myös jumaliin kohdistuvista kiitoksista (ἔπαινος): jumalat näyttävät näet naurettavilta, kun heidät suhteutetaan meihin, ja näin käy siksi, että kiitokset syntyvät suhteuttamalla johonkin, kuten sanoimme.",
+     "en": "This is clear also from the praises of the gods; for the gods appear ridiculous when referred to us, and this happens because praises come about through reference, as we said."
+    },
+    {
+     "id": "1101b25",
+     "viite": "EN 1101b25",
+     "alku": "εἰ δʼ ἐστὶν ὁ ἔπαινος τῶν τοιούτων, δῆλον ὅτι τῶν ἀρίστων οὐκ ἔστιν ἔπαινος, ἀλλὰ μεῖζόν τι καὶ βέλτιον, καθάπερ καὶ φαίνεται· τούς τε γὰρ θεοὺς μακαρίζομεν καὶ εὐδαιμονίζομεν καὶ τῶν ἀνδρῶν τοὺς θειοτάτους [μακαρίζομεν].",
+     "fi": "Jos kiitos (ἔπαινος) kuuluu tällaisille, on selvää, että parhaille ei kuulu kiitos vaan jotakin suurempaa ja parempaa, niin kuin näyttääkin olevan: jumalia näet ylistämme autuaiksi (μακαρίζειν) ja onnellisiksi (εὐδαιμονίζειν), ja miehistä jumalallisimpia [ylistämme autuaiksi].",
+     "en": "And if praise (ἔπαινος) is of things of this kind, it is clear that of the best things there is not praise, but something greater and better, as indeed is apparent; for we call the gods blessed (μακαρίζειν) and happy (εὐδαιμονίζειν), and the most godlike of men [we call blessed]."
+    },
+    {
+     "id": "1101b30",
+     "viite": "EN 1101b30",
+     "alku": "ὁμοίως δὲ καὶ τῶν ἀγαθῶν· οὐδεὶς γὰρ τὴν εὐδαιμονίαν ἐπαινεῖ καθάπερ τὸ δίκαιον, ἀλλʼ ὡς θειότερόν τι καὶ βέλτιον μακαρίζει. δοκεῖ δὲ καὶ Εὔδοξος καλῶς συνηγορῆσαι περὶ τῶν ἀριστείων τῇ ἡδονῇ· τὸ γὰρ μὴ ἐπαινεῖσθαι τῶν ἀγαθῶν οὖσαν μηνύειν ᾤετο ὅτι κρεῖττόν ἐστι τῶν ἐπαινετῶν, τοιοῦτον δʼ εἶναι τὸν θεὸν καὶ τἀγαθόν·",
+     "fi": "Samoin on hyvien asioiden (ἀγαθόν) laita: kukaan ei näet kiitä (ἐπαινεῖν) onnellisuutta (εὐδαιμονία) niin kuin oikeudenmukaista, vaan ylistää sitä autuaaksi jonakin jumalallisempana ja parempana. Eudoksoksenkin katsotaan puolustaneen hyvin nautinnon (ἡδονή) oikeutta ensimmäiseen palkintoon: hän ajatteli näet sen, ettei nautintoa kiitetä, vaikka se kuuluu hyviin, osoittavan, että se on kiitettäviä asioita parempi, ja sellaisia ovat hänen mukaansa jumala ja hyvä;",
+     "en": "And likewise with goods (ἀγαθόν) too; for no one praises happiness (εὐδαιμονία) as he does what is just, but calls it blessed (μακαρίζειν) as something more divine and better. Eudoxus too is thought to have pleaded well for pleasure's claim to the first prize; for he thought that the fact that it is not praised, though it is one of the goods, indicates that it is superior to the praiseworthy (ἐπαινετός) things, and that god and the good are of this kind;"
+    },
+    {
+     "id": "1101b35",
+     "viite": "EN 1101b35",
+     "alku": "πρὸς ταῦτα γὰρ καὶ τἆλλα ἀναφέρεσθαι. ὁ μὲν γὰρ ἔπαινος τῆς ἀρετῆς· πρακτικοὶ γὰρ τῶν καλῶν ἀπὸ ταύτης· τὰ δʼ ἐγκώμια τῶν ἔργων ὁμοίως καὶ τῶν σωματικῶν καὶ τῶν ψυχικῶν. ἀλλὰ ταῦτα μὲν ἴσως οἰκειότερον ἐξακριβοῦν τοῖς περὶ τὰ ἐγκώμια πεπονημένοις·",
+     "fi": "näihin näet muutkin asiat hänen mukaansa suhteutetaan. Kiitos (ἔπαινος) kuuluu näet hyveelle (ἀρετή), sillä sen ansiosta ihmiset kykenevät kauniisiin tekoihin; ylistyspuheet (ἐγκώμιον) taas kuuluvat aikaansaannoksille (ἔργον), yhtä lailla ruumiillisille kuin sielullisille. Mutta näiden tarkka selvittäminen sopinee paremmin niille, jotka ovat nähneet vaivaa ylistyspuheiden parissa;",
+     "en": "for it is to these, he held, that the other things too are referred. For praise (ἔπαινος) is of virtue (ἀρετή), since from it people are apt to do noble things; whereas encomia (ἐγκώμιον) are of works (ἔργον), alike those of the body and those of the soul. But to work these matters out precisely is perhaps more properly the business of those who have laboured over encomia;"
+    },
+    {
+     "id": "1102a1",
+     "viite": "EN 1102a1",
+     "alku": "ἡμῖν δὲ δῆλον ἐκ τῶν εἰρημένων ὅτι ἐστὶν ἡ εὐδαιμονία τῶν τιμίων καὶ τελείων. ἔοικε δʼ οὕτως ἔχειν καὶ διὰ τὸ εἶναι ἀρχή· ταύτης γὰρ χάριν τὰ λοιπὰ πάντα πάντες πράττομεν, τὴν ἀρχὴν δὲ καὶ τὸ αἴτιον τῶν ἀγαθῶν τίμιόν τι καὶ θεῖον τίθεμεν.",
+     "fi": "meille taas on sanotusta selvää, että onnellisuus (εὐδαιμονία) kuuluu arvokkaisiin (τίμιος) ja täydellisiin (τέλειος) asioihin. Näin näyttää olevan myös siksi, että se on lähtökohta (ἀρχή): sen vuoksi me kaikki näet teemme kaiken muun, ja hyvien asioiden lähtökohdan ja syyn asetamme joksikin arvokkaaksi ja jumalalliseksi.",
+     "en": "to us it is clear from what has been said that happiness (εὐδαιμονία) is among the things honourable (τίμιος) and complete (τέλειος). And it seems to be so also because it is a starting point (ἀρχή); for it is for the sake of this that we all do everything else, and the starting point and cause of goods we posit as something honourable and divine."
+    }
+   ]
+  },
+  {
+   "luku": "1.13",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "1102a5",
+     "viite": "EN 1102a5",
+     "alku": "ἐπεὶ δʼ ἐστὶν ἡ εὐδαιμονία ψυχῆς ἐνέργειά τις κατʼ ἀρετὴν τελείαν, περὶ ἀρετῆς ἐπισκεπτέον ἂν εἴη· τάχα γὰρ οὕτως ἂν βέλτιον καὶ περὶ τῆς εὐδαιμονίας θεωρήσαιμεν.",
+     "fi": "Koska onnellisuus (εὐδαιμονία) on eräänlainen sielun toiminta (ἐνέργεια) täydellisen (τέλειος) hyveen (ἀρετή) mukaan, olisi tarkasteltava hyvettä; ehkä näin voisimme tarkastella paremmin myös onnellisuutta.",
+     "en": "Since happiness (εὐδαιμονία) is a certain activity (ἐνέργεια) of soul in accordance with complete (τέλειος) virtue (ἀρετή), we should examine virtue; for perhaps in this way we would also get a better view of happiness."
+    },
+    {
+     "id": "1102a10",
+     "viite": "EN 1102a10",
+     "alku": "δοκεῖ δὲ καὶ ὁ κατʼ ἀλήθειαν πολιτικὸς περὶ ταύτην μάλιστα πεπονῆσθαι· βούλεται γὰρ τοὺς πολίτας ἀγαθοὺς ποιεῖν καὶ τῶν νόμων ὑπηκόους. παράδειγμα δὲ τούτων ἔχομεν τοὺς Κρητῶν καὶ Λακεδαιμονίων νομοθέτας, καὶ εἴ τινες ἕτεροι τοιοῦτοι γεγένηνται.",
+     "fi": "Myös todellisen valtiomiehen (πολιτικός) katsotaan nähneen eniten vaivaa juuri sen parissa: hän tahtoo näet tehdä kansalaisista hyviä ja lakeja (νόμος) tottelevia. Esimerkkinä tästä meillä ovat kreetalaisten ja lakedaimonilaisten lainsäätäjät ja muut samanlaiset, jos sellaisia on ollut.",
+     "en": "The true statesman (πολιτικός), too, is thought to have laboured over this most of all; for he wishes to make the citizens good and obedient to the laws (νόμος). As an example of these we have the lawgivers of the Cretans and of the Lacedaemonians, and any others of this kind there may have been."
+    },
+    {
+     "id": "1102a15",
+     "viite": "EN 1102a15",
+     "alku": "εἰ δὲ τῆς πολιτικῆς ἐστὶν ἡ σκέψις αὕτη, δῆλον ὅτι γίνοιτʼ ἂν ἡ ζήτησις κατὰ τὴν ἐξ ἀρχῆς προαίρεσιν. περὶ ἀρετῆς δὲ ἐπισκεπτέον ἀνθρωπίνης δῆλον ὅτι· καὶ γὰρ τἀγαθὸν ἀνθρώπινον ἐζητοῦμεν καὶ τὴν εὐδαιμονίαν ἀνθρωπίνην.",
+     "fi": "Jos tämä tarkastelu kuuluu valtiotaitoon (πολιτική), on selvää, että tutkimus etenee alussa tekemämme valinnan (προαίρεσις) mukaisesti. On tietenkin tarkasteltava ihmisen hyvettä (ἀρετή), sillä etsimmehän ihmisen hyvää ja ihmisen onnellisuutta (εὐδαιμονία).",
+     "en": "And if this investigation belongs to political science (πολιτική), it is clear that the inquiry would be in accordance with our choice (προαίρεσις) at the outset. And the virtue (ἀρετή) we must examine is, clearly, human virtue; for the good we were seeking was the human good, and the happiness (εὐδαιμονία) human happiness."
+    },
+    {
+     "id": "1102a20",
+     "viite": "EN 1102a20",
+     "alku": "ἀρετὴν δὲ λέγομεν ἀνθρωπίνην οὐ τὴν τοῦ σώματος ἀλλὰ τὴν τῆς ψυχῆς· καὶ τὴν εὐδαιμονίαν δὲ ψυχῆς ἐνέργειαν λέγομεν. εἰ δὲ ταῦθʼ οὕτως ἔχει, δῆλον ὅτι δεῖ τὸν πολιτικὸν εἰδέναι πως τὰ περὶ ψυχῆς, ὥσπερ καὶ τὸν ὀφθαλμοὺς θεραπεύσοντα καὶ πᾶν ⟨τὸ⟩ σῶμα, καὶ μᾶλλον ὅσῳ τιμιωτέρα καὶ βελτίων ἡ πολιτικὴ τῆς ἰατρικῆς·",
+     "fi": "Ihmisen hyveellä (ἀρετή) emme tarkoita ruumiin vaan sielun (ψυχή) hyvettä; ja onnellisuuttakin sanomme sielun toiminnaksi (ἐνέργεια). Jos näin on, on selvää, että valtiomiehen (πολιτικός) täytyy tietää jollakin tavoin sielua koskevat asiat, niin kuin senkin, joka aikoo hoitaa silmiä, täytyy tuntea myös koko ruumis, ja sitäkin enemmän, mitä arvokkaampi ja parempi valtiotaito on lääkintätaitoa;",
+     "en": "By human virtue (ἀρετή) we mean not that of the body but that of the soul (ψυχή); and happiness too we call an activity (ἐνέργεια) of soul. If this is so, it is clear that the statesman (πολιτικός) must know in some way the facts about the soul, just as one who is going to treat eyes must know the whole body as well, and all the more so inasmuch as political science is more honourable and better than medicine;"
+    },
+    {
+     "id": "1102a25",
+     "viite": "EN 1102a25",
+     "alku": "τῶν δʼ ἰατρῶν οἱ χαρίεντες πολλὰ πραγματεύονται περὶ τὴν τοῦ σώματος γνῶσιν. θεωρητέον δὴ καὶ τῷ πολιτικῷ περὶ ψυχῆς, θεωρητέον δὲ τούτων χάριν, καὶ ἐφʼ ὅσον ἱκανῶς ἔχει πρὸς τὰ ζητούμενα· τὸ γὰρ ἐπὶ πλεῖον ἐξακριβοῦν ἐργωδέστερον ἴσως ἐστὶ τῶν προκειμένων.",
+     "fi": "ja lääkäreistä hienostuneet näkevät paljon vaivaa ruumiin tuntemisen parissa. Valtiomiehenkin (πολιτικός) on siis tarkasteltava sielua (ψυχή), mutta tarkasteltava näiden asioiden vuoksi ja sen verran kuin riittää siihen, mitä etsitään; tarkempi selvittäminen on näet ehkä työläämpää kuin käsillä oleva aihe vaatii.",
+     "en": "and the refined (χαρίεις) among physicians take much trouble over knowledge of the body. The statesman (πολιτικός) too, then, must study the soul (ψυχή), but must study it for the sake of these things, and to the extent that is adequate for what is being sought; for to work it out with further precision is perhaps more laborious than the matters before us require."
+    },
+    {
+     "id": "1102a30",
+     "viite": "EN 1102a30",
+     "alku": "λέγεται δὲ περὶ αὐτῆς καὶ ἐν τοῖς ἐξωτερικοῖς λόγοις ἀρκούντως ἔνια, καὶ χρηστέον αὐτοῖς· οἷον τὸ μὲν ἄλογον αὐτῆς εἶναι, τὸ δὲ λόγον ἔχον. ταῦτα δὲ πότερον διώρισται καθάπερ τὰ τοῦ σώματος μόρια καὶ πᾶν τὸ μεριστόν, ἢ τῷ λόγῳ δύο ἐστὶν ἀχώριστα πεφυκότα καθάπερ ἐν τῇ περιφερείᾳ τὸ κυρτὸν καὶ τὸ κοῖλον, οὐθὲν διαφέρει πρὸς τὸ παρόν.",
+     "fi": "Siitä sanotaan riittävästi eräitä asioita myös ulkopuolisissa esityksissä (ἐξωτερικός), ja niitä on käytettävä: esimerkiksi että yksi osa siitä on järjetön (ἄλογος) ja toisella on järki (λόγος). Sillä, ovatko nämä erotettuja toisistaan niin kuin ruumiin osat ja kaikki jaollinen vai ovatko ne määritelmältään (λόγος) kaksi mutta luonnostaan erottamattomia, niin kuin kehässä kupera ja kovera, ei ole tässä yhteydessä mitään merkitystä.",
+     "en": "Some things are said about it adequately in the external discourses (ἐξωτερικός) as well, and we should make use of them: for example, that one part of it is non-rational (ἄλογος) and another has reason (λόγος). Whether these are marked off like the parts of the body and everything divisible, or are two in account (λόγος) while being by nature inseparable, like the convex and the concave in a circumference, makes no difference for the present purpose."
+    },
+    {
+     "id": "1102b1",
+     "viite": "EN 1102b1",
+     "alku": "τοῦ ἀλόγου δὲ τὸ μὲν ἔοικε κοινῷ καὶ φυτικῷ, λέγω δὲ τὸ αἴτιον τοῦ τρέφεσθαι καὶ αὔξεσθαι· τὴν τοιαύτην γὰρ δύναμιν τῆς ψυχῆς ἐν ἅπασι τοῖς τρεφομένοις θείη τις ἂν καὶ ἐν τοῖς ἐμβρύοις, τὴν αὐτὴν δὲ ταύτην καὶ ἐν τοῖς τελείοις·",
+     "fi": "Järjettömästä (ἄλογος) osasta yksi näyttää yhteiseltä ja kasvimaiselta (φυτικός), tarkoitan sitä, mikä on ravinnonoton ja kasvun syynä: tällaisen sielun (ψυχή) kyvyn (δύναμις) voi näet olettaa olevan kaikissa ravintoa ottavissa, myös sikiöissä, ja tämän saman myös täysikasvuisissa;",
+     "en": "Of the non-rational (ἄλογος) part, one division seems to be common and vegetative (φυτικός), I mean the cause of taking nourishment and growing; for one would posit such a capacity (δύναμις) of the soul in all things that take nourishment, and in embryos, and this same one in the fully developed (τέλειος) as well;"
+    },
+    {
+     "id": "1102b5",
+     "viite": "EN 1102b5",
+     "alku": "εὐλογώτερον γὰρ ἢ ἄλλην τινά. ταύτης μὲν οὖν κοινή τις ἀρετὴ καὶ οὐκ ἀνθρωπίνη φαίνεται· δοκεῖ γὰρ ἐν τοῖς ὕπνοις ἐνεργεῖν μάλιστα τὸ μόριον τοῦτο καὶ ἡ δύναμις αὕτη, ὁ δʼ ἀγαθὸς καὶ κακὸς ἥκιστα διάδηλοι καθʼ ὕπνον (ὅθεν φασὶν οὐδὲν διαφέρειν τὸ ἥμισυ τοῦ βίου τοὺς εὐδαίμονας τῶν ἀθλίων·",
+     "fi": "se on näet järkeenkäyvempää kuin olettaa jokin toinen. Tämän kyvyn hyve (ἀρετή) näyttää siis olevan jotakin yhteistä eikä inhimillistä; tämän osan ja tämän kyvyn katsotaan näet olevan toiminnassa (ἐνεργεῖν) eniten unessa, ja hyvä ja huono ihminen erottuvat toisistaan vähiten unessa (mistä syystä sanotaan, etteivät onnelliset (εὐδαίμων) eroa kurjista (ἄθλιος) mitenkään puolta elämästään;",
+     "en": "for that is more reasonable than to posit some other. The virtue (ἀρετή) of this, then, appears to be a common one and not human; for this part and this capacity are thought to be active (ἐνεργεῖν) most of all in sleep, while the good person and the bad are least distinguishable in sleep (which is why they say that for half of their life the happy (εὐδαίμων) do not differ at all from the wretched (ἄθλιος);"
+    },
+    {
+     "id": "1102b10",
+     "viite": "EN 1102b10",
+     "alku": "συμβαίνει δὲ τοῦτο εἰκότως· ἀργία γάρ ἐστιν ὁ ὕπνος τῆς ψυχῆς ᾗ λέγεται σπουδαία καὶ φαύλη), πλὴν εἰ μὴ κατὰ μικρὸν καὶ διικνοῦνταί τινες τῶν κινήσεων, καὶ ταύτῃ βελτίω γίνεται τὰ φαντάσματα τῶν ἐπιεικῶν ἢ τῶν τυχόντων.",
+     "fi": "ja näin käy syystäkin, sillä uni on sielun joutilaisuutta (ἀργία) siltä osin kuin sielua sanotaan kunnolliseksi (σπουδαῖος) ja kehnoksi (φαῦλος)), paitsi sikäli kuin jotkin liikkeet ulottuvat vähäisessä määrin perille, ja tällä tavoin kelpo (ἐπιεικής) ihmisten unikuvat ovat parempia kuin keiden tahansa.",
+     "en": "and this happens with good reason; for sleep is an idleness (ἀργία) of the soul in the respect in which it is called good (σπουδαῖος) and base (φαῦλος)), except in so far as some of the movements do get through to a small extent, and in this way the dream-images of decent people (ἐπιεικής) come to be better than those of people taken at random."
+    },
+    {
+     "id": "1102b15",
+     "viite": "EN 1102b15",
+     "alku": "ἀλλὰ περὶ μὲν τούτων ἅλις, καὶ τὸ θρεπτικὸν ἐατέον, ἐπειδὴ τῆς ἀνθρωπικῆς ἀρετῆς ἄμοιρον πέφυκεν. ἔοικε δὲ καὶ ἄλλη τις φύσις τῆς ψυχῆς ἄλογος εἶναι, μετέχουσα μέντοι πῃ λόγου. τοῦ γὰρ ἐγκρατοῦς καὶ ἀκρατοῦς τὸν λόγον καὶ τῆς ψυχῆς τὸ λόγον ἔχον ἐπαινοῦμεν·",
+     "fi": "Mutta näistä riittää, ja ravitseva (θρεπτικός) osa on jätettävä sikseen, koska sillä ei luonnostaan ole osuutta ihmisen hyveeseen. Myös eräs toinen sielun luonto näyttää olevan järjetön (ἄλογος), mutta kuitenkin jollakin tavoin järjestä osallinen. Itsensä hillitsevässä (ἐγκρατής) ja hillittömässä (ἀκρατής) kiitämme näet järkeä ja sitä sielun osaa, jolla on järki:",
+     "en": "But about these things, enough, and the nutritive (θρεπτικός) part must be left aside, since it by nature has no share in human virtue. But there seems to be another nature of the soul too that is non-rational (ἄλογος), yet shares in a way in reason. For in the person who has self-mastery (ἐγκρατής) and in the one who lacks self-mastery (ἀκρατής) we praise the reason, and the part of the soul that has reason;"
+    },
+    {
+     "id": "1102b20",
+     "viite": "EN 1102b20",
+     "alku": "ὀρθῶς γὰρ καὶ ἐπὶ τὰ βέλτιστα παρακαλεῖ· φαίνεται δʼ ἐν αὐτοῖς καὶ ἄλλο τι παρὰ τὸν λόγον πεφυκός, ὃ μάχεται καὶ ἀντιτείνει τῷ λόγῳ. ἀτεχνῶς γὰρ καθάπερ τὰ παραλελυμένα τοῦ σώματος μόρια εἰς τὰ δεξιὰ προαιρουμένων κινῆσαι τοὐναντίον εἰς τὰ ἀριστερὰ παραφέρεται, καὶ ἐπὶ τῆς ψυχῆς οὕτως·",
+     "fi": "se näet kehottaa oikein ja parhaaseen päin; mutta heissä näkyy olevan luonnostaan myös jotakin muuta järjen (λόγος) ohella, ja se taistelee järkeä vastaan ja panee sille vastaan. Aivan niin kuin halvaantuneet ruumiinosat kääntyvät päinvastoin vasemmalle, kun ne päätetään liikuttaa oikealle, samoin on sielunkin (ψυχή) laita:",
+     "en": "for it exhorts them rightly and towards what is best; but there appears in them also something else by nature apart from reason (λόγος), which fights and strains against reason. For exactly as paralysed parts of the body, when people choose (προαιρεῖσθαι) to move them to the right, swerve on the contrary to the left, so it is in the case of the soul (ψυχή) too;"
+    },
+    {
+     "id": "1102b25",
+     "viite": "EN 1102b25",
+     "alku": "ἐπὶ τἀναντία γὰρ αἱ ὁρμαὶ τῶν ἀκρατῶν. ἀλλʼ ἐν τοῖς σώμασι μὲν ὁρῶμεν τὸ παραφερόμενον, ἐπὶ δὲ τῆς ψυχῆς οὐχ ὁρῶμεν. ἴσως δʼ οὐδὲν ἧττον καὶ ἐν τῇ ψυχῇ νομιστέον εἶναί τι παρὰ τὸν λόγον, ἐναντιούμενον τούτῳ καὶ ἀντιβαῖνον. πῶς δʼ ἕτερον, οὐδὲν διαφέρει.",
+     "fi": "hillittömien (ἀκρατής) yllykkeet (ὁρμή) vievät näet päinvastaiseen suuntaan. Ruumiissa kuitenkin näemme harhaan kääntyvän osan, sielussa (ψυχή) emme näe. Ehkä on silti yhtä lailla ajateltava, että sielussakin on jotakin järjen (λόγος) ohella, mikä asettuu sitä vastaan ja käy sitä vastaan. Sillä, millä tavoin se on eri asia, ei ole mitään merkitystä.",
+     "en": "for the impulses (ὁρμή) of those who lack self-mastery (ἀκρατής) go in the contrary direction. But whereas in bodies we see what swerves, in the case of the soul (ψυχή) we do not see it. Yet perhaps we must none the less hold that in the soul too there is something apart from reason (λόγος), opposing it and going against it. In what way it is distinct makes no difference."
+    },
+    {
+     "id": "1102b30",
+     "viite": "EN 1102b30",
+     "alku": "λόγου δὲ καὶ τοῦτο φαίνεται μετέχειν, ὥσπερ εἴπομεν· πειθαρχεῖ γοῦν τῷ λόγῳ τὸ τοῦ ἐγκρατοῦς—ἔτι δʼ ἴσως εὐηκοώτερόν ἐστι τὸ τοῦ σώφρονος καὶ ἀνδρείου· πάντα γὰρ ὁμοφωνεῖ τῷ λόγῳ. φαίνεται δὴ καὶ τὸ ἄλογον διττόν. τὸ μὲν γὰρ φυτικὸν οὐδαμῶς κοινωνεῖ λόγου, τὸ δʼ ἐπιθυμητικὸν καὶ ὅλως ὀρεκτικὸν μετέχει πως, ᾗ κατήκοόν ἐστιν αὐτοῦ καὶ πειθαρχικόν·",
+     "fi": "Tälläkin näyttää olevan osuus järkeen (λόγος), kuten sanoimme: ainakin itsensä hillitsevän ihmisen vastaava osa tottelee järkeä – ja kohtuullisen ja rohkean ihmisen osa lienee vielä kuuliaisempi, sillä hänessä kaikki on sopusoinnussa järjen kanssa. Järjetönkin (ἄλογος) näyttää siis olevan kaksijakoinen. Kasvimaisella osalla ei näet ole mitään osaa järkeen, mutta haluava (ἐπιθυμητικός) ja yleensä pyrkivä (ὀρεκτικός) osa on siitä jollakin tavoin osallinen, sikäli kuin se kuuntelee järkeä ja on taipuvainen tottelemaan sitä;",
+     "en": "But this too appears to share in reason (λόγος), as we said; at any rate, that of the person who has self-mastery obeys reason—and that of the self-controlled and courageous person is perhaps still more ready to listen; for in him everything speaks with the same voice as reason. The non-rational (ἄλογος), then, also appears to be twofold. For the vegetative part in no way partakes of reason, whereas the appetitive (ἐπιθυμητικός) and in general desiring (ὀρεκτικός) part does share in it in a way, in so far as it listens to it and is apt to obey it;"
+    },
+    {
+     "id": "1103a1",
+     "viite": "EN 1103a1",
+     "alku": "οὕτω δὴ καὶ τοῦ πατρὸς καὶ τῶν φίλων φαμὲν ἔχειν λόγον, καὶ οὐχὥσπερ τῶν μαθηματικῶν. ὅτι δὲ πείθεταί πως ὑπὸ λόγου τὸ ἄλογον, μηνύει καὶ ἡ νουθέτησις καὶ πᾶσα ἐπιτίμησίς τε καὶ παράκλησις. εἰ δὲ χρὴ καὶ τοῦτο φάναι λόγον ἔχειν, διττὸν ἔσται καὶ τὸ λόγον ἔχον, τὸ μὲν κυρίως καὶ ἐν αὑτῷ, τὸ δʼ ὥσπερ τοῦ πατρὸς ἀκουστικόν τι.",
+     "fi": "tässä mielessä puhumme myös isän ja ystävien ”varteen ottamisesta” (λόγος), emme siinä mielessä kuin matemaattisista asioista ”on selitys”. Sen, että järjetön (ἄλογος) osa jollakin tavoin taipuu järjen suostuteltavaksi, osoittavat myös nuhtelu sekä kaikki moite ja kehotus. Jos tälläkin on sanottava olevan järki, myös se, jolla on järki, on kaksijakoinen: yhdellä osalla se on varsinaisessa mielessä ja itsessään, toinen taas on jotakin, mikä kykenee kuuntelemaan niin kuin isää kuunnellaan.",
+     "en": "it is in this way, then, that we also speak of ‘taking account’ (λόγος) of one's father and of one's friends, and not in the way we speak of having an account of mathematical things. And that the non-rational (ἄλογος) part is in some way persuaded by reason is indicated also by admonition and by every kind of reproof and exhortation. But if one ought to say that this too has reason, then that which has reason will also be twofold, one part having it in the strict sense and in itself, the other as something that listens as to a father."
+    },
+    {
+     "id": "1103a5",
+     "viite": "EN 1103a5",
+     "alku": "διορίζεται δὲ καὶ ἡ ἀρετὴ κατὰ τὴν διαφορὰν ταύτην· λέγομεν γὰρ αὐτῶν τὰς μὲν διανοητικὰς τὰς δὲ ἠθικάς, σοφίαν μὲν καὶ σύνεσιν καὶ φρόνησιν διανοητικάς, ἐλευθεριότητα δὲ καὶ σωφροσύνην ἠθικάς.",
+     "fi": "Tämän eron mukaan jaetaan myös hyve: sanomme näet toisia hyveitä ajattelun hyveiksi (διανοητικός), toisia luonteen hyveiksi (ἠθικός) – viisautta, ymmärtäväisyyttä ja käytännöllistä järkeä (φρόνησις) ajattelun hyveiksi, anteliaisuutta ja kohtuullisuutta (σωφροσύνη) luonteen hyveiksi.",
+     "en": "Virtue too is divided in accordance with this difference; for we call some of the virtues intellectual (διανοητικός) and others virtues of character (ἠθικός): wisdom and comprehension and practical wisdom (φρόνησις) intellectual, generosity and self-control (σωφροσύνη) virtues of character."
+    },
+    {
+     "id": "1103a10",
+     "viite": "EN 1103a10",
+     "alku": "λέγοντες γὰρ περὶ τοῦ ἤθους οὐ λέγομεν ὅτι σοφὸς ἢ συνετὸς ἀλλʼ ὅτι πρᾶος ἢ σώφρων· ἐπαινοῦμεν δὲ καὶ τὸν σοφὸν κατὰ τὴν ἕξιν· τῶν ἕξεων δὲ τὰς ἐπαινετὰς ἀρετὰς λέγομεν.",
+     "fi": "Puhuessamme luonteesta (ἦθος) emme näet sano, että joku on viisas tai ymmärtäväinen, vaan että hän on lempeä tai kohtuullinen (σώφρων); mutta viisastakin kiitämme hänen pysyvän tilansa (ἕξις) perusteella, ja pysyvistä tiloista kiitettäviä (ἐπαινετός) sanomme hyveiksi.",
+     "en": "For when speaking about a person's character (ἦθος) we do not say that he is wise or comprehending, but that he is gentle or self-controlled (σώφρων); yet we praise the wise person too for his state (ἕξις); and those of the states that are praiseworthy (ἐπαινετός) we call virtues."
+    }
+   ]
+  },
+  {
+   "luku": "3.2",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "1111b5",
+     "viite": "EN 1111b5",
+     "alku": "διωρισμένων δὲ τοῦ τε ἑκουσίου καὶ τοῦ ἀκουσίου, περὶ προαιρέσεως ἕπεται διελθεῖν· οἰκειότατον γὰρ εἶναι δοκεῖ τῇ ἀρετῇ καὶ μᾶλλον τὰ ἤθη κρίνειν τῶν πράξεων.",
+     "fi": "Kun vapaaehtoinen (ἑκούσιος) ja vastentahtoinen (ἀκούσιος) on määritelty, seuraavaksi on käsiteltävä valintaa (προαίρεσις); sen näet katsotaan kuuluvan kaikkein läheisimmin hyveeseen (ἀρετή) ja erottelevan luonteet (ἦθος) paremmin kuin teot (πρᾶξις).",
+     "en": "Now that the voluntary and the involuntary have been defined, the next thing is to go through choice (προαίρεσις); for it is thought to be most closely bound up with virtue (ἀρετή) and to be a better judge of characters than actions (πρᾶξις) are."
+    },
+    {
+     "id": "1111b10",
+     "viite": "EN 1111b10",
+     "alku": "ἡ προαίρεσις δὴ ἑκούσιον μὲν φαίνεται, οὐ ταὐτὸν δέ, ἀλλʼ ἐπὶ πλέον τὸ ἑκούσιον· τοῦ μὲν γὰρ ἑκουσίου καὶ παῖδες καὶ τἆλλα ζῷα κοινωνεῖ, προαιρέσεως δʼ οὔ, καὶ τὰ ἐξαίφνης ἑκούσια μὲν λέγομεν, κατὰ προαίρεσιν δʼ οὔ.",
+     "fi": "Valinta (προαίρεσις) on ilmeisesti jotakin vapaaehtoista (ἑκούσιος), mutta ei sama asia, vaan vapaaehtoinen ulottuu laajemmalle: vapaaehtoiseen ovat näet osallisia lapsetkin ja muut eläimet, valintaan eivät, ja äkilliset teot sanomme vapaaehtoisiksi mutta emme valinnan mukaisiksi.",
+     "en": "Choice (προαίρεσις), then, is evidently something voluntary, but not the same thing; the voluntary extends more widely. For children and the other animals share in the voluntary, but not in choice, and things done on the spur of the moment we call voluntary, but not done by choice."
+    },
+    {
+     "id": "1111b15",
+     "viite": "EN 1111b15",
+     "alku": "οἱ δὲ λέγοντες αὐτὴν ἐπιθυμίαν ἢ θυμὸν ἢ βούλησιν ἤ τινα δόξαν οὐκ ἐοίκασιν ὀρθῶς λέγειν. οὐ γὰρ κοινὸν ἡ προαίρεσις καὶ τῶν ἀλόγων, ἐπιθυμία δὲ καὶ θυμός. καὶ ὁ ἀκρατὴς ἐπιθυμῶν μὲν πράττει, προαιρούμενος δʼ οὔ· ὁ ἐγκρατὴς δʼ ἀνάπαλιν προαιρούμενος μέν, ἐπιθυμῶν δʼ οὔ.",
+     "fi": "Ne, jotka sanovat sitä haluksi (ἐπιθυμία), kiivaudeksi (θυμός), toiveeksi (βούλησις) tai jonkinlaiseksi käsitykseksi (δόξα), eivät näytä puhuvan oikein. Valinta (προαίρεσις) ei näet ole jotakin yhteistä myös järjettömille olennoille, halu ja kiivaus taas ovat. Lisäksi se, jolta puuttuu itsehillintä (ἀκρατής), toimii halunsa mutta ei valintansa mukaan; itsensä hillitsevä (ἐγκρατής) taas päinvastoin valintansa mutta ei halunsa mukaan.",
+     "en": "Those who say it is appetite (ἐπιθυμία) or spirit (θυμός) or wish (βούλησις) or some kind of opinion (δόξα) do not seem to speak correctly. For choice (προαίρεσις) is not something shared also by beings without reason, whereas appetite and spirit are. And the person lacking self-mastery (ἀκρατής) acts from appetite, but not from choice; the self-mastered person (ἐγκρατής), conversely, acts from choice, but not from appetite."
+    },
+    {
+     "id": "1111b20",
+     "viite": "EN 1111b20",
+     "alku": "καὶ προαιρέσει μὲν ἐπιθυμία ἐναντιοῦται, ἐπιθυμία δʼ ἐπιθυμίᾳ οὔ. καὶ ἡ μὲν ἐπιθυμία ἡδέος καὶ ἐπιλύπου, ἡ προαίρεσις δʼ οὔτε λυπηροῦ οὔθʼ ἡδέος. θυμὸς δʼ ἔτι ἧττον· ἥκιστα γὰρ τὰ διὰ θυμὸν κατὰ προαίρεσιν εἶναι δοκεῖ. ἀλλὰ μὴν οὐδὲ βούλησίς γε, καίπερ σύνεγγυς φαινόμενον·",
+     "fi": "Halu (ἐπιθυμία) myös asettuu valintaa (προαίρεσις) vastaan, mutta halu ei halua vastaan. Halu kohdistuu miellyttävään ja tuskalliseen, valinta taas ei tuskalliseen eikä miellyttävään. Vielä vähemmän se on kiivautta (θυμός), sillä kiivaudesta tehdyt teot näyttävät kaikkein vähiten olevan valinnan mukaisia. Mutta ei se ole toivekaan (βούλησις), vaikka näyttääkin olevan sitä lähellä:",
+     "en": "And appetite (ἐπιθυμία) is opposed to choice (προαίρεσις), but appetite is not opposed to appetite. And appetite is for the pleasant and the painful, whereas choice is neither for the painful nor for the pleasant. Still less is it spirit (θυμός); for things done through spirit seem least of all to be done by choice. But neither is it wish (βούλησις), though it appears close to it;"
+    },
+    {
+     "id": "1111b25",
+     "viite": "EN 1111b25",
+     "alku": "προαίρεσις μὲν γὰρ οὐκ ἔστι τῶν ἀδυνάτων, καὶ εἴ τις φαίη προαιρεῖσθαι, δοκοίη ἂν ἠλίθιος εἶναι· βούλησις δʼ ἐστὶ ⟨καὶ⟩ τῶν ἀδυνάτων, οἷον ἀθανασίας. καὶ ἡ μὲν βούλησίς ἐστι καὶ περὶ τὰ μηδαμῶς διʼ αὑτοῦ πραχθέντα ἄν, οἷον ὑποκριτήν τινα νικᾶν ἢ ἀθλητήν· προαιρεῖται δὲ τὰ τοιαῦτα οὐδείς, ἀλλʼ ὅσα οἴεται γενέσθαι ἂν διʼ αὑτοῦ.",
+     "fi": "valinta (προαίρεσις) ei näet kohdistu mahdottomaan, ja jos joku sanoisi valitsevansa sellaista, häntä pidettäisiin typeränä; toive (βούλησις) sen sijaan kohdistuu mahdottomaankin, esimerkiksi kuolemattomuuteen. Toive koskee myös sellaista, mitä ei mitenkään voisi saada aikaan itse, esimerkiksi sitä, että jokin näyttelijä tai urheilija voittaisi; kukaan ei kuitenkaan valitse sellaista, vaan sen, minkä uskoo voivansa saada aikaan itse.",
+     "en": "for there is no choice (προαίρεσις) of impossible things, and if someone said that he chose them, he would be thought a simpleton; but there is wish (βούλησις) for impossible things too, for instance for immortality. And wish is also concerned with things that could in no way be brought about through one's own agency, for instance that a certain actor or athlete should win; but no one chooses (προαιρεῖσθαι) such things, only those that he thinks could come about through his own agency."
+    },
+    {
+     "id": "1111b30",
+     "viite": "EN 1111b30",
+     "alku": "ἔτι δʼ ἡ μὲν βούλησις τοῦ τέλους ἐστὶ μᾶλλον, ἡ δὲ προαίρεσις τῶν πρὸς τὸ τέλος, οἷον ὑγιαίνειν βουλόμεθα, προαιρούμεθα δὲ διʼ ὧν ὑγιανοῦμεν, καὶ εὐδαιμονεῖν βουλόμεθα μὲν καὶ φαμέν, προαιρούμεθα δὲ λέγειν οὐχ ἁρμόζει· ὅλως γὰρ ἔοικεν ἡ προαίρεσις περὶ τὰ ἐφʼ ἡμῖν εἶναι.",
+     "fi": "Lisäksi toive (βούλησις) kohdistuu pikemminkin päämäärään (τέλος), valinta (προαίρεσις) taas päämäärään johtaviin asioihin (τὰ πρὸς τὸ τέλος): esimerkiksi toivomme olevamme terveitä, mutta valitsemme sen, minkä avulla tulemme terveiksi, ja toivomme olevamme onnellisia (εὐδαιμονεῖν) ja sanommekin niin, mutta ei sovi sanoa, että valitsemme sen; ylipäänsä valinta näyttää näet koskevan sitä, mikä on meidän vallassamme.",
+     "en": "Further, wish (βούλησις) is rather for the end (τέλος), whereas choice (προαίρεσις) is for the things that lead to the end (τὰ πρὸς τὸ τέλος): for instance, we wish to be healthy, but we choose the things through which we shall be healthy, and we wish to be happy (εὐδαιμονεῖν) and say that we do, but it does not fit to say that we choose to be; for in general choice seems to be concerned with the things that are up to us."
+    },
+    {
+     "id": "1112a1",
+     "viite": "EN 1112a1",
+     "alku": "οὐδὲ δὴ δόξα ἂν εἴη· ἡ μὲν γὰρ δόξα δοκεῖ περὶ πάντα εἶναι, καὶ οὐδὲν ἧττον περὶ τὰ ἀίδια καὶ τὰ ἀδύνατα ἢ τὰ ἐφʼ ἡμῖν· καὶ τῷ ψευδεῖ καὶ ἀληθεῖ διαιρεῖται, οὐ τῷ κακῷ καὶ ἀγαθῷ, ἡ προαίρεσις δὲ τούτοις μᾶλλον. ὅλως μὲν οὖν δόξῃ ταὐτὸν ἴσως οὐδὲ λέγει οὐδείς.",
+     "fi": "Eikä se voi olla käsityskään (δόξα): käsityksen näet katsotaan koskevan kaikkea, yhtä lailla ikuista ja mahdotonta kuin sitä, mikä on meidän vallassamme; ja se jaotellaan epätoden ja toden mukaan, ei pahan ja hyvän, valinta (προαίρεσις) taas pikemminkin näiden mukaan. Ehkä kukaan ei edes väitä, että se on sama kuin käsitys ylipäänsä.",
+     "en": "Nor, then, could it be opinion (δόξα); for opinion is thought to be about everything, and no less about eternal and impossible things than about the things that are up to us; and it is divided by the false and the true, not by the bad and the good (ἀγαθόν), whereas choice (προαίρεσις) is divided rather by these. Now with opinion as a whole perhaps no one even says it is the same."
+    },
+    {
+     "id": "1112a5",
+     "viite": "EN 1112a5",
+     "alku": "ἀλλʼ οὐδὲ τινί· τῷ γὰρ προαιρεῖσθαι τἀγαθὰ ἢ τὰ κακὰ ποιοί τινές ἐσμεν, τῷ δὲ δοξάζειν οὔ. καὶ προαιρούμεθα μὲν λαβεῖν ἢ φυγεῖν [ἤ] τι τῶν τοιούτων, δοξάζομεν δὲ τί ἐστιν ἢ τίνι συμφέρει ἢ πῶς· λαβεῖν δʼ ἢ φυγεῖν οὐ πάνυ δοξάζομεν.",
+     "fi": "Mutta ei se ole sama kuin jokin tietty käsityskään: sen perusteella, että valitsemme (προαιρεῖσθαι) hyvää (ἀγαθόν) tai pahaa, olemme tietynlaisia ihmisiä, mutta sen perusteella, että meillä on käsityksiä (δοξάζειν), emme. Valitsemme myös ottaa tai välttää [tai] jotakin tällaista, mutta käsitys meillä on siitä, mikä jokin on tai kenelle se on eduksi tai millä tavoin; ottaa tai välttää ei oikeastaan ole käsityksen asia.",
+     "en": "But neither is it the same as some particular opinion; for by choosing (προαιρεῖσθαι) good (ἀγαθόν) or bad things we are people of a certain kind, but by holding opinions (δοξάζειν) we are not. And we choose to take or to avoid [or] something of that kind, whereas we hold opinions about what a thing is, or for whom it is advantageous, or how; we hardly hold it as an opinion to take or to avoid."
+    },
+    {
+     "id": "1112a10",
+     "viite": "EN 1112a10",
+     "alku": "καὶ ἡ μὲν προαίρεσις ἐπαινεῖται τῷ εἶναι οὗ δεῖ μᾶλλον ἢ τῷ ὀρθῶς, ἡ δὲ δόξα τῷ ὡς ἀληθῶς. καὶ προαιρούμεθα μὲν ἃ μάλιστα ἴσμεν ἀγαθὰ ὄντα, δοξάζομεν δὲ ἃ οὐ πάνυ ἴσμεν· δοκοῦσι δὲ οὐχ οἱ αὐτοὶ προαιρεῖσθαί τε ἄριστα καὶ δοξάζειν, ἀλλʼ ἔνιοι δοξάζειν μὲν ἄμεινον, διὰ κακίαν δʼ αἱρεῖσθαι οὐχ ἃ δεῖ.",
+     "fi": "Valintaa (προαίρεσις) myös kiitetään ⟦?: pikemminkin siitä, että se kohdistuu siihen, mihin pitää, kuin siitä, että se on tehty oikein | siitä, että se kohdistuu siihen, mihin pitää, tai pikemminkin siitä, että se on tehty oikein⟧, käsitystä (δόξα) taas siitä, että se on tosi. Lisäksi valitsemme sen, minkä parhaiten tiedämme hyväksi, mutta käsityksiä meillä on siitä, mitä emme oikein tiedä; eivätkä samat ihmiset näytä sekä valitsevan parhaiten että muodostavan parhaita käsityksiä, vaan joillakuilla on paremmat käsitykset, mutta paheen vuoksi he valitsevat (αἱρεῖσθαι) sen, mitä ei pidä.",
+     "en": "And choice (προαίρεσις) is praised ⟦?: for being of what it ought to be of rather than for being correct | for being of what it ought to be of, or rather for being correct⟧, whereas opinion (δόξα) is praised for being true. And we choose the things we most know to be good, but hold opinions about things we do not know at all well; and it is thought that it is not the same people who choose best and who hold the best opinions, but that some hold better opinions, yet through vice choose (αἱρεῖσθαι) what they ought not."
+    },
+    {
+     "id": "1112a15",
+     "viite": "EN 1112a15",
+     "alku": "εἰ δὲ προγίνεται δόξα τῆς προαιρέσεως ἢ παρακολουθεῖ, οὐδὲν διαφέρει· οὐ τοῦτο γὰρ σκοποῦμεν, ἀλλʼ εἰ ταὐτόν ἐστι δόξῃ τινί. τί οὖν ἢ ποῖόν τι ἐστίν, ἐπειδὴ τῶν εἰρημένων οὐθέν; ἑκούσιον μὲν δὴ φαίνεται, τὸ δʼ ἑκούσιον οὐ πᾶν προαιρετόν. ἀλλʼ ἆρά γε τὸ προβεβουλευμένον; ἡ γὰρ προαίρεσις μετὰ λόγου καὶ διανοίας. ὑποσημαίνειν δʼ ἔοικε καὶ τοὔνομα ὡς ὂν πρὸ ἑτέρων αἱρετόν.",
+     "fi": "Sillä, syntyykö käsitys (δόξα) ennen valintaa (προαίρεσις) vai seuraako se sitä, ei ole mitään merkitystä; emme näet tarkastele sitä, vaan sitä, onko valinta sama kuin jokin käsitys. Mikä tai millainen se siis on, koska se ei ole mikään mainituista? Vapaaehtoista se ilmeisesti on, mutta kaikki vapaaehtoinen ei ole valittavaa (προαιρετός). Olisiko se siis sitä, mitä on ennalta harkittu (προβουλεύεσθαι)? Valintaan näet liittyy järki (λόγος) ja ajattelu. Nimikin näyttää vihjaavan, että se on jotakin, mikä valitaan ennen muita.",
+     "en": "Whether opinion (δόξα) comes before choice (προαίρεσις) or accompanies it makes no difference; for that is not what we are considering, but whether it is the same as some opinion. What, then, or what sort of thing is it, since it is none of the things mentioned? It is evidently something voluntary, but not everything voluntary is an object of choice. Is it, then, what has been deliberated beforehand (προβουλεύεσθαι)? For choice involves reason (λόγος) and thought. And even the name seems to hint that it is what is chosen before other things."
+    }
+   ]
+  },
+  {
+   "luku": "3.3",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "1112a20",
+     "viite": "EN 1112a20",
+     "alku": "βουλεύονται δὲ πότερον περὶ πάντων, καὶ πᾶν βουλευτόν ἐστιν, ἢ περὶ ἐνίων οὐκ ἔστι βουλή; λεκτέον δʼ ἴσως βουλευτὸν οὐχ ὑπὲρ οὗ βουλεύσαιτʼ ἄν τις ἠλίθιος ἢ μαινόμενος, ἀλλʼ ὑπὲρ ὧν ὁ νοῦν ἔχων.",
+     "fi": "Harkitaanko (βουλεύεσθαι) kaikkea, ja onko kaikki harkittavissa (βουλευτός), vai onko asioita, joista ei ole harkintaa (βουλή)? Harkittavaksi ei kai ole sanottava sitä, mitä typerys tai mielipuoli harkitsisi, vaan sitä, mitä järkevä ihminen harkitsisi.",
+     "en": "Do people deliberate (βουλεύεσθαι) about everything, and is everything an object of deliberation, or about some things is there no deliberation (βουλή)? Perhaps we should call an object of deliberation not what a simpleton or a madman would deliberate about, but what a person of sense would."
+    },
+    {
+     "id": "1112a25",
+     "viite": "EN 1112a25",
+     "alku": "περὶ δὴ τῶν ἀιδίων οὐδεὶς βουλεύεται, οἷον περὶ τοῦ κόσμου ἢ τῆς διαμέτρου καὶ τῆς πλευρᾶς, ὅτι ἀσύμμετροι. ἀλλʼ οὐδὲ περὶ τῶν ἐν κινήσει, ἀεὶ δὲ κατὰ ταὐτὰ γινομένων, εἴτʼ ἐξ ἀνάγκης εἴτε καὶ φύσει ἢ διά τινα αἰτίαν ἄλλην, οἷον τροπῶν καὶ ἀνατολῶν.",
+     "fi": "Ikuisia asioita ei kukaan harkitse (βουλεύεσθαι), esimerkiksi maailmankaikkeutta tai lävistäjää ja sivua, sitä, että ne ovat yhteismitattomat. Ei myöskään asioita, jotka ovat liikkeessä mutta tapahtuvat aina samalla tavalla, joko välttämättä tai luonnostaan tai jostakin muusta syystä, esimerkiksi päivänseisauksia ja taivaankappaleiden nousuja.",
+     "en": "Now about eternal things no one deliberates (βουλεύεσθαι), for instance about the cosmos, or about the diagonal and the side, that they are incommensurable. But neither about things that are in motion yet always happen in the same way, whether from necessity or indeed by nature or through some other cause, such as solstices and risings."
+    },
+    {
+     "id": "1112a30",
+     "viite": "EN 1112a30",
+     "alku": "οὐδὲ περὶ τῶν ἄλλοτε ἄλλως, οἷον αὐχμῶν καὶ ὄμβρων. οὐδὲ περὶ τῶν ἀπὸ τύχης, οἷον θησαυροῦ εὑρέσεως. ἀλλʼ οὐδὲ περὶ τῶν ἀνθρωπίνων ἁπάντων, οἷον πῶς ἂν Σκύθαι ἄριστα πολιτεύοιντο οὐδεὶς Λακεδαιμονίων βουλεύεται. οὐ γὰρ γένοιτʼ ἂν τούτων οὐθὲν διʼ ἡμῶν.",
+     "fi": "Eikä asioita, jotka tapahtuvat milloin milläkin tavalla, esimerkiksi kuivuuksia ja sateita. Eikä sattumasta johtuvia asioita, esimerkiksi aarteen löytämistä. Mutta ei myöskään kaikkia ihmisten asioita: esimerkiksi sitä, miten skyytit parhaiten järjestäisivät valtionsa, ei kukaan lakedaimonilainen harkitse (βουλεύεσθαι). Mikään näistä ei näet voisi tapahtua meidän toimestamme.",
+     "en": "Nor about things that happen now one way and now another, such as droughts and rains. Nor about things that come from chance, such as the finding of a treasure. But not even about all human affairs: for instance, how the Scythians might best govern themselves is something no Lacedaemonian deliberates (βουλεύεσθαι) about. For none of these things could come about through us."
+    },
+    {
+     "id": "1112b1",
+     "viite": "EN 1112b1",
+     "alku": "βουλευόμεθα δὲ περὶ τῶν ἐφʼ ἡμῖν καὶ πρακτῶν· ταῦτα δὲ καὶ ἔστι λοιπά. αἰτίαι γὰρ δοκοῦσιν εἶναι φύσις καὶ ἀνάγκη καὶ τύχη, ἔτι δὲ νοῦς καὶ πᾶν τὸ διʼ ἀνθρώπου. τῶν δʼ ἀνθρώπων ἕκαστοι βουλεύονται περὶ τῶν διʼ αὑτῶν πρακτῶν. καὶ περὶ μὲν τὰς ἀκριβεῖς καὶ αὐτάρκεις τῶν ἐπιστημῶν οὐκ ἔστι βουλή, οἷον περὶ γραμμάτων (οὐ γὰρ διστάζομεν πῶς γραπτέον)·",
+     "fi": "Me harkitsemme (βουλεύεσθαι) sitä, mikä on meidän vallassamme ja tehtävissä (πρακτόν); juuri tämä onkin jäljellä. Syinä näet pidetään luontoa, välttämättömyyttä ja sattumaa, lisäksi järkeä (νοῦς) ja kaikkea, mikä tapahtuu ihmisen toimesta. Ihmisistä taas kukin ryhmä harkitsee sitä, mikä on sen itsensä tehtävissä. Tarkkojen ja itseriittoisten tiedonalojen (ἐπιστήμη) piirissä ei ole harkintaa (βουλή), esimerkiksi kirjaimista (emmehän epäröi, miten on kirjoitettava);",
+     "en": "We deliberate (βουλεύεσθαι) about the things that are up to us and achievable by action; and these are in fact what is left. For the causes are thought to be nature, necessity and chance, and further intellect (νοῦς) and everything that comes through a human being. And each group of human beings deliberates about the things achievable through their own action. And about the exact and self-sufficient sciences (ἐπιστήμη) there is no deliberation (βουλή), for instance about letters (for we are in no doubt how they are to be written);"
+    },
+    {
+     "id": "1112b5",
+     "viite": "EN 1112b5",
+     "alku": "ἀλλʼ ὅσα γίνεται διʼ ἡμῶν, μὴ ὡσαύτως δʼ ἀεί, περὶ τούτων βουλευόμεθα, οἷον περὶ τῶν κατʼ ἰατρικὴν καὶ χρηματιστικήν, καὶ περὶ κυβερνητικὴν μᾶλλον ἢ γυμναστικήν, ὅσῳ ἧττον διηκρίβωται, καὶ ἔτι περὶ τῶν λοιπῶν ὁμοίως, μᾶλλον δὲ καὶ περὶ τὰς τέχνας ἢ τὰς ἐπιστήμας·",
+     "fi": "vaan kaikkea sitä, mikä tapahtuu meidän toimestamme mutta ei aina samalla tavalla, me harkitsemme (βουλεύεσθαι), esimerkiksi lääkintätaidon ja rahanhankintataidon asioita, ja perämiehen taidossa enemmän kuin voimistelutaidossa, sikäli kuin sitä on hiottu vähemmän tarkaksi, ja samoin vielä muissakin, mutta taidoissa (τέχνη) enemmän kuin tiedonaloissa (ἐπιστήμη);",
+     "en": "but whatever comes about through us, though not always in the same way, about these things we deliberate (βουλεύεσθαι), for instance about matters of medicine and of money-making, and more about navigation than about gymnastics, in proportion as it has been less exactly worked out, and further about the rest likewise, and more about the arts (τέχνη) than the sciences (ἐπιστήμη);"
+    },
+    {
+     "id": "1112b10",
+     "viite": "EN 1112b10",
+     "alku": "μᾶλλον γὰρ περὶ ταύτας διστάζομεν. τὸ βουλεύεσθαι δὲ ἐν τοῖς ὡς ἐπὶ τὸ πολύ, ἀδήλοις δὲ πῶς ἀποβήσεται, καὶ ἐν οἷς ἀδιόριστον. συμβούλους δὲ παραλαμβάνομεν εἰς τὰ μεγάλα, ἀπιστοῦντες ἡμῖν αὐτοῖς ὡς οὐχ ἱκανοῖς διαγνῶναι.",
+     "fi": "niissä näet epäröimme enemmän. Harkitseminen (βουλεύεσθαι) kuuluu asioihin, jotka käyvät useimmiten tietyllä tavalla mutta joista on epäselvää, miten ne päättyvät, ja asioihin, joissa on jotakin määrittämätöntä. Suuriin asioihin otamme mukaan neuvonantajia, koska emme luota siihen, että itse riittäisimme ratkaisemaan ne.",
+     "en": "for we are more in doubt about them. Deliberating (βουλεύεσθαι) belongs among things that hold for the most part but where it is unclear how they will turn out, and among those in which it is undetermined. And we call in advisers for great matters, distrusting ourselves as not adequate to decide."
+    },
+    {
+     "id": "1112b15",
+     "viite": "EN 1112b15",
+     "alku": "βουλευόμεθα δʼ οὐ περὶ τῶν τελῶν ἀλλὰ περὶ τῶν πρὸς τὰ τέλη. οὔτε γὰρ ἰατρὸς βουλεύεται εἰ ὑγιάσει, οὔτε ῥήτωρ εἰ πείσει, οὔτε πολιτικὸς εἰ εὐνομίαν ποιήσει, οὐδὲ τῶν λοιπῶν οὐδεὶς περὶ τοῦ τέλους·",
+     "fi": "Emme harkitse (βουλεύεσθαι) päämääriä (τέλος) vaan päämääriin johtavia asioita (τὰ πρὸς τὰ τέλη). Lääkäri ei näet harkitse, parantaako hän, eikä puhuja, vakuuttaako hän, eikä valtiomies, saako hän aikaan hyvän laillisen järjestyksen (εὐνομία), eikä kukaan muistakaan harkitse päämäärää;",
+     "en": "We deliberate (βουλεύεσθαι) not about ends (τέλος) but about the things that lead to the ends (τὰ πρὸς τὰ τέλη). For a physician does not deliberate whether he will heal, nor an orator whether he will persuade, nor a statesman whether he will produce good order (εὐνομία), nor does anyone else deliberate about the end;"
+    },
+    {
+     "id": "1112b20",
+     "viite": "EN 1112b20",
+     "alku": "ἀλλὰ θέμενοι τὸ τέλος τὸ πῶς καὶ διὰ τίνων ἔσται σκοποῦσι· καὶ διὰ πλειόνων μὲν φαινομένου γίνεσθαι διὰ τίνος ῥᾷστα καὶ κάλλιστα ἐπισκοποῦσι, διʼ ἑνὸς δʼ ἐπιτελουμένου πῶς διὰ τούτου ἔσται κἀκεῖνο διὰ τίνος, ἕως ἂν ἔλθωσιν ἐπὶ τὸ πρῶτον αἴτιον, ὃ ἐν τῇ εὑρέσει ἔσχατόν ἐστιν.",
+     "fi": "vaan asetettuaan päämäärän (τέλος) he tarkastelevat, miten ja minkä avulla se toteutuu; ja jos se näyttää toteutuvan useamman keinon avulla, he tutkivat, minkä avulla helpoimmin ja kauneimmin, ja jos se saadaan aikaan yhden avulla, miten se toteutuu tämän avulla ja minkä avulla tämä puolestaan, kunnes he tulevat ensimmäiseen syyhyn, joka on löytämisjärjestyksessä viimeinen.",
+     "en": "rather, having set down the end (τέλος), they consider how and through what means it will come about; and if it appears to come about through several means, they examine through which it will come about most easily and most nobly, while if it is accomplished through one, they examine how it will come about through this, and through what that in turn will, until they come to the first cause, which in the discovery is last."
+    },
+    {
+     "id": "1112b25",
+     "viite": "EN 1112b25",
+     "alku": "ὁ γὰρ βουλευόμενος ἔοικε ζητεῖν καὶ ἀναλύειν τὸν εἰρημένον τρόπον ὥσπερ διάγραμμα (φαίνεται δʼ ἡ μὲν ζήτησις οὐ πᾶσα εἶναι βούλευσις, οἷον αἱ μαθηματικαί, ἡ δὲ βούλευσις πᾶσα ζήτησις), καὶ τὸ ἔσχατον ἐν τῇ ἀναλύσει πρῶτον εἶναι ἐν τῇ γενέσει. κἂν μὲν ἀδυνάτῳ ἐντύχωσιν, ἀφίστανται, οἷον εἰ χρημάτων δεῖ, ταῦτα δὲ μὴ οἷόν τε πορισθῆναι·",
+     "fi": "Harkitseva (βουλεύεσθαι) näyttää näet etsivän ja analysoivan kuvatulla tavalla, ikään kuin geometrista kuviota (kaikki etsintä ei tosin näytä olevan harkintaa (βούλευσις), esimerkiksi matemaattinen etsintä ei ole, mutta kaikki harkinta on etsintää), ja se, mikä on analyysissa viimeinen, näyttää olevan toteutumisessa ensimmäinen. Jos he törmäävät mahdottomaan, he luopuvat, esimerkiksi jos tarvitaan varoja (χρήματα) mutta niitä ei voi hankkia;",
+     "en": "For the one who deliberates (βουλεύεσθαι) seems to inquire and analyse in the way described, as one does with a geometrical figure (it appears that not all inquiry is deliberation (βούλευσις), for instance mathematical inquiries, but all deliberation is inquiry), and what is last in the analysis seems to be first in the coming-to-be. And if they come up against something impossible, they give up, for instance if money (χρήματα) is needed and this cannot be procured;"
+    },
+    {
+     "id": "1112b30",
+     "viite": "EN 1112b30",
+     "alku": "ἐὰν δὲ δυνατὸν φαίνηται, ἐγχειροῦσι πράττειν. δυνατὰ δὲ ἃ διʼ ἡμῶν γένοιτʼ ἄν· τὰ γὰρ διὰ τῶν φίλων διʼ ἡμῶν πως ἐστίν· ἡ γὰρ ἀρχὴ ἐν ἡμῖν. ζητεῖται δʼ ὁτὲ μὲν τὰ ὄργανα ὁτὲ δʼ ἡ χρεία αὐτῶν· ὁμοίως δὲ καὶ ἐν τοῖς λοιποῖς ὁτὲ μὲν διʼ οὗ ὁτὲ δὲ πῶς ἢ διὰ τίνος.",
+     "fi": "jos se taas näyttää mahdolliselta, he ryhtyvät toimeen. Mahdollista on se, mikä voi tapahtua meidän toimestamme; sillä se, mikä tapahtuu ystävien kautta, tapahtuu tavallaan meidän toimestamme, koska alku (ἀρχή) on meissä. Etsinnän kohteena ovat välillä välineet, välillä niiden käyttö; samoin muissakin tapauksissa välillä se, minkä avulla, välillä se, miten tai kenen kautta.",
+     "en": "but if it appears possible, they set about acting. Possible things are those that could come about through us; for things that come about through our friends are in a way through us, since the origin (ἀρχή) is in us. What is sought is sometimes the instruments and sometimes the use of them; and likewise in the other cases, sometimes the means through which, sometimes how or through whom."
+    },
+    {
+     "id": "1113a1",
+     "viite": "EN 1113a1",
+     "alku": "ἔοικε δή, καθάπερ εἴρηται, ἄνθρωπος εἶναι ἀρχὴ τῶν πράξεων· ἡ δὲ βουλὴ περὶ τῶν αὑτῷ πρακτῶν, αἱ δὲ πράξεις ἄλλων ἕνεκα. οὐ γὰρ ἂν εἴη βουλευτὸν τὸ τέλος ἀλλὰ τὰ πρὸς τὰ τέλη· οὐδὲ δὴ τὰ καθʼ ἕκαστα, οἷον εἰ ἄρτος τοῦτο ἢ πέπεπται ὡς δεῖ·",
+     "fi": "Kuten sanottu, ihminen näyttää siis olevan tekojen (πρᾶξις) alku (ἀρχή); harkinta (βουλή) koskee sitä, mikä on ihmisen itsensä tehtävissä, ja teot tehdään muiden asioiden vuoksi. Harkittavana ei näet voi olla päämäärä (τέλος) vaan päämääriin johtavat asiat (τὰ πρὸς τὰ τέλη); eivätkä myöskään yksittäiset seikat, esimerkiksi se, onko tämä leipää tai onko se paistettu niin kuin pitää;",
+     "en": "It seems, then, as has been said, that a human being is an origin (ἀρχή) of actions (πρᾶξις); and deliberation (βουλή) is about the things achievable by oneself in action, while actions are for the sake of other things. For the end (τέλος) could not be an object of deliberation, but rather the things that lead to the ends (τὰ πρὸς τὰ τέλη); nor indeed could particulars, for instance whether this is bread or has been baked as it should be;"
+    },
+    {
+     "id": "1113a5",
+     "viite": "EN 1113a5",
+     "alku": "αἰσθήσεως γὰρ ταῦτα. εἰ δὲ ἀεὶ βουλεύσεται, εἰς ἄπειρον ἥξει. βουλευτὸν δὲ καὶ προαιρετὸν τὸ αὐτό, πλὴν ἀφωρισμένον ἤδη τὸ προαιρετόν· τὸ γὰρ ἐκ τῆς βουλῆς κριθὲν προαιρετόν ἐστιν.",
+     "fi": "ne näet kuuluvat aistihavainnolle. Ja jos joku harkitsee aina vain, hän joutuu äärettömiin. Harkittava (βουλευτός) ja valittava (προαιρετός) ovat sama asia, paitsi että valittava on jo rajattu, sillä valittavaa on se, mikä on harkinnan (βουλή) perusteella ratkaistu.",
+     "en": "for these belong to perception. And if one is to deliberate (βουλεύεσθαι) always, one will go on without limit. The object of deliberation and the object of choice (προαιρετός) are the same, except that the object of choice is already determined; for what has been judged as a result of the deliberation (βουλή) is the object of choice."
+    },
+    {
+     "id": "1113a10",
+     "viite": "EN 1113a10",
+     "alku": "παύεται γὰρ ἕκαστος ζητῶν πῶς πράξει, ὅταν εἰς αὑτὸν ἀναγάγῃ τὴν ἀρχήν, καὶ αὑτοῦ εἰς τὸ ἡγούμενον· τοῦτο γὰρ τὸ προαιρούμενον. δῆλον δὲ τοῦτο καὶ ἐκ τῶν ἀρχαίων πολιτειῶν, ἃς Ὅμηρος ἐμιμεῖτο· οἱ γὰρ βασιλεῖς ἃ προείλοντο ἀνήγγελλον τῷ δήμῳ. ὄντος δὲ τοῦ προαιρετοῦ βουλευτοῦ ὀρεκτοῦ τῶν ἐφʼ ἡμῖν, καὶ ἡ προαίρεσις ἂν εἴη βουλευτικὴ ὄρεξις τῶν ἐφʼ ἡμῖν· ἐκ τοῦ βουλεύσασθαι γὰρ κρίναντες ὀρεγόμεθα κατὰ τὴν βούλευσιν. ἡ μὲν οὖν προαίρεσις τύπῳ εἰρήσθω, καὶ περὶ ποῖά ἐστι καὶ ὅτι τῶν πρὸς τὰ τέλη.",
+     "fi": "Jokainen näet lakkaa etsimästä, miten toimia, kun hän on palauttanut alun (ἀρχή) itseensä ja itsessään siihen osaan, joka johtaa; se näet on se, joka valitsee (προαιρεῖσθαι). Tämä käy ilmi myös muinaisista valtiomuodoista, joita Homeros kuvasi: kuninkaat ilmoittivat kansalle sen, minkä olivat valinneet. Koska valittava (προαιρετός) on jotakin meidän vallassamme olevaa, jota harkitaan ja johon pyritään, myös valinta (προαίρεσις) lienee harkitsevaa pyrkimystä (ὄρεξις) siihen, mikä on meidän vallassamme; kun näet olemme harkinnan tuloksena tehneet ratkaisun, pyrimme harkinnan (βούλευσις) mukaisesti. Olkoon valinta näin pääpiirteissään kuvattu: millaisia asioita se koskee ja että se kohdistuu päämääriin johtaviin asioihin (τὰ πρὸς τὰ τέλη).",
+     "en": "For each person stops inquiring how he will act when he has brought the origin (ἀρχή) back to himself, and to the leading part of himself; for this is what chooses (προαιρεῖσθαι). This is clear also from the ancient constitutions which Homer portrayed; for the kings announced to the people what they had chosen. Since the object of choice is something deliberated and desired among the things that are up to us, choice (προαίρεσις) too would be deliberative desire (ὄρεξις) of things that are up to us; for having judged as a result of deliberating, we desire in accordance with the deliberation (βούλευσις). Let choice, then, be taken as described in outline, both what sort of things it is concerned with and that it is of the things that lead to the ends."
+    }
+   ]
+  },
+  {
+   "luku": "3.4",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "1113a15",
+     "viite": "EN 1113a15",
+     "alku": "ἡ δὲ βούλησις ὅτι μὲν τοῦ τέλους ἐστὶν εἴρηται, δοκεῖ δὲ τοῖς μὲν τἀγαθοῦ εἶναι, τοῖς δὲ τοῦ φαινομένου ἀγαθοῦ. συμβαίνει δὲ τοῖς μὲν [τὸ] βουλητὸν τἀγαθὸν λέγουσι μὴ εἶναι βουλητὸν ὃ βούλεται ὁ μὴ ὀρθῶς αἱρούμενος (εἰ γὰρ ἔσται βουλητόν, καὶ ἀγαθόν·",
+     "fi": "Toiveen (βούλησις) on sanottu kohdistuvan päämäärään (τέλος), mutta toisten mielestä se kohdistuu hyvään (ἀγαθόν), toisten mielestä siihen, mikä näyttää hyvältä. Niille, jotka sanovat toiveen kohteen (βουλητός) olevan hyvä, seuraa, ettei se, mitä väärin valitseva toivoo, ole toiveen kohde (sillä jos se on toiveen kohde, se on myös hyvä;",
+     "en": "That wish (βούλησις) is for the end (τέλος) has been said, but some think it is for the good (ἀγαθόν), others for the apparent good. Now for those who say that [the] object of wish is the good, it follows that what a person wishes for who does not choose correctly is not an object of wish (for if it is to be an object of wish, it will also be good;"
+    },
+    {
+     "id": "1113a20",
+     "viite": "EN 1113a20",
+     "alku": "ἦν δʼ, εἰ οὕτως ἔτυχε, κακόν), τοῖς δʼ αὖ τὸ φαινόμενον ἀγαθὸν βουλητὸν λέγουσι μὴ εἶναι φύσει βουλητόν, ἀλλʼ ἑκάστῳ τὸ δοκοῦν· ἄλλο δʼ ἄλλῳ φαίνεται, καὶ εἰ οὕτως ἔτυχε, τἀναντία.",
+     "fi": "mutta se olikin, jos niin sattui, paha), niille taas, jotka sanovat toiveen kohteen (βουλητός) olevan se, mikä näyttää hyvältä (ἀγαθόν), seuraa, ettei mikään ole luonnostaan toiveen kohde, vaan kullekin se, mikä hänestä siltä näyttää; eri ihmisistä taas näyttävät eri asiat hyviltä, ja jos niin sattuu, jopa vastakkaiset.",
+     "en": "but it was, as it may happen, bad), while for those in turn who say that the apparent good (ἀγαθόν) is the object of wish, it follows that there is no object of wish by nature, but for each person what seems so to him; and different things appear so to different people, and, as it may happen, contrary things."
+    },
+    {
+     "id": "1113a25",
+     "viite": "EN 1113a25",
+     "alku": "εἰ δὲ δὴ ταῦτα μὴ ἀρέσκει, ἆρα φατέον ἁπλῶς μὲν καὶ κατʼ ἀλήθειαν βουλητὸν εἶναι τἀγαθόν, ἑκάστῳ δὲ τὸ φαινόμενον; τῷ μὲν οὖν σπουδαίῳ τὸ κατʼ ἀλήθειαν εἶναι, τῷ δὲ φαύλῳ τὸ τυχόν, ὥσπερ καὶ ἐπὶ τῶν σωμάτων τοῖς μὲν εὖ διακειμένοις ὑγιεινά ἐστι τὰ κατʼ ἀλήθειαν τοιαῦτα ὄντα, τοῖς δʼ ἐπινόσοις ἕτερα, ὁμοίως δὲ καὶ πικρὰ καὶ γλυκέα καὶ θερμὰ καὶ βαρέα καὶ τῶν ἄλλων ἕκαστα·",
+     "fi": "Jos nämä eivät siis tyydytä, onko sanottava, että sinänsä ja totuuden mukaan toiveen kohde (βουλητός) on hyvä (ἀγαθόν), mutta kullekin se, mikä hänestä näyttää hyvältä? Ja että kunnon ihmiselle (σπουδαῖος) se siis on se, mikä on sitä totuuden mukaan, kehnolle (φαῦλος) taas mikä sattuu, niin kuin ruumiidenkin kohdalla: hyvässä kunnossa oleville on terveellistä se, mikä on totuuden mukaan sellaista, sairaalloisille taas muu, ja samoin on karvaan, makean, kuuman, raskaan ja kaiken muun laita;",
+     "en": "If, then, these results are not satisfactory, should we say that without qualification and in truth the object of wish is the good (ἀγαθόν), but for each person the apparent good? That for the excellent person (σπουδαῖος), then, it is what is so in truth, and for the base person whatever chances to be, just as in the case of bodies too: for those in good condition the things that are truly such are healthy, while for the sickly other things are, and likewise with bitter and sweet and hot and heavy things and each of the rest;"
+    },
+    {
+     "id": "1113a30",
+     "viite": "EN 1113a30",
+     "alku": "ὁ σπουδαῖος γὰρ ἕκαστα κρίνει ὀρθῶς, καὶ ἐν ἑκάστοις τἀληθὲς αὐτῷ φαίνεται. καθʼ ἑκάστην γὰρ ἕξιν ἴδιά ἐστι καλὰ καὶ ἡδέα, καὶ διαφέρει πλεῖστον ἴσως ὁ σπουδαῖος τῷ τἀληθὲς ἐν ἑκάστοις ὁρᾶν, ὥσπερ κανὼν καὶ μέτρον αὐτῶν ὤν.",
+     "fi": "kunnon ihminen (σπουδαῖος) näet arvioi jokaisen asian oikein, ja jokaisessa asiassa hänelle näyttäytyy se, mikä on totta. Kutakin pysyvää tilaa (ἕξις) vastaavat näet omat kauniit ja miellyttävät asiansa, ja kunnon ihminen eroaa muista ehkä eniten siinä, että hän näkee jokaisessa asiassa toden, ikään kuin hän olisi niiden mittapuu ja mitta.",
+     "en": "for the excellent person (σπουδαῖος) judges each thing correctly, and in each case what is true appears to him. For in accordance with each state (ἕξις) there are noble and pleasant things peculiar to it, and the excellent person perhaps differs most by seeing what is true in each case, being as it were a rule and measure of them."
+    },
+    {
+     "id": "1113b1",
+     "viite": "EN 1113b1",
+     "alku": "ἐν τοῖς πολλοῖς δὲ ἡ ἀπάτη διὰ τὴν ἡδονὴν ἔοικε γίνεσθαι· οὐ γὰρ οὖσα ἀγαθὸν φαίνεται. αἱροῦνται οὖν τὸ ἡδὺ ὡς ἀγαθόν, τὴν δὲ λύπην ὡς κακὸν φεύγουσιν.",
+     "fi": "Useimmilla erehdys näyttää syntyvän nautinnon (ἡδονή) vuoksi: se näyttää näet hyvältä (ἀγαθόν), vaikka ei ole. He siis valitsevat (αἱρεῖσθαι) miellyttävän hyvänä ja välttävät tuskaa pahana.",
+     "en": "In the case of the many, however, the deception seems to come about through pleasure; for it appears good (ἀγαθόν) when it is not. So they choose (αἱρεῖσθαι) the pleasant as good, and flee pain as bad."
+    }
+   ]
+  },
+  {
+   "luku": "9.6",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "1167a25",
+     "viite": "EN 1167a25",
+     "alku": "φιλικὸν δὲ καὶ ἡ ὁμόνοια φαίνεται. διόπερ οὐκ ἔστιν ὁμοδοξία· τοῦτο μὲν γὰρ καὶ ἀγνοοῦσιν ἀλλήλους ὑπάρξειεν ἄν· οὐδὲ τοὺς περὶ ὁτουοῦν ὁμογνωμονοῦντας ὁμονοεῖν φασίν, οἷον τοὺς περὶ τῶν οὐρανίων (οὐ γὰρ φιλικὸν τὸ περὶ τούτων ὁμονοεῖν), ἀλλὰ τὰς πόλεις ὁμονοεῖν φασίν, ὅταν περὶ τῶν συμφερόντων ὁμογνωμονῶσι καὶ ταὐτὰ προαιρῶνται καὶ πράττωσι τὰ κοινῇ δόξαντα.",
+     "fi": "Myös yksimielisyys (ὁμόνοια) näyttää kuuluvan ystävyyteen (φιλικός). Siksi se ei ole samaa kuin käsitysten yhtäläisyys (ὁμοδοξία), sillä tämä voisi vallita toisilleen tuntemattomienkin kesken. Eikä niiden, jotka ovat samaa mieltä mistä tahansa, sanota olevan yksimielisiä, esimerkiksi niiden, jotka ovat samaa mieltä taivaankappaleista (yksimielisyys niistä ei näet kuulu ystävyyteen), vaan kaupunkien (πόλις) sanotaan olevan yksimielisiä silloin, kun niissä ollaan samaa mieltä siitä, mikä on eduksi, valitaan (προαιρεῖσθαι) samat asiat ja toteutetaan se, mitä yhdessä on päätetty.",
+     "en": "Concord (ὁμόνοια) too appears to be a mark of friendship (φιλικός). That is why it is not agreement in opinion (ὁμοδοξία); for that could exist even among people who do not know one another; nor do people say that those who are of one judgement about anything whatever are in concord (ὁμονοεῖν), for instance those who are so about the heavenly bodies (for being in concord about these is not a mark of friendship), but they say that cities (πόλις) are in concord when they are of one judgement about what is advantageous and choose (προαιρεῖσθαι) the same things and do what has been resolved in common."
+    },
+    {
+     "id": "1167a30",
+     "viite": "EN 1167a30",
+     "alku": "περὶ τὰ πρακτὰ δὴ ὁμονοοῦσιν, καὶ τούτων περὶ τὰ ἐν μεγέθει καὶ ἐνδεχόμενα ἀμφοῖν ὑπάρχειν ἢ πᾶσιν, οἷον αἱ πόλεις, ὅταν πᾶσι δοκῇ τὰς ἀρχὰς αἱρετὰς εἶναι, ἢ συμμαχεῖν Λακεδαιμονίοις, ἢ ἄρχειν Πιττακὸν ὅτε καὶ αὐτὸς ἤθελεν.",
+     "fi": "Yksimielisiä (ὁμονοεῖν) ollaan siis siitä, mikä on tehtävissä (πρακτόν), ja siitäkin sellaisesta, mikä on suurta ja voi tulla molempien tai kaikkien osaksi; esimerkiksi kaupungit ovat yksimielisiä, kun kaikkien mielestä virat on täytettävä vaalilla tai on liittouduttava lakedaimonilaisten kanssa tai Pittakoksen on hallittava, silloin kun hän itsekin oli siihen halukas (ἐθέλειν).",
+     "en": "It is about things achievable by action, then, that people are in concord (ὁμονοεῖν), and among these about those that are of some magnitude and can belong to both parties or to all, as cities (πόλις) are when all resolve that the offices should be elective, or to make an alliance with the Lacedaemonians, or that Pittacus should rule, at the time when he himself was also willing (ἐθέλειν)."
+    },
+    {
+     "id": "1167a35",
+     "viite": "EN 1167a35–1167b1",
+     "alku": "ὅταν δʼ ἑκάτερος ἑαυτὸν βούληται, ὥσπερ οἱ ἐν ταῖς Φοινίσσαις, στασιάζουσιν· οὐ γάρ ἐστιν ὁμονοεῖν τὸ αὐτὸ ἑκάτερον ἐννοεῖν ὁδήποτε, ἀλλὰ τὸ ἐν τῷ αὐτῷ, οἷον ὅταν καὶ ὁ δῆμος καὶ οἱ ἐπιεικεῖς τοὺς ἀρίστους ἄρχειν·",
+     "fi": "Mutta kun kumpikin toivoo (βούλεσθαι) itsensä hallitsijaksi, kuten henkilöt Foinikialaisnaisissa, he ajautuvat eripuraan (στασιάζειν); yksimielisyyttä (ὁμονοεῖν) ei näet ole se, että kumpikin ajattelee samaa asiaa, mikä se sitten onkin, vaan se, että he ajattelevat sitä samalle henkilölle, esimerkiksi kun sekä kansa että kunnolliset ihmiset (ἐπιεικής) ajattelevat, että parhaiden on hallittava;",
+     "en": "But when each of the two wishes (βούλεσθαι) himself to rule, like those in the Phoenician Women, they fall into faction (στασιάζειν); for being in concord (ὁμονοεῖν) is not each having the same thing in mind, whatever it may be, but having it in mind for the same person, for instance when both the common people and the decent (ἐπιεικής) have in mind that the best should rule;"
+    },
+    {
+     "id": "1167b5",
+     "viite": "EN 1167b5",
+     "alku": "οὕτω γὰρ πᾶσι γίνεται οὗ ἐφίενται. πολιτικὴ δὴ φιλία φαίνεται ἡ ὁμόνοια, καθάπερ καὶ λέγεται· περὶ τὰ συμφέροντα γάρ ἐστι καὶ τὰ εἰς τὸν βίον ἥκοντα. ἔστι δʼ ἡ τοιαύτη ὁμόνοια ἐν τοῖς ἐπιεικέσιν·",
+     "fi": "sillä näin kaikki saavat sen, mitä tavoittelevat. Yksimielisyys (ὁμόνοια) näyttää siis olevan valtiollista ystävyyttä (πολιτικὴ φιλία), kuten sanotaankin; se näet koskee sitä, mikä on eduksi ja mikä vaikuttaa elämään. Tällaista yksimielisyyttä on kunnollisten ihmisten (ἐπιεικής) keskuudessa;",
+     "en": "for in that way all get what they aim at. Concord (ὁμόνοια), then, appears to be political friendship (φιλία), as indeed it is said to be; for it is concerned with what is advantageous and with what bears on life. And such concord exists among the decent (ἐπιεικής);"
+    },
+    {
+     "id": "1167b10",
+     "viite": "EN 1167b10",
+     "alku": "οὗτοι γὰρ καὶ ἑαυτοῖς ὁμονοοῦσι καὶ ἀλλήλοις, ἐπὶ τῶν αὐτῶν ὄντες ὡς εἰπεῖν (τῶν τοιούτων γὰρ μένει τὰ βουλήματα καὶ οὐ μεταρρεῖ ὥσπερ εὔριπος), βούλονταί τε τὰ δίκαια καὶ τὰ συμφέροντα, τούτων δὲ καὶ κοινῇ ἐφίενται. τοὺς δὲ φαύλους οὐχ οἷόν τε ὁμονοεῖν πλὴν ἐπὶ μικρόν, καθάπερ καὶ φίλους εἶναι, πλεονεξίας ἐφιεμένους ἐν τοῖς ὠφελίμοις, ἐν δὲ τοῖς πόνοις καὶ ταῖς λειτουργίαις ἐλλείποντας·",
+     "fi": "he ovat näet yksimielisiä (ὁμονοεῖν) sekä itsensä että toistensa kanssa, koska he pysyvät niin sanoakseni samalla pohjalla (sellaisten ihmisten toiveet (βούλημα) näet pysyvät eivätkä virtaa edestakaisin kuin Euripos), ja he toivovat sitä, mikä on oikeudenmukaista ja eduksi, ja tavoittelevat sitä myös yhdessä. Kehnot (φαῦλος) taas eivät voi olla yksimielisiä muuten kuin vähäisessä määrin, kuten eivät ystäviäkään, koska he tavoittelevat itselleen liikaosuutta (πλεονεξία) hyödyistä mutta tekevät vaivannäössä ja julkisissa velvollisuuksissa (λειτουργία) vähemmän kuin pitäisi;",
+     "en": "for these are in concord (ὁμονοεῖν) both with themselves and with one another, being, so to speak, on the same ground (for the wishes (βούλημα) of such people stay fixed and do not flow back and forth like a tidal strait), and they wish for what is just and what is advantageous, and these they also aim at in common. But the base cannot be in concord except to a small extent, just as they cannot be friends (φίλος), since they aim at getting more than their share (πλεονεξία) in benefits, while in toils and public services (λειτουργία) they fall short;"
+    },
+    {
+     "id": "1167b15",
+     "viite": "EN 1167b15",
+     "alku": "ἑαυτῷ δʼ ἕκαστος βουλόμενος ταῦτα τὸν πέλας ἐξετάζει καὶ κωλύει· μὴ γὰρ τηρούντων τὸ κοινὸν ἀπόλλυται. συμβαίνει οὖν αὐτοῖς στασιάζειν, ἀλλήλους μὲν ἐπαναγκάζοντας, αὐτοὺς δὲ μὴ βουλομένους τὰ δίκαια ποιεῖν.",
+     "fi": "ja kun kukin toivoo (βούλεσθαι) näitä itselleen, hän tarkkailee lähimmäistään ja estää tätä; jos näet yhteistä ei vaalita, se tuhoutuu. Niinpä he päätyvät eripuraan: he pakottavat toisiaan mutta eivät itse toivo tekevänsä sitä, mikä on oikeudenmukaista.",
+     "en": "and each, wishing (βούλεσθαι) these things for himself, scrutinises his neighbour and hinders him; for when people do not watch over what is common it is destroyed. The result, then, is that they fall into faction, compelling one another, while not wishing themselves to do what is just."
+    }
+   ]
+  }
+ ]
+}

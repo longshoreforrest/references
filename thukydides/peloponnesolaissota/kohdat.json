@@ -1,0 +1,1419 @@
+{
+ "teos": "thukydides/peloponnesolaissota",
+ "nimi": {
+  "alku": "Ἱστορίαι (Ξυγγραφή)",
+  "la": "Historiae",
+  "fi": "Peloponnesolaissodan historia",
+  "en": "History of the Peloponnesian War",
+  "lyhenne": "Thuc.",
+  "lyhenne_fi": "Thuk."
+ },
+ "tekijä": {
+  "alku": "Θουκυδίδης",
+  "la": "Thucydides",
+  "fi": "Thukydides",
+  "en": "Thucydides"
+ },
+ "alkukieli": "grc",
+ "lisenssi": "CC BY-SA 4.0",
+ "lähde": {
+  "editio": {
+   "nimi": "Historiae",
+   "toimittaja": "Henry Stuart Jones",
+   "kustantaja": "Oxford University Press",
+   "paikka": "Oxford",
+   "vuosi": "1910",
+   "sarja": "ei tiedossa",
+   "nide": "1-2"
+  },
+  "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0003/tlg001/tlg0003.tlg001.perseus-grc2.xml",
+  "repo": "PerseusDL/canonical-greekLit",
+  "commit": "7d430e754771db61a4ae6dc3e79965bf937623e9",
+  "polku": "data/tlg0003/tlg001/tlg0003.tlg001.perseus-grc2.xml",
+  "urn": "urn:cts:greekLit:tlg0003.tlg001.perseus-grc2",
+  "haettu": "2026-12-23",
+  "lisenssi": "CC-BY-SA-4.0",
+  "sha256": "dc2251d50d9c3dfa26c00e2fd186b3641b665ae7f3c2520922124c0e86cad9e0"
+ },
+ "luvut": [
+  {
+   "luku": "1.20",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "1.20.1",
+     "viite": "Thuc. 1.20.1",
+     "alku": "τὰ μὲν οὖν παλαιὰ τοιαῦτα ηὗρον, χαλεπὰ ὄντα παντὶ ἑξῆς τεκμηρίῳ πιστεῦσαι. οἱ γὰρ ἄνθρωποι τὰς ἀκοὰς τῶν προγεγενημένων, καὶ ἢν ἐπιχώρια σφίσιν ᾖ, ὁμοίως ἀβασανίστως παρ’ ἀλλήλων δέχονται.",
+     "fi": "Tällaisiksi siis havaitsin muinaiset olot, ⟦?: vaikka niissä on vaikea luottaa jokaiseen todisteeseen (τεκμήριον) järjestään | vaikka niitä on vaikea uskoa jokaisen todisteen (τεκμήριον) nojalla järjestään⟧. Ihmiset näet ottavat toisiltaan vastaan kuulopuheet (ἀκοή) menneistä tapahtumista yhtä lailla koettelematta (ἀβασανίστως), vaikka ne koskisivat heidän omaa maataan.",
+     "en": "Such, then, is what I found the events of early times to have been, ⟦?: though it is hard to trust every piece of evidence (τεκμήριον) taken one after another | though they are hard to believe on the strength of each and every piece of evidence in turn⟧. For people accept from one another the hearsay reports (ἀκοή) of what happened before their time, even when these concern their own country, just as untestingly (ἀβασανίστως) as any others."
+    },
+    {
+     "id": "1.20.2",
+     "viite": "Thuc. 1.20.2",
+     "alku": "Ἀθηναίων γοῦν τὸ πλῆθος Ἵππαρχον οἴονται ὑφ’ Ἁρμοδίου καὶ Ἀριστογείτονος τύραννον ὄντα ἀποθανεῖν, καὶ οὐκ ἴσασιν ὅτι Ἱππίας μὲν πρεσβύτατος ὢν ἦρχε τῶν Πεισιστράτου υἱέων, Ἵππαρχος δὲ καὶ Θεσσαλὸς ἀδελφοὶ ἦσαν αὐτοῦ, ὑποτοπήσαντες δέ τι ἐκείνῃ τῇ ἡμέρᾳ καὶ παραχρῆμα Ἁρμόδιος καὶ Ἀριστογείτων ἐκ τῶν ξυνειδότων σφίσιν Ἱππίᾳ μεμηνῦσθαι τοῦ μὲν ἀπέσχοντο ὡς προειδότος, βουλόμενοι δὲ πρὶν ξυλληφθῆναι δράσαντές τι καὶ κινδυνεῦσαι, τῷ Ἱππάρχῳ περιτυχόντες περὶ τὸ Λεωκόρειον καλούμενον τὴν Παναθηναϊκὴν πομπὴν διακοσμοῦντι ἀπέκτειναν.",
+     "fi": "Esimerkiksi ateenalaisten enemmistö luulee, että Hipparkhos oli tyranni (τύραννος), kun Harmodios ja Aristogeiton surmasivat hänet. He eivät tiedä, että Peisistratoksen pojista hallitsi Hippias, joka oli vanhin, ja että Hipparkhos ja Thessalos olivat hänen veljiään; että Harmodios ja Aristogeiton alkoivat tuona päivänä aivan viime hetkellä epäillä jonkun salaliittolaisistaan ilmiantaneen jotakin Hippiaalle ja jättivät tämän rauhaan, koska arvelivat hänen tietävän asiasta ennalta; ja että he halusivat ennen kiinni joutumistaan saada jotakin aikaan, kun kerran vaaraan antautuivat, ja kun he tapasivat Hipparkhoksen niin sanotun Leokoreionin luona järjestämässä Panathenaia-kulkuetta, he tappoivat hänet.",
+     "en": "The mass of the Athenians, at any rate, think that Hipparchus was tyrant when he was killed by Harmodius and Aristogeiton, and do not know that it was Hippias, as the eldest of the sons of Peisistratus, who ruled, while Hipparchus and Thessalus were his brothers; and that Harmodius and Aristogeiton, suspecting on that day and at the very moment that some information had been given to Hippias from among their fellow conspirators, kept away from him, as a man forewarned, but, wishing to do something before they were arrested and only then to run their risk, came upon Hipparchus by the place called the Leocoreum as he was marshalling the Panathenaic procession, and killed him."
+    },
+    {
+     "id": "1.20.3",
+     "viite": "Thuc. 1.20.3",
+     "alku": "πολλὰ δὲ καὶ ἄλλα ἔτι καὶ νῦν ὄντα καὶ οὐ χρόνῳ ἀμνηστούμενα καὶ οἱ ἄλλοι Ἕλληνες οὐκ ὀρθῶς οἴονται, ὥσπερ τούς τε Λακεδαιμονίων βασιλέας μὴ μιᾷ ψήφῳ προστίθεσθαι ἑκάτερον, ἀλλὰ δυοῖν, καὶ τὸν Πιτανάτην λόχον αὐτοῖς εἶναι, ὃς οὐδ’ ἐγένετο πώποτε. οὕτως ἀταλαίπωρος τοῖς πολλοῖς ἡ ζήτησις τῆς ἀληθείας, καὶ ἐπὶ τὰ ἑτοῖμα μᾶλλον τρέπονται.",
+     "fi": "Monia muitakin asioita, jotka ovat yhä olemassa eivätkä ole ajan myötä painuneet unohduksiin, käsittävät väärin myös muut helleenit. He luulevat esimerkiksi, että lakedaimonilaisten kuninkaat äänestävät kumpikin kahdella äänellä eivätkä yhdellä ja että lakedaimonilaisilla on Pitanen lokhos (λόχος), jota ei ole koskaan ollutkaan. Näin vähän vaivaa useimmat näkevät totuuden etsimisessä (ζήτησις τῆς ἀληθείας), ja he kääntyvät mieluummin sen puoleen, mikä on valmiina tarjolla.",
+     "en": "And there are many other things too, things that still exist even now and are not being forgotten through lapse of time, about which the other Greeks as well hold incorrect beliefs: for instance, that the kings of the Lacedaemonians each cast not one vote but two, and that the Lacedaemonians have a ‘Pitanate company’ (λόχος), which has never even existed. So little trouble do most people take over the search for the truth (ἀλήθεια); they turn rather to what lies ready to hand."
+    }
+   ]
+  },
+  {
+   "luku": "1.21",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "1.21.1",
+     "viite": "Thuc. 1.21.1",
+     "alku": "ἐκ δὲ τῶν εἰρημένων τεκμηρίων ὅμως τοιαῦτα ἄν τις νομίζων μάλιστα ἃ διῆλθον οὐχ ἁμαρτάνοι, καὶ οὔτε ὡς ποιηταὶ ὑμνήκασι περὶ αὐτῶν ἐπὶ τὸ μεῖζον κοσμοῦντες μᾶλλον πιστεύων, οὔτε ὡς λογογράφοι ξυνέθεσαν ἐπὶ τὸ προσαγωγότερον τῇ ἀκροάσει ἢ ἀληθέστερον, ὄντα ἀνεξέλεγκτα καὶ τὰ πολλὰ ὑπὸ χρόνου αὐτῶν ἀπίστως ἐπὶ τὸ μυθῶδες ἐκνενικηκότα, ηὑρῆσθαι δὲ ἡγησάμενος ἐκ τῶν ἐπιφανεστάτων σημείων ὡς παλαιὰ εἶναι ἀποχρώντως.",
+     "fi": "Silti ei erehtyisi se, joka edellä esitettyjen todisteiden (τεκμήριον) perusteella pitäisi asioita jokseenkin sellaisina kuin olen ne kuvannut eikä uskoisi mieluummin sitä, mitä runoilijat ovat niistä laulaneet suurennellen ja koristellen, eikä sitä, mitä proosakertojat (λογογράφος) ovat laatineet pikemmin kuulijaa viehättääkseen kuin totuutta tavoitellakseen – asioita, joita ei voi tarkistaa ja joista useimmat ovat ajan mittaan raivanneet tiensä tarunomaisen (τὸ μυθῶδες) puolelle, niin ettei niitä voi uskoa – vaan katsoisi, että ne on saatu selville kaikkein selvimpien merkkien (σημεῖον) perusteella riittävän hyvin siihen nähden, että ne ovat vanhoja.",
+     "en": "Nevertheless, anyone who, on the basis of the evidence (τεκμήριον) stated, held that things were very much as I have gone through them would not go wrong: not putting more trust either in what the poets have sung about them, embellishing them into something greater, or in what the prose writers (λογογράφος) have put together with a view to what is more attractive to the listener rather than more true—matters that cannot be tested, and most of which have, by lapse of time, won their way through to the fabulous (τὸ μυθῶδες) so as to be past belief—but considering that they have been found out from the clearest indications (σημεῖον) well enough, given that they are ancient."
+    },
+    {
+     "id": "1.21.2",
+     "viite": "Thuc. 1.21.2",
+     "alku": "καὶ ὁ πόλεμος οὗτος, καίπερ τῶν ἀνθρώπων ἐν ᾧ μὲν ἂν πολεμῶσι τὸν παρόντα αἰεὶ μέγιστον κρινόντων, παυσαμένων δὲ τὰ ἀρχαῖα μᾶλλον θαυμαζόντων, ἀπ’ αὐτῶν τῶν ἔργων σκοποῦσι δηλώσει ὅμως μείζων γεγενημένος αὐτῶν.",
+     "fi": "Ja vaikka ihmiset aina sotiessaan pitävät käynnissä olevaa sotaa suurimpana mutta sen lakattua ihailevat enemmän muinaisia tapahtumia, tämä sota osoittautuu silti niille, jotka tarkastelevat asiaa itse tekojen (ἔργον) perusteella, niitä suuremmaksi.",
+     "en": "And this war—although people always judge the war of the moment, for as long as they are fighting it, to be the greatest, and once they have stopped marvel more at the things of old—will nevertheless show, to those who examine it from the deeds (ἔργον) themselves, that it has been greater than they were."
+    }
+   ]
+  },
+  {
+   "luku": "1.22",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "1.22.1",
+     "viite": "Thuc. 1.22.1",
+     "alku": "καὶ ὅσα μὲν λόγῳ εἶπον ἕκαστοι ἢ μέλλοντες πολεμήσειν ἢ ἐν αὐτῷ ἤδη ὄντες, χαλεπὸν τὴν ἀκρίβειαν αὐτὴν τῶν λεχθέντων διαμνημονεῦσαι ἦν ἐμοί τε ὧν αὐτὸς ἤκουσα καὶ τοῖς ἄλλοθέν ποθεν ἐμοὶ ἀπαγγέλλουσιν· ὡς δ’ ἂν ἐδόκουν ἐμοὶ ἕκαστοι περὶ τῶν αἰεὶ παρόντων τὰ δέοντα μάλιστ’ εἰπεῖν, ἐχομένῳ ὅτι ἐγγύτατα τῆς ξυμπάσης γνώμης τῶν ἀληθῶς λεχθέντων, οὕτως εἴρηται.",
+     "fi": "Mitä tulee siihen, mitä kukin sanoi puheissaan (λόγος) joko ennen sotaan ryhtymistä tai jo sen aikana, sanotun tarkkaa sanamuotoa (ἀκρίβεια) oli vaikea pitää muistissa sekä minun, kun olin itse kuulemassa, että niiden, jotka toivat minulle tietoja muualta. Puheet on esitetty ⟦?: niin kuin kukin nähdäkseni olisi kulloinkin käsillä olevista asioista sanonut sen, mitä tilanne eniten vaati (τὰ δέοντα) | niin kuin kukin nähdäkseni todennäköisimmin olisi kulloinkin käsillä olevista asioista sanonut sen, mitä tilanne vaati (τὰ δέοντα)⟧, ja olen pysytellyt mahdollisimman lähellä todella sanotun ⟦?: kokonaisajatusta (ξύμπασα γνώμη) | yleistä tarkoitusta (ξύμπασα γνώμη)⟧.",
+     "en": "As for all that each side said in speech (λόγος), either when they were about to go to war or when they were already in it, it was difficult to keep in memory the exact wording (ἀκρίβεια) itself of what was spoken, both for me, in the case of what I heard myself, and for those who reported to me from various other places; but in the way it seemed to me that each speaker ⟦?: would have said what was most called for (τὰ δέοντα) | would most probably have said what was called for (τὰ δέοντα)⟧ concerning whatever was before them on each occasion, while I held as close as possible to the ⟦?: overall sense (ξύμπασα γνώμη) | overall purpose (ξύμπασα γνώμη)⟧ of what was truly spoken, so the speeches have been given."
+    },
+    {
+     "id": "1.22.2",
+     "viite": "Thuc. 1.22.2",
+     "alku": "τὰ δ’ ἔργα τῶν πραχθέντων ἐν τῷ πολέμῳ οὐκ ἐκ τοῦ παρατυχόντος πυνθανόμενος ἠξίωσα γράφειν, οὐδ’ ὡς ἐμοὶ ἐδόκει, ἀλλ’ οἷς τε αὐτὸς παρῆν καὶ παρὰ τῶν ἄλλων ὅσον δυνατὸν ἀκριβείᾳ περὶ ἑκάστου ἐπεξελθών.",
+     "fi": "Sodassa tehtyjä tekoja (ἔργον) taas en katsonut oikeaksi kirjoittaa muistiin sen mukaan, mitä satuin keneltä tahansa kuulemaan, enkä sen mukaan, miltä minusta näytti, vaan ⟦?: kävin sekä ne tapahtumat, joissa olin itse läsnä, että muilta saamani tiedot kohta kohdalta läpi niin tarkasti (ἀκρίβεια) kuin mahdollista | kirjoitin vain sen, missä olin itse läsnä, ja sen, minkä sain muilta käytyäni jokaisen kohdan läpi niin tarkasti (ἀκρίβεια) kuin mahdollista⟧.",
+     "en": "But as for the deeds (ἔργον) among the things done in the war, I did not think it right to write them down from the information of whoever chanced to be at hand, nor as it seemed to me, but ⟦?: both for those at which I was present myself and for those I had from others, only after going over each point with as much exactness (ἀκρίβεια) as possible | only those at which I was present myself, and those I had from others after going over each point with as much exactness (ἀκρίβεια) as possible⟧."
+    },
+    {
+     "id": "1.22.3",
+     "viite": "Thuc. 1.22.3",
+     "alku": "ἐπιπόνως δὲ ηὑρίσκετο, διότι οἱ παρόντες τοῖς ἔργοις ἑκάστοις οὐ ταὐτὰ περὶ τῶν αὐτῶν ἔλεγον, ἀλλ’ ὡς ἑκατέρων τις εὐνοίας ἢ μνήμης ἔχοι.",
+     "fi": "Asioiden selvittäminen oli työlästä, koska kussakin tapahtumassa läsnä olleet eivät kertoneet samoista asioista samaa, vaan kukin sen mukaan, millainen hänen suopeutensa (εὔνοια) jompaakumpaa osapuolta kohtaan tai hänen muistinsa (μνήμη) oli.",
+     "en": "They were found out only with much labour, because those who were present at each set of events did not say the same things about the same events, but each spoke according to his goodwill (εὔνοια) toward one side or the other, or according to his memory (μνήμη)."
+    },
+    {
+     "id": "1.22.4",
+     "viite": "Thuc. 1.22.4",
+     "alku": "καὶ ἐς μὲν ἀκρόασιν ἴσως τὸ μὴ μυθῶδες αὐτῶν ἀτερπέστερον φανεῖται· ὅσοι δὲ βουλήσονται τῶν τε γενομένων τὸ σαφὲς σκοπεῖν καὶ τῶν μελλόντων ποτὲ αὖθις κατὰ τὸ ἀνθρώπινον τοιούτων καὶ παραπλησίων ἔσεσθαι, ὠφέλιμα κρίνειν αὐτὰ ἀρκούντως ἕξει. κτῆμά τε ἐς αἰεὶ μᾶλλον ἢ ἀγώνισμα ἐς τὸ παραχρῆμα ἀκούειν ξύγκειται.",
+     "fi": "Kuultavaksi esitettynä se, ettei kertomuksessani ole tarunomaista (τὸ μυθῶδες), tuntuu kenties vähemmän viihdyttävältä. Mutta jos ne, jotka haluavat tarkastella selvää totuutta (τὸ σαφές) sekä siitä, mitä on tapahtunut, että siitä, mitä ihmisen luonnon mukaisesti (τὸ ἀνθρώπινον) joskus vielä tapahtuu samanlaisena tai lähes samanlaisena, katsovat sen hyödylliseksi, se riittää. Se on laadittu pikemmin ikuiseksi omaisuudeksi (κτῆμα ἐς αἰεί) kuin hetken kuultavaksi kilpaesitykseksi (ἀγώνισμα).",
+     "en": "And for listening, perhaps, the absence of the fabulous (τὸ μυθῶδες) in them will appear less pleasing; but if all those who will wish to examine the clear truth (τὸ σαφές) both of what has happened and of what, in accordance with the human condition (τὸ ἀνθρώπινον), will at some time happen again in such or closely similar form, judge these things useful, that will be enough. It has been composed as a possession for all time (κτῆμα ἐς αἰεί) rather than as a competition piece (ἀγώνισμα) to be heard for the moment."
+    }
+   ]
+  },
+  {
+   "luku": "1.23",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "1.23.1",
+     "viite": "Thuc. 1.23.1",
+     "alku": "τῶν δὲ πρότερον ἔργων μέγιστον ἐπράχθη τὸ Μηδικόν, καὶ τοῦτο ὅμως δυοῖν ναυμαχίαιν καὶ πεζομαχίαιν ταχεῖαν τὴν κρίσιν ἔσχεν. τούτου δὲ τοῦ πολέμου μῆκός τε μέγα προύβη, παθήματά τε ξυνηνέχθη γενέσθαι ἐν αὐτῷ τῇ Ἑλλάδι οἷα οὐχ ἕτερα ἐν ἴσῳ χρόνῳ.",
+     "fi": "Aiemmista teoista (ἔργον) suurin oli persialaissota, ja sekin sai silti nopean ratkaisun kahdessa meritaistelussa ja kahdessa maataistelussa. Tämä sota sen sijaan venyi hyvin pitkäksi, ja sen aikana Hellasta kohtasi sellaisia kärsimyksiä, joiden vertaisia ei ole sattunut yhtä pitkässä ajassa.",
+     "en": "Of earlier deeds (ἔργον) the greatest accomplished was the Median war, and yet this had its decision quickly, in two sea battles and two land battles. But this war went on to a great length, and sufferings (πάθημα) came to befall Greece in the course of it such as no others in an equal span of time."
+    },
+    {
+     "id": "1.23.2",
+     "viite": "Thuc. 1.23.2",
+     "alku": "οὔτε γὰρ πόλεις τοσαίδε ληφθεῖσαι ἠρημώθησαν, αἱ μὲν ὑπὸ βαρβάρων, αἱ δ’ ὑπὸ σφῶν αὐτῶν ἀντιπολεμούντων (εἰσὶ δ’ αἳ καὶ οἰκήτορας μετέβαλον ἁλισκόμεναι), οὔτε φυγαὶ τοσαίδε ἀνθρώπων καὶ φόνος, ὁ μὲν κατ’ αὐτὸν τὸν πόλεμον, ὁ δὲ διὰ τὸ στασιάζειν.",
+     "fi": "Koskaan ei näet ollut vallattu ja autioitettu näin monta kaupunkia – toiset valtasivat barbaarit, toiset keskenään sotivat helleenit itse (ja jotkin vaihtoivat valloitettaessa asukkaitakin) – eikä näin paljon ihmisiä ollut ajettu maanpakoon eikä vuodatettu näin paljon verta, osaksi itse sodassa, osaksi sisäisten puoluetaistelujen (στασιάζειν) vuoksi.",
+     "en": "For never were so many cities taken and left desolate, some by barbarians, others by the Greeks themselves as they warred against one another (and there are some that even changed their inhabitants on being captured), nor were there so many banishments of people and so much bloodshed, part of it in the war itself, part because of civil strife (στασιάζειν)."
+    },
+    {
+     "id": "1.23.3",
+     "viite": "Thuc. 1.23.3",
+     "alku": "τά τε πρότερον ἀκοῇ μὲν λεγόμενα, ἔργῳ δὲ σπανιώτερον βεβαιούμενα οὐκ ἄπιστα κατέστη, σεισμῶν τε πέρι, οἳ ἐπὶ πλεῖστον ἅμα μέρος γῆς καὶ ἰσχυρότατοι οἱ αὐτοὶ ἐπέσχον, ἡλίου τε ἐκλείψεις, αἳ πυκνότεραι παρὰ τὰ ἐκ τοῦ πρὶν χρόνου μνημονευόμενα ξυνέβησαν, αὐχμοί τε ἔστι παρ’ οἷς μεγάλοι καὶ ἀπ’ αὐτῶν καὶ λιμοὶ καὶ ἡ οὐχ ἥκιστα βλάψασα καὶ μέρος τι φθείρασα ἡ λοιμώδης νόσος· ταῦτα γὰρ πάντα μετὰ τοῦδε τοῦ πολέμου ἅμα ξυνεπέθετο.",
+     "fi": "Sekin, mistä aiemmin kyllä kerrottiin kuulopuheena (ἀκοή) mutta mikä sai tosiasioista (ἔργον) vahvistusta harvemmin, lakkasi olemasta epäuskottavaa: maanjäristykset, jotka ulottuivat yhtä aikaa hyvin laajalle osalle maata ja olivat samalla voimakkaimpia; auringonpimennykset, joita sattui tiheämmin kuin aiemmilta ajoilta muistetaan; paikoin ankarat kuivuudet ja niistä johtuneet nälänhädät; ja kulkutauti (ἡ λοιμώδης νόσος), joka ei suinkaan vähiten tehnyt vahinkoa ja tuhosi osan väestä. Kaikki tämä näet iski yhtä aikaa tämän sodan kanssa.",
+     "en": "And the things formerly told by hearsay (ἀκοή), but more rarely confirmed in fact (ἔργον), came to be not unbelievable: about earthquakes, which extended at once over a very great part of the earth and were also the most violent; eclipses of the sun, which occurred more frequently than those remembered from earlier time; great droughts in some places, and from them famines as well; and that which did by no means the least harm and destroyed a certain part of the people, the pestilential disease (ἡ λοιμώδης νόσος). For all these things joined in the assault together with this war."
+    },
+    {
+     "id": "1.23.4",
+     "viite": "Thuc. 1.23.4",
+     "alku": "ἤρξαντο δὲ αὐτοῦ Ἀθηναῖοι καὶ Πελοποννήσιοι λύσαντες τὰς τριακοντούτεις σπονδὰς αἳ αὐτοῖς ἐγένοντο μετὰ Εὐβοίας ἅλωσιν.",
+     "fi": "Sodan aloittivat ateenalaiset ja peloponnesolaiset purkamalla kolmikymmenvuotisen rauhansopimuksen (σπονδαί), jonka he olivat solmineet Euboian valtauksen jälkeen.",
+     "en": "The Athenians and the Peloponnesians began it by breaking the thirty years’ treaty (σπονδαί) which they had made after the capture of Euboea."
+    },
+    {
+     "id": "1.23.5",
+     "viite": "Thuc. 1.23.5",
+     "alku": "διότι δ’ ἔλυσαν, τὰς αἰτίας προύγραψα πρῶτον καὶ τὰς διαφοράς, τοῦ μή τινα ζητῆσαί ποτε ἐξ ὅτου τοσοῦτος πόλεμος τοῖς Ἕλλησι κατέστη.",
+     "fi": "Siitä, miksi he sen purkivat, olen kirjannut ensimmäiseksi ⟦?: syytökset (αἰτία) | syyt (αἰτία)⟧ ja riidat (διαφορά), jottei kenenkään tarvitsisi koskaan etsiä, mistä helleeneille syttyi näin suuri sota.",
+     "en": "As to why they broke it, I have first written out beforehand the ⟦?: charges (αἰτία) | causes (αἰτία)⟧ and the disputes (διαφορά), so that no one need ever inquire from what so great a war came upon the Greeks."
+    },
+    {
+     "id": "1.23.6",
+     "viite": "Thuc. 1.23.6",
+     "alku": "τὴν μὲν γὰρ ἀληθεστάτην πρόφασιν, ἀφανεστάτην δὲ λόγῳ, τοὺς Ἀθηναίους ἡγοῦμαι μεγάλους γιγνομένους καὶ φόβον παρέχοντας τοῖς Λακεδαιμονίοις ἀναγκάσαι ἐς τὸ πολεμεῖν· αἱ δ’ ἐς τὸ φανερὸν λεγόμεναι αἰτίαι αἵδ’ ἦσαν ἑκατέρων, ἀφ’ ὧν λύσαντες τὰς σπονδὰς ἐς τὸν πόλεμον κατέστησαν.",
+     "fi": "⟦?: Todellisimpana syynä (πρόφασις) | Todellisimpana selityksenä (πρόφασις)⟧, josta kuitenkin puhuttiin kaikkein vähiten ääneen, pidän näet sitä, että ateenalaiset kasvaessaan suuriksi ja herättäessään lakedaimonilaisissa pelkoa (φόβος) ⟦?: pakottivat (ἀναγκάζειν) nämä sotaan | tekivät sodan väistämättömäksi (ἀναγκάζειν)⟧. Julki lausutut ⟦?: syytökset (αἰτία) | syyt (αἰτία)⟧, joiden nojalla osapuolet purkivat sopimuksen (σπονδαί) ja ryhtyivät sotaan, olivat kummallakin puolella seuraavat.",
+     "en": "For the ⟦?: truest cause (πρόφασις) | truest explanation (πρόφασις)⟧, though the one least apparent in what was said (λόγος), I consider to be that the Athenians, by growing great and causing fear (φόβος) in the Lacedaemonians, ⟦?: compelled (ἀναγκάζειν) them to go to war | made going to war a necessity (ἀναγκάζειν)⟧; but the ⟦?: charges (αἰτία) | causes (αἰτία)⟧ openly stated on each side, on the basis of which they broke the treaty (σπονδαί) and entered into the war, were the following."
+    }
+   ]
+  },
+  {
+   "luku": "4.104",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "4.104.1",
+     "viite": "Thuc. 4.104.1",
+     "alku": "τῆς δὲ διαβάσεως αὐτοῦ ἄφνω τοῖς ἐν τῇ πόλει γεγενημένης, καὶ τῶν ἔξω πολλῶν μὲν ἁλισκομένων, τῶν δὲ καὶ καταφευγόντων ἐς τὸ τεῖχος, οἱ Ἀμφιπολῖται ἐς θόρυβον μέγαν κατέστησαν, ἄλλως τε καὶ ἀλλήλοις ὕποπτοι ὄντες.",
+     "fi": "Kun hänen ylityksensä oli tullut kaupungissa oleville äkkiarvaamatta ja ulkopuolella olevista monia otettiin vangiksi ja toiset taas pakenivat muurien suojaan, amfipolislaiset joutuivat suureen sekasortoon, varsinkin kun he epäilivät toisiaan.",
+     "en": "Since his crossing had come suddenly upon those in the city, and of those outside many were being captured while others were fleeing for refuge within the wall, the Amphipolitans were thrown into great confusion, especially as they were suspicious of one another."
+    },
+    {
+     "id": "4.104.2",
+     "viite": "Thuc. 4.104.2",
+     "alku": "καὶ λέγεται Βρασίδαν, εἰ ἠθέλησε μὴ ἐφ’ ἁρπαγὴν τῷ στρατῷ τραπέσθαι, ἀλλ’ εὐθὺς χωρῆσαι πρὸς τὴν πόλιν, δοκεῖν ἂν ἑλεῖν.",
+     "fi": "Kerrotaan, että jos Brasidas olisi malttanut olla kääntymättä joukkoineen ryöstelyyn ja edennyt heti kaupunkia kohti, hän olisi luultavasti vallannut sen.",
+     "en": "And it is said that Brasidas, had he been willing not to turn with his army to plunder but to advance at once against the city, would probably have taken it."
+    },
+    {
+     "id": "4.104.3",
+     "viite": "Thuc. 4.104.3",
+     "alku": "νῦν δὲ ὁ μὲν ἱδρύσας τὸν στρατόν, ἐπεὶ τὰ ἔξω ἐπέδραμε καὶ οὐδὲν αὐτῷ ἀπὸ τῶν ἔνδον ὡς προσεδέχετο ἀπέβαινεν, ἡσύχαζεν·",
+     "fi": "Nyt hän kuitenkin asetti joukkonsa leiriin, ja kun hän oli tehnyt ryöstöretken ulkopuoliselle alueelle eikä kaupungin sisältä tapahtunut hänen hyväkseen mitään sellaista kuin hän oli odottanut, hän pysyi aloillaan;",
+     "en": "But as it was, he settled his army in position and, once he had overrun the country outside and nothing was coming of it for him from those inside as he was expecting, he kept quiet;"
+    },
+    {
+     "id": "4.104.4",
+     "viite": "Thuc. 4.104.4",
+     "alku": "οἱ δὲ ἐναντίοι τοῖς προδιδοῦσι, κρατοῦντες τῷ πλήθει ὥστε μὴ αὐτίκα τὰς πύλας ἀνοίγεσθαι, πέμπουσι μετὰ Εὐκλέους τοῦ στρατηγοῦ, ὃς ἐκ τῶν Ἀθηνῶν παρῆν αὐτοῖς φύλαξ τοῦ χωρίου, ἐπὶ τὸν ἕτερον στρατηγὸν τῶν ἐπὶ Θρᾴκης, Θουκυδίδην τὸν Ὀλόρου, ὃς τάδε ξυνέγραψεν, ὄντα περὶ Θάσον (ἔστι δὲ ἡ νῆσος Παρίων ἀποικία, ἀπέχουσα τῆς Ἀμφιπόλεως ἡμίσεος ἡμέρας μάλιστα πλοῦν), κελεύοντες σφίσι βοηθεῖν.",
+     "fi": "kavaltajien vastustajat taas, jotka olivat lukumäärältään niin vahvoja, ettei portteja heti avattu, lähettivät yhdessä strategi (στρατηγός) Eukleen kanssa, joka oli tullut heille Ateenasta paikan vartijaksi, sanan toiselle Traakian suunnan strategille, Thukydideelle, Oloroksen pojalle, joka on kirjoittanut tämän teoksen ja joka oli Thasoksen tienoilla (saari on paroslaisten siirtokunta, noin puolen päivän purjehdusmatkan päässä Amfipoliista), ja kehottivat häntä tulemaan avukseen.",
+     "en": "while the opponents of those betraying the city, prevailing by their numbers so that the gates were not opened immediately, sent, together with Eucles the general, who was with them from Athens as guardian of the place, to the other general of the Thraceward region, Thucydides son of Olorus, who composed this account, and who was in the neighbourhood of Thasos (the island is a colony of the Parians, distant from Amphipolis about half a day’s sail), urging him to come to their aid."
+    },
+    {
+     "id": "4.104.5",
+     "viite": "Thuc. 4.104.5",
+     "alku": "καὶ ὁ μὲν ἀκούσας κατὰ τάχος ἑπτὰ ναυσὶν αἳ ἔτυχον παροῦσαι ἔπλει, καὶ ἐβούλετο φθάσαι μάλιστα μὲν οὖν τὴν Ἀμφίπολιν, πρίν τι ἐνδοῦναι, εἰ δὲ μή, τὴν Ἠιόνα προκαταλαβών.",
+     "fi": "Kuultuaan tämän hän lähti kiireesti purjehtimaan seitsemällä laivalla, jotka sattuivat olemaan paikalla, ja halusi ehtiä mieluiten Amfipoliiseen, ennen kuin se antaisi vähääkään periksi, tai ellei se onnistuisi, vallata ennalta Eionin.",
+     "en": "And he, on hearing this, set sail with all speed with seven ships that happened to be at hand, and he wished above all to reach Amphipolis in time, before it gave way at all, or, failing that, to be first in occupying Eion."
+    }
+   ]
+  },
+  {
+   "luku": "4.105",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "4.105.1",
+     "viite": "Thuc. 4.105.1",
+     "alku": "ἐν τούτῳ δὲ ὁ Βρασίδας δεδιὼς καὶ τὴν ἀπὸ τῆς Θάσου τῶν νεῶν βοήθειαν καὶ πυνθανόμενος τὸν Θουκυδίδην κτῆσίν τε ἔχειν τῶν χρυσείων μετάλλων ἐργασίας ἐν τῇ περὶ ταῦτα Θρᾴκῃ καὶ ἀπ’ αὐτοῦ δύνασθαι ἐν τοῖς πρώτοις τῶν ἠπειρωτῶν, ἠπείγετο προκατασχεῖν, εἰ δύναιτο, τὴν πόλιν, μὴ ἀφικνουμένου αὐτοῦ τὸ πλῆθος τῶν Ἀμφιπολιτῶν, ἐλπίσαν ἐκ θαλάσσης ξυμμαχικὸν καὶ ἀπὸ τῆς Θρᾴκης ἀγείραντα αὐτὸν περιποιήσειν σφᾶς, οὐκέτι προσχωροίη.",
+     "fi": "Sillä välin Brasidas pelkäsi Thasokselta tulevaa laivaston apua, ja koska hän sai kuulla, että Thukydideellä oli oikeus (κτῆσις) hyödyntää kultakaivoksia sillä Traakian seudulla ja että tällä oli sen ansiosta vaikutusvaltaa mantereen johtomiesten keskuudessa, hän kiirehti ottamaan kaupungin haltuunsa ennalta, jos suinkin voisi, jottei Amfipoliin väki (πλῆθος) Thukydideen saapuessa alkaisi toivoa, että tämä kokoaisi liittolaisjoukkoja mereltä ja Traakiasta ja pelastaisi heidät, eikä enää siirtyisi Brasidaan puolelle.",
+     "en": "Meanwhile Brasidas, both fearing the relief coming from Thasos with the ships and learning that Thucydides possessed the right of working the gold mines in that part of Thrace and from this had influence among the foremost men of the mainland, was pressing to get possession of the city first, if he could, lest, once Thucydides arrived, the mass of the Amphipolitans, hoping that he would gather an allied force from the sea and from Thrace and save them, should no longer come over."
+    },
+    {
+     "id": "4.105.2",
+     "viite": "Thuc. 4.105.2",
+     "alku": "καὶ τὴν ξύμβασιν μετρίαν ἐποιεῖτο, κήρυγμα τόδε ἀνειπών, Ἀμφιπολιτῶν καὶ Ἀθηναίων τῶν ἐνόντων τὸν μὲν βουλόμενον ἐπὶ τοῖς ἑαυτοῦ τῆς ἴσης καὶ ὁμοίας μετέχοντα μένειν, τὸν δὲ μὴ ἐθέλοντα ἀπιέναι τὰ ἑαυτοῦ ἐκφερόμενον πέντε ἡμερῶν.",
+     "fi": "Hän tarjosi kohtuullista sopimusta (ξύμβασις) ja kuulutti näin: kuka tahansa kaupungissa olevista amfipolislaisista ja ateenalaisista saa halutessaan jäädä omaisuutensa haltijaksi yhtäläisin ja tasavertaisin oikeuksin, ja se, joka ei halua, saa lähteä viiden päivän kuluessa ja viedä omaisuutensa mukanaan.",
+     "en": "And he made the terms of agreement (ξύμβασις) moderate, issuing this proclamation: that of the Amphipolitans and Athenians inside, anyone who wished might remain in possession of what was his, sharing in fair and equal rights (ἡ ἴση καὶ ὁμοία), and anyone unwilling might depart, carrying out what was his, within five days."
+    }
+   ]
+  },
+  {
+   "luku": "4.106",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "4.106.1",
+     "viite": "Thuc. 4.106.1",
+     "alku": "οἱ δὲ πολλοὶ ἀκούσαντες ἀλλοιότεροι ἐγένοντο τὰς γνώμας, ἄλλως τε καὶ βραχὺ μὲν Ἀθηναίων ἐμπολιτεῦον, τὸ δὲ πλέον ξύμμεικτον, καὶ τῶν ἔξω ληφθέντων συχνοῖς οἰκεῖοι ἔνδον ἦσαν· καὶ τὸ κήρυγμα πρὸς τὸν φόβον δίκαιον εἶναι ὑπελάμβανον, οἱ μὲν Ἀθηναῖοι διὰ τὸ ἄσμενοι ἂν ἐξελθεῖν, ἡγούμενοι οὐκ ἐν ὁμοίῳ σφίσι τὰ δεινὰ εἶναι καὶ ἅμα οὐ προσδεχόμενοι βοήθειαν ἐν τάχει, ὁ δὲ ἄλλος ὅμιλος πόλεώς τε ἐν τῷ ἴσῳ οὐ στερισκόμενοι καὶ κινδύνου παρὰ δόξαν ἀφιέμενοι.",
+     "fi": "Tämän kuultuaan enemmistö muutti mieltään, varsinkin kun kaupungin kansalaisina asuvista vain pieni osa oli ateenalaisia ja suurin osa sekalaista väkeä ja kun monilla ulkopuolella vangituista oli omaisia kaupungin sisällä. Pelkoonsa nähden he pitivät kuulutusta oikeudenmukaisena (δίκαιος): ateenalaiset siksi, että he lähtisivät mielellään, koska arvelivat, etteivät vaarat olleet heille samat kuin muille, eivätkä he myöskään odottaneet apua nopeasti; muu väki siksi, ettei se menettäisi kaupunkiaan vaan saisi pitää sen yhtäläisin oikeuksin ja että se pääsi vastoin odotuksiaan vaarasta.",
+     "en": "The majority, on hearing this, underwent a change of mind (γνώμη), especially since only a small part of the citizen body was Athenian while the greater part was mixed, and many of those captured outside had relatives within; and they took the proclamation to be fair when set against their fear—the Athenians because they would be glad to leave, considering that the dangers were not the same for them as for the rest and at the same time not expecting help quickly, and the rest of the crowd because they were not being deprived of their city, keeping it on equal terms, and were being released from danger contrary to expectation."
+    },
+    {
+     "id": "4.106.2",
+     "viite": "Thuc. 4.106.2",
+     "alku": "ὥστε τῶν πρασσόντων τῷ Βρασίδᾳ ἤδη καὶ ἐκ τοῦ φανεροῦ διαδικαιούντων αὐτά, ἐπειδὴ καὶ τὸ πλῆθος ἑώρων τετραμμένον καὶ τοῦ παρόντος Ἀθηναίων στρατηγοῦ οὐκέτι ἀκροώμενον, ἐγένετο ἡ ὁμολογία καὶ προσεδέξαντο ἐφ’ οἷς ἐκήρυξεν.",
+     "fi": "Kun siis Brasidaan hyväksi toimineet jo avoimestikin puolustivat ehdotusta, koska he näkivät, että myös väki (πλῆθος) oli kääntynyt eikä enää kuunnellut paikalla olevaa ateenalaisten strategia (στρατηγός), sopimus syntyi ja hänet otettiin vastaan niillä ehdoilla, jotka hän oli kuuluttanut.",
+     "en": "So, as those who were acting for Brasidas were by now justifying these terms even openly, since they saw that the multitude too had turned and was no longer listening to the Athenian general who was present, the agreement (ὁμολογία) was made and they admitted him on the terms he had proclaimed."
+    },
+    {
+     "id": "4.106.3",
+     "viite": "Thuc. 4.106.3",
+     "alku": "καὶ οἱ μὲν τὴν πόλιν τοιούτῳ τρόπῳ παρέδοσαν, ὁ δὲ Θουκυδίδης καὶ αἱ νῆες ταύτῃ τῇ ἡμέρᾳ ὀψὲ κατέπλεον ἐς τὴν Ἠιόνα.",
+     "fi": "Näin he luovuttivat kaupungin, ja Thukydides laivoineen saapui samana päivänä myöhään Eioniin.",
+     "en": "In this way they handed over the city, and Thucydides and the ships put in at Eion late on that same day."
+    },
+    {
+     "id": "4.106.4",
+     "viite": "Thuc. 4.106.4",
+     "alku": "καὶ τὴν μὲν Ἀμφίπολιν Βρασίδας ἄρτι εἶχε, τὴν δὲ Ἠιόνα παρὰ νύκτα ἐγένετο λαβεῖν· εἰ γὰρ μὴ ἐβοήθησαν αἱ νῆες διὰ τάχους, ἅμα ἕῳ ἂν εἴχετο.",
+     "fi": "Amfipolis oli juuri joutunut Brasidaan haltuun, ja Eionin valtaamisesta hän jäi yhden yön päähän: elleivät laivat olisi tulleet nopeasti avuksi, se olisi ollut hänen hallussaan aamun sarastaessa.",
+     "en": "Brasidas had just got possession of Amphipolis, and he came within a night of taking Eion; for if the ships had not come quickly to its aid, it would have been in his hands at dawn."
+    }
+   ]
+  },
+  {
+   "luku": "4.107",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "4.107.1",
+     "viite": "Thuc. 4.107.1",
+     "alku": "μετὰ δὲ τοῦτο ὁ μὲν τὰ ἐν τῇ Ἠιόνι καθίστατο, ὅπως καὶ τὸ αὐτίκα, ἢν ἐπίῃ ὁ Βρασίδας, καὶ τὸ ἔπειτα ἀσφαλῶς ἕξει, δεξάμενος τοὺς ἐθελήσαντας ἐπιχωρῆσαι ἄνωθεν κατὰ τὰς σπονδάς·",
+     "fi": "Tämän jälkeen Thukydides järjesti Eionin asiat niin, että kaupunki olisi turvassa sekä heti, jos Brasidas hyökkäisi, että vastedes, ja otti vastaan ne, jotka olivat sopimuksen (σπονδαί) mukaisesti halunneet siirtyä sinne ylempää;",
+     "en": "After this Thucydides set matters in order at Eion, so that it would be secure both for the moment, if Brasidas should attack, and for the future, having taken in those who had chosen to come over from up-river under the terms of the agreement (σπονδαί);"
+    },
+    {
+     "id": "4.107.2",
+     "viite": "Thuc. 4.107.2",
+     "alku": "ὁ δὲ πρὸς μὲν τὴν Ἠιόνα κατά τε τὸν ποταμὸν πολλοῖς πλοίοις ἄφνω καταπλεύσας, εἴ πως τὴν προύχουσαν ἄκραν ἀπὸ τοῦ τείχους λαβὼν κρατοίη τοῦ ἔσπλου, καὶ κατὰ γῆν ἀποπειράσας ἅμα, ἀμφοτέρωθεν ἀπεκρούσθη, τὰ δὲ περὶ τὴν Ἀμφίπολιν ἐξηρτύετο.",
+     "fi": "tämä puolestaan purjehti äkkiä monilla aluksilla jokea alas Eionia vastaan siinä toivossa, että saisi vallattua muurista ulkonevan niemenkärjen ja hallitsisi siten sisäänpurjehdusta, ja yritti samalla hyökätä maitse, mutta hänet lyötiin takaisin kummaltakin suunnalta, ja hän ryhtyi järjestämään Amfipoliin asioita.",
+     "en": "while Brasidas suddenly sailed down the river with many boats against Eion, in the hope that by seizing the point that juts out from the wall he might control the entrance, and at the same time made an attempt by land; he was beaten off on both sides, and set about putting matters at Amphipolis in order."
+    },
+    {
+     "id": "4.107.3",
+     "viite": "Thuc. 4.107.3",
+     "alku": "καὶ Μύρκινός τε αὐτῷ προσεχώρησεν Ἠδωνικὴ πόλις, Πιττακοῦ τοῦ Ἠδώνων βασιλέως ἀποθανόντος ὑπὸ τῶν Γοάξιος παίδων καὶ Βραυροῦς τῆς γυναικὸς αὐτοῦ, καὶ Γαληψὸς οὐ πολλῷ ὕστερον καὶ Οἰσύμη· εἰσὶ δὲ αὗται Θασίων ἀποικίαι. παρὼν δὲ καὶ Περδίκκας εὐθὺς μετὰ τὴν ἅλωσιν ξυγκαθίστη ταῦτα.",
+     "fi": "Hänen puolelleen siirtyi myös Myrkinos, edonien kaupunki, kun edonien kuningas Pittakos oli saanut surmansa Goaksiksen poikien ja oman vaimonsa Brauron kädestä, ja vähän myöhemmin Galepsos ja Oisyme; nämä ovat thasoslaisten siirtokuntia. Myös Perdikkas, joka saapui paikalle heti valtauksen jälkeen, auttoi näiden asioiden järjestämisessä.",
+     "en": "And Myrcinus, an Edonian city, came over to him, Pittacus the king of the Edonians having been killed by the sons of Goaxis and by Brauro his wife; and, not long afterwards, Galepsus and Oesyme; these are colonies of the Thasians. Perdiccas too, who arrived immediately after the capture, joined in settling these matters."
+    }
+   ]
+  },
+  {
+   "luku": "5.26",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "5.26.1",
+     "viite": "Thuc. 5.26.1",
+     "alku": "γέγραφε δὲ καὶ ταῦτα ὁ αὐτὸς Θουκυδίδης Ἀθηναῖος ἑξῆς, ὡς ἕκαστα ἐγένετο, κατὰ θέρη καὶ χειμῶνας, μέχρι οὗ τήν τε ἀρχὴν κατέπαυσαν τῶν Ἀθηναίων Λακεδαιμόνιοι καὶ οἱ ξύμμαχοι, καὶ τὰ μακρὰ τείχη καὶ τὸν Πειραιᾶ κατέλαβον. ἔτη δὲ ἐς τοῦτο τὰ ξύμπαντα ἐγένετο τῷ πολέμῳ ἑπτὰ καὶ εἴκοσι.",
+     "fi": "Myös tämän on kirjoittanut sama ateenalainen Thukydides järjestyksessä, niin kuin kukin asia tapahtui, kesittäin ja talvittain, aina siihen asti, kun lakedaimonilaiset liittolaisineen tekivät lopun ateenalaisten vallasta (ἀρχή) ja valtasivat Pitkät muurit ja Peiraieuksen. Siihen mennessä sota oli kestänyt kaikkiaan kaksikymmentäseitsemän vuotta.",
+     "en": "These things too have been written by the same Thucydides, an Athenian, in order, as each occurred, by summers and winters, down to the point when the Lacedaemonians and their allies put an end to the empire (ἀρχή) of the Athenians and seized the Long Walls and the Piraeus. Up to that point the years of the war came to twenty-seven in all."
+    },
+    {
+     "id": "5.26.2",
+     "viite": "Thuc. 5.26.2",
+     "alku": "καὶ τὴν διὰ μέσου ξύμβασιν εἴ τις μὴ ἀξιώσει πόλεμον νομίζειν, οὐκ ὀρθῶς δικαιώσει. τοῖς [τε] γὰρ ἔργοις ὡς διῄρηται ἀθρείτω, καὶ εὑρήσει οὐκ εἰκὸς ὂν εἰρήνην αὐτὴν κριθῆναι, ἐν ᾗ οὔτε ἀπέδοσαν πάντα οὔτ’ ἀπεδέξαντο ἃ ξυνέθεντο, ἔξω τε τούτων πρὸς τὸν Μαντινικὸν καὶ Ἐπιδαύριον πόλεμον καὶ ἐς ἄλλα ἀμφοτέροις ἁμαρτήματα ἐγένοντο καὶ οἱ ἐπὶ Θρᾴκης ξύμμαχοι οὐδὲν ἧσσον πολέμιοι ἦσαν Βοιωτοί τε ἐκεχειρίαν δεχήμερον ἦγον.",
+     "fi": "Jos joku ei katso oikeaksi pitää välissä ollutta sopimuskautta (ξύμβασις) sotana, hän arvioi väärin. Katsokoon hän näet [sekä] ⟦?: sitä, miten se tosiasioiden (ἔργον) valossa erottuu | sitä, miten se tapahtumiensa (ἔργον) mukaan jakautuu⟧, niin hän huomaa, ettei ole perusteltua pitää rauhana (εἰρήνη) aikaa, jonka kuluessa osapuolet eivät luovuttaneet eivätkä saaneet takaisin kaikkea, mistä olivat sopineet, ja jonka kuluessa sitä paitsi kumpikin rikkoi sopimusta Mantineian ja Epidauroksen sodan yhteydessä ja muissakin asioissa, Traakian suunnan liittolaiset olivat yhtä lailla vihollisia ja boiotialaiset pitivät kymmenen päivän aselepoa (ἐκεχειρία).",
+     "en": "And as for the agreement (ξύμβασις) in the interval, if anyone will not think fit to count it as war, he will not be judging rightly. For let him [both] look at it ⟦?: as it is marked out by the facts (ἔργον) | as it is divided up into its events (ἔργον)⟧, and he will find that it is not reasonable for it to be judged a peace (εἰρήνη), seeing that in it they neither gave back nor received back all that they had agreed, and, apart from this, there were violations on both sides in connection with the Mantinean and the Epidaurian war and in other respects, and the allies in the Thraceward region were none the less enemies, and the Boeotians were observing a ten-day armistice (ἐκεχειρία)."
+    },
+    {
+     "id": "5.26.3",
+     "viite": "Thuc. 5.26.3",
+     "alku": "ὥστε ξὺν τῷ πρώτῳ πολέμῳ τῷ δεκέτει καὶ τῇ μετ’ αὐτὸν ὑπόπτῳ ἀνοκωχῇ καὶ τῷ ὕστερον ἐξ αὐτῆς πολέμῳ εὑρήσει τις τοσαῦτα ἔτη, λογιζόμενος κατὰ τοὺς χρόνους, καὶ ἡμέρας οὐ πολλὰς παρενεγκούσας, καὶ τοῖς ἀπὸ χρησμῶν τι ἰσχυρισαμένοις μόνον δὴ τοῦτο ἐχυρῶς ξυμβάν.",
+     "fi": "Kun siis mukaan lasketaan ensimmäinen, kymmenvuotinen sota, sitä seurannut epäluulojen sävyttämä taistelutauko (ἀνοκωχή) ja siitä myöhemmin syntynyt sota, vuosia kertyy vuodenaikojen mukaan laskien juuri tuo määrä, eikä poikkeama ole kuin muutama päivä; ja niille, jotka oraakkelinlauseiden nojalla väittivät jotakin varmaksi, tämä oli tosiaan ainoa asia, joka piti lujasti paikkansa.",
+     "en": "So that, with the first war, the ten-year one, and the suspect suspension of arms (ἀνοκωχή) after it and the later war that arose out of it, one will find just so many years, if one reckons by the seasons, with a difference of not many days; and one will find that for those who made any confident assertion on the basis of oracles this alone, in fact, turned out securely."
+    },
+    {
+     "id": "5.26.4",
+     "viite": "Thuc. 5.26.4",
+     "alku": "αἰεὶ γὰρ ἔγωγε μέμνημαι, καὶ ἀρχομένου τοῦ πολέμου καὶ μέχρι οὗ ἐτελεύτησε, προφερόμενον ὑπὸ πολλῶν ὅτι τρὶς ἐννέα ἔτη δέοι γενέσθαι αὐτόν.",
+     "fi": "Itse näet muistan, kuinka monet sodan alusta sen loppuun saakka alinomaa toistivat, että sen oli määrä kestää kolme kertaa yhdeksän vuotta.",
+     "en": "For I myself remember that all along, both when the war was beginning and until it ended, it was being put forward by many that it had to last thrice nine years."
+    },
+    {
+     "id": "5.26.5",
+     "viite": "Thuc. 5.26.5",
+     "alku": "ἐπεβίων δὲ διὰ παντὸς αὐτοῦ αἰσθανόμενός τε τῇ ἡλικίᾳ καὶ προσέχων τὴν γνώμην, ὅπως ἀκριβές τι εἴσομαι· καὶ ξυνέβη μοι φεύγειν τὴν ἐμαυτοῦ ἔτη εἴκοσι μετὰ τὴν ἐς Ἀμφίπολιν στρατηγίαν, καὶ γενομένῳ παρ’ ἀμφοτέροις τοῖς πράγμασι, καὶ οὐχ ἧσσον τοῖς Πελοποννησίων διὰ τὴν φυγήν, καθ’ ἡσυχίαν τι αὐτῶν μᾶλλον αἰσθέσθαι.",
+     "fi": "Elin koko sodan ajan iältäni niin kypsänä, että ymmärsin tapahtumat, ja seurasin niitä tarkkaavaisesti saadakseni tietää jotakin tarkkaa (ἀκριβής). Lisäksi osakseni tuli olla maanpaossa kotikaupungistani kaksikymmentä vuotta sen jälkeen, kun olin ollut strategina (στρατηγία) Amfipoliin retkellä, ja kun pääsin seuraamaan kummankin osapuolen asioita, maanpakoni vuoksi yhtä lailla peloponnesolaisten, saatoin rauhassa saada niistä paremman käsityksen.",
+     "en": "I lived through the whole of it, being of an age to perceive and applying my mind (γνώμη) so that I might know something exact (ἀκριβής); and it befell me to be in exile from my own country for twenty years after my generalship in the Amphipolis campaign, and, having been present at the affairs of both sides, and no less those of the Peloponnesians because of my exile, to perceive something of them all the better, at leisure."
+    },
+    {
+     "id": "5.26.6",
+     "viite": "Thuc. 5.26.6",
+     "alku": "τὴν οὖν μετὰ τὰ δέκα ἔτη διαφοράν τε καὶ ξύγχυσιν τῶν σπονδῶν καὶ τὰ ἔπειτα ὡς ἐπολεμήθη ἐξηγήσομαι.",
+     "fi": "Kerron siis kymmenen vuoden jälkeisestä riidasta (διαφορά) ja rauhansopimuksen (σπονδαί) rikkoutumisesta sekä siitä, miten sen jälkeen sodittiin.",
+     "en": "The dispute (διαφορά), then, after the ten years, and the breakdown (ξύγχυσις) of the treaty (σπονδαί), and how the war was fought thereafter, I shall relate."
+    }
+   ]
+  },
+  {
+   "luku": "5.84",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "5.84.1",
+     "viite": "Thuc. 5.84.1",
+     "alku": "τοῦ δ’ ἐπιγιγνομένου θέρους Ἀλκιβιάδης τε πλεύσας ἐς Ἄργος ναυσὶν εἴκοσιν Ἀργείων τοὺς δοκοῦντας ἔτι ὑπόπτους εἶναι καὶ τὰ Λακεδαιμονίων φρονεῖν ἔλαβε τριακοσίους ἄνδρας, καὶ κατέθεντο αὐτοὺς Ἀθηναῖοι ἐς τὰς ἐγγὺς νήσους ὧν ἦρχον· καὶ ἐπὶ Μῆλον τὴν νῆσον Ἀθηναῖοι ἐστράτευσαν ναυσὶν ἑαυτῶν μὲν τριάκοντα, Χίαις δὲ ἕξ, Λεσβίαιν δὲ δυοῖν, καὶ ὁπλίταις ἑαυτῶν μὲν διακοσίοις καὶ χιλίοις καὶ τοξόταις τριακοσίοις καὶ ἱπποτοξόταις εἴκοσι, τῶν δὲ ξυμμάχων καὶ νησιωτῶν ὁπλίταις μάλιστα πεντακοσίοις καὶ χιλίοις.",
+     "fi": "Seuraavana kesänä Alkibiades purjehti kahdellakymmenellä laivalla Argokseen ja otti kiinni ne argoslaiset, joita yhä pidettiin epäluotettavina ja lakedaimonilaisten kannattajina, kolmesataa miestä, ja ateenalaiset sijoittivat heidät lähisaarille, joita he hallitsivat (ἄρχειν). Ateenalaiset tekivät myös sotaretken Meloksen saarta vastaan: heillä oli kolmekymmentä omaa laivaa, kuusi khioslaista ja kaksi lesboslaista sekä omia hopliitteja tuhat kaksisataa, jousimiehiä kolmesataa ja ratsujousimiehiä kaksikymmentä, liittolaisten ja saarelaisten hopliitteja taas noin tuhat viisisataa.",
+     "en": "The following summer Alcibiades sailed to Argos with twenty ships and seized those of the Argives who were thought still to be suspect and to side with the Lacedaemonians, three hundred men, and the Athenians deposited them in the nearby islands over which they ruled (ἄρχειν). The Athenians also made an expedition against the island of Melos, with thirty ships of their own, six Chian and two Lesbian, and with twelve hundred hoplites of their own, three hundred archers and twenty mounted archers, and about fifteen hundred hoplites from the allies and islanders."
+    },
+    {
+     "id": "5.84.2",
+     "viite": "Thuc. 5.84.2",
+     "alku": "οἱ δὲ Μήλιοι Λακεδαιμονίων μέν εἰσιν ἄποικοι, τῶν δ’ Ἀθηναίων οὐκ ἤθελον ὑπακούειν ὥσπερ οἱ ἄλλοι νησιῶται, ἀλλὰ τὸ μὲν πρῶτον οὐδετέρων ὄντες ἡσύχαζον, ἔπειτα ὡς αὐτοὺς ἠνάγκαζον οἱ Ἀθηναῖοι δῃοῦντες τὴν γῆν, ἐς πόλεμον φανερὸν κατέστησαν.",
+     "fi": "Meloslaiset ovat lakedaimonilaisten siirtokuntalaisia (ἄποικος), eivätkä he olleet halukkaita (ἐθέλειν) alistumaan ateenalaisille niin kuin muut saarelaiset. Aluksi he pysyivät rauhassa kuulumatta kumpaankaan puoleen, mutta kun ateenalaiset sitten yrittivät pakottaa (ἀναγκάζειν) heitä hävittämällä heidän maataan, he ryhtyivät avoimeen sotaan.",
+     "en": "The Melians are colonists of the Lacedaemonians, and they were not willing (ἐθέλειν) to submit to the Athenians as the other islanders did; at first they kept quiet, belonging to neither side, but later, when the Athenians tried to compel (ἀναγκάζειν) them by ravaging their land, they came into open war."
+    },
+    {
+     "id": "5.84.3",
+     "viite": "Thuc. 5.84.3",
+     "alku": "στρατοπεδευσάμενοι οὖν ἐς τὴν γῆν αὐτῶν τῇ παρασκευῇ ταύτῃ οἱ στρατηγοὶ Κλεομήδης τε ὁ Λυκομήδους καὶ Τεισίας ὁ Τεισιμάχου, πρὶν ἀδικεῖν τι τῆς γῆς, λόγους πρῶτον ποιησομένους ἔπεμψαν πρέσβεις. οὓς οἱ Μήλιοι πρὸς μὲν τὸ πλῆθος οὐκ ἤγαγον, ἐν δὲ ταῖς ἀρχαῖς καὶ τοῖς ὀλίγοις λέγειν ἐκέλευον περὶ ὧν ἥκουσιν.",
+     "fi": "Strategit Kleomedes, Lykomedeen poika, ja Teisias, Teisimakhoksen poika, leiriytyivät siis tällä sotavoimalla heidän maahansa, mutta ennen kuin tekivät maalle mitään vahinkoa (ἀδικεῖν), he lähettivät lähettiläitä käymään ensin neuvotteluja. Meloslaiset eivät vieneet näitä kansan (πλῆθος) eteen vaan kehottivat heitä kertomaan viranhaltijoiden (ἀρχαί) ja harvojen (ὀλίγοι) edessä, mitä varten he olivat tulleet.",
+     "en": "So the generals, Cleomedes son of Lycomedes and Tisias son of Tisimachus, having encamped in their territory with this force, before doing any wrong (ἀδικεῖν) to the land first sent envoys to hold talks. The Melians did not bring these envoys before the people (τὸ πλῆθος), but told them to state before the magistrates (ἀρχαί) and the few (οἱ ὀλίγοι) what they had come about."
+    }
+   ]
+  },
+  {
+   "luku": "5.85",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "5.85.1",
+     "viite": "Thuc. 5.85.1",
+     "alku": "οἱ δὲ τῶν Ἀθηναίων πρέσβεις ἔλεγον τοιάδε. ‘ἐπειδὴ οὐ πρὸς τὸ πλῆθος οἱ λόγοι γίγνονται, ὅπως δὴ μὴ ξυνεχεῖ ῥήσει οἱ πολλοὶ ἐπαγωγὰ καὶ ἀνέλεγκτα ἐσάπαξ ἀκούσαντες ἡμῶν ἀπατηθῶσιν (γιγνώσκομεν γὰρ ὅτι τοῦτο φρονεῖ ἡμῶν ἡ ἐς τοὺς ὀλίγους ἀγωγή), ὑμεῖς οἱ καθήμενοι ἔτι ἀσφαλέστερον ποιήσατε. καθ’ ἕκαστον γὰρ καὶ μηδ’ ὑμεῖς ἑνὶ λόγῳ, ἀλλὰ πρὸς τὸ μὴ δοκοῦν ἐπιτηδείως λέγεσθαι εὐθὺς ὑπολαμβάνοντες κρίνετε. καὶ πρῶτον εἰ ἀρέσκει ὡς λέγομεν εἴπατε.’",
+     "fi": "Ateenalaisten lähettiläät puhuivat suunnilleen näin: – Koska neuvotteluja ei käydä kansan (πλῆθος) edessä, jotteivät monet (οἱ πολλοί) muka tulisi petetyiksi kuultuaan meiltä yhtäjaksoisessa puheessa yhdellä kertaa houkuttelevia väitteitä, joita kukaan ei pääse kumoamaan (ymmärrämmehän, että tätä tarkoittaa se, että meidät on tuotu harvojen (ὀλίγοι) eteen), menetelkää te, jotka tässä istutte, vielä varmemmin. Älkää tekään vastatko yhdellä puheella, vaan kohta kohdalta: tarttukaa heti siihen, mikä ei mielestänne ole sanottu sopivasti, ja arvioikaa se. Ja sanokaa ensin, miellyttääkö ehdotuksemme teitä.",
+     "en": "The envoys of the Athenians spoke to this effect: “Since our words are not being addressed to the people (τὸ πλῆθος) — in order, of course, that the many may not hear from us, in one continuous speech, things that are attractive and go unrefuted, all at a single hearing, and so be deceived (for we recognise that this is what your bringing us before the few (οἱ ὀλίγοι) means) — you who sit here should do something safer still. Take it point by point: do not you either use a single speech, but take us up at once on whatever seems not to be suitably said, and judge it so. And first say whether what we propose pleases you.”"
+    }
+   ]
+  },
+  {
+   "luku": "5.86",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "5.86.1",
+     "viite": "Thuc. 5.86.1",
+     "alku": "οἱ δὲ τῶν Μηλίων ξύνεδροι ἀπεκρίναντο ‘ἡ μὲν ἐπιείκεια τοῦ διδάσκειν καθ’ ἡσυχίαν ἀλλήλους οὐ ψέγεται, τὰ δὲ τοῦ πολέμου παρόντα ἤδη καὶ οὐ μέλλοντα διαφέροντα αὐτοῦ φαίνεται. ὁρῶμεν γὰρ αὐτούς τε κριτὰς ἥκοντας ὑμᾶς τῶν λεχθησομένων καὶ τὴν τελευτὴν ἐξ αὐτοῦ κατὰ τὸ εἰκὸς περιγενομένοις μὲν τῷ δικαίῳ καὶ δι’ αὐτὸ μὴ ἐνδοῦσι πόλεμον ἡμῖν φέρουσαν, πεισθεῖσι δὲ δουλείαν.’",
+     "fi": "Meloslaisten neuvottelijat vastasivat: – Sitä kohtuullisuutta (ἐπιείκεια), että selitämme asioita toisillemme kaikessa rauhassa, ei käy moittiminen, mutta sotatoimet, jotka ovat jo käsillä eivätkä vasta tulossa, ovat ilmeisessä ristiriidassa sen kanssa. Näemmehän, että te olette itse tulleet tuomareiksi siihen, mitä tullaan sanomaan, ja että keskustelun päätös tuo meille todennäköisesti sodan, jos pääsemme voitolle sillä, että oikeus (δίκαιον) on puolellamme, emmekä sen vuoksi anna periksi, ja orjuuden (δουλεία), jos annamme taivutella itsemme.",
+     "en": "The councillors of the Melians replied: “The fairness (ἐπιείκεια) of instructing one another in quiet is not blamed; but the acts of war, already present and not merely in prospect, are plainly at variance with it. For we see that you yourselves have come as judges of what is going to be said, and that the end of it will in all likelihood bring us war, if we prevail by justice (τὸ δίκαιον) and for that reason do not give way, and slavery (δουλεία), if we are persuaded.”"
+    }
+   ]
+  },
+  {
+   "luku": "5.87",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "5.87.1",
+     "viite": "Thuc. 5.87.1",
+     "alku": "ΑΘ. εἰ μὲν τοίνυν ὑπονοίας τῶν μελλόντων λογιούμενοι ἢ ἄλλο τι ξυνήκετε ἢ ἐκ τῶν παρόντων καὶ ὧν ὁρᾶτε περὶ σωτηρίας βουλεύσοντες τῇ πόλει, παυοίμεθ’ ἄν· εἰ δ’ ἐπὶ τοῦτο, λέγοιμεν ἄν.",
+     "fi": "Ateenalaiset: No, jos olette kokoontuneet punnitsemaan arvailuja tulevasta tai jotakin muuta varten kuin harkitaksenne nykytilanteen ja sen pohjalta, mitä näette, kaupunkinne pelastusta (σωτηρία), voimme lopettaa; mutta jos tätä varten, voimme puhua.",
+     "en": "Athenians: Well then, if you have met to reckon up suspicions about the future, or for any other purpose than to deliberate, on the basis of the present circumstances and of what you see, about survival (σωτηρία) for your city, we may stop; but if it is for this, we will speak."
+    }
+   ]
+  },
+  {
+   "luku": "5.88",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "5.88.1",
+     "viite": "Thuc. 5.88.1",
+     "alku": "ΜΗΛ. εἰκὸς μὲν καὶ ξυγγνώμη ἐν τῷ τοιῷδε καθεστῶτας ἐπὶ πολλὰ καὶ λέγοντας καὶ δοκοῦντας τρέπεσθαι· ἡ μέντοι ξύνοδος καὶ περὶ σωτηρίας ἥδε πάρεστι, καὶ ὁ λόγος ᾧ προκαλεῖσθε τρόπῳ, εἰ δοκεῖ, γιγνέσθω.",
+     "fi": "Meloslaiset: On luonnollista ja anteeksiannettavaa, että tällaiseen asemaan joutuneet kääntyvät moneen suuntaan sekä puheissaan että ajatuksissaan. Tämä kokous on kuitenkin koolla nimenomaan pelastuksen (σωτηρία) vuoksi, ja keskustelu käytäköön, jos niin sopii, teidän ehdottamallanne tavalla.",
+     "en": "Melians: It is natural and pardonable that men placed in such a position should turn in many directions, both in what they say and in what they imagine. Still, this meeting is indeed here about survival (σωτηρία), and let the discussion proceed, if you think fit, in the way you propose."
+    }
+   ]
+  },
+  {
+   "luku": "5.89",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "5.89.1",
+     "viite": "Thuc. 5.89.1",
+     "alku": "ΑΘ. ἡμεῖς τοίνυν οὔτε αὐτοὶ μετ’ ὀνομάτων καλῶν, ὡς ἢ δικαίως τὸν Μῆδον καταλύσαντες ἄρχομεν ἢ ἀδικούμενοι νῦν ἐπεξερχόμεθα, λόγων μῆκος ἄπιστον παρέξομεν, οὔθ’ ὑμᾶς ἀξιοῦμεν ἢ ὅτι Λακεδαιμονίων ἄποικοι ὄντες οὐ ξυνεστρατεύσατε ἢ ὡς ἡμᾶς οὐδὲν ἠδικήκατε λέγοντας οἴεσθαι πείσειν, τὰ δυνατὰ δ’ ἐξ ὧν ἑκάτεροι ἀληθῶς φρονοῦμεν διαπράσσεσθαι, ἐπισταμένους πρὸς εἰδότας ὅτι δίκαια μὲν ἐν τῷ ἀνθρωπείῳ λόγῳ ἀπὸ τῆς ἴσης ἀνάγκης κρίνεται, δυνατὰ δὲ οἱ προύχοντες πράσσουσι καὶ οἱ ἀσθενεῖς ξυγχωροῦσιν.",
+     "fi": "Ateenalaiset: Me emme siis itse aio kaunein sanoin – että hallitsemme (ἄρχειν) oikeutetusti, koska kukistimme meedialaisen, tai että käymme nyt kimppuunne, koska olemme kärsineet vääryyttä – pitää pitkää puhetta, jota kukaan ei uskoisi, emmekä katso, että teidänkään pitäisi kuvitella saavanne meidät vakuuttuneiksi sanomalla, että ⟦?: ette, vaikka olette lakedaimonilaisten siirtokuntalaisia (ἄποικος), lähteneet sotaan heidän rinnallaan | ette lakedaimonilaisten siirtokuntalaisina lähteneet sotaretkille meidän rinnallamme⟧ tai ettette ole tehneet meille mitään vääryyttä. Katsomme, että teidän on saatava aikaan se, mikä on mahdollista (δυνατός), sen pohjalta, mitä kumpikin meistä todella ajattelee, sillä te tiedätte niin kuin mekin tiedämme, että ihmisten järkeilyssä siitä, mikä on oikein (δίκαιος), päätetään silloin, kun pakko (ἀνάγκη) on kummallakin puolella yhtä suuri, mutta ylivoimaiset ⟦?: tekevät sen, mikä on mahdollista | ottavat sen, minkä pystyvät⟧, ja heikot myöntyvät.",
+     "en": "Athenians: Well then, we for our part shall not, with fine phrases — that we rule (ἄρχειν) justly (δικαίως) because we overthrew the Mede, or that we are now coming against you because we are being wronged — offer a long speech that would not be believed; nor do we think you should suppose that you will persuade us by saying either that, ⟦?: though colonists of the Lacedaemonians, you did not join their campaigns | being colonists of the Lacedaemonians, you did not join our campaigns⟧, or that you have done us no wrong. We think you should rather bring about what is possible (δυνατός) on the basis of what each of us truly thinks, since you understand, and are speaking to men who know, that in human reckoning what is just (δίκαιος) is decided when the necessity (ἀνάγκη) on both sides is equal, whereas the superior ⟦?: do what is possible | exact what they can⟧ and the weak give way."
+    }
+   ]
+  },
+  {
+   "luku": "5.90",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "5.90.1",
+     "viite": "Thuc. 5.90.1",
+     "alku": "ΜΗΛ. ἧι μὲν δὴ νομίζομέν γε, χρήσιμον (ἀνάγκη γάρ, ἐπειδη) ὑμεῖς οὕτω παρὰ τὸ δίκαιον τὸ ξυμφέρον λέγειν ὑπέθεσθἐ μὴ καταλύειν ὑμᾶς τὸ κοινὸν ἀγαθόν, ἀλλὰ τῷ αἰεὶ ἐν κινδύνῳ γιγνομένῳ εἶναι τὰ εἰκότα καὶ δίκαια, καί τι καὶ ἐντὸς τοῦ ἀκριβοῦς πείσαντά τινα ὠφεληθῆναι. καὶ πρὸς ὑμῶν οὐχ ἧσσον τοῦτο, ὅσῳ καὶ ἐπὶ μεγίστῃ τιμωρίᾳ σφαλέντες ἂν τοῖς ἄλλοις παράδειγμα γένοισθε.",
+     "fi": "Meloslaiset: Ainakin meidän käsityksemme mukaan on hyödyllistä (χρήσιμον) – pakkohan (ἀνάγκη) on puhua näin, kun te olette asettaneet lähtökohdaksi, että oikeus (δίκαιον) sivuutetaan ja puhutaan edusta (ξυμφέρον) –, ettette tee loppua yhteisestä hyvästä (τὸ κοινὸν ἀγαθόν), vaan että ⟦?: se, joka kulloinkin joutuu vaaraan, saa osakseen sen, mikä on kohtuullista ja oikein | sille, joka kulloinkin joutuu vaaraan, kohtuullinen kelpaa myös oikeudeksi⟧ ja että hän saa hyötyä, jos onnistuu vakuuttamaan jonkun jostakin, ⟦?: mikä jää tiukan täsmällisyyden alapuolellekin | mikä pysyy tiukan täsmällisyyden rajoissa⟧. Ja tämä on yhtä lailla teidän etunne, sitäkin suuremmalla syyllä, kun teistä, jos kaatuisitte, tulisi ankarimman koston kohteena esimerkki muille.",
+     "en": "Melians: As we at any rate think, it is useful — for we must (ἀνάγκη), since you have thus laid it down that we are to speak of advantage (τὸ ξυμφέρον) and set justice (τὸ δίκαιον) aside — that you should not abolish the common good (τὸ κοινὸν ἀγαθόν), but that for whoever is at any time in danger ⟦?: what is reasonable and just should be available | what is reasonable should also count as just⟧, and that he should gain some benefit if he persuades someone of a point ⟦?: even somewhat short of strict exactness | even one that stays within the strict limit⟧. And this is no less in your interest, inasmuch as, if you fell, you would incur the greatest vengeance and become an example to the rest."
+    }
+   ]
+  },
+  {
+   "luku": "5.91",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "5.91.1",
+     "viite": "Thuc. 5.91.1",
+     "alku": "ΑΘ. ἡμεῖς δὲ τῆς ἡμετέρας ἀρχῆς, ἢν καὶ παυθῇ, οὐκ ἀθυμοῦμεν τὴν τελευτήν· οὐ γὰρ οἱ ἄρχοντες ἄλλων, ὥσπερ καὶ Λακεδαιμόνιοι, οὗτοι δεινοὶ τοῖς νικηθεῖσιν (ἔστι δὲ οὐ πρὸς Λακεδαιμονίους ἡμῖν ὁ ἀγών), ἀλλ’ ἢν οἱ ὑπήκοοί που τῶν ἀρξάντων αὐτοὶ ἐπιθέμενοι κρατήσωσιν.",
+     "fi": "Ateenalaiset: Me emme murehdi valtamme (ἀρχή) loppua, vaikka se päättyisikin. Voitetuille eivät näet ole pelottavia ne, jotka hallitsevat (ἄρχειν) toisia, niin kuin lakedaimonilaisetkin – eikä kamppailumme olekaan lakedaimonilaisia vastaan –, vaan pelottavaa on, jos alamaiset (ὑπήκοος) jossakin itse hyökkäävät entisten hallitsijoidensa kimppuun ja pääsevät voitolle.",
+     "en": "Athenians: As for us, we are not disheartened about the end of our empire (ἀρχή), even if it should be brought to an end. For it is not those who rule over others, as the Lacedaemonians also do, who are terrible to the vanquished (and our contest is not with the Lacedaemonians); the danger is rather if subjects (ὑπήκοος) should somewhere attack their former rulers by themselves and overpower them."
+    },
+    {
+     "id": "5.91.2",
+     "viite": "Thuc. 5.91.2",
+     "alku": "ΑΘ. καὶ περὶ μὲν τούτου ἡμῖν ἀφείσθω κινδυνεύεσθαι· ὡς δὲ ἐπ’ ὠφελίᾳ τε πάρεσμεν τῆς ἡμετέρας ἀρχῆς καὶ ἐπὶ σωτηρίᾳ νῦν τοὺς λόγους ἐροῦμεν τῆς ὑμετέρας πόλεως, ταῦτα δηλώσομεν, βουλόμενοι ἀπόνως μὲν ὑμῶν ἄρξαι, χρησίμως δ’ ὑμᾶς ἀμφοτέροις σωθῆναι.",
+     "fi": "Ateenalaiset: Ja jättäkää se vaara meidän kannettavaksemme. Sen sijaan aiomme osoittaa, että olemme täällä oman valtamme (ἀρχή) hyödyksi ja että puhumme nyt teidän kaupunkinne pelastukseksi (σωτηρία): haluamme saada teidät valtaamme vaivatta ja haluamme, että pelastutte niin, että siitä on hyötyä (χρησίμως) kummallekin.",
+     "en": "Athenians: On that point let the risk be left to us. But that we are here for the benefit of our empire (ἀρχή), and that what we shall now say is for the survival (σωτηρία) of your city — this we shall make clear, since we wish to rule you without trouble and wish you to be saved (σῴζειν) in a way useful to both."
+    }
+   ]
+  },
+  {
+   "luku": "5.92",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "5.92.1",
+     "viite": "Thuc. 5.92.1",
+     "alku": "ΜΗΛ. καὶ πῶς χρήσιμον ἂν ξυμβαίη ἡμῖν δουλεῦσαι, ὥσπερ καὶ ὑμῖν ἄρξαι;",
+     "fi": "Meloslaiset: Ja kuinka meille voisi olla yhtä hyödyllistä (χρήσιμον) joutua orjiksi (δουλεύειν) kuin teille hallita (ἄρχειν)?",
+     "en": "Melians: And how could it turn out as useful for us to be slaves (δουλεύειν) as for you to rule (ἄρχειν)?"
+    }
+   ]
+  },
+  {
+   "luku": "5.93",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "5.93.1",
+     "viite": "Thuc. 5.93.1",
+     "alku": "ΑΘ. ὅτι ὑμῖν μὲν πρὸ τοῦ τὰ δεινότατα παθεῖν ὑπακοῦσαι ἂν γένοιτο, ἡμεῖς δὲ μὴ διαφθείραντες ὑμᾶς κερδαίνοιμεν ἄν.",
+     "fi": "Ateenalaiset: Siten, että te saisitte alistua sen sijaan, että kärsisitte pahimman, ja me taas hyötyisimme (κερδαίνειν) siitä, ettemme tuhoa teitä.",
+     "en": "Athenians: Because you would get to submit instead of suffering the most terrible things, and we would gain (κερδαίνειν) by not destroying you."
+    }
+   ]
+  },
+  {
+   "luku": "5.94",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "5.94.1",
+     "viite": "Thuc. 5.94.1",
+     "alku": "ΜΗΛ. ὥστε [δὲ] ἡσυχίαν ἄγοντας ἡμᾶς φίλους μὲν εἶναι ἀντὶ πολεμίων, ξυμμάχους δὲ μηδετέρων, οὐκ ἂν δέξαισθε;",
+     "fi": "Meloslaiset: Ettekö siis [mutta] hyväksyisi sitä, että pysymme rauhassa ja olemme ystäviänne emmekä vihollisianne mutta emme kummankaan liittolaisia?",
+     "en": "Melians: So [but] you would not accept that we keep quiet and be friends instead of enemies, but allies of neither side?"
+    }
+   ]
+  },
+  {
+   "luku": "5.95",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "5.95.1",
+     "viite": "Thuc. 5.95.1",
+     "alku": "ΑΘ. οὐ γὰρ τοσοῦτον ἡμᾶς βλάπτει ἡ ἔχθρα ὑμῶν ὅσον ἡ φιλία μὲν ἀσθενείας, τὸ δὲ μῖσος δυνάμεως παράδειγμα τοῖς ἀρχομένοις δηλούμενον.",
+     "fi": "Ateenalaiset: Emme, sillä vihamielisyytenne ei vahingoita meitä yhtä paljon kuin se, että ystävyytenne näyttäytyy hallitsemillemme (ἀρχόμενοι) osoituksena heikkoudesta, vihanne taas osoituksena voimasta (δύναμις).",
+     "en": "Athenians: No; for your enmity does not harm us so much as your friendship does, when the friendship is displayed to those we rule (οἱ ἀρχόμενοι) as an example of weakness, and the hatred as an example of power (δύναμις)."
+    }
+   ]
+  },
+  {
+   "luku": "5.96",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "5.96.1",
+     "viite": "Thuc. 5.96.1",
+     "alku": "ΜΗΛ. σκοποῦσι δ’ ὑμῶν οὕτως οἱ ὑπήκοοι τὸ εἰκός, ὥστε τούς τε μὴ προσήκοντας καὶ ὅσοι ἄποικοι ὄντες οἱ πολλοὶ καὶ ἀποστάντες τινὲς κεχείρωνται ἐς τὸ αὐτὸ τιθέασιν;",
+     "fi": "Meloslaiset: Käsittävätkö alamaisenne (ὑπήκοος) kohtuuden (τὸ εἰκός) niin, että panevat samaan asemaan ne, jotka eivät kuulu teille millään tavoin, ja ne, jotka – useimmat teidän siirtokuntalaisinanne (ἄποικος) ja jotkut kapinaan noustuaankin – on kukistettu?",
+     "en": "Melians: And is this how your subjects (ὑπήκοος) look at what is reasonable (τὸ εἰκός) — that they put in the same class those who have no connection with you and all those who, most of them your own colonists and some of them rebels as well, have been subdued?"
+    }
+   ]
+  },
+  {
+   "luku": "5.97",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "5.97.1",
+     "viite": "Thuc. 5.97.1",
+     "alku": "ΑΘ. δικαιώματι γὰρ οὐδετέρους ἐλλείπειν ἡγοῦνται, κατὰ δύναμιν δὲ τοὺς μὲν περιγίγνεσθαι, ἡμᾶς δὲ φόβῳ οὐκ ἐπιέναι· ὥστε ἔξω καὶ τοῦ πλεόνων ἄρξαι καὶ τὸ ἀσφαλὲς ἡμῖν διὰ τὸ καταστραφῆναι ἂν παράσχοιτε, ἄλλως τε καὶ νησιῶται ναυκρατόρων καὶ ἀσθενέστεροι ἑτέρων ὄντες εἰ μὴ περιγένοισθε.",
+     "fi": "Ateenalaiset: Kyllä, sillä heidän mielestään kummaltakaan ryhmältä ei puutu oikeusperusteita (δικαίωμα), vaan toiset selviytyvät voimansa (δύναμις) ansiosta ja me jätämme pelosta hyökkäämättä heidän kimppuunsa. Niinpä sen lisäksi, että hallitsisimme (ἄρχειν) useampia, te toisitte meille alistetuiksi tulemalla myös turvallisuutta (τὸ ἀσφαλές), varsinkin jos te, jotka olette saarelaisia ja vieläpä toisia heikompia, ette selviytyisi meren herroista.",
+     "en": "Athenians: Yes, for they think that neither group lacks a plea of justice (δικαίωμα), but that the one group survives by reason of its power (δύναμις) and that we do not attack them out of fear. So that, apart from our ruling (ἄρχειν) over more, you would also give us security by being subdued — especially if you, islanders and weaker ones than others, should fail to get the better of the masters of the sea."
+    }
+   ]
+  },
+  {
+   "luku": "5.98",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "5.98.1",
+     "viite": "Thuc. 5.98.1",
+     "alku": "ΜΗΛ. ἐν δ’ ἐκείνῳ οὐ νομίζετε ἀσφάλειαν; δεῖ γὰρ αὖ καὶ ἐνταῦθα, ὥσπερ ὑμεῖς τῶν δικαίων λόγων ἡμᾶς ἐκβιβάσαντες τῷ ὑμετέρῳ ξυμφόρῳ ὑπακούειν πείθετε, καὶ ἡμᾶς τὸ ἡμῖν χρήσιμον διδάσκοντας, εἰ τυγχάνει καὶ ὑμῖν τὸ αὐτὸ ξυμβαῖνον, πειρᾶσθαι πείθειν. ὅσοι γὰρ νῦν μηδετέροις ξυμμαχοῦσι, πῶς οὐ πολεμώσεσθε αὐτούς, ὅταν ἐς τάδε βλέψαντες ἡγήσωνταί ποτε ὑμᾶς καὶ ἐπὶ σφᾶς ἥξειν; κἀν τούτῳ τί ἄλλο ἢ τοὺς μὲν ὑπάρχοντας πολεμίους μεγαλύνετε, τοὺς δὲ μηδὲ μελλήσαντας γενέσθαι ἄκοντας ἐπάγεσθε;",
+     "fi": "Meloslaiset: Ettekö näe turvallisuutta (ἀσφάλεια) tuossa toisessa ratkaisussa? Tässäkin meidän näet täytyy – samoin kuin te olette pakottaneet meidät luopumaan oikeutta koskevista puheista (δίκαιοι λόγοι) ja taivuttelette meitä alistumaan omaan etuunne (ξύμφορον) – vuorostamme selittää, mikä meille on hyödyllistä (χρήσιμον), ja yrittää saada teidät vakuuttuneiksi, jos sama sattuu käymään yksiin teidänkin etunne kanssa. Kaikki ne, jotka nyt eivät ole kummankaan liittolaisia – kuinka ette saisi heitä vihollisiksenne, kun he katsovat tätä ja päättelevät, että jonakin päivänä tulette heidänkin kimppuunsa? Ja mitä muuta te sillä teette kuin vahvistatte nykyisiä vihollisianne ja hankitte vastoin heidän omaa tahtoaan vihollisiksenne niitä, jotka eivät olisi aikoneetkaan sellaisiksi tulla?",
+     "en": "Melians: But do you not think there is security in that other course? For here again, just as you have forced us off arguments of justice (δίκαιος) and urge us to submit to your advantage (τὸ ξύμφορον), we too must explain what is useful to us and, if the same thing happens to coincide with your interest as well, try to persuade you. All those who are now allies of neither side — how will you not make enemies of them, when they look at this and conclude that some day you will come against them too? And in this what else are you doing but strengthening the enemies you already have and bringing upon yourselves, against their will, those who never even intended to become enemies?"
+    }
+   ]
+  },
+  {
+   "luku": "5.99",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "5.99.1",
+     "viite": "Thuc. 5.99.1",
+     "alku": "ΑΘ. οὐ γὰρ νομίζομεν ἡμῖν τούτους δεινοτέρους ὅσοι ἠπειρῶταί που ὄντες τῷ ἐλευθέρῳ πολλὴν τὴν διαμέλλησιν τῆς πρὸς ἡμᾶς φυλακῆς ποιήσονται, ἀλλὰ τοὺς νησιώτας τέ που ἀνάρκτους, ὥσπερ ὑμᾶς, καὶ τοὺς ἤδη τῆς ἀρχῆς τῷ ἀναγκαίῳ παροξυνομένους. οὗτοι γὰρ πλεῖστ’ ἂν τῷ ἀλογίστῳ ἐπιτρέψαντες σφᾶς τε αὐτοὺς καὶ ἡμᾶς ἐς προῦπτον κίνδυνον καταστήσειαν.",
+     "fi": "Ateenalaiset: Emme, sillä emme pidä itsellemme vaarallisempina niitä, jotka asuvat jossakin mantereella ja jotka vapautensa vuoksi viivyttelevät pitkään ennen kuin ryhtyvät varotoimiin meitä vastaan, vaan saarelaisia, jotka ovat jossakin vielä vallan ulkopuolella (ἄναρκτος), kuten te, ja niitä, joita valtamme (ἀρχή) pakko (τὸ ἀναγκαῖον) jo ärsyttää. Juuri nämä näet antautuisivat herkimmin harkitsemattomuuden valtaan ja saattaisivat sekä itsensä että meidät ilmeiseen vaaraan.",
+     "en": "Athenians: No; for we do not consider more dangerous to us those who, living somewhere on the mainland, will because of their freedom be very slow to take precautions against us, but rather the islanders who are anywhere unruled, like you, and those who are already exasperated by the constraint (τὸ ἀναγκαῖον) of our empire (ἀρχή). For these are the ones most likely to give way to unreason and to bring both themselves and us into manifest danger."
+    }
+   ]
+  },
+  {
+   "luku": "5.100",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "5.100.1",
+     "viite": "Thuc. 5.100.1",
+     "alku": "ΜΗΛ. ἦ που ἄρα, εἰ τοσαύτην γε ὑμεῖς τε μὴ παυθῆναι ἀρχῆς καὶ οἱ δουλεύοντες ἤδη ἀπαλλαγῆναι τὴν παρακινδύνευσιν ποιοῦνται, ἡμῖν γε τοῖς ἔτι ἐλευθέροις πολλὴ κακότης καὶ δειλία μὴ πᾶν πρὸ τοῦ δουλεῦσαι ἐπεξελθεῖν.",
+     "fi": "Meloslaiset: Jos siis te otatte näin suuren riskin, jottei valtanne (ἀρχή) päättyisi, ja ne, jotka jo ovat orjina (δουλεύειν), päästäkseen siitä irti, niin meiltä, jotka vielä olemme vapaita, olisi varmasti suurta kehnoutta ja raukkamaisuutta olla yrittämättä kaikkea ennen kuin meistä tulee orjia.",
+     "en": "Melians: Surely then, if you run so great a risk in order not to be deprived of empire (ἀρχή), and those who are already slaves in order to be rid of it, for us who are still free it would be great baseness and cowardice not to go to every length before being enslaved (δουλεύειν)."
+    }
+   ]
+  },
+  {
+   "luku": "5.101",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "5.101.1",
+     "viite": "Thuc. 5.101.1",
+     "alku": "ΑΘ. οὔκ, ἤν γε σωφρόνως βουλεύησθε· οὐ γὰρ περὶ ἀνδραγαθίας ὁ ἀγὼν ἀπὸ τοῦ ἴσου ὑμῖν, μὴ αἰσχύνην ὀφλεῖν, περὶ δὲ σωτηρίας μᾶλλον ἡ βουλή, πρὸς τοὺς κρείσσονας πολλῷ μὴ ἀνθίστασθαι.",
+     "fi": "Ateenalaiset: Ei, jos harkitsette järkevästi (σωφρόνως). Teillä ei näet ole käynnissä tasaväkinen kilpailu miehuullisuudesta, jossa olisi vältettävä häpeää (αἰσχύνη), vaan harkittavana on pikemminkin pelastus (σωτηρία): ettette asetu vastustamaan paljon vahvempianne.",
+     "en": "Athenians: No, not if you deliberate with sound sense (σωφρόνως); for this is not a contest on equal terms about manly worth, to avoid incurring shame (αἰσχύνη); your deliberation is rather about survival (σωτηρία): not to resist those who are far stronger."
+    }
+   ]
+  },
+  {
+   "luku": "5.102",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "5.102.1",
+     "viite": "Thuc. 5.102.1",
+     "alku": "ΜΗΛ. ἀλλ’ ἐπιστάμεθα τὰ τῶν πολέμων ἔστιν ὅτε κοινοτέρας τὰς τύχας λαμβάνοντα ἢ κατὰ τὸ διαφέρον ἑκατέρων πλῆθος· καὶ ἡμῖν τὸ μὲν εἶξαι εὐθὺς ἀνέλπιστον, μετὰ δὲ τοῦ δρωμένου ἔτι καὶ στῆναι ἐλπὶς ὀρθῶς.",
+     "fi": "Meloslaiset: Mutta me tiedämme, että sodissa onni (τύχη) jakautuu toisinaan tasapuolisemmin kuin osapuolten lukumäärien ero antaisi odottaa. Ja meille periksi antaminen heti merkitsee toivottomuutta (ἀνέλπιστος), mutta toimiessamme meillä on yhä toivo (ἐλπίς) pysyä pystyssä.",
+     "en": "Melians: But we know that the affairs of war sometimes take fortunes (τύχη) more evenly shared than the difference in numbers between the two sides would suggest; and for us to yield at once is to be without hope (ἀνέλπιστος), whereas with action there is still hope (ἐλπίς) of standing upright."
+    }
+   ]
+  },
+  {
+   "luku": "5.103",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "5.103.1",
+     "viite": "Thuc. 5.103.1",
+     "alku": "ΑΘ. ἐλπὶς δὲ κινδύνῳ παραμύθιον οὖσα τοὺς μὲν ἀπὸ περιουσίας χρωμένους αὐτῇ, κἂν βλάψῃ, οὐ καθεῖλεν· τοῖς δ’ ἐς ἅπαν τὸ ὑπάρχον ἀναρριπτοῦσι (δάπανος γὰρ φύσει) ἅμα τε γιγνώσκεται σφαλέντων καὶ ἐν ὅτῳ ἔτι φυλάξεταί τις αὐτὴν γνωρισθεῖσαν οὐκ ἐλλείπει.",
+     "fi": "Ateenalaiset: Toivo (ἐλπίς) on vaaran lohduke, ja niitä, jotka turvautuvat siihen yltäkylläisyyden varassa, se voi vahingoittaa mutta ei tuhoa. Ne taas, jotka panevat yhden heiton varaan kaiken, mitä heillä on – tuhlaavainen se näet on luonnostaan (φύσις) –, oppivat tuntemaan sen vasta kaatuessaan, ⟦?: eikä se jätä jäljelle tilannetta, jossa sitä vastaan voisi vielä varautua, kun se on opittu tuntemaan | eikä se hellitä niin kauan kuin sitä vastaan voisi vielä varautua, kun se on opittu tuntemaan⟧.",
+     "en": "Athenians: Hope (ἐλπίς), a solace in danger, may harm those who use it from a position of abundance, but it does not bring them down. But for those who stake everything they have on a throw (for it is extravagant by nature (φύσις)), it is recognised for what it is only at the moment of their fall, and ⟦?: it leaves them no room in which they could still guard against it once it is known | so long as one could still guard against it once known, it does not fail them⟧."
+    },
+    {
+     "id": "5.103.2",
+     "viite": "Thuc. 5.103.2",
+     "alku": "ΑΘ. ὃ ὑμεῖς ἀσθενεῖς τε καὶ ἐπὶ ῥοπῆς μιᾶς ὄντες μὴ βούλεσθε παθεῖν μηδὲ ὁμοιωθῆναι τοῖς πολλοῖς, οἷς παρὸν ἀνθρωπείως ἔτι σῴζεσθαι, ἐπειδὰν πιεζομένους αὐτοὺς ἐπιλίπωσιν αἱ φανεραὶ ἐλπίδες, ἐπὶ τὰς ἀφανεῖς καθίστανται μαντικήν τε καὶ χρησμοὺς καὶ ὅσα τοιαῦτα μετ’ ἐλπίδων λυμαίνεται.",
+     "fi": "Ateenalaiset: Älkää te, jotka olette heikkoja ja yhden ainoan vaa'anheilahduksen varassa, tahtoko kokea tätä, älkääkä tulko niiden monien kaltaisiksi, jotka, vaikka voisivat vielä pelastua (σῴζεσθαι) ihmiskeinoin, turvautuvat – kun näkyvät toiveet (ἐλπίς) ahdingossa pettävät heidät – näkymättömiin: ennustamiseen, oraakkelilauseisiin ja kaikkeen sellaiseen, mikä toiveita herättämällä vie turmioon.",
+     "en": "Athenians: You, who are weak and hang on a single turn of the scale, should not choose to suffer this, nor to become like the many who, when it is still possible for them to be saved (σῴζειν) by human means, as soon as the visible hopes (ἐλπίς) desert them under pressure, turn to the invisible ones — to divination and oracles and all such things as bring ruin through the hopes they raise."
+    }
+   ]
+  },
+  {
+   "luku": "5.104",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "5.104.1",
+     "viite": "Thuc. 5.104.1",
+     "alku": "ΜΗΛ. χαλεπὸν μὲν καὶ ἡμεῖς (εὖ ἴστε) νομίζομεν πρὸς δύναμίν τε τὴν ὑμετέραν καὶ τὴν τύχην, εἰ μὴ ἀπὸ τοῦ ἴσου ἔσται, ἀγωνίζεσθαι· ὅμως δὲ πιστεύομεν τῇ μὲν τύχῃ ἐκ τοῦ θείου μὴ ἐλασσώσεσθαι, ὅτι ὅσιοι πρὸς οὐ δικαίους ἱστάμεθα, τῆς δὲ δυνάμεως τῷ ἐλλείποντι τὴν Λακεδαιμονίων ἡμῖν ξυμμαχίαν προσέσεσθαι, ἀνάγκην ἔχουσαν, καὶ εἰ μή του ἄλλου, τῆς γε ξυγγενείας ἕνεκα καὶ αἰσχύνῃ βοηθεῖν. καὶ οὐ παντάπασιν οὕτως ἀλόγως θρασυνόμεθα.",
+     "fi": "Meloslaiset: Tietäkää, että mekin pidämme vaikeana kamppailla teidän voimaanne (δύναμις) ja onnea (τύχη) vastaan, ellei kamppailu ole tasaväkinen. Luotamme kuitenkin siihen, ettemme jumaluudesta (τὸ θεῖον) tulevan onnen osalta jää alakynteen, koska seisomme hurskaina (ὅσιος) niitä vastassa, jotka eivät ole oikeudenmukaisia (δίκαιος), ja että sen, mitä voimastamme puuttuu, korvaa liitto lakedaimonilaisten kanssa: heidän on pakko (ἀνάγκη) auttaa, ellei muusta syystä niin ainakin sukulaisuuden vuoksi ja häpeäntunnosta (αἰσχύνη). Rohkeutemme ei siis ole aivan niin järjetöntä.",
+     "en": "Melians: We too, be well assured, think it hard to contend against both your power (δύναμις) and fortune (τύχη), unless the contest is to be on equal terms. Nevertheless we trust that, in the fortune that comes from the divine (τὸ θεῖον), we shall not be put at a disadvantage, because we stand as pious (ὅσιος) men against men who are not just, and that what our power lacks will be made good by the alliance of the Lacedaemonians, which is under a necessity (ἀνάγκη), if for no other reason, then at least on account of kinship and from shame (αἰσχύνη), to come to our aid. And so our boldness is not so altogether irrational."
+    }
+   ]
+  },
+  {
+   "luku": "5.105",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "5.105.1",
+     "viite": "Thuc. 5.105.1",
+     "alku": "ΑΘ. τῆς μὲν τοίνυν πρὸς τὸ θεῖον εὐμενείας οὐδ’ ἡμεῖς οἰόμεθα λελείψεσθαι· οὐδὲν γὰρ ἔξω τῆς ἀνθρωπείας τῶν μὲν ἐς τὸ θεῖον νομίσεως, τῶν δ’ ἐς σφᾶς αὐτοὺς βουλήσεως δικαιοῦμεν ἢ πράσσομεν.",
+     "fi": "Ateenalaiset: Mitä jumaluuden (τὸ θεῖον) suosioon tulee, emme mekään usko jäävämme sitä vaille. Emme näet vaadi oikeudeksemme (δικαιοῦν) emmekä tee mitään, mikä olisi sen ulkopuolella, mitä ihmiset jumaluudesta uskovat ja mitä he toistensa suhteen tahtovat.",
+     "en": "Athenians: Well, as to the favour of the divine (τὸ θεῖον), we do not think that we shall fall short either; for nothing in what we claim as just (δικαιοῦν) or in what we do lies outside what men believe with regard to the divine or what they wish in their dealings with one another."
+    },
+    {
+     "id": "5.105.2",
+     "viite": "Thuc. 5.105.2",
+     "alku": "ΑΘ. ἡγούμεθα γὰρ τό τε θεῖον δόξῃ τὸ ἀνθρώπειόν τε σαφῶς διὰ παντὸς ὑπὸ φύσεως ἀναγκαίας, οὗ ἂν κρατῇ, ἄρχειν· καὶ ἡμεῖς οὔτε θέντες τὸν νόμον οὔτε κειμένῳ πρῶτοι χρησάμενοι, ὄντα δὲ παραλαβόντες καὶ ἐσόμενον ἐς αἰεὶ καταλείψοντες χρώμεθα αὐτῷ, εἰδότες καὶ ὑμᾶς ἂν καὶ ἄλλους ἐν τῇ αὐτῇ δυνάμει ἡμῖν γενομένους δρῶντας ἂν ταὐτό.",
+     "fi": "Ateenalaiset: Jumaluudesta (τὸ θεῖον) näet uskomme ja ihmisistä tiedämme varmasti, että kumpikin hallitsee (ἄρχειν) pakottavan luonnon (φύσις ἀναγκαία) vaikutuksesta aina siellä, missä on voimakkaampi. Me emme ole säätäneet tätä lakia (νόμος) emmekä ole ensimmäisinä soveltaneet sitä, kun se oli säädetty; me saimme sen olemassa olevana ja jätämme sen jälkeemme olemaan ikuisesti, ja noudatamme sitä tietäen, että tekin ja muutkin tekisitte samoin, jos saisitte saman voiman (δύναμις) kuin meillä on.",
+     "en": "Athenians: For we hold that the divine (τὸ θεῖον), as far as opinion goes, and the human, manifestly, always, by a necessity of nature (φύσις ἀναγκαία), rule (ἄρχειν) wherever they have the mastery. And we neither laid down this law (νόμος) nor were the first to use it once it was laid down; we took it over as already existing and shall leave it behind to exist for ever, and we use it knowing that you too, and others, if you came to be in the same power (δύναμις) as we, would do the same."
+    },
+    {
+     "id": "5.105.3",
+     "viite": "Thuc. 5.105.3",
+     "alku": "ΑΘ. καὶ πρὸς μὲν τὸ θεῖον οὕτως ἐκ τοῦ εἰκότος οὐ φοβούμεθα ἐλασσώσεσθαι· τῆς δὲ ἐς Λακεδαιμονίους δόξης, ἣν διὰ τὸ αἰσχρὸν δὴ βοηθήσειν ὑμῖν πιστεύετε αὐτούς, μακαρίσαντες ὑμῶν τὸ ἀπειρόκακον οὐ ζηλοῦμεν τὸ ἄφρον.",
+     "fi": "Ateenalaiset: Jumaluuden (τὸ θεῖον) suhteen meillä ei siis ole syytä pelätä, että jäisimme alakynteen. Mitä taas tulee käsitykseenne (δόξα) lakedaimonilaisista, jonka nojalla luotatte heidän tulevan avuksenne muka häpeän (τὸ αἰσχρόν) vuoksi, niin onnittelemme teitä siitä, ettei teillä ole kokemusta pahasta, mutta emme kadehdi ymmärtämättömyyttänne.",
+     "en": "Athenians: So with regard to the divine (τὸ θεῖον) we have, with good reason, no fear of being at a disadvantage. But as for your opinion (δόξα) about the Lacedaemonians, by which you trust that they will come to your aid, of course, because of the disgrace (τὸ αἰσχρόν) — we bless your innocence of evil but do not envy your folly."
+    },
+    {
+     "id": "5.105.4",
+     "viite": "Thuc. 5.105.4",
+     "alku": "ΑΘ. Λακεδαιμόνιοι γὰρ πρὸς σφᾶς μὲν αὐτοὺς καὶ τὰ ἐπιχώρια νόμιμα πλεῖστα ἀρετῇ χρῶνται· πρὸς δὲ τοὺς ἄλλους πολλὰ ἄν τις ἔχων εἰπεῖν ὡς προσφέρονται, ξυνελὼν μάλιστ’ ἂν δηλώσειεν ὅτι ἐπιφανέστατα ὧν ἴσμεν τὰ μὲν ἡδέα καλὰ νομίζουσι, τὰ δὲ ξυμφέροντα δίκαια. καίτοι οὐ πρὸς τῆς ὑμετέρας νῦν ἀλόγου σωτηρίας ἡ τοιαύτη διάνοια.",
+     "fi": "Ateenalaiset: Lakedaimonilaiset näet noudattavat keskinäisissä suhteissaan ja maansa tapojen suhteen hyvettä (ἀρετή) mitä suurimmassa määrin; mutta siitä, miten he kohtelevat muita, olisi paljon sanottavaa, ja lyhyesti sen voisi ilmaista parhaiten näin: kaikista tuntemistamme he pitävät ilmeisimmin miellyttävää jalona (καλός) ja edullista (ξυμφέρων) oikeudenmukaisena (δίκαιος). Sellainen ajattelutapa ei kuitenkaan ole eduksi sille pelastukselle (σωτηρία), jota nyt järjettömästi odotatte.",
+     "en": "Athenians: For the Lacedaemonians, towards themselves and the customs of their own country, practise virtue (ἀρετή) in the highest degree; but as to how they behave towards others, though one could say much, one would show it best in summary by saying that, most conspicuously of all those we know, they regard what is pleasant as noble (καλός) and what is advantageous (ξυμφέρων) as just (δίκαιος). And such an attitude does not favour the survival (σωτηρία) you now irrationally count on."
+    }
+   ]
+  },
+  {
+   "luku": "5.106",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "5.106.1",
+     "viite": "Thuc. 5.106.1",
+     "alku": "ΜΗΛ. ἡμεῖς δὲ κατ’ αὐτὸ τοῦτο ἤδη καὶ μάλιστα πιστεύομεν τῷ ξυμφέροντι αὐτῶν, Μηλίους ἀποίκους ὄντας μὴ βουλήσεσθαι προδόντας τοῖς μὲν εὔνοις τῶν Ἑλλήνων ἀπίστους καταστῆναι, τοῖς δὲ πολεμίοις ὠφελίμους.",
+     "fi": "Meloslaiset: Mutta juuri tästä syystä me luotammekin nyt kaikkein eniten heidän etuunsa (ξυμφέρον): he eivät halua pettää meloslaisia, omia siirtokuntalaisiaan (ἄποικος), ja tulla siten epäluotettaviksi niiden helleenien silmissä, jotka ovat heille suopeita (εὔνους), ja hyödyllisiksi vihollisilleen.",
+     "en": "Melians: But it is for this very reason that we now trust most of all in their advantage (τὸ ξυμφέρον): that they will not be willing to betray the Melians, who are their colonists, and so become untrustworthy to those of the Greeks who are well-disposed (εὔνους) to them and useful to their enemies."
+    }
+   ]
+  },
+  {
+   "luku": "5.107",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "5.107.1",
+     "viite": "Thuc. 5.107.1",
+     "alku": "ΑΘ. οὔκουν οἴεσθε τὸ ξυμφέρον μὲν μετ’ ἀσφαλείας εἶναι, τὸ δὲ δίκαιον καὶ καλὸν μετὰ κινδύνου δρᾶσθαι· ὃ Λακεδαιμόνιοι ἥκιστα ὡς ἐπὶ τὸ πολὺ τολμῶσιν.",
+     "fi": "Ateenalaiset: Ettekö siis ajattele, että etu (ξυμφέρον) kulkee yhdessä turvallisuuden kanssa, kun taas se, mikä on oikeudenmukaista (δίκαιος) ja jaloa (καλός), tehdään vaaran uhalla? Ja siihen lakedaimonilaiset yleensä uskaltautuvat kaikkein vähiten.",
+     "en": "Athenians: Do you not think, then, that advantage (τὸ ξυμφέρον) goes with security, while what is just (τὸ δίκαιον) and noble (καλός) is done with danger — a thing which the Lacedaemonians, for the most part, venture on least of all?"
+    }
+   ]
+  },
+  {
+   "luku": "5.108",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "5.108.1",
+     "viite": "Thuc. 5.108.1",
+     "alku": "ΜΗΛ. ἀλλὰ καὶ τοὺς κινδύνους τε ἡμῶν ἕνεκα μᾶλλον ἡγούμεθ’ ἂν ἐγχειρίσασθαι αὐτούς, καὶ βεβαιοτέρους ἢ ἐς ἄλλους νομιεῖν, ὅσῳ πρὸς μὲν τὰ ἔργα τῆς Πελοποννήσου ἐγγὺς κείμεθα, τῆς δὲ γνώμης τῷ ξυγγενεῖ πιστότεροι ἑτέρων ἐσμέν.",
+     "fi": "Meloslaiset: Mutta me uskomme, että he meidän vuoksemme ryhtyisivät vaaroihinkin herkemmin ja pitäisivät niitä varmempina kuin muiden vuoksi otettuja, koska sijaitsemme toimintaa ajatellen lähellä Peloponnesosta ja olemme mielenlaadultamme sukulaisuuden vuoksi luotettavampia kuin muut.",
+     "en": "Melians: But we believe that they would take dangers in hand all the more for our sake, and would consider them more secure than in the case of others, inasmuch as, for action, we lie close to the Peloponnese, and in sentiment, through our kinship, we are more to be trusted than others."
+    }
+   ]
+  },
+  {
+   "luku": "5.109",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "5.109.1",
+     "viite": "Thuc. 5.109.1",
+     "alku": "ΑΘ. τὸ δ’ ἐχυρόν γε τοῖς ξυναγωνιουμένοις οὐ τὸ εὔνουν τῶν ἐπικαλεσαμένων φαίνεται, ἀλλ’ ἢν τῶν ἔργων τις δυνάμει πολὺ προύχῃ· ὃ Λακεδαιμόνιοι καὶ πλέον τι τῶν ἄλλων σκοποῦσιν (τῆς γοῦν οἰκείας παρασκευῆς ἀπιστίᾳ καὶ μετὰ ξυμμάχων πολλῶν τοῖς πέλας ἐπέρχονται), ὥστε οὐκ εἰκὸς ἐς νῆσόν γε αὐτοὺς ἡμῶν ναυκρατόρων ὄντων περαιωθῆναι.",
+     "fi": "Ateenalaiset: Mutta niille, jotka aikovat lähteä taistelemaan toisten rinnalle, varmuutta ei näytä antavan avunpyytäjien suopeus (τὸ εὔνουν) vaan se, että joku on tosiasiallisilta voimiltaan (δύναμις) selvästi ylivoimainen. Tähän lakedaimonilaiset kiinnittävät huomiota vielä enemmän kuin muut – ainakin he omiin varustuksiinsa luottamatta hyökkäävät naapuriensa kimppuun vain monien liittolaisten kanssa –, joten ei ole todennäköistä, että he ylittäisivät meren saarelle, kun me olemme meren herroja.",
+     "en": "Athenians: But what gives assurance to those who are to join in a struggle is plainly not the goodwill (τὸ εὔνουν) of those who have called them in, but whether one is far superior in power (δύναμις) for action; and this the Lacedaemonians consider even somewhat more than others do (at any rate, from distrust of their own resources they attack their neighbours only together with many allies), so that it is not likely that they will cross over to an island while we are masters of the sea."
+    }
+   ]
+  },
+  {
+   "luku": "5.110",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "5.110.1",
+     "viite": "Thuc. 5.110.1",
+     "alku": "ΜΗΛ. οἱ δὲ καὶ ἄλλους ἂν ἔχοιεν πέμψαι· πολὺ δὲ τὸ Κρητικὸν πέλαγος, δι’ οὗ τῶν κρατούντων ἀπορώτερος ἡ λῆψις ἢ τῶν λαθεῖν βουλομένων ἡ σωτηρία.",
+     "fi": "Meloslaiset: Heillä olisi kuitenkin muitakin, joita lähettää. Ja Kreetanmeri on laaja: sen herrojen on siellä vaikeampi saada toisia kiinni kuin niiden, jotka haluavat pysyä huomaamatta, päästä turvaan (σωτηρία).",
+     "en": "Melians: But they would have others to send as well; and the Cretan sea is wide, in which it is harder for those who control it to make a capture than for those who wish to escape notice to get safely through (σωτηρία)."
+    },
+    {
+     "id": "5.110.2",
+     "viite": "Thuc. 5.110.2",
+     "alku": "καὶ εἰ τοῦδε σφάλλοιντο, τράποιντ’ ἂν καὶ ἐς τὴν γῆν ὑμῶν καὶ ἐπὶ τοὺς λοιποὺς τῶν ξυμμάχων, ὅσους μὴ Βρασίδας ἐπῆλθεν· καὶ οὐ περὶ τῆς μὴ προσηκούσης μᾶλλον ἢ τῆς οἰκειοτέρας ξυμμαχίδος τε καὶ γῆς ὁ πόνος ὑμῖν ἔσται.",
+     "fi": "Ja jos he tässä epäonnistuisivat, he kääntyisivät myös teidän maatanne vastaan ja niitä jäljellä olevia liittolaisianne vastaan, joiden luo Brasidas ei ehtinyt; ja silloin te ette joudu ponnistelemaan niinkään maasta, joka ei teille kuulu, kuin teille läheisemmästä liittolaisalueesta ja maasta.",
+     "en": "And if they should fail in this, they would turn against your own land too, and against the rest of your allies, all those whom Brasidas did not reach; and your toil will then be not so much for land that does not belong to you as for allied territory and land that are more your own."
+    }
+   ]
+  },
+  {
+   "luku": "5.111",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "5.111.1",
+     "viite": "Thuc. 5.111.1",
+     "alku": "ΑΘ. τούτων μὲν καὶ πεπειραμένοις ἄν τι γένοιτο καὶ ὑμῖν καὶ οὐκ ἀνεπιστήμοσιν ὅτι οὐδ᾽ ἀπὸ μιᾶς πώποτε πολιορκίας Ἀθηναῖοι δι’ ἄλλων φόβον ἀπεχώρησαν.",
+     "fi": "Ateenalaiset: ⟦?: Jotakin tästä voisi kyllä tapahtua, mutta silloin teilläkin olisi siitä kokemusta ettekä olisi tietämättömiä siitä | Jotakin tästä voisi kyllä tapahtua – meille, joilla on siitä kokemusta, se ei olisi uutta –, ettekä tekään ole tietämättömiä siitä⟧, että ateenalaiset eivät ole vielä kertaakaan vetäytyneet yhdestäkään piirityksestä toisten pelosta.",
+     "en": "Athenians: ⟦?: Something of this might indeed happen, but it would find you too with experience of it, and not unaware | Something of this might indeed happen — it would be nothing new to us, who have experienced it — and you too are not unaware⟧ that never yet have the Athenians withdrawn from a single siege through fear of others."
+    },
+    {
+     "id": "5.111.2",
+     "viite": "Thuc. 5.111.2",
+     "alku": "ΑΘ. ἐνθυμούμεθα δὲ ὅτι φήσαντες περὶ σωτηρίας βουλεύσειν οὐδὲν ἐν τοσούτῳ λόγῳ εἰρήκατε ᾧ ἄνθρωποι ἂν πιστεύσαντες νομίσειαν σωθήσεσθαι, ἀλλ’ ὑμῶν τὰ μὲν ἰσχυρότατα ἐλπιζόμενα μέλλεται, τὰ δ’ ὑπάρχοντα βραχέα πρὸς τὰ ἤδη ἀντιτεταγμένα περιγίγνεσθαι. πολλήν τε ἀλογίαν τῆς διανοίας παρέχετε, εἰ μὴ μεταστησάμενοι ἔτι ἡμᾶς ἄλλο τι τῶνδε σωφρονέστερον γνώσεσθε.",
+     "fi": "Ateenalaiset: Panemme kuitenkin merkille, että vaikka sanoitte harkitsevanne pelastusta (σωτηρία), ette ole näin pitkässä keskustelussa sanoneet mitään, mihin luottaen ihmiset voisivat uskoa pelastuvansa. Vahvimmat tukenne ovat toiveita (ἐλπίζειν) ja tulevaisuuden varassa, ja se, mitä teillä on käytettävissänne, on liian vähäistä kestämään sitä, mikä on jo asettunut teitä vastaan. Osoitatte ajattelussanne suurta järjettömyyttä, ellette vielä, pyydettyänne meitä poistumaan, päädy johonkin muuhun, tätä järkevämpään (σώφρων) ratkaisuun.",
+     "en": "Athenians: But we observe that, although you said you would deliberate about survival (σωτηρία), in all this long discussion you have said nothing that men could rely on to think they will be saved; rather, your strongest points are things hoped for (ἐλπίζειν) and still to come, while what you actually have is too slight to prevail against what is already arrayed against you. And you display great irrationality of mind, unless, after sending us out, you still come to some other decision more sensible (σώφρων) than this."
+    },
+    {
+     "id": "5.111.3",
+     "viite": "Thuc. 5.111.3",
+     "alku": "ΑΘ. οὐ γὰρ δὴ ἐπί γε τὴν ἐν τοῖς αἰσχροῖς καὶ προύπτοις κινδύνοις πλεῖστα διαφθείρουσαν ἀνθρώπους αἰσχύνην τρέψεσθε. πολλοῖς γὰρ προορωμένοις ἔτι ἐς οἷα φέρονται τὸ αἰσχρὸν καλούμενον ὀνόματος ἐπαγωγοῦ δυνάμει ἐπεσπάσατο ἡσσηθεῖσι τοῦ ῥήματος ἔργῳ ξυμφοραῖς ἀνηκέστοις ἑκόντας περιπεσεῖν καὶ αἰσχύνην αἰσχίω μετὰ ἀνοίας ἢ τύχῃ προσλαβεῖν.",
+     "fi": "Ateenalaiset: Ettehän toki turvaudu siihen häpeäntuntoon (αἰσχύνη), joka häpeällisissä ja ilmeisissä vaaroissa tuhoaa ihmisiä eniten. Monet, jotka vielä näkivät ennalta, mihin olivat ajautumassa, on näet niin sanottu häpeä (τὸ αἰσχρόν) houkuttelevan nimen voimalla (δύναμις) vetänyt mukaansa: sanan voittamina he ovat todellisuudessa syöksyneet omasta tahdostaan korjaamattomiin onnettomuuksiin ja hankkineet lisäksi häpeän, joka mielettömyydestä johtuvana on häpeällisempi kuin onnen (τύχη) tuottama.",
+     "en": "Athenians: For surely you will not turn to that sense of shame (αἰσχύνη) which, in dangers that are disgraceful and plain to foresee, destroys men most. For many, though they still saw clearly what they were being carried into, have been drawn on by what is called disgrace (τὸ αἰσχρόν), through the power (δύναμις) of a seductive name, so that, overcome by the word, they fell in fact, of their own will, into irremediable disasters and incurred besides a shame more shameful for coming with folly than if it had come by fortune (τύχη)."
+    },
+    {
+     "id": "5.111.4",
+     "viite": "Thuc. 5.111.4",
+     "alku": "ΑΘ. ὃ ὑμεῖς, ἢν εὖ βουλεύησθε, φυλάξεσθε, καὶ οὐκ ἀπρεπὲς νομιεῖτε πόλεώς τε τῆς μεγίστης ἡσσᾶσθαι μέτρια προκαλουμένης, ξυμμάχους γενέσθαι ἔχοντας τὴν ὑμετέραν αὐτῶν ὑποτελεῖς, καὶ δοθείσης αἱρέσεως πολέμου πέρι καὶ ἀσφαλείας μὴ τὰ χείρω φιλονικῆσαι· ὡς οἵτινες τοῖς μὲν ἴσοις μὴ εἴκουσι, τοῖς δὲ κρείσσοσι καλῶς προσφέρονται, πρὸς δὲ τοὺς ἥσσους μέτριοί εἰσι, πλεῖστ’ ἂν ὀρθοῖντο.",
+     "fi": "Ateenalaiset: Tätä te varotte, jos harkitsette hyvin, ettekä pidä sopimattomana taipua suurimman kaupungin edessä, kun se tarjoaa kohtuullisia ehtoja: että teistä tulee liittolaisia, jotka pitävät oman maansa ja maksavat veroa (ὑποτελής); ettekä, kun saatte valita sodan ja turvallisuuden (ἀσφάλεια) välillä, kiistanhalusta pidä kiinni huonommasta. Sillä parhaiten menestyvät ne, jotka eivät anna periksi vertaisilleen, käyttäytyvät hyvin vahvempiaan kohtaan ja ovat kohtuullisia heikompiaan kohtaan.",
+     "en": "Athenians: Against this you will be on your guard, if you deliberate well, and you will not think it unseemly to yield to the greatest city when it offers moderate terms — that you become allies, keeping your own land and paying tribute — and, when you have been given a choice between war and security, not to insist out of rivalry on the worse. For those who do not give way to their equals, who behave well towards the stronger and are moderate towards the weaker, would prosper most."
+    },
+    {
+     "id": "5.111.5",
+     "viite": "Thuc. 5.111.5",
+     "alku": "ΑΘ. σκοπεῖτε οὖν καὶ μεταστάντων ἡμῶν καὶ ἐνθυμεῖσθε πολλάκις ὅτι περὶ πατρίδος βουλεύεσθε, ἧς μιᾶς πέρι καὶ ἐς μίαν βουλὴν τυχοῦσάν τε καὶ μὴ κατορθώσασαν ἔσται.",
+     "fi": "Ateenalaiset: Miettikää siis vielä senkin jälkeen, kun olemme vetäytyneet syrjään, ja pitäkää yhä uudelleen mielessänne, että harkittavananne on isänmaanne: ⟦?: teillä on vain tämä yksi, ja sen kohtalo on yhden ainoan päätöksen varassa, osuipa se oikeaan tai ei | harkintanne koskee tätä yhtä ainoaa ja johtaa yhteen ainoaan päätökseen, joka joko onnistuu tai epäonnistuu⟧.",
+     "en": "Athenians: Consider, then, also after we have withdrawn, and reflect again and again that you are deliberating about your fatherland — ⟦?: the only one you have, and that its fate will rest on a single deliberation, according as that hits the mark or fails | that your deliberation is for one fatherland and comes down to one decision, which may succeed or fail⟧."
+    }
+   ]
+  },
+  {
+   "luku": "5.112",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "5.112.1",
+     "viite": "Thuc. 5.112.1",
+     "alku": "καὶ οἱ μὲν Ἀθηναῖοι μετεχώρησαν ἐκ τῶν λόγων· οἱ δὲ Μήλιοι κατὰ σφᾶς αὐτοὺς γενόμενοι, ὡς ἔδοξεν αὐτοῖς παραπλήσια καὶ ἀντέλεγον, ἀπεκρίναντο τάδε.",
+     "fi": "Ateenalaiset vetäytyivät neuvottelusta. Meloslaiset jäivät keskenään, ja kun he päätyivät suunnilleen samaan kuin mitä olivat vastaväitteissäänkin esittäneet, he vastasivat näin:",
+     "en": "And the Athenians withdrew from the discussion; and the Melians, left to themselves, since their resolve was much the same as what they had been maintaining in reply, answered as follows:"
+    },
+    {
+     "id": "5.112.2",
+     "viite": "Thuc. 5.112.2",
+     "alku": "‘οὔτε ἄλλα δοκεῖ ἡμῖν ἢ ἅπερ καὶ τὸ πρῶτον, ὦ Ἀθηναῖοι, οὔτ’ ἐν ὀλίγῳ χρόνῳ πόλεως ἑπτακόσια ἔτη ἤδη οἰκουμένης τὴν ἐλευθερίαν ἀφαιρησόμεθα, ἀλλὰ τῇ τε μέχρι τοῦδε σῳζούσῃ τύχῃ ἐκ τοῦ θείου αὐτὴν καὶ τῇ ἀπὸ τῶν ἀνθρώπων καὶ Λακεδαιμονίων τιμωρίᾳ πιστεύοντες πειρασόμεθα σῴζεσθαι.",
+     "fi": "– Kantamme ei ole muu kuin alun perinkään, ateenalaiset, emmekä me lyhyessä hetkessä riistä vapautta kaupungilta, joka on ollut asuttuna jo seitsemänsataa vuotta, vaan luotamme jumaluudesta (τὸ θεῖον) tulevaan onneen (τύχη), joka on varjellut kaupunkia tähän asti, sekä ihmisiltä, nimittäin lakedaimonilaisilta, tulevaan apuun ja yritämme pelastua (σῴζεσθαι).",
+     "en": "“Our view is no other than it was at first, Athenians, nor shall we in a short moment take away the freedom of a city that has now been inhabited for seven hundred years; rather, trusting in the fortune (τύχη) from the divine (τὸ θεῖον) which has preserved (σῴζειν) it until now, and in the help that comes from men, namely the Lacedaemonians, we shall try to save ourselves."
+    },
+    {
+     "id": "5.112.3",
+     "viite": "Thuc. 5.112.3",
+     "alku": "προκαλούμεθα δὲ ὑμᾶς φίλοι μὲν εἶναι, πολέμιοι δὲ μηδετέροις, καὶ ἐκ τῆς γῆς ἡμῶν ἀναχωρῆσαι σπονδὰς ποιησαμένους αἵτινες δοκοῦσιν ἐπιτήδειοι εἶναι ἀμφοτέροις.’",
+     "fi": "Ehdotamme teille, että olemme ystäviänne emmekä kummankaan vihollisia ja että te vetäydytte maastamme solmittuanne sellaisen sopimuksen (σπονδαί), joka näyttää kummallekin soveliaalta.",
+     "en": "“We propose to you that we be friends, and enemies to neither side, and that you withdraw from our land after making such a treaty as seems suitable to both.”"
+    }
+   ]
+  },
+  {
+   "luku": "5.113",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "5.113.1",
+     "viite": "Thuc. 5.113.1",
+     "alku": "οἱ μὲν δὴ Μήλιοι τοσαῦτα ἀπεκρίναντο· οἱ δὲ Ἀθηναῖοι διαλυόμενοι ἤδη ἐκ τῶν λόγων ἔφασαν ‘ἀλλ’ οὖν μόνοι γε ἀπὸ τούτων τῶν βουλευμάτων, ὡς ἡμῖν δοκεῖτε, τὰ μὲν μέλλοντα τῶν ὁρωμένων σαφέστερα κρίνετε, τὰ δὲ ἀφανῆ τῷ βούλεσθαι ὡς γιγνόμενα ἤδη θεᾶσθε, καὶ Λακεδαιμονίοις καὶ τύχῃ καὶ ἐλπίσι πλεῖστον δὴ παραβεβλημένοι καὶ πιστεύσαντες πλεῖστον καὶ σφαλήσεσθε.’",
+     "fi": "Tämän verran meloslaiset vastasivat. Ateenalaiset, jotka olivat jo lähdössä neuvotteluista, sanoivat: – No, näiden päätöstenne perusteella näyttää meistä siltä, että te olette ainoat, jotka pitävät tulevaa selvempänä kuin sitä, mikä on silmien edessä, ja jotka katselevat näkymätöntä jo tapahtuvana, koska toivovat sitä. Olette panneet lakedaimonilaisten, onnen (τύχη) ja toiveiden (ἐλπίς) varaan kaikkein eniten ja luottaneet niihin eniten, ja niin tulette myös kaatumaan pahimmin.",
+     "en": "That, then, was the Melians' answer. The Athenians, now breaking off the discussion, said: “Well then, to judge from these resolutions, you alone, as it seems to us, judge what is to come to be clearer than what you see before you, and by wishing it you behold what is unseen as already happening; and as you have staked most and trusted most on Lacedaemonians, fortune (τύχη) and hopes (ἐλπίς), so too you will fall most completely.”"
+    }
+   ]
+  },
+  {
+   "luku": "5.114",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "5.114.1",
+     "viite": "Thuc. 5.114.1",
+     "alku": "καὶ οἱ μὲν Ἀθηναίων πρέσβεις ἀνεχώρησαν ἐς τὸ στράτευμα· οἱ δὲ στρατηγοὶ αὐτῶν, ὡς οὐδὲν ὑπήκουον οἱ Μήλιοι, πρὸς πόλεμον εὐθὺς ἐτρέποντο καὶ διελόμενοι κατὰ πόλεις περιετείχισαν κύκλῳ τοὺς Μηλίους.",
+     "fi": "Ateenalaisten lähettiläät palasivat sotajoukon luo. Kun meloslaiset eivät alistuneet mihinkään, ateenalaisten strategit ryhtyivät heti sotatoimiin, jakoivat työn kaupungeittain ja rakensivat piiritysmuurin meloslaisten ympärille.",
+     "en": "And the envoys of the Athenians returned to the army; and their generals, since the Melians would not submit at all, turned at once to war and, dividing the work among the cities, built a wall all round the Melians."
+    },
+    {
+     "id": "5.114.2",
+     "viite": "Thuc. 5.114.2",
+     "alku": "καὶ ὕστερον φυλακὴν σφῶν τε αὐτῶν καὶ τῶν ξυμμάχων καταλιπόντες οἱ Ἀθηναῖοι καὶ κατὰ γῆν καὶ κατὰ θάλασσαν ἀνεχώρησαν τῷ πλέονι τοῦ στρατοῦ. οἱ δὲ λειπόμενοι παραμένοντες ἐπολιόρκουν τὸ χωρίον.",
+     "fi": "Myöhemmin ateenalaiset jättivät sinne omaa ja liittolaisten väkeä vartioon sekä maalle että merelle ja vetäytyivät pääosalla sotajoukostaan. Jäljelle jääneet pysyivät paikalla ja piirittivät paikkaa.",
+     "en": "Later the Athenians left a guard of their own men and of the allies, by both land and sea, and withdrew with the greater part of the army. Those who were left stayed on and besieged the place."
+    }
+   ]
+  },
+  {
+   "luku": "5.115",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "5.115.1",
+     "viite": "Thuc. 5.115.1",
+     "alku": "καὶ Ἀργεῖοι κατὰ τὸν χρόνον τὸν αὐτὸν ἐσβαλόντες ἐς τὴν Φλειασίαν καὶ λοχισθέντες ὑπό τε Φλειασίων καὶ τῶν σφετέρων φυγάδων διεφθάρησαν ὡς ὀγδοήκοντα.",
+     "fi": "Samoihin aikoihin argoslaiset hyökkäsivät Fleiuksen alueelle, joutuivat fleiuslaisten ja omien maanpakolaistensa väijytykseen ja menettivät noin kahdeksankymmentä miestä.",
+     "en": "About the same time the Argives invaded Phliasian territory and, ambushed by the Phliasians and their own exiles, lost about eighty men."
+    },
+    {
+     "id": "5.115.2",
+     "viite": "Thuc. 5.115.2",
+     "alku": "καὶ οἱ ἐκ τῆς Πύλου Ἀθηναῖοι Λακεδαιμονίων πολλὴν λείαν ἔλαβον· καὶ Λακεδαιμόνιοι δι’ αὐτὸ τὰς μὲν σπονδὰς οὐδ’ ὣς ἀφέντες ἐπολέμουν αὐτοῖς, ἐκήρυξαν δὲ εἴ τις βούλεται παρὰ σφῶν Ἀθηναίους λῄζεσθαι.",
+     "fi": "Pyloksessa olevat ateenalaiset ottivat lakedaimonilaisilta paljon saalista. Lakedaimonilaiset eivät senkään vuoksi sanoneet irti sopimusta (σπονδαί) ja ryhtyneet sotaan heitä vastaan, mutta kuuluttivat, että kuka tahansa heidän puoleltaan sai halutessaan ryöstää ateenalaisia.",
+     "en": "And the Athenians at Pylos took much plunder from the Lacedaemonians; and the Lacedaemonians, on account of this, did not even so renounce the treaty and go to war with them, but proclaimed that anyone on their side who wished might plunder the Athenians."
+    },
+    {
+     "id": "5.115.3",
+     "viite": "Thuc. 5.115.3",
+     "alku": "καὶ Κορίνθιοι ἐπολέμησαν ἰδίων τινῶν διαφορῶν ἕνεκα τοῖς Ἀθηναίοις· οἱ δ’ ἄλλοι Πελοποννήσιοι ἡσύχαζον.",
+     "fi": "Korinttilaisetkin ryhtyivät joidenkin omien riitojensa vuoksi sotaan ateenalaisia vastaan; muut peloponnesolaiset pysyivät rauhassa.",
+     "en": "The Corinthians also went to war with the Athenians on account of some private differences; the rest of the Peloponnesians kept quiet."
+    },
+    {
+     "id": "5.115.4",
+     "viite": "Thuc. 5.115.4",
+     "alku": "εἷλον δὲ καὶ οἱ Μήλιοι τῶν Ἀθηναίων τοῦ περιτειχίσματος τὸ κατὰ τὴν ἀγορὰν προσβαλόντες νυκτός, καὶ ἄνδρας τε ἀπέκτειναν καὶ ἐσενεγκάμενοι σῖτόν τε καὶ ὅσα πλεῖστα ἐδύναντο χρήσιμα ἀναχωρήσαντες ἡσύχαζον· καὶ οἱ Ἀθηναῖοι ἄμεινον τὴν φυλακὴν τὸ ἔπειτα παρεσκευάζοντο. καὶ τὸ θέρος ἐτελεύτα.",
+     "fi": "Meloslaisetkin valtasivat yöllisellä hyökkäyksellä sen osan ateenalaisten piiritysmuurista, joka oli torin kohdalla, surmasivat miehiä, veivät sisään viljaa ja kaikkea hyödyllistä niin paljon kuin pystyivät, vetäytyivät takaisin ja pysyivät aloillaan. Ateenalaiset järjestivät vartioinnin vastedes paremmin. Ja kesä päättyi.",
+     "en": "The Melians also took the part of the Athenians' encircling wall opposite the agora, attacking it by night; they killed some men, brought in grain and as many useful supplies as they could, and then withdrew and kept quiet; and the Athenians thereafter kept a better watch. And the summer ended."
+    }
+   ]
+  },
+  {
+   "luku": "5.116",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "5.116.1",
+     "viite": "Thuc. 5.116.1",
+     "alku": "τοῦ δ’ ἐπιγιγνομένου χειμῶνος Λακεδαιμόνιοι μελλήσαντες ἐς τὴν Ἀργείαν στρατεύειν, ὡς αὐτοῖς τὰ διαβατήρια [ἱερὰ ἐν τοῖς ὁρίοις] οὐκ ἐγίγνετο, ἀνεχώρησαν. καὶ Ἀργεῖοι διὰ τὴν ἐκείνων μέλλησιν τῶν ἐν τῇ πόλει τινὰς ὑποπτεύσαντες τοὺς μὲν ξυνέλαβον, οἱ δ’ αὐτοὺς καὶ διέφυγον.",
+     "fi": "Seuraavana talvena lakedaimonilaiset aikoivat tehdä sotaretken Argoksen alueelle, mutta kun rajanylitysuhrit [uhrit rajalla] eivät olleet heille suotuisat, he kääntyivät takaisin. Argoslaiset alkoivat tämän aikeen vuoksi epäillä eräitä kaupunkilaisiaan; osan he pidättivät, osa taas pääsi heiltä pakoon.",
+     "en": "The following winter the Lacedaemonians were about to march into Argive territory, but when the sacrifices for crossing the frontier [offerings at the borders] did not prove favourable to them, they withdrew. And the Argives, because of that intended move of theirs, came to suspect certain men in the city; some they arrested, while others escaped them."
+    },
+    {
+     "id": "5.116.2",
+     "viite": "Thuc. 5.116.2",
+     "alku": "καὶ οἱ Μήλιοι περὶ τοὺς αὐτοὺς χρόνους αὖθις καθ’ ἕτερόν τι τοῦ περιτειχίσματος εἷλον τῶν Ἀθηναίων, παρόντων οὐ πολλῶν τῶν φυλάκων.",
+     "fi": "Samoihin aikoihin meloslaiset valtasivat jälleen toisesta kohdasta osan ateenalaisten piiritysmuurista, kun vartijoita ei ollut paikalla monta.",
+     "en": "About the same time the Melians again took another part of the Athenians' encircling wall, where not many of the guards were present."
+    },
+    {
+     "id": "5.116.3",
+     "viite": "Thuc. 5.116.3",
+     "alku": "καὶ ἐλθούσης στρατιᾶς ὕστερον ἐκ τῶν Ἀθηνῶν ἄλλης, ὡς ταῦτα ἐγίγνετο, ἧς ἦρχε Φιλοκράτης ὁ Δημέου, καὶ κατὰ κράτος ἤδη πολιορκούμενοι, γενομένης καὶ προδοσίας τινός, ἀφ’ ἑαυτῶν ξυνεχώρησαν τοῖς Ἀθηναίοις ὥστε ἐκείνους περὶ αὐτῶν βουλεῦσαι.",
+     "fi": "Kun tämän johdosta Ateenasta tuli myöhemmin toinen sotajoukko, jota johti Filokrates, Demeaan poika, ja meloslaisia piiritettiin nyt täydellä voimalla ja ⟦?: lisäksi tapahtui jonkinlainen petos, he antautuivat omasta aloitteestaan | lisäksi omien joukosta tapahtui jonkinlainen petos, he antautuivat⟧ ateenalaisille sillä ehdolla, että nämä päättäisivät heidän kohtalostaan.",
+     "en": "Afterwards, in consequence of these events, another force came from Athens, commanded by Philocrates son of Demeas; and the Melians, now besieged in full force, and ⟦?: some treachery having also occurred, of their own accord came to terms | some treachery from among themselves having also occurred, came to terms⟧ with the Athenians, on condition that the Athenians should decide about them."
+    },
+    {
+     "id": "5.116.4",
+     "viite": "Thuc. 5.116.4",
+     "alku": "οἱ δὲ ἀπέκτειναν Μηλίων ὅσους ἡβῶντας ἔλαβον, παῖδας δὲ καὶ γυναῖκας ἠνδραπόδισαν· τὸ δὲ χωρίον αὐτοὶ ᾤκισαν, ἀποίκους ὕστερον πεντακοσίους πέμψαντες.",
+     "fi": "Ateenalaiset surmasivat kaikki aikuiset meloslaismiehet, jotka saivat käsiinsä, ja orjuuttivat lapset ja naiset. Paikan he asuttivat itse lähettämällä sinne myöhemmin viisisataa siirtokuntalaista (ἄποικος).",
+     "en": "They killed all the Melian men of military age whom they captured, and enslaved the children and women; the place they settled themselves, later sending out five hundred colonists."
+    }
+   ]
+  }
+ ]
+}

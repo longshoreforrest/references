@@ -1,0 +1,68 @@
+{
+ "teos": "augustinus/de-civitate-dei",
+ "nimi": {
+  "alku": "De civitate Dei",
+  "la": "De civitate Dei",
+  "fi": "Jumalan valtio",
+  "en": "The City of God",
+  "lyhenne": "Aug. Civ.",
+  "lyhenne_fi": "Aug. Civ."
+ },
+ "tekijä": {
+  "alku": "Aurelius Augustinus",
+  "la": "Aurelius Augustinus",
+  "fi": "Augustinus",
+  "en": "Augustine"
+ },
+ "alkukieli": "lat",
+ "lisenssi": "CC BY-SA 4.0",
+ "lähde": {
+  "editio": {
+   "nimi": "Sancti Aureli Augustini Opera",
+   "toimittaja": "Emmanuel Hoffmann",
+   "kustantaja": "F. Tempsky",
+   "paikka": "Prague",
+   "vuosi": "1899-1900",
+   "sarja": "Corpus scriptorum ecclesiasticorum Latinorum",
+   "nide": "Sectio V, Pars I-II"
+  },
+  "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa003/stoa0040.stoa003.opp-lat3.xml",
+  "repo": "OpenGreekAndLatin/csel-dev",
+  "commit": "2813e3a52b4206df0324299e5110e5bd0d95cee4",
+  "polku": "data/stoa0040/stoa003/stoa0040.stoa003.opp-lat3.xml",
+  "urn": "urn:cts:latinLit:stoa0040.stoa003.opp-lat3",
+  "haettu": "2026-12-23",
+  "lisenssi": "CC-BY-SA-4.0",
+  "sha256": "ee65f8941721f4ccb9425ea90412581334c075238102986c9978fda503a716f4"
+ },
+ "luvut": [
+  {
+   "luku": "15.22",
+   "otsikko": {
+    "fi": "Jumalan poikien lankeaminen",
+    "en": "The fall of the sons of God"
+   },
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "15.22",
+     "viite": "Civ. 15.22",
+     "alku": "Hoc itaque libero uoluntatis arbitrio genere humano progrediente adque crescente facta est permixtio et iniquitate participata quaedam utriusque confusio ciuitatis. Quod malum a sexu femineo causam rursus inuenit; non quidem illo modo quo ab initio (non enim cuiusquam etiam tunc fallacia seductae illae feminae persuaserunt peccatum uiris); sed ab initio quae prauis moribus fuerant in terrena ciuitate, id est in terrigenarum societate, amatae sunt a filiis Dei, ciuibus scilicet peregrinantis in hoc saeculo alterius ciuitatis, propter pulchritudinem corporis. Quod bonum Dei quidem donum est; sed propterea id largitur etiam malis, ne magnum bonum uideatur bonis. Deserto itaque bono magno et bonorum proprio lapsus est factus ad bonum minimum, non bonis proprium, sed bonis malisque commune; ac sic filii Dei filiarum hominum amore sunt capti, adque ut eis coniugibus fruerentur, in mores societatis terrigenae defluxerunt, deserta pietate, quam in sancta societate seruabant. Sic enim corporis pulchritudo, a Deo quidem factum, sed temporale carnale infimum bonum, male amatur postposito Deo, aeterno interno sempiterno bono, quem ad modum iustitia deserta et aurum amatur ab auaris, nullo peccato auri, sed hominis. Ita se habet omnis creatura. Cum enim bona sit, et bene amari potest et male: bene scilicet ordine custodito, male ordine perturbato. Quod in laude quadam Cerei breuiter uersibus dixi: Haec tua sunt, bona sunt, quia tu bonus ista creasti. / Nil nostrum est in eis, nisi quod peccamus amantes / Ordine neglecto pro te, quod conditur abs te. Creator autem si ueraciter ametur, hoc est si ipse, non aliud pro illo quod non est ipse, ametur, male amari non potest. Nam et amor ipse ordinate amandus est, quo bene amatur quod amandum est, ut sit in nobis metus qua uiuitur bene. Unde mihi uidetur, quod definitio breuis et uera uirtutis ordo est amoris; propter quod in sancto cantico canticorum cantat sponsa Christi, ciuitas Dei: Ordinate in me caritatem. Huius igitur caritatis, hoc est dilectionis et amoris, ordine perturbato Deum filii Dei neglexerunt et filias hominum dilexerunt. Quibus duobus nominibus satis ciuitas utraque discernitur. Neque enim et illi non erant filii hominum per naturam; sed aliud nomen coeperant habere per gratiam. Nam in eadem scriptura, ubi dicti sunt dilexisse filias hominum filii Dei, idem dicti sunt etiam angeli Dei. Unde illos multi putant non homines fuisse, sed angelos.",
+     "fi": "Kun siis ihmissuku eteni ja kasvoi tämän tahdon vapaan ratkaisuvallan (liberum arbitrium) varassa, molemmat kaupungit (civitas) sekoittuivat toisiinsa ja, kun vääryyteen osallistuttiin yhdessä, tavallaan sulivat yhteen. Tämä paha sai jälleen alkusyynsä naissukupuolesta; ei tosin samalla tavalla kuin alussa (sillä nuo naiset eivät taivutelleet miehiä syntiin siten, että joku olisi silloinkin ensin vietellyt heidät petoksellaan), vaan naisia, jotka olivat alusta alkaen olleet tavoiltaan turmeltuneita maallisessa kaupungissa, toisin sanoen maasta syntyneiden yhteisössä, rakastivat ruumiin kauneuden (pulchritudo) tähden Jumalan pojat, siis sen toisen kaupungin kansalaiset, joka vaeltaa tässä maailmanajassa muukalaisena. Tämä hyvä (bonum) on kyllä Jumalan lahja; mutta hän suo sitä myös pahoille juuri siksi, ettei se näyttäisi hyvistä suurelta hyvältä. Niinpä suuri ja hyville ominainen hyvä hylättiin ja langettiin vähäisimpään hyvään, joka ei ole ominaista hyville vaan yhteistä hyville ja pahoille; ja näin rakkaus (amor) ihmisten tyttäriin sai Jumalan pojat valtaansa, ja saadakseen nauttia heistä puolisoinaan he vajosivat maasta syntyneen yhteisön tapoihin ja hylkäsivät hurskauden, jota he olivat pyhässä yhteisössä vaalineet. Sillä näin ruumiin kauneutta, joka on kyllä Jumalan tekemä mutta ajallinen, lihallinen ja alin hyvä, rakastetaan väärin, kun se asetetaan Jumalan edelle, joka on ikuinen, sisäinen ja iankaikkinen hyvä; samalla tavoin ahneet rakastavat kultaakin oikeudenmukaisuuden (iustitia) hylättyään, eikä synti ole kullan vaan ihmisen. Näin on jokaisen luodun laita. Koska se näet on hyvä, sitä voidaan rakastaa sekä oikein että väärin: oikein silloin, kun järjestys (ordo) säilyy, väärin silloin, kun järjestys järkkyy. Tämän olen sanonut lyhyesti säkein eräässä Kynttilän ylistyksessä: ”Nämä ovat sinun, ne ovat hyviä, koska sinä, joka olet hyvä, olet ne luonut. / Niissä ei ole mitään meidän omaamme paitsi se, että teemme syntiä, kun rakastamme / järjestyksestä piittaamatta sinun sijastasi sitä, minkä sinä luot.” Mutta jos Luojaa rakastetaan todella, toisin sanoen jos rakastetaan häntä itseään eikä hänen sijastaan jotakin muuta, mikä ei ole hän, häntä ei voida rakastaa väärin. Sillä itse rakkauttakin, jolla rakastetaan oikein sitä, mitä on rakastettava, on rakastettava järjestyksen mukaisesti, jotta meissä olisi hyve (virtus), jonka avulla eletään hyvin. Siksi hyveen lyhyt ja tosi määritelmä on nähdäkseni: rakkauden järjestys (ordo amoris). Tämän vuoksi Kristuksen morsian, Jumalan kaupunki, laulaa pyhässä Laulujen laulussa: ”Järjestäkää minussa rakkaus (caritas).” Kun siis tämän rakkauden (caritas), toisin sanoen kiintymyksen (dilectio) ja rakkauden (amor), järjestys oli järkkynyt, Jumalan pojat jättivät Jumalan huomiotta ja kiintyivät (diligere) ihmisten tyttäriin. Nämä kaksi nimeä riittävät erottamaan kaupungit toisistaan. Eivät nimittäin hekään olleet luonnoltaan muuta kuin ihmisten poikia; mutta armosta he olivat alkaneet kantaa toista nimeä. Sillä samassa kirjoituksessa, jossa Jumalan poikien sanotaan kiintyneen ihmisten tyttäriin, heitä sanotaan myös Jumalan enkeleiksi. Tästä syystä monet arvelevat, etteivät he olleet ihmisiä vaan enkeleitä.",
+     "en": "So, as the human race advanced and grew with this free choice of the will (liberum arbitrium), there came about a mingling and, through shared iniquity, a kind of confusion of the two cities (civitas). This evil again found its cause in the female sex; not, to be sure, in the same way as at the beginning (for it was not as women who had then too been led astray by someone’s deceit that those women persuaded the men to sin); rather, women who from the beginning had been of depraved ways in the earthly city, that is, in the society of the earthborn, were loved by the sons of God, that is, by citizens of the other city, which is a pilgrim in this age, on account of the beauty (pulchritudo) of the body. This good (bonum) is indeed a gift of God; but he bestows it on the bad as well, for this reason: that it may not seem a great good to the good. And so, a great good, one proper to the good, having been abandoned, a fall took place to the least good, one not proper to the good but common to the good and the bad; and thus the sons of God were captivated by love (amor) of the daughters of men, and, in order to enjoy them as wives, they sank down into the ways of the earthborn society, abandoning the piety which they used to keep in the holy society. For in this way the beauty of the body, a thing indeed made by God, but a temporal, carnal, lowest good, is loved badly when God, the eternal, inward, everlasting good, is put after it, just as, when justice is abandoned, gold too is loved by the greedy, the sin being not the gold’s but the man’s. So it is with every created thing. For since it is good, it can be loved both well and badly: well, that is, when order (ordo) is kept, badly when order is disturbed. This I said briefly in verse in a certain praise of the Candle: “These things are yours, they are good, because you, who are good, created them. / Nothing in them is ours, except that we sin in loving, / with order neglected, in place of you, what is made by you.” But the Creator, if he is truly loved, that is, if he himself is loved and not something else in his place which is not he, cannot be loved badly. For love itself too must be loved in an ordered way, the love by which what ought to be loved is loved well, so that there may be in us the virtue (virtus) by which one lives well. Hence it seems to me that a brief and true definition of virtue is: the order of love (ordo amoris); which is why in the holy Song of Songs the bride of Christ, the city of God, sings: “Set charity in order in me.” It was, then, with the order of this charity (caritas), that is, of affection (dilectio) and love (amor), disturbed that the sons of God neglected God and loved (diligere) the daughters of men. By these two names the two cities are sufficiently distinguished. For it is not that they too were not sons of men by nature; but they had begun to have another name by grace. For in the same Scripture where the sons of God are said to have loved the daughters of men, the same are also called angels of God. Hence many think that they were not men but angels."
+    }
+   ]
+  }
+ ]
+}

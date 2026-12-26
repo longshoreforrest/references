@@ -1,0 +1,138 @@
+{
+ "sivusto": "references",
+ "lisenssi": "CC BY-SA 4.0",
+ "teokset": {
+  "thukydides/peloponnesolaissota": {
+   "kohtia": 89,
+   "kohtia_teoksessa": 3587,
+   "sisältö_sha256": "80aa1684bef4cd619353f5fe4cc77cde390ce61685015c28668d7c63ec2267c2",
+   "pdf_sha256": "80aa1684bef4cd619353f5fe4cc77cde390ce61685015c28668d7c63ec2267c2"
+  },
+  "kungfutse/keskustelut": {
+   "kohtia": 4,
+   "kohtia_teoksessa": 501,
+   "sisältö_sha256": "b3af52ba52535519995e99f99707c581580c8be4592bb1d09712353a740c9962",
+   "pdf_sha256": "b3af52ba52535519995e99f99707c581580c8be4592bb1d09712353a740c9962"
+  },
+  "platon/sokrateen-puolustuspuhe": {
+   "kohtia": 34,
+   "kohtia_teoksessa": 125,
+   "sisältö_sha256": "d2534b526ea8eb3cc1ea6a174d64dbfff8bf77c67d04623527108fc7d996df9f",
+   "pdf_sha256": "d2534b526ea8eb3cc1ea6a174d64dbfff8bf77c67d04623527108fc7d996df9f"
+  },
+  "platon/euthyfron": {
+   "kohtia": 70,
+   "kohtia_teoksessa": 70,
+   "sisältö_sha256": "7b5816016158edc931dfa4dc5267b49f93d70b840dc58459b1402b66215fa155",
+   "pdf_sha256": "7b5816016158edc931dfa4dc5267b49f93d70b840dc58459b1402b66215fa155"
+  },
+  "platon/gorgias": {
+   "kohtia": 40,
+   "kohtia_teoksessa": 404,
+   "sisältö_sha256": "feeaf670907b477f9fd89e966d387a583130dd1aa387518b5b107ea5f4d73c9f",
+   "pdf_sha256": "feeaf670907b477f9fd89e966d387a583130dd1aa387518b5b107ea5f4d73c9f"
+  },
+  "platon/menon": {
+   "kohtia": 25,
+   "kohtia_teoksessa": 151,
+   "sisältö_sha256": "b0f482709668491588f57a4f428c7323ea4215c8692bc871f44903b6375ba760",
+   "pdf_sha256": "b0f482709668491588f57a4f428c7323ea4215c8692bc871f44903b6375ba760"
+  },
+  "platon/valtio": {
+   "kohtia": 1355,
+   "kohtia_teoksessa": 1355,
+   "sisältö_sha256": "4287a392dfdcbe43ac6e8eebff85bb8df4433802bc2751e758cc689889bc41ca",
+   "pdf_sha256": "4287a392dfdcbe43ac6e8eebff85bb8df4433802bc2751e758cc689889bc41ca"
+  },
+  "platon/faidros": {
+   "kohtia": 65,
+   "kohtia_teoksessa": 261,
+   "sisältö_sha256": "edc540df4a36f38464f223e374c22753accc6d7646e902df950fa73638e813bb",
+   "pdf_sha256": "edc540df4a36f38464f223e374c22753accc6d7646e902df950fa73638e813bb"
+  },
+  "ksenofon/oikonomikos": {
+   "kohtia": 397,
+   "kohtia_teoksessa": 397,
+   "sisältö_sha256": "afbf3a272bdfc7f5116084866295e86713372783484459684110180fb56e3f5d",
+   "pdf_sha256": "afbf3a272bdfc7f5116084866295e86713372783484459684110180fb56e3f5d"
+  },
+  "platon/valtiomies": {
+   "kohtia": 20,
+   "kohtia_teoksessa": 272,
+   "sisältö_sha256": "542d475e8d6d8ebd9ece7eb7d97ca4e4bb4c6b4537a664a7ba2a63946abb188d",
+   "pdf_sha256": "542d475e8d6d8ebd9ece7eb7d97ca4e4bb4c6b4537a664a7ba2a63946abb188d"
+  },
+  "platon/filebos": {
+   "kohtia": 20,
+   "kohtia_teoksessa": 282,
+   "sisältö_sha256": "8b8cb86fca23c50bbf092d4658062ee5259aedc25d1f1124750a7a512f27782c",
+   "pdf_sha256": "8b8cb86fca23c50bbf092d4658062ee5259aedc25d1f1124750a7a512f27782c"
+  },
+  "aristoteles/tulkinnasta": {
+   "kohtia": 16,
+   "kohtia_teoksessa": 125,
+   "sisältö_sha256": "280bc7bbc5639fd5cbbed3387fe1c031f8a21235b161aeeb69086bf154fa85e4",
+   "pdf_sha256": "280bc7bbc5639fd5cbbed3387fe1c031f8a21235b161aeeb69086bf154fa85e4"
+  },
+  "aristoteles/retoriikka": {
+   "kohtia": 58,
+   "kohtia_teoksessa": 954,
+   "sisältö_sha256": "081ece8695a7945ece1bd774303f6e96cd77b1cedc9e6f5365af73da773ab9e8",
+   "pdf_sha256": "081ece8695a7945ece1bd774303f6e96cd77b1cedc9e6f5365af73da773ab9e8"
+  },
+  "aristoteles/nikomakhoksen-etiikka": {
+   "kohtia": 160,
+   "kohtia_teoksessa": 1264,
+   "sisältö_sha256": "6b63d8dcefcd7aaf1195c3b08de0e43112b19c9ca98aaf7c08e83fc823013e77",
+   "pdf_sha256": "6b63d8dcefcd7aaf1195c3b08de0e43112b19c9ca98aaf7c08e83fc823013e77"
+  },
+  "aristoteles/politiikka": {
+   "kohtia": 182,
+   "kohtia_teoksessa": 1399,
+   "sisältö_sha256": "9f95e19d31973321f6c72c1c5fa03c2d7e84317233f7873a159a5d175715a265",
+   "pdf_sha256": "9f95e19d31973321f6c72c1c5fa03c2d7e84317233f7873a159a5d175715a265"
+  },
+  "aristoteles/metafysiikka": {
+   "kohtia": 16,
+   "kohtia_teoksessa": 1615,
+   "sisältö_sha256": "6cb5a4493e56567390715557aaba0ba8f0dc575c90f6c99a58a589dc1dfd5da3",
+   "pdf_sha256": "6cb5a4493e56567390715557aaba0ba8f0dc575c90f6c99a58a589dc1dfd5da3"
+  },
+  "upanisadit/katha": {
+   "kohtia": 7,
+   "kohtia_teoksessa": 120,
+   "sisältö_sha256": "7c6428d836cc9d4a2a1e3f0a920c5f6351c929046b5a0b1137d2b9d793495d66",
+   "pdf_sha256": "7c6428d836cc9d4a2a1e3f0a920c5f6351c929046b5a0b1137d2b9d793495d66"
+  },
+  "cicero/de-finibus": {
+   "kohtia": 10,
+   "kohtia_teoksessa": 443,
+   "sisältö_sha256": "124a0f39151918c475b077888ab954a8afc7c4a374da452650c1f57edac21a0e",
+   "pdf_sha256": "124a0f39151918c475b077888ab954a8afc7c4a374da452650c1f57edac21a0e"
+  },
+  "cicero/de-officiis": {
+   "kohtia": 28,
+   "kohtia_teoksessa": 371,
+   "sisältö_sha256": "678238d25a0d8641c95e9ec5ea69a77689103a67b655715e13be1f4c02ef1b25",
+   "pdf_sha256": "678238d25a0d8641c95e9ec5ea69a77689103a67b655715e13be1f4c02ef1b25"
+  },
+  "ovidius/muodonmuutoksia": {
+   "kohtia": 14,
+   "kohtia_teoksessa": 1451,
+   "sisältö_sha256": "3e43d529d931535b121fb763406620d8be4528cf58da57e7c8a51f9c8c538db6",
+   "pdf_sha256": "3e43d529d931535b121fb763406620d8be4528cf58da57e7c8a51f9c8c538db6"
+  },
+  "corpus-iuris/digesta": {
+   "kohtia": 6,
+   "kohtia_teoksessa": 6,
+   "sisältö_sha256": "0ee0ceef9c6fd82457cf3857d05f0bf10942bcd6aa125ed1a5390f2d3e101921",
+   "pdf_sha256": "0ee0ceef9c6fd82457cf3857d05f0bf10942bcd6aa125ed1a5390f2d3e101921"
+  },
+  "augustinus/de-civitate-dei": {
+   "kohtia": 1,
+   "kohtia_teoksessa": 664,
+   "sisältö_sha256": "c64b3e0b14c60053e04cab42075946d84524ecc37779326d12c80d29cb3c5bec",
+   "pdf_sha256": "c64b3e0b14c60053e04cab42075946d84524ecc37779326d12c80d29cb3c5bec"
+  }
+ }
+}

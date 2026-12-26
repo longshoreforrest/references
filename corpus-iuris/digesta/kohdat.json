@@ -1,0 +1,103 @@
+{
+ "teos": "corpus-iuris/digesta",
+ "nimi": {
+  "alku": "Digesta (Pandectae)",
+  "la": "Digesta Iustiniani",
+  "fi": "Digesta",
+  "en": "The Digest of Justinian",
+  "lyhenne": "Dig.",
+  "lyhenne_fi": "Dig."
+ },
+ "tekijä": {
+  "alku": "Iulius Paulus",
+  "la": "Iulius Paulus",
+  "fi": "Julius Paulus",
+  "en": "Julius Paulus"
+ },
+ "alkukieli": "lat",
+ "lisenssi": "CC BY-SA 4.0",
+ "lähde": {
+  "editio": {
+   "nimi": "Cuerpo del derecho civil romano, a doble texto (Corpus iuris civilis), Primera parte, tomo I",
+   "toimittaja": "Moritz ja Albert Kriegel (latinankielinen teksti); Ildefonso García del Corral",
+   "kustantaja": "Jaime Molinas",
+   "paikka": "Barcelona",
+   "vuosi": "1889",
+   "sarja": "ei tiedossa",
+   "nide": "P1T1"
+  },
+  "url": "https://la.wikisource.org/w/index.php?title=Pagina%3ACuerpo_del_derecho_civil_romano_a_doble_texto_%28IA_cuerpodelderechocivilromanoP1T1%29.pdf/913&oldid=265005&action=raw",
+  "repo": null,
+  "commit": null,
+  "polku": null,
+  "urn": "ei tiedossa",
+  "haettu": "2026-12-23",
+  "lisenssi": "CC-BY-SA-4.0",
+  "sha256": "5c49162f504d25b1e2d7dbeddd0c24dcec56278a034e0e0ef613b6474b9ddb3f"
+ },
+ "luvut": [
+  {
+   "luku": "17.1",
+   "otsikko": {
+    "fi": "Toimeksiannon rajat",
+    "en": "The limits of a mandate"
+   },
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "17.1.5.pr",
+     "viite": "Dig. 17.1.5.pr",
+     "alku": "Diligenter igitur fines mandati custodiendi sunt; nam qui excessit, aliud quid facere videtur.",
+     "fi": "Toimeksiannon rajoja (fines mandati) on siis noudatettava tarkasti; sillä sen, joka on ne ylittänyt, katsotaan tekevän jotakin muuta.",
+     "en": "The limits of the mandate (fines mandati) must therefore be carefully observed; for one who has exceeded them is regarded as doing something else."
+    },
+    {
+     "id": "17.1.5.1",
+     "viite": "Dig. 17.1.5.1",
+     "alku": "Et si susceptum non impleverit, tenetur.",
+     "fi": "Ja jos hän ei ole täyttänyt sitä, minkä on ottanut tehtäväkseen, hän on vastuussa.",
+     "en": "And if he has not carried out what he undertook, he is liable."
+    },
+    {
+     "id": "17.1.5.2",
+     "viite": "Dig. 17.1.5.2",
+     "alku": "Itaque si mandavero tibi, ut domum Seianam centum emeres, tuque Titianam emeris longe maioris pretii, centum tamen, aut etiam minoris, non videris implesse mandatum.",
+     "fi": "Jos siis olen antanut sinulle toimeksi (mandare) ostaa Seiuksen talon sadalla ja sinä olet ostanut Titiuksen talon, joka on paljon arvokkaampi, kuitenkin sadalla tai jopa halvemmalla, sinun ei katsota täyttäneen toimeksiantoa (mandatum).",
+     "en": "Thus if I have given you a mandate (mandare) to buy the Seian house for a hundred, and you have bought the Titian house, which is worth a far higher price, yet for a hundred, or even for less, you are not regarded as having carried out the mandate (mandatum)."
+    },
+    {
+     "id": "17.1.5.3",
+     "viite": "Dig. 17.1.5.3",
+     "alku": "Item si mandavero tibi, ut fundum meum centum venderes, tuque eum nonaginta vendideris, et petam fundum, non obstabit mihi exceptio, nisi et reliquum mihi, quod deest, mandatu meo, praestes, et indemnem me per omnia conserves.",
+     "fi": "Samoin jos olen antanut sinulle toimeksi (mandare) myydä maatilani sadalla ja sinä olet myynyt sen yhdeksälläkymmenellä ja minä vaadin maatilaa itselleni, vastaväite (exceptio) ei ole minulle esteenä, ellet sekä suorita minulle sitä loppuosaa, joka toimeksiannostani (mandatus) jää puuttumaan, että pidä minua kaikin puolin vahingottomana.",
+     "en": "Likewise, if I have given you a mandate (mandare) to sell my farm for a hundred, and you have sold it for ninety, and I claim the farm, no defence (exceptio) will stand in my way, unless you both make good to me the balance by which the price falls short of my mandate (mandatus), and keep me free from loss in every respect."
+    },
+    {
+     "id": "17.1.5.4",
+     "viite": "Dig. 17.1.5.4",
+     "alku": "Servo quoque dominus si praeceperit, certa summa rem vendere, ille minoris vendiderit, similiter vindicare eam dominus potest, nec ulla exceptione summoveri, nisi indemnitas ei praestetur.",
+     "fi": "Jos isäntä on käskenyt orjaansakin myymään esineen tietystä summasta ja tämä on myynyt sen halvemmalla, isäntä voi samalla tavoin vaatia sen takaisin omanaan (vindicare), eikä häntä voida torjua millään vastaväitteellä (exceptio), ellei häntä pidetä vahingottomana (indemnitas).",
+     "en": "So too with a slave: if his master has ordered him to sell a thing for a fixed sum, and he has sold it for less, the master can likewise vindicate (vindicare) it, and cannot be barred by any defence (exceptio), unless he is indemnified."
+    },
+    {
+     "id": "17.1.5.5",
+     "viite": "Dig. 17.1.5.5",
+     "alku": "Melior autem causa mandantis fieri potest, si, quum tibi mandassem, ut Stichum decem emeres, tu eum minoris emeris, vel tantidem, ut aliud quidquam servo accederet; utroque enim casu aut non ultra pretium, aut intra pretium fecisti.",
+     "fi": "Toimeksiantajan (mandans) asema voi kuitenkin tulla paremmaksi, jos olin antanut sinulle toimeksi ostaa Stichuksen kymmenellä ja sinä olet ostanut hänet halvemmalla tai samaan hintaan niin, että orjan mukana on tullut jotakin muuta lisäksi; kummassakin tapauksessa olet näet toiminut joko hintaa ylittämättä tai hinnan alle jääden.",
+     "en": "The position of the one giving the mandate (mandans), however, can be made better, if, when I had given you a mandate to buy Stichus for ten, you have bought him for less, or for the same amount on terms that something else came with the slave as an addition; for in either case you have acted either not beyond the price or within the price."
+    }
+   ]
+  }
+ ]
+}

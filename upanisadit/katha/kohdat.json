@@ -1,0 +1,110 @@
+{
+ "teos": "upanisadit/katha",
+ "nimi": {
+  "alku": "कठोपनिषद्",
+  "la": "Katha Upanishad",
+  "fi": "Katha-upanishad",
+  "en": "Katha Upanishad",
+  "lyhenne": "Kaṭha Up.",
+  "lyhenne_fi": "Kaṭha Up."
+ },
+ "tekijä": {
+  "alku": "ei tiedossa",
+  "la": "ei tiedossa",
+  "fi": "Tuntematon",
+  "en": "Anonymous"
+ },
+ "alkukieli": "san",
+ "lisenssi": "CC BY-SA 4.0",
+ "lähde": {
+  "editio": {
+   "nimi": "कठोपनिषत्",
+   "toimittaja": "ei tiedossa",
+   "kustantaja": "ei tiedossa",
+   "paikka": "ei tiedossa",
+   "vuosi": "ei tiedossa",
+   "sarja": "ei tiedossa",
+   "nide": "ei tiedossa"
+  },
+  "url": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A4%A0%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D",
+  "repo": null,
+  "commit": null,
+  "polku": null,
+  "urn": "ei tiedossa",
+  "haettu": "2026-12-26",
+  "lisenssi": "CC-BY-SA-4.0",
+  "sha256": "b6584beb9903a1639f42b98b085d032d349fab794a2378edaa2bf7807370028c"
+ },
+ "luvut": [
+  {
+   "luku": "1.3",
+   "otsikko": {
+    "fi": "Vaunuvertaus",
+    "en": "The parable of the chariot"
+   },
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "1.3.3",
+     "viite": "Kaṭha Up. 1.3.3",
+     "alku": "आत्मानँ रथिनं विद्धि शरीरँ रथमेव तु । / बुद्धिं तु सारथिं विद्धि मनः प्रग्रहमेव च ॥",
+     "fi": "Tiedä, että itse (आत्मन्, ātman) on vaunujen herra (रथिन्, rathin) ja ruumis (शरीर, śarīra) vaunut (रथ, ratha); / tiedä, että äly (बुद्धि, buddhi) puolestaan on ajaja (सारथि, sārathi) ja mieli (मनस्, manas) ohjakset (प्रग्रह, pragraha).",
+     "en": "Know the self (आत्मन्, ātman) as the master of the chariot (रथिन्, rathin), and the body (शरीर, śarīra) as the chariot (रथ, ratha); / know the intellect (बुद्धि, buddhi), in turn, as the charioteer (सारथि, sārathi), and the mind (मनस्, manas) as the reins (प्रग्रह, pragraha)."
+    },
+    {
+     "id": "1.3.4",
+     "viite": "Kaṭha Up. 1.3.4",
+     "alku": "इन्द्रियाणि हयानाहुर्विषयाँ स्तेषु गोचरान् । / आत्मेन्द्रियमनोयुक्तं भोक्तेत्याहुर्मनीषिणः ॥",
+     "fi": "Aisteja (इन्द्रिय, indriya) sanotaan hevosiksi (हय, haya) ja aistien kohteita (विषय, viṣaya) niiden kulkuteiksi; / ⟦?: sitä, joka on kytketty itseen, aisteihin ja mieleen, | itseä, joka on kytketty aisteihin ja mieleen,⟧ (आत्मेन्द्रियमनोयुक्त, ātmendriyamanoyukta) viisaat sanovat kokijaksi (भोक्तृ, bhoktṛ).",
+     "en": "The senses (इन्द्रिय, indriya), they say, are the horses (हय, haya), and the objects of sense (विषय, viṣaya) the roads they range over; / ⟦?: that which is yoked with self, senses and mind | the self yoked with senses and mind⟧ (आत्मेन्द्रियमनोयुक्त, ātmendriyamanoyukta) is “the enjoyer” (भोक्तृ, bhoktṛ), say the wise."
+    },
+    {
+     "id": "1.3.5",
+     "viite": "Kaṭha Up. 1.3.5",
+     "alku": "यस्त्वविज्ञानवान्भवत्ययुक्तेन मनसा सदा । / तस्येन्द्रियाण्यवश्यानि दुष्टाश्वा इव सारथेः ॥",
+     "fi": "Mutta kun joku on vailla ymmärrystä (अविज्ञानवत्, avijñānavat) ja hänen mielensä (मनस्, manas) on aina valjastamaton, / hänen aistinsa (इन्द्रिय, indriya) eivät tottele häntä, niin kuin kehnot hevoset eivät tottele ajajaa (सारथि, sārathi).",
+     "en": "But he who is without understanding (अविज्ञानवत्, avijñānavat), with a mind (मनस्, manas) always unyoked, / his senses (इन्द्रिय, indriya) are out of control, like bad horses for a charioteer (सारथि, sārathi)."
+    },
+    {
+     "id": "1.3.6",
+     "viite": "Kaṭha Up. 1.3.6",
+     "alku": "यस्तु विज्ञानवान्भवति युक्तेन मनसा सदा । / तस्येन्द्रियाणि वश्यानि सदश्वा इव सारथेः ॥",
+     "fi": "Mutta kun jollakulla on ymmärrystä (विज्ञानवत्, vijñānavat) ja hänen mielensä (मनस्, manas) on aina valjastettu, / hänen aistinsa (इन्द्रिय, indriya) tottelevat häntä, niin kuin hyvät hevoset tottelevat ajajaa (सारथि, sārathi).",
+     "en": "But he who has understanding (विज्ञानवत्, vijñānavat), with a mind (मनस्, manas) always yoked, / his senses (इन्द्रिय, indriya) are under control, like good horses for a charioteer (सारथि, sārathi)."
+    },
+    {
+     "id": "1.3.7",
+     "viite": "Kaṭha Up. 1.3.7",
+     "alku": "यस्त्वविज्ञानवान्भवत्यमनस्कः सदाऽशुचिः । / न स तत्पदमाप्नोति संसारं चाधिगच्छति ॥",
+     "fi": "Mutta se, joka on vailla ymmärrystä (अविज्ञानवत्, avijñānavat), jonka mieli ei ole läsnä (अमनस्क, amanaska) ja joka on aina epäpuhdas, / ei saavuta sitä sijaa (पद, pada) vaan joutuu jälleensyntymien kiertoon (संसार, saṃsāra).",
+     "en": "But he who is without understanding (अविज्ञानवत्, avijñānavat), unmindful, always impure, / does not reach that place (पद, pada), and goes on to the round of rebirth (संसार, saṃsāra)."
+    },
+    {
+     "id": "1.3.8",
+     "viite": "Kaṭha Up. 1.3.8",
+     "alku": "यस्तु विज्ञानवान्भवति समनस्कः सदा शुचिः । / स तु तत्पदमाप्नोति यस्माद्भूयो न जायते ॥",
+     "fi": "Mutta se, jolla on ymmärrystä (विज्ञानवत्, vijñānavat), jonka mieli on läsnä (समनस्क, samanaska) ja joka on aina puhdas, / hän saavuttaa sen sijan (पद, pada), josta hän ei enää synny uudelleen.",
+     "en": "But he who has understanding (विज्ञानवत्, vijñānavat), mindful, always pure, / he does reach that place (पद, pada) from which he is not born again."
+    },
+    {
+     "id": "1.3.9",
+     "viite": "Kaṭha Up. 1.3.9",
+     "alku": "विज्ञानसारथिर्यस्तु मनः प्रग्रहवान्नरः । / सोऽध्वनः पारमाप्नोति तद्विष्णोः परमं पदम् ॥",
+     "fi": "Mutta se ihminen, jolla on ymmärrys (विज्ञान, vijñāna) ajajanaan (सारथि, sārathi) ja mieli (मनस्, manas) ohjaksinaan (प्रग्रह, pragraha), / pääsee matkan päähän: se on Vishnun korkein sija (पद, pada).",
+     "en": "But the man who has understanding (विज्ञान, vijñāna) for his charioteer (सारथि, sārathi) and the mind (मनस्, manas) for his reins (प्रग्रह, pragraha), / he reaches the end of the road: that highest place (पद, pada) of Viṣṇu."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,500 @@
+{
+ "teos": "aristoteles/retoriikka",
+ "nimi": {
+  "alku": "Τέχνη ῥητορική",
+  "la": "Ars rhetorica",
+  "fi": "Retoriikka",
+  "en": "Rhetoric",
+  "lyhenne": "Arist. Rh.",
+  "lyhenne_fi": "Ret."
+ },
+ "tekijä": {
+  "alku": "Ἀριστοτέλης",
+  "la": "Aristoteles",
+  "fi": "Aristoteles",
+  "en": "Aristotle"
+ },
+ "alkukieli": "grc",
+ "lisenssi": "CC BY-SA 4.0",
+ "lähde": {
+  "editio": {
+   "nimi": "Aristotelis Ars Rhetorica",
+   "toimittaja": "William David Ross",
+   "kustantaja": "Clarendon Press",
+   "paikka": "Oxford",
+   "vuosi": "1959",
+   "sarja": "Oxford Classical Texts",
+   "nide": "ei tiedossa"
+  },
+  "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0086/tlg038/tlg0086.tlg038.perseus-grc2.xml",
+  "repo": "PerseusDL/canonical-greekLit",
+  "commit": "7d430e754771db61a4ae6dc3e79965bf937623e9",
+  "polku": "data/tlg0086/tlg038/tlg0086.tlg038.perseus-grc2.xml",
+  "urn": "urn:cts:greekLit:tlg0086.tlg038.perseus-grc2",
+  "haettu": "2026-12-23",
+  "lisenssi": "CC-BY-SA-4.0",
+  "sha256": "fae178ee6be622231d89b0208d98c7d141397a21f504270bfa040fb24fb2ccfd"
+ },
+ "luvut": [
+  {
+   "luku": "1.2",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "1355b25",
+     "viite": "Rhet. 1355b25–1355b30",
+     "alku": "ἔστω δὴ ἡ ῥητορικὴ δύναμις περὶ ἕκαστον τοῦ θεωρῆσαι τὸ ἐνδεχόμενον πιθανόν. τοῦτο γὰρ οὐδεμιᾶς ἑτέρας ἐστὶ τέχνης ἔργον· τῶν γὰρ ἄλλων ἑκάστη περὶ τὸ αὑτῇ ὑποκείμενόν ἐστιν διδασκαλικὴ καὶ πειστική, οἷον ἰατρικὴ περὶ ὑγιεινῶν καὶ νοσερῶν, καὶ γεωμετρία περὶ τὰ συμβεβηκότα πάθη τοῖς μεγέθεσι, καὶ ἀριθμητικὴ περὶ ἀριθμῶν, ὁμοίως δὲ καὶ αἱ λοιπαὶ τῶν τεχνῶν καὶ ἐπιστημῶν·",
+     "fi": "Olkoon siis puhetaito (ῥητορική) kyky (δύναμις) havaita kussakin asiassa se, mikä siinä voi olla vakuuttavaa (πιθανός). Tämä ei näet ole minkään muun taidon (τέχνη) tehtävä: jokainen muu taito pystyy opettamaan ja vakuuttamaan omasta kohteestaan, esimerkiksi lääkintätaito terveellisestä ja sairaalloisesta, geometria suureille kuuluvista ominaisuuksista ja aritmetiikka luvuista, ja samoin muutkin taidot ja tiedonalat (ἐπιστήμη);",
+     "en": "Let rhetoric (ῥητορική), then, be a capacity (δύναμις) for observing, in each case, what can be persuasive (πιθανόν). For this is the function of no other art (τέχνη); for each of the others is able to instruct and persuade about its own subject matter — medicine, for instance, about what is healthy and what is sickly, geometry about the properties that belong to magnitudes, and arithmetic about numbers, and likewise the rest of the arts and sciences (ἐπιστήμη);"
+    },
+    {
+     "id": "1355b35",
+     "viite": "Rhet. 1355b35",
+     "alku": "ἡ δὲ ῥητορικὴ περὶ τοῦ δοθέντος ὡς εἰπεῖν δοκεῖ δύνασθαι θεωρεῖν τὸ πιθανόν, διὸ καί φαμεν αὐτὴν οὐ περί τι γένος ἴδιον ἀφωρισμένον ἔχειν τὸ τεχνικόν. ¶ τῶν δὲ πίστεων αἱ μὲν ἄτεχνοί εἰσιν αἱ δʼ ἔντεχνοι.",
+     "fi": "puhetaidon (ῥητορική) taas katsotaan pystyvän havaitsemaan vakuuttavan (πιθανός) niin sanoakseni mistä tahansa annetusta asiasta, ja siksi sanommekin, ettei sen taidollinen puoli koske mitään omaa, rajattua asioiden alaa (γένος).\n\nVakuuttamisen keinoista (πίστις) toiset ovat taidon ulkopuolisia (ἄτεχνος), toiset taitoon kuuluvia (ἔντεχνος).",
+     "en": "but rhetoric (ῥητορική) seems able to observe the persuasive (πιθανόν) about, so to speak, whatever is given, which is also why we say that what it has of art is not concerned with any particular, delimited genus.\n\nOf the proofs (πίστις), some lie outside the art (ἄτεχνος) and others within the art (ἔντεχνος)."
+    },
+    {
+     "id": "1356a1",
+     "viite": "Rhet. 1356a1",
+     "alku": "ἄτεχνα δὲ λέγω ὅσα μὴ διʼ ἡμῶν πεπόρισται ἀλλὰ προϋπῆρχεν, οἷον μάρτυρες βάσανοι συγγραφαὶ καὶ ὅσα τοιαῦτα, ἔντεχνα δὲ ὅσα διὰ τῆς μεθόδου καὶ διʼ ἡμῶν κατασκευασθῆναι δυνατόν, ὥστε δεῖ τούτων τοῖς μὲν χρήσασθαι, τὰ δὲ εὑρεῖν. ¶ τῶν δὲ διὰ τοῦ λόγου ποριζομένων πίστεων τρία εἴδη ἔστιν·",
+     "fi": "Taidon ulkopuolisiksi (ἄτεχνος) sanon niitä, joita emme ole itse hankkineet vaan jotka olivat olemassa ennestään, kuten todistajat, kidutuskuulustelut, kirjalliset sopimukset ja muut sellaiset; taitoon kuuluviksi (ἔντεχνος) taas niitä, jotka voimme menetelmän avulla laatia itse. Edellisiä on siis käytettävä, jälkimmäiset keksittävä.\n\nPuheen (λόγος) avulla hankittuja vakuuttamisen keinoja (πίστις) on kolmea lajia:",
+     "en": "By those outside the art I mean all that have not been provided by us but were there beforehand, such as witnesses, evidence taken under torture, written contracts and the like; by those within the art, all that can be constructed through the method and by us; so that one must use the former, but discover the latter.\n\nOf the proofs (πίστις) provided through the speech (λόγος) there are three kinds:"
+    },
+    {
+     "id": "1356a5",
+     "viite": "Rhet. 1356a5",
+     "alku": "αἱ μὲν γάρ εἰσιν ἐν τῷ ἤθει τοῦ λέγοντος, αἱ δὲ ἐν τῷ τὸν ἀκροατὴν διαθεῖναί πως, αἱ δὲ ἐν αὐτῷ τῷ λόγῳ διὰ τοῦ δεικνύναι ἢ φαίνεσθαι δεικνύναι. διὰ μὲν οὖν τοῦ ἤθους, ὅταν οὕτω λεχθῇ ὁ λόγος ὥστε ἀξιόπιστον ποιῆσαι τὸν λέγοντα·",
+     "fi": "toiset perustuvat puhujan luonteeseen (ἦθος), toiset siihen, että kuulija saatetaan tietynlaiseen mielentilaan, ja toiset itse puheeseen (λόγος), siihen että se osoittaa jotakin tai näyttää osoittavan. Luonteen avulla vakuutetaan silloin, kun puhe pidetään niin, että se tekee puhujasta uskottavan (ἀξιόπιστος):",
+     "en": "for some lie in the character (ἦθος) of the speaker, some in putting the hearer into a certain disposition, and some in the speech (λόγος) itself, through its showing or appearing to show. They come through character, then, whenever the speech is spoken in such a way as to make the speaker worthy of trust;"
+    },
+    {
+     "id": "1356a10",
+     "viite": "Rhet. 1356a10",
+     "alku": "τοῖς γὰρ ἐπιεικέσι πιστεύομεν μᾶλλον καὶ θᾶττον, περὶ πάντων μὲν ἁπλῶς, ἐν οἷς δὲ τὸ ἀκριβὲς μὴ ἔστιν ἀλλὰ τὸ ἀμφιδοξεῖν, καὶ παντελῶς. δεῖ δὲ καὶ τοῦτο συμβαίνειν διὰ τοῦ λόγου, ἀλλὰ μὴ διὰ τοῦ προδεδοξάσθαι ποιόν τινα εἶναι τὸν λέγοντα·",
+     "fi": "kunnon ihmisiä (ἐπιεικής) uskomme näet enemmän ja nopeammin, yleensäkin kaikissa asioissa, mutta täysin niissä, joissa ei ole tarkkaa varmuutta vaan sijaa kahdelle käsitykselle. Tämänkin on kuitenkin synnyttävä puheen (λόγος) vaikutuksesta eikä siitä, että puhujasta on jo ennalta käsitys, millainen hän on;",
+     "en": "for we trust decent people (ἐπιεικής) more, and more quickly — about all things without qualification, and, where there is no exactness but room for opinion either way, even completely. But this too must come about through the speech (λόγος), and not through a prior opinion that the speaker is a person of a certain sort;"
+    },
+    {
+     "id": "1356a15",
+     "viite": "Rhet. 1356a15",
+     "alku": "οὐ γάρ, ὥσπερ ἔνιοι τῶν τεχνολογούντων, ⟨οὐ⟩ τίθεμεν ἐν τῇ τέχνῃ καὶ τὴν ἐπιείκειαν τοῦ λέγοντος, ὡς οὐδὲν συμβαλλομένην πρὸς τὸ πιθανόν, ἀλλὰ σχεδὸν ὡς εἰπεῖν κυριωτάτην ἔχει πίστιν τὸ ἦθος. ¶ διὰ δὲ τῶν ἀκροατῶν, ὅταν εἰς πάθος ὑπὸ τοῦ λόγου προαχθῶσιν· οὐ γὰρ ὁμοίως ἀποδίδομεν τὰς κρίσεις λυπούμενοι καὶ χαίροντες, ἢ φιλοῦντες καὶ μισοῦντες·",
+     "fi": "toisin kuin jotkut puhetaidon oppikirjojen laatijat me emme näet ⟨jätä⟩ puhujan kunnollisuutta (ἐπιείκεια) taidon (τέχνη) ulkopuolelle ikään kuin se ei lisäisi vakuuttavuutta lainkaan, vaan luonteessa (ἦθος) on niin sanoakseni lähes kaikkein ratkaisevin vakuuttamisen keino (πίστις).\n\nKuulijoiden avulla vakuutetaan silloin, kun puhe saattaa heidät tunteen (πάθος) valtaan: emme näet anna ratkaisujamme samalla tavalla surullisina ja iloisina tai rakastaessamme ja vihatessamme;",
+     "en": "for we do not, as some of those who write treatises on the art do, ⟨fail to⟩ place within the art the speaker's decency (ἐπιείκεια) as well, as though it contributed nothing to persuasiveness; on the contrary, character (ἦθος) holds, one might almost say, the most authoritative proof (πίστις).\n\nThey come through the hearers, whenever these are led by the speech into an emotion (πάθος); for we do not deliver our judgments in the same way when we are pained as when we are glad, or when we love as when we hate;"
+    },
+    {
+     "id": "1356a20",
+     "viite": "Rhet. 1356a20",
+     "alku": "πρὸς ὃ καὶ μόνον πειρᾶσθαί φαμεν πραγματεύεσθαι τοὺς νῦν τεχνολογοῦντας. περὶ μὲν οὖν τούτων δηλωθήσεται καθʼ ἕκαστον, ὅταν περὶ τῶν παθῶν λέγωμεν, διὰ δὲ τοῦ λόγου πιστεύουσιν, ὅταν ἀληθὲς ἢ φαινόμενον δείξωμεν ἐκ τῶν περὶ ἕκαστα πιθανῶν.",
+     "fi": "ja yksin tähän, kuten sanomme, nykyiset oppikirjojen laatijat yrittävät paneutua. Näistä asioista tehdään selkoa kohta kohdalta, kun puhumme tunteista (πάθος); itse puheen (λόγος) avulla taas ihmiset vakuuttuvat silloin, kun osoitamme toden tai todelta näyttävän sen pohjalta, mikä kussakin asiassa on vakuuttavaa (πιθανός).",
+     "en": "and it is with this alone, we say, that the present writers of treatises on the art try to occupy themselves. These matters will be made clear one by one when we speak about the emotions (πάθος); and people are convinced through the speech (λόγος) whenever we show what is true, or appears so, from what is persuasive (πιθανόν) in each case."
+    },
+    {
+     "id": "1356a25",
+     "viite": "Rhet. 1356a25",
+     "alku": "ἐπεὶ δʼ αἱ πίστεις διὰ τούτων εἰσί, φανερὸν ὅτι ταύτας ἐστὶ λαβεῖν τοῦ συλλογίσασθαι δυναμένου καὶ τοῦ θεωρῆσαι περὶ τὰ ἤθη καὶ περὶ τὰς ἀρετὰς καὶ τρίτον [τοῦ] περὶ τὰ πάθη, τί τε ἕκαστόν ἐστιν τῶν παθῶν καὶ ποῖόν τι, καὶ ἐκ τίνων ἐγγίνεται καὶ πῶς, ὥστε συμβαίνει τὴν ῥητορικὴν οἷον παραφυές τι τῆς διαλεκτικῆς εἶναι καὶ τῆς περὶ τὰ ἤθη πραγματείας, ἣν δίκαιόν ἐστι προσαγορεύειν πολιτικήν.",
+     "fi": "Koska vakuuttamisen keinot (πίστις) syntyvät näiden avulla, on selvää, että niiden hallitseminen kuuluu sille, joka kykenee päättelemään (συλλογίζεσθαι) ja tarkastelemaan luonteita (ἦθος) ja hyveitä (ἀρετή) ja kolmanneksi [sille, joka kykenee tarkastelemaan] tunteita (πάθος): mikä kukin tunne on ja millainen, mistä se syntyy ja miten. Niinpä puhetaito (ῥητορική) osoittautuu ikään kuin dialektiikan (διαλεκτική) sivuversoksi ja samoin sen luonteita koskevan tutkimuksen, jota on oikein nimittää valtiotaidoksi (πολιτική).",
+     "en": "Since the proofs (πίστις) come through these, it is evident that grasping them belongs to one who is able to syllogize and to study characters (ἦθος) and the virtues (ἀρετή) and, third, [to one able to study] the emotions (πάθος) — what each of the emotions is and of what sort, and from what it arises and how; so that it turns out that rhetoric (ῥητορική) is, as it were, a kind of offshoot of dialectic (διαλεκτική) and of the study concerned with characters, which it is right to call politics (πολιτική)."
+    },
+    {
+     "id": "1356a30",
+     "viite": "Rhet. 1356a30",
+     "alku": "διὸ καὶ ὑποδύεται ὑπὸ τὸ σχῆμα τὸ τῆς πολιτικῆς ἡ ῥητορικὴ καὶ οἱ ἀντιποιούμενοι ταύτης τὰ μὲν διʼ ἀπαιδευσίαν, τὰ δὲ διʼ ἀλαζονείαν, τὰ δὲ καὶ διʼ ἄλλας αἰτίας ἀνθρωπικάς·",
+     "fi": "Siksi puhetaito (ῥητορική) myös pujahtaa valtiotaidon (πολιτική) asuun, ja samoin tekevät ne, jotka väittävät hallitsevansa sitä, osaksi sivistymättömyyttään, osaksi kerskailunhalusta, osaksi muistakin inhimillisistä syistä (αἰτία);",
+     "en": "That is also why rhetoric (ῥητορική) slips into the guise of politics (πολιτική), as do those who lay claim to it, partly through lack of education, partly through boastfulness, and partly also through other human causes;"
+    },
+    {
+     "id": "1356a35",
+     "viite": "Rhet. 1356a35",
+     "alku": "ἔστι γὰρ μόριόν τι τῆς διαλεκτικῆς καὶ ὁμοίωμα, καθάπερ καὶ ἀρχόμενοι εἴπομεν· περὶ οὐδενὸς γὰρ ὡρισμένου οὐδετέρα αὐτῶν ἐστιν ἐπιστήμη πῶς ἔχει, ἀλλὰ δυνάμεις τινὲς τοῦ πορίσαι λόγους. ¶ περὶ μὲν οὖν τῆς δυνάμεως αὐτῶν, καὶ πῶς ἔχουσι πρὸς ἀλλήλας, εἴρηται σχεδὸν ἱκανῶς·",
+     "fi": "se on näet dialektiikan (διαλεκτική) eräänlainen osa ja sen kaltainen, kuten alussakin sanoimme: kumpikaan niistä ei ole tiedonala (ἐπιστήμη), joka koskisi sitä, miten jokin rajattu asia on, vaan ne ovat eräänlaisia kykyjä (δύναμις) tuottaa perusteluja (λόγος).\n\nNiiden kyvystä ja siitä, miten ne suhtautuvat toisiinsa, on nyt puhuttu jokseenkin riittävästi;",
+     "en": "for it is a certain part of dialectic (διαλεκτική) and a likeness of it, as we also said at the beginning; for neither of them is a science (ἐπιστήμη) of how any definite thing stands, but they are certain capacities (δύναμις) for providing arguments (λόγος).\n\nAbout their capacity, then, and how they stand in relation to each other, enough has more or less been said;"
+    },
+    {
+     "id": "1356b1",
+     "viite": "Rhet. 1356b1",
+     "alku": "τῶν δὲ διὰ τοῦ δεικνύναι ἢ φαίνεσθαι δεικνύναι, καθάπερ καὶ ἐν τοῖς διαλεκτικοῖς τὸ μὲν ἐπαγωγή ἐστιν, τὸ δὲ συλλογισμός, τὸ δὲ φαινόμενος συλλογισμός, καὶ ἐνταῦθα ὁμοίως·",
+     "fi": "mitä taas tulee niihin keinoihin, jotka perustuvat osoittamiseen tai näennäiseen osoittamiseen: niin kuin dialektiikassa yksi on induktio (ἐπαγωγή), toinen päätelmä (συλλογισμός) ja kolmas näennäinen päätelmä, samoin on tässäkin;",
+     "en": "and as for those that come through showing or appearing to show: just as in dialectic there is on the one hand induction (ἐπαγωγή), on the other the syllogism (συλλογισμός), and on the other the apparent syllogism, so it is here too;"
+    },
+    {
+     "id": "1356b5",
+     "viite": "Rhet. 1356b5",
+     "alku": "ἔστιν γὰρ τὸ μὲν παράδειγμα ἐπαγωγή, τὸ δʼ ἐνθύμημα συλλογισμός, τὸ δὲ φαινόμενον ἐνθύμημα φαινόμενος συλλογισμός. καλῶ δʼ ἐνθύμημα μὲν ῥητορικὸν συλλογισμόν, παράδειγμα δὲ ἐπαγωγὴν ῥητορικήν.",
+     "fi": "esimerkki (παράδειγμα) on näet induktio (ἐπαγωγή), enthymeema (ἐνθύμημα) päätelmä (συλλογισμός) ja näennäinen enthymeema näennäinen päätelmä. Nimitän enthymeemaa puhetaidolliseksi päätelmäksi ja esimerkkiä puhetaidolliseksi induktioksi.",
+     "en": "for the example (παράδειγμα) is an induction (ἐπαγωγή), the enthymeme (ἐνθύμημα) a syllogism (συλλογισμός), and the apparent enthymeme an apparent syllogism. I call an enthymeme a rhetorical syllogism, and an example a rhetorical induction."
+    },
+    {
+     "id": "1356b10",
+     "viite": "Rhet. 1356b10",
+     "alku": "πάντες δὲ τὰς πίστεις ποιοῦνται διὰ τοῦ δεικνύναι ἢ παραδείγματα λέγοντες ἢ ἐνθυμήματα, καὶ παρὰ ταῦτα οὐδέν· ὥστʼ εἴπερ καὶ ὅλως ἀνάγκη ἢ συλλογιζόμενον ἢ ἐπάγοντα δεικνύναι ὁτιοῦν [ἢ ὁντινοῦν] (δῆλον δʼ ἡμῖν τοῦτο ἐκ τῶν Ἀναλυτικῶν), ἀναγκαῖον ἑκάτερον αὐτῶν ἑκατέρῳ τούτων τὸ αὐτὸ εἶναι.",
+     "fi": "Kaikki laativat osoittamiseen perustuvat vakuuttamisen keinonsa (πίστις) esittämällä joko esimerkkejä (παράδειγμα) tai enthymeemoja (ἐνθύμημα), eikä näiden lisäksi ole mitään muuta. Jos siis ylipäätään on välttämätöntä osoittaa mikä tahansa [tai kuka tahansa] joko päättelemällä (συλλογίζεσθαι) tai induktiolla (ἐπάγειν) (ja tämä on meille selvää Analytiikoista), on kummankin edellisistä välttämättä oltava sama kuin vastaava jälkimmäisistä.",
+     "en": "And all speakers produce their proofs (πίστις) through showing by stating either examples (παράδειγμα) or enthymemes (ἐνθύμημα), and nothing besides these; so that if indeed it is, quite generally, necessary to show anything whatever [or anyone whatever] either by syllogizing or by induction (and this is clear to us from the Analytics), it is necessary that each of the former two be the same as each of the latter two."
+    },
+    {
+     "id": "1356b15",
+     "viite": "Rhet. 1356b15",
+     "alku": "τίς δʼ ἐστὶν διαφορὰ παραδείγματος καὶ ἐνθυμήματος, φανερὸν ἐκ τῶν Τοπικῶν (ἐκεῖ γὰρ περὶ συλλογισμοῦ καὶ ἐπαγωγῆς εἴρηται πρότερον), ὅτι τὸ μὲν ἐπὶ πολλῶν καὶ ὁμοίων δείκνυσθαι ὅτι οὕτως ἔχει ἐκεῖ μὲν ἐπαγωγή ἐστιν ἐνταῦθα δὲ παράδειγμα, τὸ δὲ τινῶν ὄντων ἕτερόν τι διὰ ταῦτα συμβαίνειν παρὰ ταῦτα τῷ ταῦτα εἶναι ἢ καθόλου ἢ ὡς ἐπὶ τὸ πολὺ ἐκεῖ μὲν συλλογισμὸς ἐνταῦθα δὲ ἐνθύμημα καλεῖται.",
+     "fi": "Mikä ero esimerkillä (παράδειγμα) ja enthymeemalla (ἐνθύμημα) on, käy ilmi Topiikasta (siellä on näet jo aiemmin puhuttu päätelmästä ja induktiosta): kun monien samankaltaisten tapausten perusteella osoitetaan, että asia on niin, se on siellä induktio (ἐπαγωγή) ja täällä esimerkki; kun taas joidenkin asioiden ollessa voimassa niiden vuoksi seuraa niiden lisäksi jotakin muuta, siksi että ne ovat voimassa joko yleisesti tai useimmiten, sitä kutsutaan siellä päätelmäksi (συλλογισμός) ja täällä enthymeemaksi.",
+     "en": "What the difference is between an example (παράδειγμα) and an enthymeme (ἐνθύμημα) is evident from the Topics (for there syllogism and induction have been discussed earlier): that showing, on the basis of many similar cases, that a thing is so is there induction (ἐπαγωγή) and here example; while, when certain things are so, for something else beyond them to result because of them, through their being so, either universally or for the most part, is called there a syllogism (συλλογισμός) and here an enthymeme."
+    },
+    {
+     "id": "1356b20",
+     "viite": "Rhet. 1356b20",
+     "alku": "φανερὸν δὲ καὶ ὅτι ἑκάτερον ἔχει ἀγαθὸν τὸ εἶδος τῆς ῥητορείας· καθάπερ γὰρ καὶ ἐν τοῖς μεθοδικοῖς εἴρηται, καὶ ἐν τούτοις ὁμοίως ἔχει· εἰσὶν γὰρ αἱ μὲν παραδειγματώδεις ῥητορεῖαι αἱ δὲ ἐνθυμηματικαί, καὶ ῥήτορες ὁμοίως οἱ μὲν παραδειγματώδεις οἱ δὲ ἐνθυμηματικοί.",
+     "fi": "On myös selvää, että kummallakin puheen lajilla on etunsa: niin kuin Metodiikassakin on sanottu, samoin on tässäkin. Toiset puheet nojaavat näet esimerkkeihin (παραδειγματώδης), toiset enthymeemoihin (ἐνθυμηματικός), ja samoin puhujista toiset nojaavat esimerkkeihin, toiset enthymeemoihin.",
+     "en": "It is evident too that each of the two kinds of oratory (ῥητορεία) has its merit; for just as has been said in the Methodics, so it is in these cases likewise; for some pieces of oratory are of the example type (παραδειγματώδης) and others of the enthymeme type (ἐνθυμηματικός), and likewise some orators are of the example type and others of the enthymeme type."
+    },
+    {
+     "id": "1356b25",
+     "viite": "Rhet. 1356b25",
+     "alku": "πιθανοὶ μὲν οὖν οὐχ ἧττον οἱ λόγοι οἱ διὰ τῶν παραδειγμάτων, θορυβοῦνται δὲ μᾶλλον οἱ ἐνθυμηματικοί· τὴν δʼ αἰτίαν [αὐτῶν], καὶ πῶς ἑκατέρῳ χρηστέον, ἐροῦμεν ὕστερον·",
+     "fi": "Esimerkkeihin (παράδειγμα) perustuvat puheet (λόγος) eivät ole vähemmän vakuuttavia, mutta enthymeemoihin nojaavat saavat äänekkäämmän suosion. Syyn (αἰτία) [niihin] ja sen, miten kumpaakin on käytettävä, kerromme myöhemmin;",
+     "en": "Now speeches (λόγος) that proceed through examples (παράδειγμα) are no less persuasive (πιθανός), but those of the enthymeme type are applauded more; the cause (αἰτία) [of these things], and how each is to be used, we shall state later;"
+    },
+    {
+     "id": "1356b30",
+     "viite": "Rhet. 1356b30–1356b35",
+     "alku": "νῦν δὲ περὶ αὐτῶν τούτων μᾶλλον διορίσωμεν καθαρῶς. ¶ ἐπεὶ γὰρ τὸ πιθανὸν τινὶ πιθανόν ἐστι, καὶ τὸ μὲν εὐθὺς ὑπάρχει διʼ αὑτὸ πιθανὸν καὶ πιστὸν τὸ δὲ τῷ δείκνυσθαι δοκεῖν διὰ τοιούτων, οὐδεμία δὲ τέχνη σκοπεῖ τὸ καθʼ ἕκαστον, οἷον ἡ ἰατρικὴ τί Σωκράτει τὸ ὑγιεινόν ἐστιν ἢ Καλλίᾳ, ἀλλὰ τί τῷ τοιῷδε ἢ τοῖς τοιοῖσδε (τοῦτο γὰρ ἔντεχνον, τὸ δὲ καθʼ ἕκαστον ἄπειρον καὶ οὐκ ἐπιστητόν), οὐδὲ ἡ ῥητορικὴ τὸ καθʼ ἕκαστον ἔνδοξον θεωρήσει, οἷον Σωκράτει ἢ Ἱππίᾳ, ἀλλὰ τὸ τοιοισδί, καθάπερ καὶ ἡ διαλεκτική.",
+     "fi": "nyt taas määritelkäämme juuri nämä asiat selkeämmin.\n\nVakuuttava (πιθανός) on näet vakuuttavaa jollekulle, ja jokin on vakuuttavaa ja uskottavaa heti itsensä perusteella, jokin taas siksi, että se näyttää tulevan osoitetuksi tällaisten avulla. Mikään taito (τέχνη) ei myöskään tarkastele yksittäistapausta: lääkintätaito ei esimerkiksi tutki, mikä on terveellistä Sokrateelle tai Kalliaalle, vaan mikä on terveellistä tietynlaiselle ihmiselle tai tietynlaisille ihmisille (tämä näet kuuluu taitoon, kun taas yksittäistapauksia on rajattomasti eikä niistä voi olla tietoa (ἐπιστητός)). Siksi puhetaitokaan (ῥητορική) ei tarkastele sitä, minkä yksittäinen ihminen, esimerkiksi Sokrates tai Hippias, hyväksyy (ἔνδοξος), vaan sitä, minkä tietynlaiset ihmiset hyväksyvät, samoin kuin dialektiikka (διαλεκτική).",
+     "en": "but now let us define these very things more clearly.\n\nFor since the persuasive (πιθανόν) is persuasive to someone, and one thing is persuasive and credible immediately and through itself, another by seeming to be shown through things of that sort, and since no art (τέχνη) considers the particular — medicine, for instance, does not consider what is healthy for Socrates or for Callias, but what is healthy for a person of such a sort or for persons of such a sort (for this falls within the art, whereas the particular is unlimited and not knowable) — neither will rhetoric (ῥητορική) study what is reputable (ἔνδοξον) to a particular person, such as Socrates or Hippias, but what is so to persons of such a sort, just as dialectic does too."
+    },
+    {
+     "id": "1357a1",
+     "viite": "Rhet. 1357a1",
+     "alku": "καὶ γὰρ ἐκείνη συλλογίζεται οὐκ ἐξ ὧν ἔτυχεν (φαίνεται γὰρ ἄττα καὶ τοῖς παραληροῦσιν), ἀλλʼ ἐκείνη μὲν ἐκ τῶν λόγου δεομένων, ἡ δὲ ῥητορικὴ ἐκ τῶν ἤδη βουλεύεσθαι εἰωθότων. ἔστιν δὲ τὸ ἔργον αὐτῆς περί τε τοιούτων περὶ ὧν βουλευόμεθα καὶ τέχνας μὴ ἔχομεν, καὶ ἐν τοῖς τοιούτοις ἀκροαταῖς οἳ οὐ δύνανται διὰ πολλῶν συνορᾶν οὐδὲ λογίζεσθαι πόρρωθεν.",
+     "fi": "Sekään ei näet päättele (συλλογίζεσθαι) mistä tahansa sattumanvaraisista käsityksistä (hourailevistakin jotkin asiat näyttävät olevan niin), vaan dialektiikka päättelee siitä, mikä kaipaa perustelua (λόγος), ja puhetaito (ῥητορική) siitä, mitä on jo totuttu harkitsemaan (βουλεύεσθαι). Puhetaidon tehtävä koskee sellaisia asioita, joita harkitsemme ja joihin meillä ei ole taitoja (τέχνη), ja sellaisia kuulijoita, jotka eivät pysty hahmottamaan kokonaisuutta monen vaiheen läpi eivätkä päättelemään kaukaa lähtien.",
+     "en": "For dialectic too syllogizes not from just any chance things (for some things seem so even to those who talk nonsense); rather, dialectic does so from things that need argument (λόγος), and rhetoric (ῥητορική) from things that are already customary subjects of deliberation. Its function concerns both such matters as we deliberate about (βουλεύεσθαι) and have no arts (τέχνη) for, and such hearers as are not able to take in many steps at one view or to reason from a long way off."
+    },
+    {
+     "id": "1357a5",
+     "viite": "Rhet. 1357a5",
+     "alku": "βουλευόμεθα δὲ περὶ τῶν φαινομένων ἐνδέχεσθαι ἀμφοτέρως ἔχειν· περὶ γὰρ τῶν ἀδυνάτων ἄλλως ἢ γενέσθαι ἢ ἔσεσθαι ἢ ἔχειν οὐδεὶς βουλεύεται οὕτως ὑπολαμβάνων· οὐδὲν γὰρ πλέον.",
+     "fi": "Harkitsemme (βουλεύεσθαι) asioita, jotka näyttävät voivan olla kummin päin tahansa; sellaista, mikä ei ole voinut tapahtua toisin, ei voi vastedes tapahtua toisin tai ei voi olla toisin kuin on, ei kukaan harkitse, jos hän käsittää asian sellaiseksi, sillä siitä ei ole mitään hyötyä.",
+     "en": "We deliberate (βουλεύεσθαι) about things that appear to admit of being either way; for about things that cannot have come about, or be going to be, or be, otherwise than they are, no one deliberates if he supposes them to be so; for nothing is gained by it."
+    },
+    {
+     "id": "1357a10",
+     "viite": "Rhet. 1357a10–1357a15",
+     "alku": "ἐνδέχεται δὲ συλλογίζεσθαι καὶ συνάγειν τὰ μὲν ἐκ συλλελογισμένων πρότερον, τὰ δʼ ἐξ ἀσυλλογίστων μέν, δεομένων δὲ συλλογισμοῦ διὰ τὸ μὴ εἶναι ἔνδοξα, ἀνάγκη δὲ τούτων τὸ μὲν μὴ εἶναι εὐεπακολούθητον διὰ τὸ μῆκος (ὁ γὰρ κριτὴς ὑπόκειται εἶναι ἁπλοῦς), τὰ δὲ μὴ πιθανὰ διὰ τὸ μὴ ἐξ ὁμολογουμένων εἶναι μηδʼ ἐνδόξων, ὥστʼ ἀναγκαῖον τό τε ἐνθύμημα εἶναι καὶ τὸ παράδειγμα περί τε τῶν ἐνδεχομένων ὡς τὰ πολλὰ ἔχειν ἄλλως, τὸ μὲν παράδειγμα ἐπαγωγὴν τὸ δʼ ἐνθύμημα συλλογισμόν, καὶ ἐξ ὀλίγων τε καὶ πολλάκις ἐλαττόνων ἢ ἐξ ὧν ὁ πρῶτος συλλογισμός·",
+     "fi": "Päätellä (συλλογίζεσθαι) ja tehdä johtopäätöksiä voi joko aiemmin päätellystä tai sellaisesta, mitä ei ole päätelty mutta mikä kaipaa päättelyä, koska se ei ole yleisesti hyväksyttyä (ἔνδοξος). Näistä edellistä tapaa on väistämättä vaikea seurata sen pituuden vuoksi (ratkaisijan näet oletetaan olevan yksinkertainen ihminen), ja jälkimmäiset ovat väistämättä vailla vakuuttavuutta, koska ne eivät lähde myönnetystä eivätkä yleisesti hyväksytystä. Siksi sekä enthymeeman (ἐνθύμημα) että esimerkin (παράδειγμα) täytyy koskea asioita, jotka enimmäkseen voivat olla toisinkin, esimerkin induktiona ja enthymeeman päätelmänä (συλλογισμός), ja lähteä harvoista premisseistä, usein harvemmista kuin ne, joista ensisijainen päätelmä muodostuu;",
+     "en": "It is possible to syllogize and draw conclusions in some cases from things previously syllogized, in others from things that are not syllogized but need a syllogism because they are not reputable (ἔνδοξος); and of these the former is necessarily not easy to follow because of its length (for the judge is assumed to be a simple person), and the latter are not persuasive (πιθανός) because they do not come from things agreed upon or reputable; so that it is necessary that the enthymeme (ἐνθύμημα) and the example (παράδειγμα) both be concerned with things that for the most part admit of being otherwise — the example being an induction and the enthymeme a syllogism (συλλογισμός) — and come from few premises, often fewer than those from which the primary syllogism comes;"
+    },
+    {
+     "id": "1357a20",
+     "viite": "Rhet. 1357a20",
+     "alku": "ἐὰν γὰρ ᾖ τι τούτων γνώριμον, οὐδὲ δεῖ λέγειν· αὐτὸς γὰρ τοῦτο προστίθησιν ὁ ἀκροατής, οἷον ὅτι Δωριεὺς στεφανίτην ἀγῶνα νενίκηκεν· ἱκανὸν γὰρ εἰπεῖν ὅτι Ὀλύμπια νενίκηκεν, τὸ δʼ ὅτι στεφανίτης τὰ Ὀλύμπια οὐδὲ δεῖ προσθεῖναι·",
+     "fi": "jos näet jokin niistä on tuttu, sitä ei tarvitse edes sanoa, sillä kuulija lisää sen itse. Näin on esimerkiksi osoitettaessa, että Dorieus on voittanut kilpailun, jonka palkintona on seppele: riittää sanoa, että hän on voittanut Olympian kisoissa, eikä sitä, että Olympian kisojen palkintona on seppele, tarvitse edes lisätä,",
+     "en": "for if any of these is well known, there is no need even to state it; for the hearer adds it himself — for instance, that Dorieus has won a contest in which the prize is a crown: it is enough to say that he has won at the Olympic games, and that the Olympic games have a crown as their prize there is no need even to add;"
+    },
+    {
+     "id": "1357a25",
+     "viite": "Rhet. 1357a25",
+     "alku": "γιγνώσκουσι γὰρ πάντες. ¶ ἐπεὶ δʼ ἐστὶν ὀλίγα μὲν τῶν ἀναγκαίων ἐξ ὧν οἱ ῥητορικοὶ συλλογισμοί εἰσι (τὰ γὰρ πολλὰ περὶ ὧν αἱ κρίσεις καὶ αἱ σκέψεις ἐνδέχεται καὶ ἄλλως ἔχειν· περὶ ὧν μὲν γὰρ πράττουσι βουλεύονται καὶ σκοποῦσι, τὰ δὲ πραττόμενα πάντα τοιούτου γένους ἐστί, καὶ οὐδὲν ὡς ἔπος εἰπεῖν ἐξ ἀνάγκης τούτων, τὰ δʼ ὡς ἐπὶ τὸ πολὺ συμβαίνοντα καὶ ἐνδεχόμενα ἐκ τοιούτων ἀνάγκη ἑτέρων συλλογίζεσθαι, τὰ δʼ ἀναγκαῖα ἐξ ἀναγκαίων·",
+     "fi": "sillä kaikki tietävät sen.\n\nKoska niistä premisseistä, joista puhetaidolliset päätelmät (συλλογισμός) muodostuvat, vain harvat ovat välttämättömiä (ἀναγκαῖος) (useimmat asiat, joita ratkaisut ja tarkastelut koskevat, voivat näet olla toisinkin: ihmiset harkitsevat (βουλεύεσθαι) ja tutkivat sitä, mitä he tekevät, ja kaikki teot ovat tätä lajia, eikä niistä niin sanoakseni mikään ole välttämättä (ἐξ ἀνάγκης) niin kuin on; useimmiten tapahtuva ja mahdollinen on välttämättä pääteltävä toisista samanlaisista asioista, välttämätön taas välttämättömistä;",
+     "en": "for everyone knows it.\n\nSince few of the things from which rhetorical syllogisms (συλλογισμός) come are necessary (for most of the things about which judgments and inquiries are made admit of being otherwise as well; for people deliberate and inquire about what they do, and things done are all of this kind, and none of them, so to speak, is of necessity; and things that happen for the most part and are possible must be syllogized from other things of that sort, and necessary things from necessary ones;"
+    },
+    {
+     "id": "1357a30",
+     "viite": "Rhet. 1357a30",
+     "alku": "δῆλον δʼ ἡμῖν καὶ τοῦτο ἐκ τῶν Ἀναλυτικῶν), φανερὸν ὅτι ἐξ ὧν τὰ ἐνθυμήματα λέγεται, τὰ μὲν ἀναγκαῖα ἔσται, τὰ δὲ πλεῖστα ὡς ἐπὶ τὸ πολύ, τὰ δʼ ἐνθυμήματα ἐξ εἰκότων καὶ ἐκ σημείων, ὥστε ἀνάγκη τούτων ἑκάτερον ἑκατέρῳ ταὐτὸ εἶναι.",
+     "fi": "tämäkin on meille selvää Analytiikoista), on ilmeistä, että niistä lähtökohdista, joista enthymeemat (ἐνθύμημα) muodostetaan, jotkin ovat välttämättömiä mutta useimmat päteviä vain useimmiten. Enthymeemat taas muodostetaan todennäköisyyksistä (εἰκός) ja merkeistä (σημεῖον), joten näistä kummankin on välttämättä oltava sama kuin vastaava noista.",
+     "en": "and this too is clear to us from the Analytics), it is evident that, of the things from which enthymemes (ἐνθύμημα) are stated, some will be necessary, but most will hold for the most part; and enthymemes are stated from probabilities (εἰκός) and from signs (σημεῖον), so that each of these is necessarily the same as each of those."
+    },
+    {
+     "id": "1357a35",
+     "viite": "Rhet. 1357a35–1357b1",
+     "alku": "τὸ μὲν γὰρ εἰκός ἐστι τὸ ὡς ἐπὶ τὸ πολὺ γινόμενον, οὐχ ἁπλῶς δὲ καθάπερ ὁρίζονταί τινες, ἀλλὰ τὸ περὶ τὰ ἐνδεχόμενα ἄλλως ἔχειν, οὕτως ἔχον πρὸς ἐκεῖνο πρὸς ὃ εἰκὸς ὡς τὸ καθόλου πρὸς τὸ κατὰ μέρος·",
+     "fi": "Todennäköinen (εἰκός) on näet se, mikä tapahtuu useimmiten, ei kuitenkaan varauksetta, kuten jotkut sen määrittelevät, vaan se, mikä koskee asioita, jotka voivat olla toisinkin, ja mikä suhtautuu siihen, minkä suhteen se on todennäköistä, niin kuin yleinen (καθόλου) suhtautuu erityiseen (κατὰ μέρος);",
+     "en": "For the probable (εἰκός) is what happens for the most part — not without qualification, however, as some define it, but what concerns things that admit of being otherwise, standing to that in relation to which it is probable as the universal to the particular;"
+    },
+    {
+     "id": "1357b5",
+     "viite": "Rhet. 1357b5",
+     "alku": "τῶν δὲ σημείων τὸ μὲν οὕτως ἔχει ὡς τῶν καθʼ ἕκαστόν τι πρὸς τὸ καθόλου, τὸ δὲ ὡς τῶν καθόλου τι πρὸς τὸ κατὰ μέρος. τούτων δὲ τὸ μὲν ἀναγκαῖον τεκμήριον, τὸ δὲ μὴ ἀναγκαῖον ἀνώνυμόν ἐστι κατὰ τὴν διαφοράν.",
+     "fi": "merkeistä (σημεῖον) taas yksi suhtautuu niin kuin jokin yksittäinen yleiseen, toinen niin kuin jokin yleinen erityiseen. Näistä välttämätön (ἀναγκαῖος) on varma merkki (τεκμήριον), kun taas ei-välttämättömällä ei ole tätä eroa vastaavaa nimeä.",
+     "en": "and of signs (σημεῖον), one kind stands as one of the particulars to the universal, the other as one of the universals to the particular. Of these, the necessary kind is a conclusive sign (τεκμήριον), while the non-necessary kind has no name answering to the difference."
+    },
+    {
+     "id": "1357b10",
+     "viite": "Rhet. 1357b10",
+     "alku": "ἀναγκαῖα μὲν οὖν λέγω ἐξ ὧν γίνεται συλλογισμός· διὸ καὶ τεκμήριον τὸ τοιοῦτον τῶν σημείων ἐστίν· ὅταν γὰρ μὴ ἐνδέχεσθαι οἴωνται λῦσαι τὸ λεχθέν, τότε φέρειν οἴονται τεκμήριον ὡς δεδειγμένον καὶ πεπερασμένον· τὸ γὰρ τέκμαρ καὶ πέρας ταὐτόν ἐστι κατὰ τὴν ἀρχαίαν γλῶτταν.",
+     "fi": "Välttämättömiksi (ἀναγκαῖος) sanon niitä, joista syntyy päätelmä (συλλογισμός); siksi tällainen merkki (σημεῖον) onkin varma merkki (τεκμήριον). Kun ihmiset näet uskovat, ettei sanottua voi kumota, he uskovat esittävänsä varman merkin, ikään kuin asia olisi osoitettu ja viety päätökseen; tekmar (τέκμαρ) ja päätepiste (πέρας) ovat näet vanhassa kielessä sama asia.",
+     "en": "By necessary signs I mean those from which a syllogism (συλλογισμός) comes about; which is also why this kind of sign is a conclusive sign (τεκμήριον); for whenever people think that what has been said cannot be refuted, then they think they are bringing a conclusive sign, as something shown and brought to a limit; for tekmar (τέκμαρ) and limit (πέρας) are the same thing in the ancient tongue."
+    },
+    {
+     "id": "1357b15",
+     "viite": "Rhet. 1357b15",
+     "alku": "ἔστιν δὲ τῶν σημείων τὸ μὲν ὡς τὸ καθʼ ἕκαστον πρὸς τὸ καθόλου ὧδε, οἷον εἴ τις εἴπειεν σημεῖον εἶναι ὅτι οἱ σοφοὶ δίκαιοι, Σωκράτης γὰρ σοφὸς ἦν καὶ δίκαιος. τοῦτο μὲν οὖν σημεῖον, λυτὸν δέ, κἂν ἀληθὲς ᾖ τὸ εἰρημένον (ἀσυλλόγιστον γὰρ), τὸ δέ, οἷον εἴ τις εἴπειεν σημεῖον ὅτι νοσεῖ, πυρέττει γάρ, ἢ τέτοκεν, ὅτι γάλα ἔχει, ἀναγκαῖον.",
+     "fi": "Merkeistä (σημεῖον) yksi suhtautuu niin kuin yksittäinen yleiseen, tähän tapaan: joku voisi esimerkiksi sanoa merkiksi siitä, että viisaat ovat oikeudenmukaisia (δίκαιος), sen, että Sokrates oli viisas ja oikeudenmukainen. Tämä on kyllä merkki, mutta kumottavissa, vaikka sanottu olisi tottakin (siitä ei näet synny pätevää päätelmää (ἀσυλλόγιστος)). Toinen taas on välttämätön (ἀναγκαῖος), esimerkiksi jos joku sanoisi merkiksi siitä, että joku on sairas, sen, että hänellä on kuumetta, tai siitä, että nainen on synnyttänyt, sen, että hänellä on maitoa.",
+     "en": "Among signs (σημεῖον), one stands as the particular to the universal, in this way: for instance, if someone were to say it is a sign that the wise are just, that Socrates was wise and just. This, then, is a sign, but a refutable one, even if what is said is true (for it is not syllogistic); the other — for instance, if someone were to say it is a sign that a person is ill, that he has a fever, or that a woman has given birth, that she has milk — is necessary."
+    },
+    {
+     "id": "1357b20",
+     "viite": "Rhet. 1357b20",
+     "alku": "ὅπερ τῶν σημείων τεκμήριον μόνον ἐστίν· μόνον γάρ, ἂν ἀληθὲς ᾖ, ἄλυτόν ἐστιν. τὸ δὲ ὡς τὸ καθόλου πρὸς τὸ κατὰ μέρος ἔχον, οἷον εἴ τις εἴπειεν ὅτι πυρέττει σημεῖον εἶναι, πυκνὸν γὰρ ἀναπνεῖ. λυτὸν δὲ καὶ τοῦτο, κἂν ἀληθὲς ᾖ·",
+     "fi": "Merkeistä (σημεῖον) vain tämä on varma merkki (τεκμήριον), sillä vain sitä ei voi kumota, jos se on tosi. Se taas, joka suhtautuu niin kuin yleinen erityiseen, on esimerkiksi tällainen: joku sanoisi merkiksi siitä, että jollakulla on kuumetta, sen, että hän hengittää tiheään. Tämäkin on kumottavissa, vaikka se olisi totta,",
+     "en": "And this alone among signs is a conclusive sign (τεκμήριον); for it alone, if it is true, is irrefutable. The one that stands as the universal to the particular is, for instance, if someone were to say it is a sign (σημεῖον) that a person has a fever, that he breathes rapidly. This too is refutable, even if it is true;"
+    },
+    {
+     "id": "1357b25",
+     "viite": "Rhet. 1357b25",
+     "alku": "ἐνδέχεται γὰρ καὶ μὴ πυρέττοντα πνευστιᾶν. ¶ τί μὲν οὖν εἰκός ἐστι καὶ τί σημεῖον καὶ τεκμήριον, καὶ τί διαφέρουσιν, εἴρηται μὲν καὶ νῦν, μᾶλλον δὲ φανερῶς καὶ περὶ τούτων, καὶ διὰ τίνʼ αἰτίαν τὰ μὲν ἀσυλλόγιστά ἐστι τὰ δὲ συλλελογισμένα, ἐν τοῖς Ἀναλυτικοῖς διώρισται περὶ αὐτῶν.",
+     "fi": "sillä sekin, jolla ei ole kuumetta, voi hengästyä.\n\nMitä siis todennäköinen (εἰκός), merkki (σημεῖον) ja varma merkki (τεκμήριον) ovat ja miten ne eroavat toisistaan, on nyt sanottu; selvemmin sekä niistä että siitä, mistä syystä (αἰτία) toisista ei synny pätevää päätelmää ja toisista syntyy, on määritelty Analytiikoissa.",
+     "en": "for it is possible for someone who has no fever to be short of breath as well.\n\nWhat the probable (εἰκός) is, then, and what a sign (σημεῖον) and a conclusive sign (τεκμήριον) are, and how they differ, has been stated just now as well; but more plainly, both about these and about the cause (αἰτία) why some are not syllogistic and others are syllogized, the matter has been defined in the Analytics."
+    },
+    {
+     "id": "1357b30",
+     "viite": "Rhet. 1357b30",
+     "alku": "παράδειγμα δὲ ὅτι μέν ἐστιν ἐπαγωγὴ καὶ περὶ ποῖα ἐπαγωγή, εἴρηται· ἔστι δὲ οὔτε ὡς μέρος πρὸς ὅλον οὔθʼ ὡς ὅλον πρὸς μέρος οὔθʼ ὡς ὅλον πρὸς ὅλον, ἀλλʼ ὡς μέρος πρὸς μέρος, ὅμοιον πρὸς ὅμοιον—ὅταν ἄμφω μὲν ᾖ ὑπὸ τὸ αὐτὸ γένος, γνωριμώτερον δὲ θάτερον ᾖ θατέρου, παράδειγμά ἐστιν·",
+     "fi": "Esimerkin (παράδειγμα) on sanottu olevan induktio (ἐπαγωγή), ja on sanottu, millaisia asioita koskeva induktio. Se ei suhtaudu niin kuin osa kokonaisuuteen eikä niin kuin kokonaisuus osaan eikä niin kuin kokonaisuus kokonaisuuteen, vaan niin kuin osa osaan, samankaltainen samankaltaiseen: kun molemmat kuuluvat samaan sukuun (γένος) mutta toinen on tutumpi kuin toinen, kyseessä on esimerkki;",
+     "en": "As for the example (παράδειγμα), that it is an induction (ἐπαγωγή), and what sort of things it is an induction about, has been said; it stands neither as part to whole nor as whole to part nor as whole to whole, but as part to part, like to like — whenever both fall under the same genus (γένος), but one is better known than the other, it is an example;"
+    },
+    {
+     "id": "1357b35",
+     "viite": "Rhet. 1357b35",
+     "alku": "οἷον ὅτι ἐπεβούλευε τυραννίδι Διονύσιος αἰτῶν τὴν φυλακήν· καὶ γὰρ Πεισίστρατος πρότερον ἐπιβουλεύων ᾔτει φυλακὴν καὶ λαβὼν ἐτυράννησε, καὶ Θεαγένης ἐν Μεγάροις· καὶ ἄλλοι ὅσους ἴσασι, παράδειγμα πάντες γίγνονται τοῦ Διονυσίου, ὃν οὐκ ἴσασίν πω εἰ διὰ τοῦτο αἰτεῖ.",
+     "fi": "esimerkiksi se, että Dionysios tähtäsi tyranniuteen pyytäessään henkivartiostoa: aiemmin näet Peisistratoskin samaan tähdätessään pyysi henkivartiostoa ja sen saatuaan tuli tyranniksi, samoin Theagenes Megarassa; ja kaikki muutkin, jotka ihmiset tuntevat, ovat esimerkkeinä (παράδειγμα) Dionysioksesta, josta ei vielä tiedetä, pyytääkö hän sitä tästä syystä.",
+     "en": "for instance, that Dionysius was plotting a tyranny in asking for the bodyguard; for Pisistratus too earlier, when plotting, asked for a bodyguard and, on getting it, became tyrant, and so did Theagenes in Megara; and all the others whom people know of become an example (παράδειγμα) for Dionysius, of whom they do not yet know whether he is asking for this reason."
+    },
+    {
+     "id": "1358a1",
+     "viite": "Rhet. 1358a1",
+     "alku": "πάντα δὲ ταῦτα ὑπὸ τὸ αὐτὸ καθόλου, ὅτι ὁ ἐπιβουλεύων τυραννίδι φυλακὴν αἰτεῖ. ¶ ἐξ ὧν μὲν οὖν λέγονται αἱ δοκοῦσαι εἶναι πίστεις ἀποδεικτικαί, εἴρηται. τῶν δὲ ἐνθυμημάτων μεγίστη διαφορὰ καὶ μάλιστα λεληθυῖα σχεδὸν παρὰ πᾶσίν ἐστιν ἥπερ καὶ περὶ τὴν διαλεκτικὴν μέθοδον τῶν συλλογισμῶν·",
+     "fi": "Kaikki nämä kuuluvat saman yleisen periaatteen alle: se, joka tähtää tyranniuteen, pyytää henkivartiostoa.\n\nOn siis sanottu, mistä todistaviksi (ἀποδεικτικός) katsotut vakuuttamisen keinot (πίστις) muodostetaan. Enthymeemojen (ἐνθύμημα) välillä on kuitenkin hyvin suuri ero, joka on jäänyt lähes kaikilta kokonaan huomaamatta ja joka on sama kuin päätelmien (συλλογισμός) välillä dialektisessa menetelmässä:",
+     "en": "And all these fall under the same universal: that one who is plotting a tyranny asks for a bodyguard.\n\nWhat the proofs (πίστις) that seem to be demonstrative are stated from, then, has been said. But among enthymemes (ἐνθύμημα) there is a very great difference, and one that has escaped the notice of nearly everyone — the very one that also holds among syllogisms in the dialectical method;"
+    },
+    {
+     "id": "1358a5",
+     "viite": "Rhet. 1358a5",
+     "alku": "τὰ μὲν γὰρ αὐτῶν ἐστι κατὰ τὴν ῥητορικὴν ὥσπερ καὶ κατὰ τὴν διαλεκτικὴν μέθοδον τῶν συλλογισμῶν, τὰ δὲ κατʼ ἄλλας τέχνας καὶ δυνάμεις, τὰς μὲν οὔσας τὰς δʼ οὔπω κατειλημμένας·",
+     "fi": "toiset niistä kuuluvat puhetaitoon (ῥητορική), niin kuin päätelmistäkin toiset kuuluvat dialektiseen menetelmään, toiset taas muihin taitoihin (τέχνη) ja kykyihin (δύναμις), joista osa on jo olemassa ja osaa ei ole vielä tavoitettu;",
+     "en": "for some of them accord with rhetoric (ῥητορική), just as some syllogisms too accord with the dialectical method, while others accord with other arts (τέχνη) and capacities (δύναμις), some of which exist and others of which have not yet been grasped;"
+    },
+    {
+     "id": "1358a10",
+     "viite": "Rhet. 1358a10",
+     "alku": "διὸ καὶ λανθάνουσίν τε τοὺς ἀκροατὰς καὶ [μᾶλλον] ἁπτόμενοι κατὰ τρόπον μεταβαίνουσιν ἐξ αὐτῶν. μᾶλλον δὲ σαφὲς ἔσται τὸ λεγόμενον διὰ πλειόνων ῥηθέν. λέγω γὰρ διαλεκτικούς τε καὶ ῥητορικοὺς συλλογισμοὺς εἶναι περὶ ὧν τοὺς τόπους λέγομεν·",
+     "fi": "siksi puhujat myös siirtyvät kuulijoiden huomaamatta, kun he tarttuvat aiheeseensa [enemmän] sen vaatimalla tavalla, ⟦?: pois puhetaidon ja dialektiikan alalta | pois näille ominaisista enthymeemoista⟧. Sanottu selvenee, kun se esitetään laajemmin. Tarkoitan, että dialektisia ja puhetaidollisia päätelmiä (συλλογισμός) ovat ne, joiden yhteydessä puhumme topoksista (τόπος);",
+     "en": "which is also why speakers both escape the notice of their hearers and, [the more] they fasten on their subject in the proper manner, ⟦?: step outside rhetoric and dialectic | move away from the enthymemes proper to these⟧. What is meant will be clearer when stated at greater length. I mean that dialectical and rhetorical syllogisms (συλλογισμός) are those concerning which we state the topics (τόπος);"
+    },
+    {
+     "id": "1358a15",
+     "viite": "Rhet. 1358a15",
+     "alku": "οὗτοι δʼ εἰσὶν οἱ κοινοὶ περὶ δικαίων καὶ φυσικῶν καὶ περὶ πολιτικῶν καὶ περὶ πολλῶν διαφερόντων εἴδει, οἷον ὁ τοῦ μᾶλλον καὶ ἧττον τόπος· οὐδὲν γὰρ μᾶλλον ἔσται ἐκ τούτου συλλογίσασθαι ἢ ἐνθύμημα εἰπεῖν περὶ δικαίων ἢ περὶ φυσικῶν ἢ περὶ ὁτουοῦν·",
+     "fi": "nämä ovat yhteisiä (κοινός) oikeutta, luontoa, valtiollisia asioita ja monia lajiltaan erilaisia asioita koskeville kysymyksille, esimerkiksi enemmän ja vähemmän -topos (τόπος): sen pohjalta voi yhtä hyvin laatia päätelmän tai esittää enthymeeman (ἐνθύμημα) oikeudesta kuin luonnosta tai mistä tahansa,",
+     "en": "and these are the ones common to questions of justice and of nature and of politics and to many things that differ in kind (εἶδος), such as the topic (τόπος) of the more and the less; for from this it will be no more possible to syllogize or to state an enthymeme (ἐνθύμημα) about questions of justice than about questions of nature or about anything whatever;"
+    },
+    {
+     "id": "1358a20",
+     "viite": "Rhet. 1358a20",
+     "alku": "καίτοι ταῦτα εἴδει διαφέρει. ἴδια δὲ ὅσα ἐκ τῶν περὶ ἕκαστον εἶδος καὶ γένος προτάσεών ἐστιν, οἷον περὶ φυσικῶν εἰσι προτάσεις ἐξ ὧν οὔτε ἐνθύμημα οὔτε συλλογισμὸς ἔστι περὶ τῶν ἠθικῶν, καὶ περὶ τούτων ἄλλαι ἐξ ὧν οὐκ ἔσται περὶ τῶν φυσικῶν·",
+     "fi": "vaikka nämä eroavat lajiltaan (εἶδος). Erityisiä (ἴδιος) taas ovat ne, jotka muodostuvat kutakin lajia ja alaa (γένος) koskevista premisseistä (πρότασις): luonnosta on esimerkiksi premissejä, joista ei saada enthymeemaa eikä päätelmää etiikan asioista, ja näistä taas toisia, joista ei saada sellaista luonnosta;",
+     "en": "and yet these differ in kind (εἶδος). Specific (ἴδιος) are all those that come from the premises (πρότασις) concerning each kind and genus (γένος); for instance, there are premises about natural things from which there is neither an enthymeme nor a syllogism about ethical matters, and others about these from which there will be none about natural things;"
+    },
+    {
+     "id": "1358a25",
+     "viite": "Rhet. 1358a25",
+     "alku": "ὁμοίως δὲ τοῦτʼ ἔχει ἐπὶ πάντων. κἀκεῖνα μὲν οὐ ποιήσει περὶ οὐδὲν γένος ἔμφρονα· περὶ οὐδὲν γὰρ ὑποκείμενόν ἐστιν· ταῦτα δὲ ὅσῳ τις ἂν βέλτιον ἐκλέγηται [τὰς προτάσεις], λήσει ποιήσας ἄλλην ἐπιστήμην τῆς διαλεκτικῆς καὶ ῥητορικῆς· ἂν γὰρ ἐντύχῃ ἀρχαῖς, οὐκέτι διαλεκτικὴ οὐδὲ ῥητορικὴ ἀλλʼ ἐκείνη ἔσται ἧς ἔχει τὰς ἀρχάς.",
+     "fi": "ja samoin on kaikilla aloilla. Yhteiset eivät tee ketään ymmärtäväksi minkään alan (γένος) asioissa, sillä ne eivät koske mitään määrättyä kohdetta. Erityisten laita on toisin: mitä paremmin joku valitsee ne [premissit], sitä varmemmin hän huomaamattaan luo jonkin muun tiedonalan (ἐπιστήμη) kuin dialektiikan ja puhetaidon (ῥητορική); jos hän näet osuu alkuperusteisiin (ἀρχή), kyseessä ei enää ole dialektiikka eikä puhetaito vaan se tiedonala, jonka alkuperusteet hänellä on hallussaan.",
+     "en": "and this holds likewise in all cases. The former will not make anyone intelligent about any genus (γένος), for they are not about any underlying subject; but as for the latter, the better one selects [the premises], the more one will, without noticing it, have produced a science (ἐπιστήμη) other than dialectic and rhetoric; for if one hits upon principles (ἀρχή), it will no longer be dialectic or rhetoric, but that science whose principles one has."
+    },
+    {
+     "id": "1358a30",
+     "viite": "Rhet. 1358a30",
+     "alku": "ἔστι δὲ τὰ πλεῖστα τῶν ἐνθυμημάτων ἐκ τούτων τῶν εἰδῶν λεγόμενα, τῶν κατὰ μέρος καὶ ἰδίων, ἐκ δὲ τῶν κοινῶν ἐλάττω. καθάπερ οὖν καὶ ἐν τοῖς Τοπικοῖς, καὶ ἐνταῦθα διαιρετέον τῶν ἐνθυμημάτων τά τε εἴδη καὶ τοὺς τόπους ἐξ ὧν ληπτέον.",
+     "fi": "Useimmat enthymeemat (ἐνθύμημα) muodostetaan näistä lajeista (εἶδος), alakohtaisista (κατὰ μέρος) ja erityisistä, ja harvemmat yhteisistä. Niin kuin Topiikassa, tässäkin on siis eroteltava enthymeemojen lajit ja topokset (τόπος), joista ne on otettava.",
+     "en": "Most enthymemes (ἐνθύμημα) are stated from these kinds (εἶδος), the particular and specific ones, and fewer from the common ones. Just as in the Topics, then, so here too we must distinguish, among enthymemes, both the kinds and the topics (τόπος) from which they are to be taken."
+    },
+    {
+     "id": "1358a35",
+     "viite": "Rhet. 1358a35",
+     "alku": "λέγω δʼ εἴδη μὲν τὰς καθʼ ἕκαστον γένος ἰδίας προτάσεις, τόπους δὲ τοὺς κοινοὺς ὁμοίως πάντων. πρότερον οὖν εἴπωμεν περὶ τῶν εἰδῶν· πρῶτον δὲ λάβωμεν τὰ γένη τῆς ῥητορικῆς, ὅπως διελόμενοι πόσα ἐστίν, περὶ τούτων χωρὶς λαμβάνωμεν τὰ στοιχεῖα καὶ τὰς προτάσεις.",
+     "fi": "Lajeiksi (εἶδος) sanon kullekin alalle (γένος) ominaisia premissejä (πρότασις), topoksiksi (τόπος) taas niitä, jotka ovat samalla tavoin yhteisiä kaikille. Puhukaamme siis ensin lajeista; ottakaamme kuitenkin aivan ensiksi puhetaidon (ῥητορική) päälajit, jotta erotettuamme, montako niitä on, voimme käsitellä kunkin alkeet (στοιχεῖον) ja premissit erikseen.",
+     "en": "By kinds (εἶδος) I mean the premises (πρότασις) specific to each genus (γένος), and by topics (τόπος) those common to all alike. Let us speak first, then, about the kinds; but first let us take up the genera of rhetoric (ῥητορική), so that, having distinguished how many there are, we may take up the elements and the premises for these separately."
+    }
+   ]
+  },
+  {
+   "luku": "1.3",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "1358b1",
+     "viite": "Rhet. 1358b1",
+     "alku": "ἔστιν δὲ τῆς ῥητορικῆς εἴδη τρία τὸν ἀριθμόν· τοσοῦτοι γὰρ καὶ οἱ ἀκροαταὶ τῶν λόγων ὑπάρχουσιν ὄντες. σύγκειται μὲν γὰρ ἐκ τριῶν ὁ λόγος, ἔκ τε τοῦ λέγοντος καὶ περὶ οὗ λέγει καὶ πρὸς ὅν, καὶ τὸ τέλος πρὸς τοῦτόν ἐστιν, λέγω δὲ τὸν ἀκροατήν.",
+     "fi": "Puhetaidon (ῥητορική) lajeja (εἶδος) on luvultaan kolme, sillä yhtä monenlaisia ovat puheiden kuulijatkin. Puhe (λόγος) näet koostuu kolmesta tekijästä: puhujasta, siitä, mistä hän puhuu, ja siitä, kenelle hän puhuu, ja puheen päämäärä (τέλος) kohdistuu tähän viimeksi mainittuun, tarkoitan kuulijaan.",
+     "en": "The kinds (εἶδος) of rhetoric (ῥητορική) are three in number; for the hearers of speeches too are in fact just so many. For a speech (λόγος) is composed of three things — the speaker, what he speaks about, and the one he speaks to — and its end (τέλος) relates to this last, I mean the hearer."
+    },
+    {
+     "id": "1358b5",
+     "viite": "Rhet. 1358b5",
+     "alku": "ἀνάγκη δὲ τὸν ἀκροατὴν ἢ θεωρὸν εἶναι ἢ κριτήν, κριτὴν δὲ ἢ τῶν γεγενημένων ἢ τῶν μελλόντων. ἔστιν δʼ ὁ μὲν περὶ τῶν μελλόντων κρίνων ὁ ἐκκλησιαστής, ὁ δὲ περὶ τῶν γεγενημένων [οἷον] ὁ δικαστής, ὁ δὲ περὶ τῆς δυνάμεως ὁ θεωρός, ὥστʼ ἐξ ἀνάγκης ἂν εἴη τρία γένη τῶν λόγων τῶν ῥητορικῶν, συμβουλευτικόν, δικανικόν, ἐπιδεικτικόν.",
+     "fi": "Kuulijan on välttämättä oltava joko katselija (θεωρός) tai ratkaisija (κριτής), ja ratkaisijan on ratkaistava joko menneitä tai tulevia asioita. Tulevista ratkaisee kansankokouksen jäsen, menneistä [esimerkiksi] tuomari, ja kyvystä (δύναμις) katselija. Niinpä puhetaidollisia puheita on välttämättä kolmea lajia (γένος): neuvova puhe (συμβουλευτικός), oikeuspuhe (δικανικός) ja esittelevä puhe (ἐπιδεικτικός).",
+     "en": "The hearer must be either a spectator (θεωρός) or a judge (κριτής), and a judge either of things that have happened or of things that are going to be. The one who judges about things that are going to be is the member of the assembly; the one who judges about things that have happened is [for instance] the juror; and the one who judges about the ability (δύναμις) is the spectator; so that there would of necessity be three genera (γένος) of rhetorical speeches: deliberative (συμβουλευτικόν), forensic (δικανικόν), epideictic (ἐπιδεικτικόν)."
+    },
+    {
+     "id": "1358b10",
+     "viite": "Rhet. 1358b10",
+     "alku": "συμβουλῆς δὲ τὸ μὲν προτροπή, τὸ δὲ ἀποτροπή· ἀεὶ γὰρ καὶ οἱ ἰδίᾳ συμβουλεύοντες καὶ οἱ κοινῇ δημηγοροῦντες τούτων θάτερον ποιοῦσιν. δίκης δὲ τὸ μὲν κατηγορία, τὸ δʼ ἀπολογία·",
+     "fi": "Neuvomisessa (συμβουλή) on kehottamista (προτροπή) ja varoittamista (ἀποτροπή): niin yksityisesti neuvovat kuin julkisesti kansalle puhuvat tekevät aina jompaakumpaa näistä. Oikeudenkäynnissä (δίκη) taas on syyttämistä (κατηγορία) ja puolustamista (ἀπολογία),",
+     "en": "Of counsel (συμβουλή), one part is exhortation (προτροπή), the other dissuasion (ἀποτροπή); for both those who give counsel in private and those who address the people in public always do one or the other of these. Of a lawsuit (δίκη), one part is accusation (κατηγορία), the other defence (ἀπολογία);"
+    },
+    {
+     "id": "1358b15",
+     "viite": "Rhet. 1358b15–1358b20",
+     "alku": "τούτων γὰρ ὁποτερονοῦν ποιεῖν ἀνάγκη τοὺς ἀμφισβητοῦντας. ἐπιδεικτικοῦ δὲ τὸ μὲν ἔπαινος τὸ δὲ ψόγος. χρόνοι δὲ ἑκάστου τούτων εἰσὶ τῷ μὲν συμβουλεύοντι ὁ μέλλων (περὶ γὰρ τῶν ἐσομένων συμβουλεύει ἢ προτρέπων ἢ ἀποτρέπων), τῷ δὲ δικαζομένῳ ὁ γενόμενος (περὶ γὰρ τῶν πεπραγμένων ἀεὶ ὁ μὲν κατηγορεῖ, ὁ δὲ ἀπολογεῖται), τῷ δʼ ἐπιδεικτικῷ κυριώτατος μὲν ὁ παρών (κατὰ γὰρ τὰ ὑπάρχοντα ἐπαινοῦσιν ἢ ψέγουσιν πάντες), προσχρῶνται δὲ πολλάκις καὶ τὰ γενόμενα ἀναμιμνήσκοντες καὶ τὰ μέλλοντα προεικάζοντες.",
+     "fi": "sillä riitapuolten on pakko tehdä jompaakumpaa näistä. Esittelevässä puheessa (ἐπιδεικτικός) taas on kiitosta (ἔπαινος) ja moitetta (ψόγος). Kullakin näistä on myös aikansa: neuvojalla tuleva (ὁ μέλλων) (hän näet neuvoo tulevista asioista joko kehottaen tai varoittaen), oikeutta käyvällä mennyt (ὁ γενόμενος) (aina näet toinen syyttää ja toinen puolustautuu tehdyistä teoista) ja esittelevän puheen pitäjällä ennen muuta nykyinen (ὁ παρών) (kaikki näet kiittävät tai moittivat sen mukaan, mikä vallitsee), mutta usein nämä puhujat käyttävät lisäksi mennyttä muistuttamalla siitä ja tulevaa ennakoimalla sitä.",
+     "en": "for those in dispute must do one or the other of these. Of the epideictic (ἐπιδεικτικόν), one part is praise (ἔπαινος), the other blame (ψόγος). And the times belonging to each of these are: for the one giving counsel, the future (for he gives counsel about things that will be, either exhorting or dissuading); for the one at law, the past (for it is always about things that have been done that the one accuses and the other defends); and for the epideictic speaker the present has most authority (for all praise or blame on the basis of things as they are), but they often make use in addition both of the past, by recalling it, and of the future, by forecasting it."
+    },
+    {
+     "id": "1358b25",
+     "viite": "Rhet. 1358b25",
+     "alku": "τέλος δὲ ἑκάστοις τούτων ἕτερόν ἐστι, καὶ τρισὶν οὖσι τρία, τῷ μὲν συμβουλεύοντι τὸ συμφέρον καὶ βλαβερόν· ὁ μὲν γὰρ προτρέπων ὡς βέλτιον συμβουλεύει, ὁ δὲ ἀποτρέπων ὡς χείρονος ἀποτρέπει, τὰ δʼ ἄλλα πρὸς τοῦτο συμπαραλαμβάνει, ἢ δίκαιον ἢ ἄδικον, ἢ καλὸν ἢ αἰσχρόν·",
+     "fi": "Kullakin näistä on eri päämäärä (τέλος), ja kun heitä on kolme, päämääriäkin on kolme. Neuvojalla se on hyödyllinen (συμφέρων) ja vahingollinen (βλαβερός): kehottaja näet neuvoo jotakin parempana ja varoittaja varoittaa jostakin huonompana, ja muut näkökohdat, oikeudenmukaisen tai epäoikeudenmukaisen, jalon tai häpeällisen, hän ottaa tämän tueksi;",
+     "en": "The end (τέλος) for each of these is different, and as they are three there are three ends: for the one giving counsel, the advantageous (συμφέρον) and the harmful; for the one who exhorts counsels a thing as better, and the one who dissuades dissuades from it as worse, and he takes up the other considerations in addition, in relation to this — whether just or unjust, or noble (καλόν) or shameful;"
+    },
+    {
+     "id": "1358b30",
+     "viite": "Rhet. 1358b30",
+     "alku": "τοῖς δὲ δικαζομένοις τὸ δίκαιον καὶ τὸ ἄδικον, τὰ δʼ ἄλλα καὶ οὗτοι συμπαραλαμβάνουσι πρὸς ταῦτα· τοῖς δʼ ἐπαινοῦσιν καὶ ψέγουσιν τὸ καλὸν καὶ τὸ αἰσχρόν, τὰ δʼ ἄλλα καὶ οὗτοι πρὸς ταῦτα ἐπαναφέρουσιν. ¶ σημεῖον δʼ ὅτι τὸ εἰρημένον ἑκάστοις τέλος·",
+     "fi": "oikeutta käyvillä se on oikeudenmukainen (δίκαιος) ja epäoikeudenmukainen (ἄδικος), ja hekin ottavat muut näkökohdat näiden tueksi; kiittäjillä ja moittijoilla se on jalo (καλός) ja häpeällinen (αἰσχρός), ja hekin palauttavat muut näkökohdat näihin.\n\nMerkki (σημεῖον) siitä, että kullakin on mainittu päämäärä (τέλος), on tämä:",
+     "en": "for those at law, the just (δίκαιον) and the unjust, and these too take up the other considerations in addition, in relation to these; and for those who praise and blame, the noble (καλόν) and the shameful, and these too refer the other considerations back to these.\n\nA sign (σημεῖον) that the end (τέλος) for each is the one stated:"
+    },
+    {
+     "id": "1358b35",
+     "viite": "Rhet. 1358b35",
+     "alku": "περὶ μὲν γὰρ τῶν ἄλλων ἐνίοτε οὐκ ἂν ἀμφισβητήσαιεν, οἷον ὁ δικαζόμενος ὡς οὐ γέγονεν ἢ οὐκ ἔβλαψεν· ὅτι δʼ ἀδικεῖ οὐδέποτʼ ἂν ὁμολογήσειεν· οὐδὲν γὰρ ἂν ἔδει δίκης. ὁμοίως δὲ καὶ οἱ συμβουλεύοντες τὰ μὲν ἄλλα πολλάκις προΐενται, ὡς δὲ ἀσύμφορα συμβουλεύουσιν ἢ ἀπʼ ὠφελίμων ἀποτρέπουσιν οὐκ ἂν ὁμολογήσαιεν·",
+     "fi": "muista seikoista he eivät toisinaan edes kiistelisi; esimerkiksi oikeutta käyvä ei ehkä väitä, ettei tekoa ole tapahtunut tai ettei hän ole aiheuttanut vahinkoa, mutta sitä, että hän tekee vääryyttä (ἀδικεῖν), hän ei koskaan myöntäisi, sillä silloin ei oikeudenkäyntiä tarvittaisi lainkaan. Samoin neuvojatkin luopuvat usein muista seikoista, mutta sitä, että he neuvovat tekemään epäedullista tai varoittavat hyödyllisestä, he eivät myöntäisi;",
+     "en": "about the other points they would sometimes not dispute — the one at law, for instance, would sometimes not contend that the thing has not happened or that he did no harm; but that he is doing wrong he would never admit; for then there would be no need of a trial. Likewise those who give counsel too often give up the other points, but that they are counselling what is disadvantageous, or dissuading from what is beneficial, they would not admit;"
+    },
+    {
+     "id": "1359a1",
+     "viite": "Rhet. 1359a1",
+     "alku": "ὡς δʼ [οὐκ] ἄδικον τοὺς ἀστυγείτονας καταδουλοῦσθαι καὶ τοὺς μηδὲν ἀδικοῦντας, πολλάκις οὐδὲν φροντίζουσιν. ὁμοίως δὲ καὶ οἱ ἐπαινοῦντες καὶ οἱ ψέγοντες οὐ σκοποῦσιν εἰ συμφέροντα ἔπραξεν ἢ βλαβερά, ἀλλὰ καὶ ἐν ἐπαίνῳ πολλάκις τιθέασιν ὅτι ὀλιγωρήσας τοῦ αὑτῷ λυσιτελοῦντος ἔπραξεν ὅ τι καλόν, οἷον Ἀχιλλέα ἐπαινοῦσιν ὅτι ἐβοήθησε τῷ ἑταίρῳ Πατρόκλῳ εἰδὼς ὅτι δεῖ αὐτὸν ἀποθανεῖν ἐξὸν ζῆν.",
+     "fi": "siitä taas, että on [ei ole] epäoikeudenmukaista (ἄδικος) orjuuttaa naapureita, sellaisiakin, jotka eivät tee mitään vääryyttä, he eivät useinkaan välitä lainkaan. Samoin kiittäjät ja moittijat eivät tarkastele, onko joku tehnyt hyödyllisiä vai vahingollisia tekoja, vaan lukevat usein jopa kiitokseksi (ἔπαινος) sen, että hän omasta edustaan piittaamatta teki jotakin jaloa (καλός). Esimerkiksi Akhilleusta kiitetään siitä, että hän riensi toverinsa Patrokloksen avuksi, vaikka tiesi, että hänen täytyi kuolla, kun hän olisi voinut jäädä eloon.",
+     "en": "but as to its being [not] unjust to enslave one's neighbours, even those who are doing no wrong, they often give it no thought. Likewise those who praise and those who blame too do not consider whether a man did what was advantageous or harmful, but often even count it to his praise (ἔπαινος) that, disregarding what was profitable to himself, he did something noble (καλόν); for instance, they praise Achilles because he came to the aid of his companion Patroclus, knowing that he must die when it was open to him to live."
+    },
+    {
+     "id": "1359a5",
+     "viite": "Rhet. 1359a5",
+     "alku": "τούτῳ δὲ ὁ μὲν τοιοῦτος θάνατος κάλλιον, τὸ δὲ ζῆν συμφέρον. ¶ φανερὸν δὲ ἐκ τῶν εἰρημένων ὅτι ἀνάγκη περὶ τούτων ἔχειν πρῶτον τὰς προτάσεις· τὰ γὰρ τεκμήρια καὶ τὰ εἰκότα καὶ τὰ σημεῖα προτάσεις εἰσὶν ῥητορικαί·",
+     "fi": "Hänelle tällainen kuolema oli jalompi (καλός), eloon jääminen taas hyödyllistä (συμφέρων).\n\nSanotusta käy ilmi, että ensin on välttämättä oltava premissit (πρότασις) näistä asioista: varmat merkit (τεκμήριον), todennäköisyydet (εἰκός) ja merkit (σημεῖον) ovat näet puhetaidollisia premissejä;",
+     "en": "For him such a death was the nobler thing, but living the advantageous (συμφέρον).\n\nIt is evident from what has been said that it is necessary first to have the premises (πρότασις) about these things; for conclusive signs (τεκμήριον), probabilities (εἰκός) and signs (σημεῖον) are rhetorical premises;"
+    },
+    {
+     "id": "1359a10",
+     "viite": "Rhet. 1359a10–1359a15",
+     "alku": "ὅλως μὲν γὰρ συλλογισμὸς ἐκ προτάσεών ἐστιν, τὸ δʼ ἐνθύμημα συλλογισμός ἐστι συνεστηκὼς ἐκ τῶν εἰρημένων προτάσεων. ¶ ἐπεὶ δὲ οὔτε πραχθῆναι οἷόν τε οὔτε πεπρᾶχθαι τὰ ἀδύνατα ἀλλὰ τὰ δυνατά, οὐδὲ τὰ μὴ γενόμενα ἢ μὴ ἐσόμενα [οὐχ] οἷόν τε τὰ μὲν πεπρᾶχθαι, τὰ δὲ πραχθήσεσθαι, ἀναγκαῖον καὶ τῷ συμβουλεύοντι καὶ τῷ δικαζομένῳ καὶ τῷ ἐπιδεικτικῷ ἔχειν προτάσεις περὶ δυνατοῦ καὶ ἀδυνάτου, καὶ εἰ γέγονεν ἢ μή, καὶ εἰ ἔσται ἢ μή.",
+     "fi": "yleisesti ottaen päätelmä (συλλογισμός) näet muodostuu premisseistä (πρότασις), ja enthymeema (ἐνθύμημα) on päätelmä, joka koostuu mainituista premisseistä.\n\nKoska mahdotonta ei voida tehdä eikä ole voitu tehdä, vaan ainoastaan mahdollista, eikä myöskään ole [ei] mahdollista, että se, mitä ei ole tapahtunut, on tehty tai että se, mitä ei tule tapahtumaan, vastedes tehdään, on sekä neuvojalla, oikeutta käyvällä että esittelevän puheen pitäjällä välttämättä oltava premissejä mahdollisesta (δυνατός) ja mahdottomasta (ἀδύνατος) sekä siitä, onko jokin tapahtunut vai ei ja tuleeko se tapahtumaan vai ei.",
+     "en": "for in general a syllogism (συλλογισμός) comes from premises (πρότασις), and the enthymeme (ἐνθύμημα) is a syllogism composed of the premises mentioned.\n\nAnd since impossible things can neither be done nor have been done, but only possible ones, and since it is likewise not [not] possible for things that have not happened to have been done, or for things that will not be to be done in the future, it is necessary for the one giving counsel, for the one at law and for the epideictic speaker to have premises about the possible and the impossible, and about whether a thing has happened or not, and whether it will be or not."
+    },
+    {
+     "id": "1359a20",
+     "viite": "Rhet. 1359a20–1359a25",
+     "alku": "ἔτι δὲ ἐπεὶ ἅπαντες, καὶ ἐπαινοῦντες καὶ ψέγοντες, καὶ προτρέποντες καὶ ἀποτρέποντες, καὶ κατηγοροῦντες καὶ ἀπολογούμενοι, οὐ μόνον τὰ εἰρημένα δεικνύναι πειρῶνται, ἀλλὰ καὶ ὅτι μέγα ἢ μικρὸν τὸ ἀγαθὸν ἢ τὸ κακόν, ἢ τὸ καλὸν ἢ τὸ αἰσχρόν, ἢ τὸ δίκαιον ἢ τὸ ἄδικον, ἢ καθʼ αὑτὰ λέγοντες ἢ πρὸς ἄλληλα ἀντιπαραβάλλοντες, δῆλον ὅτι δέοι ἂν καὶ περὶ μεγέθους καὶ μικρότητος καὶ τοῦ μείζονος καὶ τοῦ ἐλάττονος προτάσεις ἔχειν, καὶ καθόλου καὶ περὶ ἑκάστου, οἷον τί μεῖζον ἀγαθὸν ἢ ἔλαττον ἢ ἀδίκημα ἢ δικαίωμα· ὁμοίως δὲ καὶ περὶ τῶν ἄλλων. ¶ περὶ ὧν μὲν οὖν ἐξ ἀνάγκης δεῖ λαβεῖν τὰς προτάσεις, εἴρηται· μετὰ δὲ ταῦτα διαιρετέον ἰδίᾳ περὶ ἑκάστου τούτων, οἷον περὶ ὧν συμβουλὴ καὶ περὶ ὧν οἱ ἐπιδεικτικοὶ λόγοι, τρίτον δὲ περὶ ὧν αἱ δίκαι.",
+     "fi": "Lisäksi kaikki, niin kiittäjät ja moittijat, kehottajat ja varoittajat kuin syyttäjät ja puolustautujat, yrittävät osoittaa paitsi edellä mainitut asiat myös sen, että hyvä tai paha, jalo tai häpeällinen, oikeudenmukainen tai epäoikeudenmukainen on suurta tai pientä, joko puhumalla asioista sinänsä tai vertaamalla niitä toisiinsa. Siksi on selvää, että tarvitaan premissejä (πρότασις) myös suuruudesta ja pienuudesta sekä suuremmasta ja pienemmästä, sekä yleisesti että kustakin erikseen, esimerkiksi siitä, mikä on suurempi tai pienempi hyvä, vääryys tai oikea teko; ja samoin muistakin asioista.\n\nOn siis sanottu, mistä asioista premissit on välttämättä hankittava. Tämän jälkeen on eriteltävä kukin näistä erikseen, nimittäin se, mitä neuvominen (συμβουλή) koskee, mitä esittelevät puheet (ἐπιδεικτικός) koskevat ja kolmanneksi, mitä oikeudenkäynnit (δίκη) koskevat.",
+     "en": "Further, since all speakers — whether praising or blaming, exhorting or dissuading, accusing or defending — try to show not only the points mentioned but also that the good or the bad, or the noble or the shameful, or the just or the unjust, is great or small, either speaking of things in themselves or setting them against one another in comparison, it is clear that one would also need to have premises (πρότασις) about greatness and smallness and the greater and the lesser, both universally and about each thing — for instance, what is a greater or lesser good, or unjust act, or just act; and likewise about the rest.\n\nWhat it is, then, about which the premises must of necessity be grasped has been said; after this we must make distinctions about each of these separately — namely, what counsel (συμβουλή) is concerned with, and what epideictic (ἐπιδεικτικός) speeches are concerned with, and third, what lawsuits are concerned with."
+    }
+   ]
+  },
+  {
+   "luku": "3.4",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "1406b20",
+     "viite": "Rhet. 1406b20",
+     "alku": "ἔστιν δὲ καὶ ἡ εἰκὼν μεταφορά· διαφέρει γὰρ μικρόν· ὅταν μὲν γὰρ εἴπῃ [τὸν Ἀχιλλέα] ὡς δὲ λέων ἐπόρουσεν , εἰκών ἐστιν, ὅταν δὲ λέων ἐπόρουσε, μεταφορά·",
+     "fi": "Vertauskin (εἰκών) on metafora (μεταφορά), sillä ero on pieni: kun sanotaan [Akhilleuksesta] ”ja kuin leijona hän syöksyi”, se on vertaus, mutta kun sanotaan ”leijona syöksyi”, se on metafora;",
+     "en": "The simile (εἰκών) too is a metaphor (μεταφορά); for the difference is small. For when he says [of Achilles] “and like a lion he sprang”, it is a simile, but when “a lion, he sprang”, a metaphor;"
+    },
+    {
+     "id": "1406b25",
+     "viite": "Rhet. 1406b25",
+     "alku": "διὰ γὰρ τὸ ἄμφω ἀνδρείους εἶναι, προσηγόρευσεν μετενέγκας λέοντα τὸν Ἀχιλλέα. χρήσιμον δὲ ἡ εἰκὼν καὶ ἐν λόγῳ, ὀλιγάκις δέ· ποιητικὸν γάρ. οἰστέαι δὲ ὥσπερ αἱ μεταφοραί·",
+     "fi": "koska molemmat ovat urheita, runoilija nimitti Akhilleusta siirretyllä nimellä (μεταφέρειν) leijonaksi. Vertaus (εἰκών) on hyödyllinen proosassakin (λόγος), mutta harvoin, sillä se on runollinen. Vertauksia on käytettävä samoin kuin metaforia (μεταφορά),",
+     "en": "for because both are courageous, he transferred the name and called Achilles a lion. The simile (εἰκών) is useful in prose (λόγος) as well, but seldom; for it is poetic. Similes are to be brought in just as metaphors (μεταφορά) are;"
+    },
+    {
+     "id": "1406b30",
+     "viite": "Rhet. 1406b30",
+     "alku": "μεταφοραὶ γάρ εἰσι, διαφέρουσαι τῷ εἰρημένῳ. ¶ εἰσὶν δʼ εἰκόνες οἷον ἣν Ἀνδροτίων εἰς Ἰδριέα, ὅτι ὅμοιος τοῖς ἐκ τῶν δεσμῶν κυνιδίοις· ἐκεῖνά τε γὰρ προσπίπτοντα δάκνειν, καὶ Ἰδριέα λυθέντα ἐκ τῶν δεσμῶν εἶναι χαλεπόν. καὶ ὡς Θεοδάμας εἴκαζεν Ἀρχίδαμον Εὐξένῳ γεωμετρεῖν οὐκ ἐπισταμένῳ ἐν τῷ ἀνάλογόν ⟨ἐστιν⟩·",
+     "fi": "sillä ne ovat metaforia (μεταφορά), jotka eroavat niistä mainitulla tavalla.\n\nVertauksia (εἰκών) ovat esimerkiksi se, jonka Androtion esitti Idrieuksesta: tämä on kuin kahleista päästetyt koiranpennut, sillä nekin käyvät päälle ja purevat, ja kahleista vapautettu Idrieus on vaarallinen. Samoin Theodamas vertasi Arkhidamosta Euksenokseen, joka ei osaa geometriaa; vertaus ⟨on⟩ analogiaan (ἀνάλογον) perustuva,",
+     "en": "for they are metaphors (μεταφορά), differing in the way stated.\n\nExamples of similes (εἰκών) are the one Androtion used against Idrieus, that he was like puppies let off their chains; for they fly at people and bite, and Idrieus too, released from his chains, was savage. And the way Theodamas likened Archidamus to a Euxenus who did not know geometry — this ⟨is⟩ by proportion (ἀνάλογον);"
+    },
+    {
+     "id": "1406b35",
+     "viite": "Rhet. 1406b35",
+     "alku": "ἔσται γὰρ καὶ ὁ Εὔξενος Ἀρχίδαμος γεωμετρικός. καὶ τὸ ἐν τῇ Πολιτείᾳ τῇ Πλάτωνος, ὅτι οἱ τοὺς τεθνεῶτας σκυλεύοντες ἐοίκασι τοῖς κυνιδίοις ἃ τοὺς λίθους δάκνει, τοῦ βάλλοντος οὐχ ἁπτόμενα, καὶ ἡ εἰς τὸν δῆμον, ὅτι ὅμοιος ναυκλήρῳ ἰσχυρῷ μὲν ὑποκώφῳ δέ, καὶ ἡ εἰς τὰ μέτρα τῶν ποιητῶν, ὅτι ἔοικε τοῖς ἄνευ κάλλους ὡραίοις·",
+     "fi": "sillä Euksenoskin on oleva geometriaa osaava Arkhidamos. Samoin Platonin Valtiossa oleva vertaus, että kaatuneiden ryöstäjät muistuttavat koiranpentuja, jotka purevat kiviä mutta eivät koske heittäjään; ja vertaus kansasta (δῆμος), että se on kuin laivanomistaja (ναύκληρος), joka on vahva mutta hieman kuuro; ja vertaus runoilijoiden säkeistä, että ne muistuttavat niitä, jotka ovat nuoruuden kukassa mutta vailla kauneutta:",
+     "en": "for Euxenus too will be an Archidamus who knows geometry. And the one in Plato's Republic, that those who strip the dead are like puppies that bite the stones without touching the one who throws them; and the one about the people (δῆμος), that it is like a shipowner (ναύκληρος) who is strong but somewhat deaf; and the one about the verses of the poets, that they are like those who have the bloom of youth without beauty;"
+    },
+    {
+     "id": "1407a1",
+     "viite": "Rhet. 1407a1",
+     "alku": "οἱ μὲν γὰρ ἀπανθήσαντες, τὰ δὲ διαλυθέντα οὐχ ὅμοια φαίνεται. καὶ ἡ Περικλέους εἰς Σαμίους, ἐοικέναι αὐτοὺς τοῖς παιδίοις ἃ τὸν ψωμὸν δέχεται μέν, κλαίοντα δέ, καὶ εἰς Βοιωτούς, ὅτι ὅμοιοι τοῖς πρίνοις·",
+     "fi": "nuoret eivät näytä entisenlaisilta, kun kukoistus on ohi, eivätkä säkeet, kun ne on purettu. Samoin Perikleen vertaus samoslaisista: he ovat kuin pikkulapset, jotka ottavat suupalan vastaan mutta itkevät; ja boiotialaisista, että he ovat kuin rautatammet,",
+     "en": "for the latter when their bloom has faded, and the former when broken up, do not look the same. And Pericles' simile about the Samians, that they are like little children who take the morsel, but crying; and the one about the Boeotians, that they are like holm-oaks;"
+    },
+    {
+     "id": "1407a5",
+     "viite": "Rhet. 1407a5",
+     "alku": "τούς τε γὰρ πρίνους ὑφʼ αὑτῶν κατακόπτεσθαι, καὶ τοὺς Βοιωτοὺς πρὸς ἀλλήλους μαχομένους. καὶ ὃ Δημοσθένης ⟨εἰς⟩ τὸν δῆμον, ὅτι ὅμοιός ἐστιν τοῖς ἐν τοῖς πλοίοις ναυτιῶσιν.",
+     "fi": "sillä rautatammet hakataan kappaleiksi niillä itsellään ja boiotialaiset samoin taistellessaan keskenään. Ja se, mitä Demosthenes sanoi kansasta (δῆμος): se on kuin ne, jotka voivat laivassa pahoin.",
+     "en": "for holm-oaks are cut down by means of themselves, and the Boeotians by fighting against one another. And what Demosthenes said ⟨about⟩ the people (δῆμος), that it is like those who are seasick on board ship."
+    },
+    {
+     "id": "1407a10",
+     "viite": "Rhet. 1407a10",
+     "alku": "καὶ ὡς Δημοκράτης εἴκασεν τοὺς ῥήτορας ταῖς τίτθαις αἳ τὸ ψώμισμα καταπίνουσαι τῷ σιάλῳ τὰ παιδία παραλείφουσιν. καὶ ὡς Ἀντισθένης Κηφισόδοτον τὸν λεπτὸν λιβανωτῷ εἴκασεν, ὅτι ἀπολλύμενος εὐφραίνει.",
+     "fi": "Samoin Demokrates vertasi puhujia (ῥήτωρ) imettäjiin, jotka nielevät suupalan itse ja sivelevät lapsia syljellä. Ja Antisthenes vertasi laihaa Kefisodotosta suitsukkeeseen, koska tämä tuottaa iloa tuhoutuessaan.",
+     "en": "And the way Democrates likened the orators (ῥήτωρ) to nurses who swallow the morsel themselves and smear the children with the spittle. And the way Antisthenes likened Cephisodotus the thin to frankincense, because he gives pleasure as he wastes away."
+    },
+    {
+     "id": "1407a15",
+     "viite": "Rhet. 1407a15",
+     "alku": "πάσας δὲ ταύτας καὶ ὡς εἰκόνας καὶ ὡς μεταφορὰς ἔξεστι λέγειν, ὥστε ὅσαι ἂν εὐδοκιμῶσιν ὡς μεταφοραὶ λεχθεῖσαι, δῆλον ὅτι αὗται καὶ εἰκόνες ἔσονται, καὶ αἱ εἰκόνες μεταφοραὶ λόγου δεόμεναι. ἀεὶ δὲ δεῖ τὴν μεταφορὰν τὴν ἐκ τοῦ ἀνάλογον ἀνταποδιδόναι καὶ ἐπὶ θάτερα [καὶ ἐπὶ] τῶν ὁμογενῶν, οἷον εἰ ἡ φιάλη ἀσπὶς Διονύσου, καὶ τὴν ἀσπίδαἁρμόττει λέγεσθαι φιάλην Ἄρεως.",
+     "fi": "Kaikki nämä voi sanoa sekä vertauksina (εἰκών) että metaforina (μεταφορά), joten ne, jotka saavat hyväksyntää metaforina sanottuina, ovat selvästi myös vertauksia, ja vertaukset ovat metaforia, jotka kaipaavat selitystä (λόγος). Analogiaan (ἀνάλογον) perustuvan metaforan on aina oltava vastavuoroinen ja sovittava kumpaankin [ja] samaan sukuun kuuluvista: jos esimerkiksi malja on Dionysoksen kilpi, on sopivaa sanoa kilpeäkin Areen maljaksi.",
+     "en": "All of these can be stated both as similes (εἰκών) and as metaphors (μεταφορά), so that whichever are well received when stated as metaphors will clearly also be similes, and similes are metaphors that need a word of explanation (λόγος). The metaphor from proportion (ἀνάλογον) must always be capable of being given back in return, and applied to either of the two things of the same genus [and to]; for instance, if the drinking-bowl is the shield of Dionysus, it is also fitting for the shield to be called the drinking-bowl of Ares."
+    }
+   ]
+  }
+ ]
+}

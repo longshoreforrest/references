@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Augustinus: Jumalan valtio (De civitate Dei)</title>
+<meta name="description" content="Augustinus puolustaa kristinuskoa pakanallisia syytöksiä vastaan ja kertoo kahden valtion, Jumalan ja maallisen, historian. Luvussa 15.22 Jumalan poikien lankeaminen ihmisten tytärten rakkauteen selit">
+<meta property="og:title" content="Augustinus: Jumalan valtio (De civitate Dei)">
+<meta property="og:description" content="Augustinus puolustaa kristinuskoa pakanallisia syytöksiä vastaan ja kertoo kahden valtion, Jumalan ja maallisen, historian. Luvussa 15.22 Jumalan poikien lankeaminen ihmisten tytärten rakkauteen selit">
+<meta property="og:type" content="article">
+<style>
+:root{--bg:#fbfaf7;--fg:#1d1b18;--mut:#6b655c;--line:#e2ddd3;--acc:#7a3b1d;--card:#f3efe7;--hl:#fff3c4}
+@media (prefers-color-scheme:dark){:root{--bg:#171614;--fg:#e9e5dc;--mut:#a29b8e;--line:#34312c;--acc:#e0a070;--card:#201e1b;--hl:#4a3d12}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.62 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Noto Serif",serif;-webkit-text-size-adjust:100%}
+a{color:var(--acc);text-underline-offset:.15em}
+.ui{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:.55rem 1rem;display:flex;gap:.8rem;align-items:center;flex-wrap:wrap;font-size:.8rem}
+.top .sp{flex:1}.top a{text-decoration:none}
+.top button{font:inherit;background:none;color:var(--fg);border:1px solid var(--line);border-radius:999px;padding:.2rem .7rem;cursor:pointer}
+.top button[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.lippu{width:1.35rem;height:1.35rem;border-radius:50%;box-shadow:0 0 0 1px var(--line);flex:none;display:block}
+.kieli{position:relative}
+.kieli summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:.4rem;border:1px solid var(--line);border-radius:999px;padding:.22rem .55rem .22rem .28rem;background:var(--card);user-select:none}
+.kieli summary::-webkit-details-marker{display:none}
+.kieli summary:hover,.kieli[open] summary{border-color:var(--mut)}
+.kieli .cur{display:flex;align-items:center;gap:.45rem}.kieli .cur small{display:none}
+.kieli .nuoli{width:.6rem;height:.6rem;color:var(--mut);transition:transform .15s}.kieli[open] .nuoli{transform:rotate(180deg)}
+.kieli .menu{position:absolute;right:0;top:calc(100% + .4rem);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:.3rem;min-width:13.5rem;box-shadow:0 10px 28px rgba(0,0,0,.16);display:flex;flex-direction:column;gap:.1rem}
+.top .kieli .menu button{display:flex;align-items:center;gap:.6rem;border:0;border-radius:8px;padding:.45rem .6rem;text-align:left;width:100%;background:none;color:var(--fg);font-size:.86rem}
+.top .kieli .menu button:hover{background:var(--card)}
+.top .kieli .menu button[aria-pressed=true]{background:var(--card);color:var(--fg);font-weight:600}
+.top .kieli .menu button[aria-pressed=true]::after{content:"✓";margin-left:auto;color:var(--acc)}
+.kieli small{color:var(--mut);font-weight:400;margin-left:.35rem}
+main{max-width:74rem;margin:0 auto;padding:0 1.2rem 5rem}
+header.work{max-width:44rem;margin:3.2rem auto 2rem}
+.kicker{font-size:.78rem;letter-spacing:.09em;text-transform:uppercase;color:var(--mut)}
+h1{font-size:2.5rem;line-height:1.12;margin:.3rem 0 .2rem;font-weight:600}
+.orig-title{font-size:1.45rem;color:var(--mut);margin:0}
+.lede{font-size:1.12rem;margin:1.4rem 0}
+.facts{background:var(--card);border-radius:10px;padding:1rem 1.2rem;font-size:.86rem;line-height:1.5}
+.facts dl{display:grid;grid-template-columns:max-content 1fr;gap:.3rem 1rem;margin:0}
+.facts dt{color:var(--mut)}.facts dd{margin:0}
+.pdfs{display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0 0;font-size:.82rem}
+.pdfs{align-items:center}.pdfs a{border:1px solid var(--line);border-radius:6px;padding:.25rem .6rem;text-decoration:none}
+.pdfs a[download]{margin:0 .5rem 0 -.35rem;color:var(--mut)}
+.kohta .pdfl{display:none;font-size:.7rem;margin-left:.4rem;text-decoration:none}.kohta:target .pdfl,.kohta:hover .pdfl{display:inline}
+nav.toc{max-width:44rem;margin:0 auto 2.5rem;font-size:.86rem}
+nav.toc summary{cursor:pointer;color:var(--mut)}
+nav.toc ol{list-style:none;padding:0;margin:.6rem 0 0;columns:2;column-gap:2rem}
+nav.toc li{break-inside:avoid;margin:.15rem 0}
+section.luku{margin:3rem 0 0}
+section.luku>h2{max-width:44rem;margin:0 auto 1rem;font-size:1.3rem;font-weight:600;border-top:1px solid var(--line);padding-top:1.4rem}
+section.luku>h2 small{display:block;font-size:.72rem;font-weight:400;color:var(--mut);letter-spacing:.04em}
+.kohta{display:grid;grid-template-columns:5.2rem minmax(0,1fr) minmax(0,1fr);gap:0 1.6rem;padding:.35rem .4rem;border-radius:6px}
+.kohta:target{background:var(--hl)}
+.kohta .nro{font-size:.74rem;color:var(--mut);text-decoration:none;white-space:nowrap}
+.kohta .num{text-align:right;padding-top:.35rem;line-height:1.2}
+.kohta .nro:hover{color:var(--acc)}
+.kohta p{margin:0 0 .55rem}
+.kohta .alku{color:var(--mut);font-size:.95rem}
+.kohta .alku[lang=grc]{font-family:"New Athena Unicode","GFS Didot","Gentium Plus","Iowan Old Style",Georgia,serif}
+.epv{border-bottom:1px dotted var(--acc);cursor:help}.epv-alt{display:none;color:var(--mut);font-size:.85em}
+.epv:focus+.epv-alt,.epv:hover+.epv-alt{display:inline}
+body.lang-fi .l-en,body.lang-en .l-fi{display:none}
+body.no-orig .kohta{grid-template-columns:5.2rem minmax(0,44rem);justify-content:center}
+body.no-orig .kohta .alku{display:none}
+body.mode-alku .kohta{grid-template-columns:5.2rem minmax(0,44rem);justify-content:center}
+body.mode-alku .kohta .kaannos,body.mode-alku [data-orig],body.mode-alku header.work h1{display:none}
+body.mode-alku .kohta .alku{color:var(--fg);font-size:1.06rem}
+body.mode-alku .orig-title{font-size:2.5rem;line-height:1.12;color:var(--fg);margin:.3rem 0 .2rem;font-weight:600}
+.t-alku{display:none}body.mode-alku .t-alku{display:inline}body.mode-alku .t-tr{display:none}
+footer{max-width:44rem;margin:4rem auto 0;border-top:1px solid var(--line);padding-top:1.2rem;font-size:.8rem;color:var(--mut);line-height:1.55}
+ul.works{list-style:none;padding:0;max-width:44rem;margin:0 auto}
+ul.works li{border-top:1px solid var(--line);padding:1rem 0}
+ul.works h2{font-size:1.25rem;margin:0}ul.works h2 a{text-decoration:none}
+ul.works .meta{font-size:.8rem;color:var(--mut)}ul.works p{margin:.4rem 0 0;font-size:.95rem}
+@media (max-width:820px){body{font-size:17px}h1{font-size:2rem}
+.kohta{grid-template-columns:1fr;padding:.3rem 0}.kohta .num{text-align:left;padding:0}
+body.no-orig .kohta,body.mode-alku .kohta{grid-template-columns:1fr}nav.toc ol{columns:1}
+body.mode-alku .orig-title{font-size:2rem}}
+@media print{.top,nav.toc,.pdfs{display:none}body{font-size:11pt;background:#fff;color:#000}.kohta{break-inside:avoid}}
+</style>
+</head>
+<body class="lang-fi" data-ref="augustinus/de-civitate-dei">
+<div class="top ui"><a data-keep href="../../index.html">← <span class="l-fi">Alkulähteet</span><span class="l-en">Sources</span></a><span class="sp"></span><button data-orig aria-pressed="true"><span class="l-fi">Alkuteksti rinnalla</span><span class="l-en">Original alongside</span></button><details class="kieli"><summary aria-label="Kieli / Language"><span class="cur"></span><svg class="nuoli" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="menu"><button data-lang="fi"><svg class="lippu" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" fill="#fff"/><rect y="9" width="24" height="6" fill="#003580"/><rect x="6.5" width="6" height="24" fill="#003580"/></svg><span>Suomi</span></button><button data-lang="en"><svg class="lippu" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" fill="#012169"/><path d="M0 0L24 24M24 0L0 24" stroke="#fff" stroke-width="5"/><path d="M0 0L24 24M24 0L0 24" stroke="#C8102E" stroke-width="2"/><path d="M12 0V24M0 12H24" stroke="#fff" stroke-width="8"/><path d="M12 0V24M0 12H24" stroke="#C8102E" stroke-width="4.8"/></svg><span>English</span></button><button data-lang="alku"><svg class="lippu" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" fill="#7a3b1d"/><text x="12" y="16.2" text-anchor="middle" font-size="10.5" fill="#fff">LA</text></svg><span>Latina<small><span class="l-fi">alkukieli</span><span class="l-en">original</span></small></span></button></div></details></div>
+<main>
+<header class="work">
+<div class="kicker ui"><span class="l-fi">Augustinus</span><span class="l-en">Augustine</span></div>
+<h1><span class="l-fi">Jumalan valtio</span><span class="l-en">The City of God</span></h1>
+<p class="orig-title" lang="la">De civitate Dei</p>
+<div class="lede"><p class="l-fi">Augustinus puolustaa kristinuskoa pakanallisia syytöksiä vastaan ja kertoo kahden valtion, Jumalan ja maallisen, historian. Luvussa 15.22 Jumalan poikien lankeaminen ihmisten tytärten rakkauteen selitetään väärin järjestyneeksi rakkaudeksi: luodut asiat ovat hyviä, mutta niitä voi rakastaa oikein tai väärin. Lyhyt ja tosi hyveen määritelmä on rakkauden järjestys.</p><p class="l-en">Augustine defends Christianity against pagan charges and narrates the history of two cities, that of God and the earthly one. In 15.22 the fall of the sons of God through love of the daughters of men is explained as disordered love: created things are good but can be loved well or badly. A brief and true definition of virtue is the order of love.</p></div>
+<div class="facts ui"><dl>
+<dt><span class="l-fi">Kirjoitettu</span><span class="l-en">Written</span></dt><dd><span class="l-fi">n. 412–426 jaa.</span><span class="l-en">c. 412–426 CE</span></dd>
+<dt><span class="l-fi">Alkukieli</span><span class="l-en">Original language</span></dt><dd><span class="l-fi">latina</span><span class="l-en">Latin</span></dd>
+<dt><span class="l-fi">Aiheet</span><span class="l-en">Topics</span></dt><dd><span class="l-fi">hyve, rakkauden järjestys, kaksi valtiota, vedenpaisumus, kauneus ja hyvä</span><span class="l-en">virtue, order of love, two cities, the Flood, beauty and the good</span></dd>
+<dt><span class="l-fi">Alkuteksti</span><span class="l-en">Source text</span></dt><dd>Sancti Aureli Augustini Opera, ed. Emmanuel Hoffmann, F. Tempsky, Prague, 1899-1900 · <a href="https://github.com/OpenGreekAndLatin/csel-dev/blob/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa003/stoa0040.stoa003.opp-lat3.xml">University of Leipzig</a> · CC-BY-SA-4.0</dd>
+<dt><span class="l-fi">Käännökset</span><span class="l-en">Translations</span></dt><dd><span class="l-fi">Käännetty suoraan alkutekstistä (2026-12-23) ja tarkistettu alkutekstiä vasten.</span><span class="l-en">Translated directly from the original (2026-12-23) and checked against the original.</span></dd>
+<dt><span class="l-fi">Laajuus</span><span class="l-en">Coverage</span></dt><dd><span class="l-fi">1 kohtaa (ote; koko teoksessa 664)</span><span class="l-en">1 passages (excerpt; 664 in the whole work)</span></dd>
+</dl></div>
+<div class="pdfs ui"><span><span class="l-fi">Lue PDF:</span><span class="l-en">Read as PDF:</span></span><a data-pdf="fi" href="../../reader/?doc=augustinus/de-civitate-dei&amp;lang=fi">suomi</a><a href="de-civitate-dei.fi.pdf" title="PDF" download>↓</a><a data-pdf="en" href="../../reader/?doc=augustinus/de-civitate-dei&amp;lang=en">English</a><a href="de-civitate-dei.en.pdf" title="PDF" download>↓</a><a data-pdf="alku" href="../../reader/?doc=augustinus/de-civitate-dei&amp;lang=alku"><span class="l-fi">latina</span><span class="l-en">Latin</span></a><a href="de-civitate-dei.alku.pdf" title="PDF" download>↓</a></div>
+</header>
+<nav class="toc ui"><details open><summary><span class="l-fi">Sisällys</span><span class="l-en">Contents</span></summary><ol>
+<li><a href="#luku-15.22">15.22</a> <span class="l-fi">Jumalan poikien lankeaminen</span><span class="l-en">The fall of the sons of God</span></li>
+</ol></details></nav>
+<section class="luku" id="luku-15.22"><h2><small class="ui"><span class="l-fi">Aug. Civ.</span><span class="l-en">Aug. Civ.</span> 15.22</small><span class="l-fi">Jumalan poikien lankeaminen</span><span class="l-en">The fall of the sons of God</span></h2>
+<div class="kohta" id="15.22"><div class="num"><a class="nro ui" href="#15.22" title="Civ. 15.22">15.22</a></div><div class="kaannos"><div class="l-fi" lang="fi"><p>Kun siis ihmissuku eteni ja kasvoi tämän tahdon vapaan ratkaisuvallan (liberum arbitrium) varassa, molemmat kaupungit (civitas) sekoittuivat toisiinsa ja, kun vääryyteen osallistuttiin yhdessä, tavallaan sulivat yhteen. Tämä paha sai jälleen alkusyynsä naissukupuolesta; ei tosin samalla tavalla kuin alussa (sillä nuo naiset eivät taivutelleet miehiä syntiin siten, että joku olisi silloinkin ensin vietellyt heidät petoksellaan), vaan naisia, jotka olivat alusta alkaen olleet tavoiltaan turmeltuneita maallisessa kaupungissa, toisin sanoen maasta syntyneiden yhteisössä, rakastivat ruumiin kauneuden (pulchritudo) tähden Jumalan pojat, siis sen toisen kaupungin kansalaiset, joka vaeltaa tässä maailmanajassa muukalaisena. Tämä hyvä (bonum) on kyllä Jumalan lahja; mutta hän suo sitä myös pahoille juuri siksi, ettei se näyttäisi hyvistä suurelta hyvältä. Niinpä suuri ja hyville ominainen hyvä hylättiin ja langettiin vähäisimpään hyvään, joka ei ole ominaista hyville vaan yhteistä hyville ja pahoille; ja näin rakkaus (amor) ihmisten tyttäriin sai Jumalan pojat valtaansa, ja saadakseen nauttia heistä puolisoinaan he vajosivat maasta syntyneen yhteisön tapoihin ja hylkäsivät hurskauden, jota he olivat pyhässä yhteisössä vaalineet. Sillä näin ruumiin kauneutta, joka on kyllä Jumalan tekemä mutta ajallinen, lihallinen ja alin hyvä, rakastetaan väärin, kun se asetetaan Jumalan edelle, joka on ikuinen, sisäinen ja iankaikkinen hyvä; samalla tavoin ahneet rakastavat kultaakin oikeudenmukaisuuden (iustitia) hylättyään, eikä synti ole kullan vaan ihmisen. Näin on jokaisen luodun laita. Koska se näet on hyvä, sitä voidaan rakastaa sekä oikein että väärin: oikein silloin, kun järjestys (ordo) säilyy, väärin silloin, kun järjestys järkkyy. Tämän olen sanonut lyhyesti säkein eräässä Kynttilän ylistyksessä: ”Nämä ovat sinun, ne ovat hyviä, koska sinä, joka olet hyvä, olet ne luonut. / Niissä ei ole mitään meidän omaamme paitsi se, että teemme syntiä, kun rakastamme / järjestyksestä piittaamatta sinun sijastasi sitä, minkä sinä luot.” Mutta jos Luojaa rakastetaan todella, toisin sanoen jos rakastetaan häntä itseään eikä hänen sijastaan jotakin muuta, mikä ei ole hän, häntä ei voida rakastaa väärin. Sillä itse rakkauttakin, jolla rakastetaan oikein sitä, mitä on rakastettava, on rakastettava järjestyksen mukaisesti, jotta meissä olisi hyve (virtus), jonka avulla eletään hyvin. Siksi hyveen lyhyt ja tosi määritelmä on nähdäkseni: rakkauden järjestys (ordo amoris). Tämän vuoksi Kristuksen morsian, Jumalan kaupunki, laulaa pyhässä Laulujen laulussa: ”Järjestäkää minussa rakkaus (caritas).” Kun siis tämän rakkauden (caritas), toisin sanoen kiintymyksen (dilectio) ja rakkauden (amor), järjestys oli järkkynyt, Jumalan pojat jättivät Jumalan huomiotta ja kiintyivät (diligere) ihmisten tyttäriin. Nämä kaksi nimeä riittävät erottamaan kaupungit toisistaan. Eivät nimittäin hekään olleet luonnoltaan muuta kuin ihmisten poikia; mutta armosta he olivat alkaneet kantaa toista nimeä. Sillä samassa kirjoituksessa, jossa Jumalan poikien sanotaan kiintyneen ihmisten tyttäriin, heitä sanotaan myös Jumalan enkeleiksi. Tästä syystä monet arvelevat, etteivät he olleet ihmisiä vaan enkeleitä.</p></div><div class="l-en" lang="en"><p>So, as the human race advanced and grew with this free choice of the will (liberum arbitrium), there came about a mingling and, through shared iniquity, a kind of confusion of the two cities (civitas). This evil again found its cause in the female sex; not, to be sure, in the same way as at the beginning (for it was not as women who had then too been led astray by someone’s deceit that those women persuaded the men to sin); rather, women who from the beginning had been of depraved ways in the earthly city, that is, in the society of the earthborn, were loved by the sons of God, that is, by citizens of the other city, which is a pilgrim in this age, on account of the beauty (pulchritudo) of the body. This good (bonum) is indeed a gift of God; but he bestows it on the bad as well, for this reason: that it may not seem a great good to the good. And so, a great good, one proper to the good, having been abandoned, a fall took place to the least good, one not proper to the good but common to the good and the bad; and thus the sons of God were captivated by love (amor) of the daughters of men, and, in order to enjoy them as wives, they sank down into the ways of the earthborn society, abandoning the piety which they used to keep in the holy society. For in this way the beauty of the body, a thing indeed made by God, but a temporal, carnal, lowest good, is loved badly when God, the eternal, inward, everlasting good, is put after it, just as, when justice is abandoned, gold too is loved by the greedy, the sin being not the gold’s but the man’s. So it is with every created thing. For since it is good, it can be loved both well and badly: well, that is, when order (ordo) is kept, badly when order is disturbed. This I said briefly in verse in a certain praise of the Candle: “These things are yours, they are good, because you, who are good, created them. / Nothing in them is ours, except that we sin in loving, / with order neglected, in place of you, what is made by you.” But the Creator, if he is truly loved, that is, if he himself is loved and not something else in his place which is not he, cannot be loved badly. For love itself too must be loved in an ordered way, the love by which what ought to be loved is loved well, so that there may be in us the virtue (virtus) by which one lives well. Hence it seems to me that a brief and true definition of virtue is: the order of love (ordo amoris); which is why in the holy Song of Songs the bride of Christ, the city of God, sings: “Set charity in order in me.” It was, then, with the order of this charity (caritas), that is, of affection (dilectio) and love (amor), disturbed that the sons of God neglected God and loved (diligere) the daughters of men. By these two names the two cities are sufficiently distinguished. For it is not that they too were not sons of men by nature; but they had begun to have another name by grace. For in the same Scripture where the sons of God are said to have loved the daughters of men, the same are also called angels of God. Hence many think that they were not men but angels.</p></div></div><div class="alku" lang="la"><p>Hoc itaque libero uoluntatis arbitrio genere humano progrediente adque crescente facta est permixtio et iniquitate participata quaedam utriusque confusio ciuitatis. Quod malum a sexu femineo causam rursus inuenit; non quidem illo modo quo ab initio (non enim cuiusquam etiam tunc fallacia seductae illae feminae persuaserunt peccatum uiris); sed ab initio quae prauis moribus fuerant in terrena ciuitate, id est in terrigenarum societate, amatae sunt a filiis Dei, ciuibus scilicet peregrinantis in hoc saeculo alterius ciuitatis, propter pulchritudinem corporis. Quod bonum Dei quidem donum est; sed propterea id largitur etiam malis, ne magnum bonum uideatur bonis. Deserto itaque bono magno et bonorum proprio lapsus est factus ad bonum minimum, non bonis proprium, sed bonis malisque commune; ac sic filii Dei filiarum hominum amore sunt capti, adque ut eis coniugibus fruerentur, in mores societatis terrigenae defluxerunt, deserta pietate, quam in sancta societate seruabant. Sic enim corporis pulchritudo, a Deo quidem factum, sed temporale carnale infimum bonum, male amatur postposito Deo, aeterno interno sempiterno bono, quem ad modum iustitia deserta et aurum amatur ab auaris, nullo peccato auri, sed hominis. Ita se habet omnis creatura. Cum enim bona sit, et bene amari potest et male: bene scilicet ordine custodito, male ordine perturbato. Quod in laude quadam Cerei breuiter uersibus dixi: Haec tua sunt, bona sunt, quia tu bonus ista creasti.<br>Nil nostrum est in eis, nisi quod peccamus amantes<br>Ordine neglecto pro te, quod conditur abs te. Creator autem si ueraciter ametur, hoc est si ipse, non aliud pro illo quod non est ipse, ametur, male amari non potest. Nam et amor ipse ordinate amandus est, quo bene amatur quod amandum est, ut sit in nobis metus qua uiuitur bene. Unde mihi uidetur, quod definitio breuis et uera uirtutis ordo est amoris; propter quod in sancto cantico canticorum cantat sponsa Christi, ciuitas Dei: Ordinate in me caritatem. Huius igitur caritatis, hoc est dilectionis et amoris, ordine perturbato Deum filii Dei neglexerunt et filias hominum dilexerunt. Quibus duobus nominibus satis ciuitas utraque discernitur. Neque enim et illi non erant filii hominum per naturam; sed aliud nomen coeperant habere per gratiam. Nam in eadem scriptura, ubi dicti sunt dilexisse filias hominum filii Dei, idem dicti sunt etiam angeli Dei. Unde illos multi putant non homines fuisse, sed angelos.</p></div></div>
+</section>
+<footer class="ui">
+<p><span class="l-fi">Alkuteksti: Sancti Aureli Augustini Opera, ed. Emmanuel Hoffmann, F. Tempsky, Prague, 1899-1900; digitoitu lähde <a href="https://github.com/OpenGreekAndLatin/csel-dev/blob/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa003/stoa0040.stoa003.opp-lat3.xml">https://github.com/OpenGreekAndLatin/csel-dev/blob/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa003/stoa0040.stoa003.opp-lat3.xml</a>, lisenssi CC-BY-SA-4.0. Tekstiä ei ole muutettu; merkit ⟨ ⟩ ja [ ] ovat edition toimittajan lisäyksiä ja poistoja.</span><span class="l-en">Source text: Sancti Aureli Augustini Opera, ed. Emmanuel Hoffmann, F. Tempsky, Prague, 1899-1900; digitised source <a href="https://github.com/OpenGreekAndLatin/csel-dev/blob/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa003/stoa0040.stoa003.opp-lat3.xml">https://github.com/OpenGreekAndLatin/csel-dev/blob/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa003/stoa0040.stoa003.opp-lat3.xml</a>, licence CC-BY-SA-4.0. The text is unaltered; ⟨ ⟩ and [ ] mark the editor’s additions and deletions.</span></p>
+<p><span class="l-fi">Käännökset ja tämä sivu: CC BY-SA 4.0. Pisteviivalla alleviivattu kohta on epävarma: vaihtoehtoinen lukutapa näkyy osoittamalla. Sulkeissa oleva alkukielinen sana on avainkäsite.</span><span class="l-en">Translations and this page: CC BY-SA 4.0. A dotted underline marks an uncertain passage: hover to see the alternative reading. A word of the original in parentheses is a key concept.</span></p>
+<p><span class="l-fi">Kohtaan voi linkata sen numerosta, esim.</span><span class="l-en">Link to a passage by its number, e.g.</span> <code>#15.22</code>; <span class="l-fi">PDF-lukijassa sivuun</span><span class="l-en">in the PDF reader to a page with</span> <code>#p=12</code> <span class="l-fi">tai kohtaan</span><span class="l-en">or to a passage with</span> <code>#k=15.22</code>. <span class="l-fi">Koneluettava versio</span><span class="l-en">Machine-readable version</span>: <a href="kohdat.json">kohdat.json</a>. <a href="https://github.com/longshoreforrest/references">GitHub</a>. <span class="l-fi">Sivu kerää käyttötilastoa.</span><span class="l-en">This page collects usage statistics.</span></p>
+</footer>
+</main>
+<script>
+(function(){
+  var b=document.body,q=new URLSearchParams(location.search);
+  function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+  var nav=(navigator.language||'').slice(0,2)==='fi'?'fi':'en';
+  var lang=q.get('lang')||ls('ref.lang')||nav;
+  if(['fi','en','alku'].indexOf(lang)<0)lang=nav;
+  var ui=lang!=='alku'?lang:(ls('ref.ui')==='fi'||ls('ref.ui')==='en'?ls('ref.ui'):nav);
+  var valikko=document.querySelector('.kieli');
+  var orig=(q.get('orig')||ls('ref.orig')||'1')!=='0';
+  function apply(){
+    b.classList.toggle('lang-fi',ui==='fi');b.classList.toggle('lang-en',ui==='en');
+    b.classList.toggle('mode-alku',lang==='alku');
+    b.classList.toggle('no-orig',!orig&&lang!=='alku');document.documentElement.lang=ui;
+    document.querySelectorAll('[data-lang]').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.lang===lang)});
+    var cur=document.querySelector('.kieli .cur'),nyt=document.querySelector('[data-lang="'+lang+'"]');
+    if(cur&&nyt)cur.innerHTML=nyt.innerHTML;
+    var o=document.querySelector('[data-orig]');if(o)o.setAttribute('aria-pressed',orig);
+    document.querySelectorAll('a[data-keep]').forEach(function(a){
+      var u=new URL(a.getAttribute('href'),location.href);u.searchParams.set('lang',lang);a.href=u.pathname+u.search+u.hash});
+  }
+  function ev(n,x){try{if(window.mypa)window.mypa.send(n,x)}catch(e){}}
+  document.addEventListener('click',function(t){
+    if(valikko&&valikko.open&&!t.target.closest('.kieli summary'))valikko.open=false;
+    var x=t.target.closest('[data-lang],[data-orig]');if(!x)return;
+    if(x.dataset.lang){lang=x.dataset.lang;ls('ref.lang',lang);
+      if(lang!=='alku'){ui=lang;ls('ref.ui',ui)}
+      var u=new URL(location.href);u.searchParams.set('lang',lang);history.replaceState(null,'',u);
+      ev('lang_switch',{lang:lang})}
+    else{orig=!orig;ls('ref.orig',orig?'1':'0');ev('orig_toggle',{orig:orig})}
+    apply();
+  });
+  document.addEventListener('keydown',function(t){if(t.key==='Escape'&&valikko)valikko.open=false});
+  apply();
+  function kohta(){var h=decodeURIComponent(location.hash.slice(1));
+    if(h&&document.getElementById(h)&&document.getElementById(h).classList.contains('kohta'))
+      setTimeout(function(){ev('passage_open',{kohta:h,lang:lang})},400)}
+  window.addEventListener('hashchange',kohta);window.addEventListener('load',kohta);
+  var ref=b.dataset.ref;
+  if(ref&&document.querySelector('[data-pdf]'))fetch('sivut.json').then(function(r){return r.ok?r.json():null}).then(function(S){
+    if(!S)return;
+    document.querySelectorAll('.kohta').forEach(function(k){
+      var a=document.createElement('a');a.className='pdfl ui';a.textContent='PDF';
+      a.addEventListener('click',function(){var l=lang,p=(S[l]||{})[k.id];
+        a.href='../../reader/?doc='+ref+'&lang='+l+(p?'#p='+p:'');ev('pdf_open',{kohta:k.id,lang:l,page:p||null})});
+      a.href='#';k.querySelector('.nro').after(a)});
+  }).catch(function(){});
+})();
+</script>
+<script>window.__MYPA_SITE__='references';window.__MYPA_ENDPOINT__='https://mypa.longshoreforrest.workers.dev/collect';window.__MYPA_EXTRA__={"ref": "augustinus/de-civitate-dei"};</script>
+<script src="../../vendor/mypa/analytics.js" defer></script>
+<script src="../../vendor/mypa/auto-instrument.js" defer></script>
+</body>
+</html>

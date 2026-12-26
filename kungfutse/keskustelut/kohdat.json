@@ -1,0 +1,89 @@
+{
+ "teos": "kungfutse/keskustelut",
+ "nimi": {
+  "alku": "論語",
+  "la": "Analecta",
+  "fi": "Keskustelut",
+  "en": "The Analects",
+  "lyhenne": "Lunyu",
+  "lyhenne_fi": "Keskustelut"
+ },
+ "tekijä": {
+  "alku": "孔子",
+  "la": "Confucius",
+  "fi": "Kungfutse",
+  "en": "Confucius"
+ },
+ "alkukieli": "lzh",
+ "lisenssi": "CC BY-SA 4.0",
+ "lähde": {
+  "editio": {
+   "nimi": "論語",
+   "toimittaja": "ei tiedossa",
+   "kustantaja": "ei tiedossa",
+   "paikka": "ei tiedossa",
+   "vuosi": "ei tiedossa",
+   "sarja": "ei tiedossa",
+   "nide": "ei tiedossa"
+  },
+  "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E",
+  "repo": null,
+  "commit": null,
+  "polku": null,
+  "urn": "ei tiedossa",
+  "haettu": "2026-12-26",
+  "lisenssi": "CC-BY-SA-4.0",
+  "sha256": "64d6eeb0fa7cd8575babc640ffc78ddab7e0a3da4a55f433db1f452e140f5189"
+ },
+ "luvut": [
+  {
+   "luku": "2",
+   "otsikko": {
+    "fi": "Hallitseminen ja kasvu",
+    "en": "Government and growth"
+   },
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "2.1",
+     "viite": "Lunyu 2.1",
+     "alku": "子曰：「爲政以德，譬如北辰，居其所，而眾星共之。」",
+     "fi": "Mestari sanoi: – Se, joka hallitsee (爲政) hyveellä (德), on kuin Pohjantähti: se pysyy paikallaan, ja tähtien paljous kääntyy kunnioittaen sitä kohti.",
+     "en": "The Master said: “One who governs (爲政) by virtue (德) is like the North Star: it stays in its place, and the multitude of stars turn toward it in homage.”"
+    },
+    {
+     "id": "2.2",
+     "viite": "Lunyu 2.2",
+     "alku": "子曰：「詩三百，一言以蔽之，曰思無邪。」",
+     "fi": "Mestari sanoi: – Laulujen kirjassa (詩) on kolmesataa runoa, ja yksi lause kattaa ne kaikki: ”Ajatuksissa ei ole mitään kieroa.”",
+     "en": "The Master said: “The Odes are three hundred; one phrase covers them all: ‘thoughts that do not go astray.’”"
+    },
+    {
+     "id": "2.3",
+     "viite": "Lunyu 2.3",
+     "alku": "子曰：「道之以政，齊之以刑，民免而無恥；道之以德，齊之以禮，有恥且格。」",
+     "fi": "Mestari sanoi: – Jos kansaa johdetaan (道) hallintotoimin (政) ja saatetaan järjestykseen (齊) rangaistuksin (刑), se välttää rangaistukset mutta on vailla häpeäntuntoa (恥). Jos sitä johdetaan hyveellä (德) ja saatetaan järjestykseen rituaalein (禮), sillä on häpeäntunto ja se lisäksi ⟦?: oikaisee itsensä | tulee luo⟧ (格).",
+     "en": "The Master said: “Guide (道) them by measures of government (政), bring them into line (齊) by punishments (刑), and the people will evade the punishments and have no sense of shame (恥); guide them by virtue (德), bring them into line by ritual (禮), and they will have a sense of shame and, moreover, ⟦?: set themselves right | come over to you⟧ (格).”"
+    },
+    {
+     "id": "2.4",
+     "viite": "Lunyu 2.4",
+     "alku": "子曰：「吾十有五而志于學；三十而立；四十而不惑；五十而知天命；六十而耳順；七十而從心所欲，不踰矩。」",
+     "fi": "Mestari sanoi: – Viisitoistavuotiaana suuntasin mieleni oppimiseen (學); kolmikymmenvuotiaana seisoin vakaasti; nelikymmenvuotiaana en enää ollut ymmälläni; viisikymmenvuotiaana tunsin Taivaan säätämyksen (天命); kuusikymmenvuotiaana korvani oli kuuliainen; seitsenkymmenvuotiaana seurasin sitä, mitä sydämeni halusi, enkä ylittänyt mittaa (矩).",
+     "en": "The Master said: “At fifteen I set my heart on learning; at thirty I stood firm; at forty I had no doubts; at fifty I knew the decree of Heaven (天命); at sixty my ear was attuned; at seventy I followed what my heart desired without overstepping the bounds (矩).”"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,464 @@
+{
+ "teos": "platon/gorgias",
+ "nimi": {
+  "alku": "Γοργίας",
+  "la": "Gorgias",
+  "fi": "Gorgias",
+  "en": "Gorgias",
+  "lyhenne": "Pl. Grg.",
+  "lyhenne_fi": "Gorg."
+ },
+ "tekijä": {
+  "alku": "Πλάτων",
+  "la": "Plato",
+  "fi": "Platon",
+  "en": "Plato"
+ },
+ "alkukieli": "grc",
+ "lisenssi": "CC BY-SA 4.0",
+ "lähde": {
+  "editio": {
+   "nimi": "Platonis Opera",
+   "toimittaja": "John Burnet",
+   "kustantaja": "Clarendon Press",
+   "paikka": "Oxford",
+   "vuosi": "1903",
+   "sarja": "ei tiedossa",
+   "nide": "3"
+  },
+  "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0059/tlg023/tlg0059.tlg023.perseus-grc2.xml",
+  "repo": "PerseusDL/canonical-greekLit",
+  "commit": "7d430e754771db61a4ae6dc3e79965bf937623e9",
+  "polku": "data/tlg0059/tlg023/tlg0059.tlg023.perseus-grc2.xml",
+  "urn": "urn:cts:greekLit:tlg0059.tlg023.perseus-grc2",
+  "haettu": "2026-12-23",
+  "lisenssi": "CC-BY-SA-4.0",
+  "sha256": "3077dca55b53cdb4fc7e63b12446ee5060320dfe52f75a5600057da43f9a8fcf"
+ },
+ "luvut": [
+  {
+   "luku": "458",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "458a",
+     "viite": "Grg. 458a",
+     "alku": "ἐγὼ οὖν, εἰ μὲν καὶ σὺ εἶ τῶν ἀνθρώπων ὧνπερ καὶ ἐγώ, ἡδέως ἄν σε διερωτῴην· εἰ δὲ μή, ἐῴην ἄν. ἐγὼ δὲ τίνων εἰμί; τῶν ἡδέως μὲν ἂν ἐλεγχθέντων εἴ τι μὴ ἀληθὲς λέγω, ἡδέως δʼ ἂν ἐλεγξάντων εἴ τίς τι μὴ ἀληθὲς λέγοι, οὐκ ἀηδέστερον μεντἂν ἐλεγχθέντων ἢ ἐλεγξάντων· μεῖζον γὰρ αὐτὸ ἀγαθὸν ἡγοῦμαι, ὅσῳπερ μεῖζον ἀγαθόν ἐστιν αὐτὸν ἀπαλλαγῆναι κακοῦ τοῦ μεγίστου ἢ ἄλλον ἀπαλλάξαι. οὐδὲν γὰρ οἶμαι τοσοῦτον κακὸν εἶναι ἀνθρώπῳ, ὅσον δόξα",
+     "fi": "Jos siis sinäkin olet samaa ihmislajia kuin minä, kyselisin sinulta mielelläni loppuun asti; jos taas et, jättäisin asian sikseen. Ja mitä lajia minä sitten olen? Niitä, jotka mielellään antaisivat osoittaa itsensä vääräksi (ἐλέγχειν), jos sanon jotain, mikä ei ole totta, ja mielellään osoittaisivat toisen vääräksi, jos joku sanoisi jotain, mikä ei ole totta – eivätkä silti antaisi osoittaa itseään vääräksi yhtään vastahakoisemmin kuin osoittaisivat toisen. Pidän sitä näet suurempana hyvänä, samassa määrin kuin on suurempi hyvä vapautua itse suurimmasta pahasta kuin vapauttaa siitä toinen. Mikään ei nimittäin ole mielestäni ihmiselle niin suuri paha kuin väärä käsitys (δόξα)",
+     "en": "So for my part, if you too are one of the same sort of people as I am, I would gladly question you thoroughly; but if not, I would let it be. And what sort am I? One of those who would gladly be refuted (ἐλέγχειν) if I say something untrue, and would gladly refute if someone else should say something untrue, and yet would be refuted no less gladly than refute; for I consider it the greater good, to the same degree that it is a greater good to be rid of the greatest evil oneself than to rid someone else of it. For I think nothing is so great an evil for a human being as a false opinion (δόξα)"
+    },
+    {
+     "id": "458b",
+     "viite": "Grg. 458b",
+     "alku": "ψευδὴς περὶ ὧν τυγχάνει νῦν ἡμῖν ὁ λόγος ὤν. εἰ μὲν οὖν καὶ σὺ φῂς τοιοῦτος εἶναι, διαλεγώμεθα· εἰ δὲ καὶ δοκεῖ χρῆναι ἐᾶν, ἐῶμεν ἤδη χαίρειν καὶ διαλύωμεν τὸν λόγον. ¶ ΓΟΡ. ἀλλὰ φημὶ μὲν ἔγωγε, ὦ Σώκρατες, καὶ αὐτὸς τοιοῦτος εἶναι οἷον σὺ ὑφηγῇ· ἴσως μέντοι χρῆν ἐννοεῖν καὶ τὸ τῶν παρόντων. πάλαι γάρ τοι, πρὶν καὶ ὑμᾶς ἐλθεῖν, ἐγὼ τοῖς παροῦσι πολλὰ ἐπεδειξάμην, καὶ νῦν ἴσως πόρρω ἀποτενοῦμεν,",
+     "fi": "niistä asioista, joita keskustelumme nyt koskee. Jos siis sinäkin sanot olevasi sellainen, keskustellaan; mutta jos olet sitä mieltä, että asia pitää jättää, jätetään se jo sikseen ja lopetetaan keskustelu.\nGorgias: Kyllä minä puolestani sanon, Sokrates, olevani itsekin sellainen kuin kuvaat. Ehkä pitäisi kuitenkin ajatella myös läsnäolijoiden tilannetta. Jo hyvän aikaa sitten, ennen kuin te edes tulitte, minähän pidin läsnäolijoille pitkän näytösesityksen, ja nyt venytämme asiaa ehkä pitkälle,",
+     "en": "about the things our discussion (λόγος) now happens to be about. So if you too say that you are of this sort, let us converse; but if you actually think we ought to let it go, let us drop it right now and break off the discussion.\nGorgias: Why, I do say, Socrates, that I myself am also of the sort you describe; perhaps, though, we ought to be thinking of the position of those present as well. For a long while back, you know, before you people even came, I gave the company a long display, and now perhaps we shall draw things out a long way"
+    },
+    {
+     "id": "458c",
+     "viite": "Grg. 458c",
+     "alku": "ἢν διαλεγώμεθα. σκοπεῖν οὖν χρὴ καὶ τὸ τούτων, μή τινας αὐτῶν κατέχομεν βουλομένους τι καὶ ἄλλο πράττειν. ¶ ΧΑΙ. τοῦ μὲν θορύβου, ὦ Γοργία τε καὶ Σώκρατες, αὐτοὶ ἀκούετε τούτων τῶν ἀνδρῶν βουλομένων ἀκούειν ἐάν τι λέγητε· ἐμοὶ δʼ οὖν καὶ αὐτῷ μὴ γένοιτο τοσαύτη ἀσχολία, ὥστε τοιούτων λόγων καὶ οὕτω λεγομένων ἀφεμένῳ προὐργιαίτερόν τι γενέσθαι ἄλλο πράττειν.",
+     "fi": "jos ryhdymme keskustelemaan. On siis otettava huomioon myös heidän tilanteensa, ettemme vain pidättele joitakuita heistä, jotka haluavat tehdä jotain muutakin.\nKhairefon: Hälinän te kuulette itse, Gorgias ja Sokrates: nämä miehet haluavat kuulla, jos teillä on jotain sanottavaa. Ja mitä minuun itseeni tulee, älköön minulle tulko niin kovaa kiirettä, että jättäisin tällaiset ja tällä tavoin käydyt keskustelut, koska jonkin muun tekeminen olisi käynyt tärkeämmäksi.",
+     "en": "if we converse. So we ought to consider their position too, in case we are detaining some of them who want to do something else as well.\nChaerephon: As for the clamour, Gorgias and Socrates, you yourselves hear it from these men, who want to listen if you have anything to say; and as for me myself, at any rate, may I never be so busy that I would give up discussions of this kind, conducted in this way, because something else had become more pressing for me to do."
+    },
+    {
+     "id": "458d",
+     "viite": "Grg. 458d",
+     "alku": "ΚΑΛ. νὴ τοὺς θεούς, ὦ Χαιρεφῶν, καὶ μὲν δὴ καὶ αὐτὸς πολλοῖς ἤδη λόγοις παραγενόμενος οὐκ οἶδʼ εἰ πώποτε ἥσθην οὕτως ὥσπερ νυνί· ὥστʼ ἔμοιγε, κἂν τὴν ἡμέραν ὅλην ἐθέλητε διαλέγεσθαι, χαριεῖσθε. ¶ ΣΩ. ἀλλὰ μήν, ὦ Καλλίκλεις, τό γʼ ἐμὸν οὐδὲν κωλύει, εἴπερ ἐθέλει Γοργίας. ¶ ΓΟΡ. αἰσχρὸν δὴ τὸ λοιπόν, ὦ Σώκρατες, γίγνεται ἐμέ γε μὴ ἐθέλειν, αὐτὸν ἐπαγγειλάμενον ἐρωτᾶν ὅτι τις βούλεται.",
+     "fi": "Kallikles: Jumalten kautta, Khairefon, olenhan minä itsekin ollut jo monessa keskustelussa läsnä, enkä tiedä, olenko koskaan nauttinut niin kuin nyt. Minulle te siis teette mieliksi, vaikka olisitte halukkaita (ἐθέλειν) keskustelemaan koko päivän.\nSokrates: No, Kallikles, minun puolestani mikään ei estä, jos kerran Gorgias on halukas.\nGorgias: Tämän jälkeen, Sokrates, on jo häpeällistä, jos juuri minä en ole halukas, kun olen itse luvannut, että minulta saa kysyä mitä kukin haluaa.",
+     "en": "Callicles: By the gods, Chaerephon, I too for that matter have been present at many discussions before now, and I do not know that I ever enjoyed myself as much as I do now; so as far as I am concerned, even if you are willing (ἐθέλειν) to converse the whole day long, you will be doing me a favour.\nSocrates: Well, Callicles, nothing stands in the way on my side, if Gorgias is willing.\nGorgias: After this, Socrates, it becomes shameful for me, at least, not to be willing, when I myself offered to be asked whatever anyone wants."
+    },
+    {
+     "id": "458e",
+     "viite": "Grg. 458e",
+     "alku": "ἀλλʼ εἰ δοκεῖ τουτοισί, διαλέγου τε καὶ ἐρώτα ὅτι βούλει. ¶ ΣΩ. ἄκουε δή, ὦ Γοργία, ἃ θαυμάζω ἐν τοῖς λεγομένοις ὑπὸ σοῦ· ἴσως γάρ τοι σοῦ ὀρθῶς λέγοντος ἐγὼ οὐκ ὀρθῶς ὑπολαμβάνω. ῥητορικὸν φῂς ποιεῖν οἷός τʼ εἶναι, ἐάν τις βούληται παρὰ σοῦ μανθάνειν; ¶ ΓΟΡ. ναί. ¶ ΣΩ. οὐκοῦν περὶ πάντων ὥστʼ ἐν ὄχλῳ πιθανὸν εἶναι, οὐ διδάσκοντα ἀλλὰ",
+     "fi": "Mutta jos se näille täällä sopii, keskustele ja kysy mitä haluat.\nSokrates: Kuule siis, Gorgias, mitä ihmettelen siinä, mitä olet sanonut. Ehkä sinä näet puhut oikein ja minä käsitän väärin. Sanotko pystyväsi tekemään puhetaitoisen (ῥητορικός) siitä, joka haluaa oppia sinulta?\nGorgias: Sanon.\nSokrates: Siis niin, että hän on väkijoukon edessä vakuuttava (πιθανός) mistä tahansa asiasta, ei opettamalla vaan",
+     "en": "But if these people here think it good, go on conversing and ask whatever you want.\nSocrates: Listen, then, Gorgias, to what surprises me in the things you have said; for perhaps, you know, you are speaking correctly and I am not taking you correctly. You say you are able to make a man a rhetorician (ῥητορικός), if he wants to learn from you?\nGorgias: Yes.\nSocrates: So as to be persuasive (πιθανός) about everything before a crowd, not by teaching but"
+    }
+   ]
+  },
+  {
+   "luku": "459",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "459a",
+     "viite": "Grg. 459a",
+     "alku": "πείθοντα; ¶ ΓΟΡ. πάνυ μὲν οὖν. ¶ ΣΩ. ἔλεγές τοι νυνδὴ ὅτι καὶ περὶ τοῦ ὑγιεινοῦ τοῦ ἰατροῦ πιθανώτερος ἔσται ὁ ῥήτωρ. ¶ ΓΟΡ. καὶ γὰρ ἔλεγον, ἔν γε ὄχλῳ. ¶ ΣΩ. οὐκοῦν τὸ ἐν ὄχλῳ τοῦτό ἐστιν, ἐν τοῖς μὴ εἰδόσιν; οὐ γὰρ δήπου ἔν γε τοῖς εἰδόσι τοῦ ἰατροῦ πιθανώτερος ἔσται. ¶ ΓΟΡ. ἀληθῆ λέγεις. ¶ ΣΩ. οὐκοῦν εἴπερ τοῦ ἰατροῦ πιθανώτερος ἔσται, τοῦ εἰδότος πιθανώτερος γίγνεται; ¶ ΓΟΡ. πάνυ",
+     "fi": "suostuttelemalla (πείθειν)?\nGorgias: Juuri niin.\nSokrates: Sanoithan äsken, että terveydestäkin puhuja (ῥήτωρ) on vakuuttavampi (πιθανός) kuin lääkäri.\nGorgias: Niin sanoinkin, väkijoukon edessä ainakin.\nSokrates: Eikö tämä ”väkijoukon edessä” tarkoita: niiden edessä, jotka eivät tiedä? Sillä tietävien edessä hän ei varmaankaan ole lääkäriä vakuuttavampi.\nGorgias: Totta puhut.\nSokrates: Jos hän siis on vakuuttavampi kuin lääkäri, hän osoittautuu vakuuttavammaksi kuin se, joka tietää?\nGorgias: Aivan",
+     "en": "by persuading (πείθειν)?\nGorgias: Certainly.\nSocrates: Now you were saying just now that even about what is healthy the orator (ῥήτωρ) will be more persuasive (πιθανός) than the doctor.\nGorgias: Yes, I was saying so—before a crowd, that is.\nSocrates: And this ‘before a crowd’ means before those who do not know? For surely among those who know, at least, he will not be more persuasive than the doctor.\nGorgias: What you say is true.\nSocrates: So if he is to be more persuasive than the doctor, he proves more persuasive than the one who knows?\nGorgias: Quite"
+    },
+    {
+     "id": "459b",
+     "viite": "Grg. 459b",
+     "alku": "γε. ¶ ΣΩ. οὐκ ἰατρός γε ὤν· ἦ γάρ; ¶ ΓΟΡ. ναί. ¶ ΣΩ. ὁ δὲ μὴ ἰατρός γε δήπου ἀνεπιστήμων ὧν ὁ ἰατρὸς ἐπιστήμων. ¶ ΓΟΡ. δῆλον ὅτι. ¶ ΣΩ. ὁ οὐκ εἰδὼς ἄρα τοῦ εἰδότος ἐν οὐκ εἰδόσι πιθανώτερος ἔσται, ὅταν ὁ ῥήτωρ τοῦ ἰατροῦ πιθανώτερος ᾖ. τοῦτο συμβαίνει ἢ ἄλλο τι; ¶ ΓΟΡ. τοῦτο ἐνταῦθά γε συμβαίνει. ¶ ΣΩ. οὐκοῦν καὶ περὶ τὰς ἄλλας ἁπάσας τέχνας ὡσαύτως ἔχει ὁ ῥήτωρ καὶ ἡ ῥητορική· αὐτὰ μὲν τὰ πράγματα οὐδὲν δεῖ αὐτὴν εἰδέναι ὅπως ἔχει, μηχανὴν",
+     "fi": "niin.\nSokrates: Vaikka hän ei ole lääkäri, eikö niin?\nGorgias: Niin.\nSokrates: Ja se, joka ei ole lääkäri, on tietenkin vailla tietoa (ἀνεπιστήμων) siitä, mistä lääkärillä on tieto.\nGorgias: Selvästi.\nSokrates: Tietämätön on siis tietämättömien edessä vakuuttavampi kuin tietävä, silloin kun puhuja (ῥήτωρ) on vakuuttavampi kuin lääkäri. Tämäkö siitä seuraa vai jotain muuta?\nGorgias: Tässä tapauksessa ainakin tämä.\nSokrates: Puhujan ja puhetaidon (ῥητορική) laita on siis sama kaikkien muidenkin taitojen (τέχνη) suhteen: puhetaidon ei tarvitse lainkaan tietää, miten itse asiat ovat,",
+     "en": "so.\nSocrates: Though he is not a doctor—is that right?\nGorgias: Yes.\nSocrates: And one who is not a doctor surely lacks knowledge (ἀνεπιστήμων) of the things of which the doctor has knowledge (ἐπιστήμων).\nGorgias: Clearly.\nSocrates: So the one who does not know will be more persuasive than the one who knows, among those who do not know, whenever the orator (ῥήτωρ) is more persuasive than the doctor. Is this what follows, or something else?\nGorgias: This is what follows, in this case at least.\nSocrates: And so the orator and rhetoric (ῥητορική) stand in the same way towards all the other arts (τέχνη) too: rhetoric has no need to know how the things themselves stand, but must have found some device"
+    },
+    {
+     "id": "459c",
+     "viite": "Grg. 459c",
+     "alku": "δέ τινα πειθοῦς ηὑρηκέναι ὥστε φαίνεσθαι τοῖς οὐκ εἰδόσι μᾶλλον εἰδέναι τῶν εἰδότων. ¶ ΓΟΡ. οὐκοῦν πολλὴ ῥᾳστώνη, ὦ Σώκρατες, γίγνεται, μὴ μαθόντα τὰς ἄλλας τέχνας ἀλλὰ μίαν ταύτην, μηδὲν ἐλαττοῦσθαι τῶν δημιουργῶν; ¶ ΣΩ. εἰ μὲν ἐλαττοῦται ἢ μὴ ἐλαττοῦται ὁ ῥήτωρ τῶν ἄλλων διὰ τὸ οὕτως ἔχειν, αὐτίκα ἐπισκεψόμεθα, ἐάν τι ἡμῖν πρὸς λόγου ᾖ· νῦν δὲ τόδε πρότερον σκεψώμεθα, ἆρα",
+     "fi": "vaan sillä täytyy olla keksittynä jokin suostuttelun (πειθώ) keino, niin että se näyttää tietämättömistä tietävän enemmän kuin tietävät.\nGorgias: Eikö se olekin suuri helpotus, Sokrates, ettei tarvitse opetella muita taitoja (τέχνη) vaan ainoastaan tämä yksi, eikä silti jää ammattimiehistä mitenkään jälkeen?\nSokrates: Jääkö puhuja (ῥήτωρ) tämän vuoksi muista jälkeen vai ei, sitä tarkastelemme kohta, jos sillä on jotain merkitystä keskustelumme kannalta. Tarkastellaan nyt ensin tätä: onko",
+     "en": "of persuasion (πειθώ), so as to appear to those who do not know to know more than those who know.\nGorgias: Well, does that not make things very easy, Socrates—not having learned the other arts (τέχνη) but only this one, and yet coming off no worse than the craftsmen?\nSocrates: Whether the orator (ῥήτωρ) comes off worse or does not come off worse than the others because this is so, we shall examine presently, if it bears on our argument at all; but now let us first consider this: whether"
+    },
+    {
+     "id": "459d",
+     "viite": "Grg. 459d",
+     "alku": "τυγχάνει περὶ τὸ δίκαιον καὶ τὸ ἄδικον καὶ τὸ αἰσχρὸν καὶ τὸ καλὸν καὶ ἀγαθὸν καὶ κακὸν οὕτως ἔχων ὁ ῥητορικὸς ὡς περὶ τὸ ὑγιεινὸν καὶ περὶ τὰ ἄλλα ὧν αἱ ἄλλαι τέχναι, αὐτὰ μὲν οὐκ εἰδώς, τί ἀγαθὸν ἢ τί κακόν ἐστιν ἢ τί καλὸν ἢ τί αἰσχρὸν ἢ δίκαιον ἢ ἄδικον, πειθὼ δὲ περὶ αὐτῶν μεμηχανημένος ὥστε δοκεῖν εἰδέναι οὐκ εἰδὼς ἐν οὐκ εἰδόσιν",
+     "fi": "puhetaitoisen (ῥητορικός) laita oikeudenmukaisen ja epäoikeudenmukaisen, häpeällisen ja kauniin, hyvän ja pahan suhteen sama kuin terveyden ja muiden asioiden, joita muut taidot (τέχνη) koskevat: hän ei tiedä itse asioita, mikä on hyvää tai mikä pahaa, mikä kaunista tai mikä häpeällistä, oikeudenmukaista tai epäoikeudenmukaista, mutta on keksinyt niistä suostuttelun (πειθώ) keinon, niin että hän tietämättömänä näyttää tietämättömien edessä tietävän",
+     "en": "the rhetorician (ῥητορικός) is in fact in the same position about the just and the unjust, the shameful and the fine, and good and bad, as he is about what is healthy and about the other things that belong to the other arts (τέχνη)—not knowing the things themselves, what is good or what is bad, what is fine or what is shameful, or just or unjust, but having devised persuasion (πειθώ) about them, so as to seem, though he does not know, among those who do not know, to know"
+    },
+    {
+     "id": "459e",
+     "viite": "Grg. 459e",
+     "alku": "μᾶλλον τοῦ εἰδότος; ἢ ἀνάγκη εἰδέναι, καὶ δεῖ προεπιστάμενον ταῦτα ἀφικέσθαι παρὰ σὲ τὸν μέλλοντα μαθήσεσθαι τὴν ῥητορικήν; εἰ δὲ μή, σὺ ὁ τῆς ῥητορικῆς διδάσκαλος τούτων μὲν οὐδὲν διδάξεις τὸν ἀφικνούμενον—οὐ γὰρ σὸν ἔργον —ποιήσεις δʼ ἐν τοῖς πολλοῖς δοκεῖν εἰδέναι αὐτὸν τὰ τοιαῦτα οὐκ εἰδότα καὶ δοκεῖν ἀγαθὸν εἶναι οὐκ ὄντα; ἢ τὸ παράπαν οὐχ οἷός τε ἔσῃ αὐτὸν διδάξαι τὴν ῥητορικήν, ἐὰν μὴ προειδῇ περὶ τούτων τὴν ἀλήθειαν; ἢ πῶς τὰ τοιαῦτα ἔχει, ὦ Γοργία;",
+     "fi": "enemmän kuin tietävä? Vai onko hänen pakko tietää, ja täytyykö sen, joka aikoo oppia puhetaidon (ῥητορική), tuntea nämä asiat jo ennalta tullessaan luoksesi? Ja jos hän ei tunne, onko niin, ettet sinä, puhetaidon opettaja, opeta tulijalle näistä mitään – sehän ei ole sinun tehtäväsi – vaan saat hänet näyttämään suuren yleisön silmissä tietävän tällaiset asiat, vaikka hän ei tiedä, ja näyttämään hyvältä, vaikka hän ei ole? Vai etkö pysty lainkaan opettamaan hänelle puhetaitoa, ellei hän ennalta tiedä totuutta näistä asioista? Vai miten näiden asioiden laita on, Gorgias?",
+     "en": "more than the one who knows? Or is it necessary to know, and must anyone who is going to learn rhetoric (ῥητορική) already have knowledge of these things when he comes to you? And if he does not, will you, the teacher of rhetoric, teach the one who comes none of these things—for that is not your job—but make him seem among the many to know such things when he does not know them, and seem to be good when he is not? Or will you be altogether unable to teach him rhetoric unless he knows the truth about these things beforehand? Or how do such matters stand, Gorgias?"
+    }
+   ]
+  },
+  {
+   "luku": "460",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "460a",
+     "viite": "Grg. 460a",
+     "alku": "καὶ πρὸς Διός, ὥσπερ ἄρτι εἶπες, ἀποκαλύψας τῆς ῥητορικῆς εἰπὲ τίς ποθʼ ἡ δύναμίς ἐστιν. ¶ ΓΟΡ. ἀλλʼ ἐγὼ μὲν οἶμαι, ὦ Σώκρατες, ἐὰν τύχῃ μὴ εἰδώς, καὶ ταῦτα παρʼ ἐμοῦ μαθήσεται. ¶ ΣΩ. ἔχε δή· καλῶς γὰρ λέγεις. ἐάνπερ ῥητορικὸν σύ τινα ποιήσῃς, ἀνάγκη αὐτὸν εἰδέναι τὰ δίκαια καὶ τὰ ἄδικα ἤτοι πρότερόν γε ἢ ὕστερον μαθόντα παρὰ σοῦ.",
+     "fi": "Ja Zeuksen nimessä, paljasta, niin kuin äsken sanoit, puhetaidon (ῥητορική) voima (δύναμις) ja kerro, mikä se oikein on.\nGorgias: Minä kyllä uskon, Sokrates, että jos hän ei satu tietämään, hän oppii nämäkin minulta.\nSokrates: Odotahan, tuo on hyvin sanottu. Jos sinä kerran teet jostakusta puhetaitoisen (ῥητορικός), hänen on pakko tietää, mikä on oikeudenmukaista ja mikä epäoikeudenmukaista, joko jo ennalta tai opittuaan sen myöhemmin sinulta.",
+     "en": "And by Zeus, as you said just now, unveil the power (δύναμις) of rhetoric (ῥητορική) and say what it really is.\nGorgias: Well, I think, Socrates, that if he happens not to know, he will learn these things too from me.\nSocrates: Hold it there—for that is well said. If you make someone a rhetorician (ῥητορικός), he must necessarily know what is just and what is unjust, either already beforehand or by learning it afterwards from you."
+    },
+    {
+     "id": "460b",
+     "viite": "Grg. 460b",
+     "alku": "ΓΟΡ. πάνυ γε. ¶ ΣΩ. τί οὖν; ὁ τὰ τεκτονικὰ μεμαθηκὼς τεκτονικός, ἢ οὔ; ¶ ΓΟΡ. ναί. ¶ ΣΩ. οὐκοῦν καὶ ὁ τὰ μουσικὰ μουσικός; ¶ ΓΟΡ. ναί. ¶ ΣΩ. καὶ ὁ τὰ ἰατρικὰ ἰατρικός; καὶ τἆλλα οὕτω κατὰ τὸν αὐτὸν λόγον, ὁ μεμαθηκὼς ἕκαστα τοιοῦτός ἐστιν οἷον ἡ ἐπιστήμη ἕκαστον ἀπεργάζεται; ¶ ΓΟΡ. πάνυ γε. ¶ ΣΩ. οὐκοῦν κατὰ τοῦτον τὸν λόγον καὶ ὁ τὰ δίκαια μεμαθηκὼς δίκαιος; ¶ ΓΟΡ. πάντως δήπου. ¶ ΣΩ. ὁ δὲ δίκαιος δίκαιά που πράττει. ¶ ΓΟΡ. ναί.",
+     "fi": "Gorgias: Aivan niin.\nSokrates: Entä sitten? Onko se, joka on oppinut kirvesmiehentaidon, kirvesmies, vai eikö?\nGorgias: On.\nSokrates: Ja musiikin oppinut on siis musiikkitaitoinen?\nGorgias: On.\nSokrates: Ja lääkintätaidon oppinut lääkintätaitoinen? Ja samoin muussakin, saman periaatteen mukaan: kunkin asian oppinut on sellainen, millaiseksi tieto (ἐπιστήμη) kunkin tekee?\nGorgias: Aivan niin.\nSokrates: Eikö siis tämän periaatteen mukaan myös se, joka on oppinut oikeudenmukaiset asiat, ole oikeudenmukainen (δίκαιος)?\nGorgias: Ilman muuta, luulisin.\nSokrates: Ja oikeudenmukainen kai tekee oikeudenmukaisia tekoja.\nGorgias: Niin.",
+     "en": "Gorgias: Certainly.\nSocrates: Well then: is one who has learned carpentry a carpenter, or not?\nGorgias: Yes.\nSocrates: And so one who has learned music is a musician?\nGorgias: Yes.\nSocrates: And one who has learned medicine a medical man? And so with the rest by the same reasoning: one who has learned each thing is such as the knowledge (ἐπιστήμη) of it makes each person?\nGorgias: Certainly.\nSocrates: Then by this reasoning one who has learned what is just is also just (δίκαιος)?\nGorgias: Absolutely, I suppose.\nSocrates: And the just man, I take it, does just things.\nGorgias: Yes."
+    },
+    {
+     "id": "460c",
+     "viite": "Grg. 460c",
+     "alku": "ΣΩ. οὐκοῦν ἀνάγκη τὸν ῥητορικὸν δίκαιον εἶναι, τὸν δὲ δίκαιον βούλεσθαι δίκαια πράττειν; ¶ ΓΟΡ. φαίνεταί γε. ¶ ΣΩ. οὐδέποτε ἄρα βουλήσεται ὅ γε δίκαιος ἀδικεῖν. ¶ ΓΟΡ. ἀνάγκη. ¶ ΣΩ. τὸν δὲ ῥητορικὸν ἀνάγκη ἐκ τοῦ λόγου δίκαιον εἶναι. ¶ ΓΟΡ. ναί. ¶ ΣΩ. οὐδέποτε ἄρα βουλήσεται ὁ ῥητορικὸς ἀδικεῖν. ¶ ΓΟΡ. οὐ φαίνεταί γε. ¶ ΣΩ. μέμνησαι οὖν λέγων ὀλίγῳ πρότερον ὅτι οὐ δεῖ τοῖς",
+     "fi": "Sokrates: Eikö siis puhetaitoisen (ῥητορικός) ole pakko olla oikeudenmukainen (δίκαιος) ja oikeudenmukaisen tahtoa tehdä oikeudenmukaisia tekoja?\nGorgias: Siltä ainakin näyttää.\nSokrates: Oikeudenmukainen ei siis koskaan tahdo tehdä vääryyttä (ἀδικεῖν).\nGorgias: Väistämättä.\nSokrates: Ja puhetaitoisen on päättelymme mukaan pakko olla oikeudenmukainen.\nGorgias: Niin.\nSokrates: Puhetaitoinen ei siis koskaan tahdo tehdä vääryyttä.\nGorgias: Ei ainakaan näytä tahtovan.\nSokrates: Muistatko siis sanoneesi vähän aikaisemmin, ettei pidä",
+     "en": "Socrates: Then the rhetorician (ῥητορικός) must necessarily be just (δίκαιος), and the just man must want to do just things?\nGorgias: So it appears, at least.\nSocrates: So the just man, at any rate, will never want to do injustice (ἀδικεῖν).\nGorgias: Necessarily.\nSocrates: And from the argument the rhetorician must necessarily be just.\nGorgias: Yes.\nSocrates: So the rhetorician will never want to do injustice.\nGorgias: It appears not, at least.\nSocrates: Now do you remember saying a little earlier that one should not bring charges against the"
+    },
+    {
+     "id": "460d",
+     "viite": "Grg. 460d",
+     "alku": "παιδοτρίβαις ἐγκαλεῖν οὐδʼ ἐκβάλλειν ἐκ τῶν πόλεων, ἐὰν ὁ πύκτης τῇ πυκτικῇ χρῆταί τε καὶ ἀδίκως χρῆται καὶ ἀδικῇ, ὡσαύτως δὲ οὕτως καὶ ἐὰν ὁ ῥήτωρ τῇ ῥητορικῇ ἀδίκως χρῆται, μὴ τῷ διδάξαντι ἐγκαλεῖν μηδʼ ἐξελαύνειν ἐκ τῆς πόλεως, ἀλλὰ τῷ ἀδικοῦντι καὶ οὐκ ὀρθῶς χρωμένῳ τῇ ῥητορικῇ; ἐρρήθη ταῦτα ἢ οὔ; ¶ ΓΟΡ. ἐρρήθη. ¶ ΣΩ. νῦν",
+     "fi": "syyttää voimistelunopettajia eikä karkottaa heitä kaupungeista, jos nyrkkeilijä käyttää nyrkkeilytaitoa ja käyttää sitä epäoikeudenmukaisesti ja tekee vääryyttä (ἀδικεῖν), ja että aivan samoin, jos puhuja (ῥήτωρ) käyttää puhetaitoa (ῥητορική) epäoikeudenmukaisesti, ei pidä syyttää opettajaa eikä ajaa häntä kaupungista, vaan sitä, joka tekee vääryyttä eikä käytä puhetaitoa oikein? Sanottiinko näin vai ei?\nGorgias: Sanottiin.\nSokrates: Mutta nyt",
+     "en": "trainers or expel them from the cities if the boxer uses his boxing, and uses it unjustly, and does injustice (ἀδικεῖν), and that in just the same way, if the orator (ῥήτωρ) uses rhetoric (ῥητορική) unjustly, one should not bring charges against the one who taught him or drive him out of the city, but against the one who does injustice and does not use rhetoric correctly? Was that said or not?\nGorgias: It was said.\nSocrates: But now"
+    },
+    {
+     "id": "460e",
+     "viite": "Grg. 460e",
+     "alku": "δέ γε ὁ αὐτὸς οὗτος φαίνεται, ὁ ῥητορικός, οὐκ ἄν ποτε ἀδικήσας. ἢ οὔ; ¶ ΓΟΡ. φαίνεται. ¶ ΣΩ. καὶ ἐν τοῖς πρώτοις γε, ὦ Γοργία, λόγοις ἐλέγετο ὅτι ἡ ῥητορικὴ περὶ λόγους εἴη οὐ τοὺς τοῦ ἀρτίου καὶ περιττοῦ, ἀλλὰ τοὺς τοῦ δικαίου καὶ ἀδίκου· ἦ γάρ; ¶ ΓΟΡ. ναί. ¶ ΣΩ. ἐγὼ τοίνυν σου τότε ταῦτα λέγοντος ὑπέλαβον ὡς οὐδέποτʼ ἂν εἴη ἡ ῥητορικὴ ἄδικον πρᾶγμα, ὅ γʼ ἀεὶ περὶ δικαιοσύνης τοὺς λόγους ποιεῖται· ἐπειδὴ δὲ ὀλίγον ὕστερον ἔλεγες ὅτι ὁ ῥήτωρ",
+     "fi": "tämä sama mies, puhetaitoinen (ῥητορικός), osoittautuu sellaiseksi, joka ei koskaan tekisi vääryyttä. Vai eikö?\nGorgias: Siltä näyttää.\nSokrates: Ja keskustelun alussahan, Gorgias, sanottiin, että puhetaito (ῥητορική) koskee puheita (λόγος), ei parillista ja paritonta käsitteleviä vaan oikeudenmukaista ja epäoikeudenmukaista käsitteleviä. Eikö niin?\nGorgias: Niin.\nSokrates: Kun sinä silloin sanoit näin, minä käsitin, ettei puhetaito voisi koskaan olla epäoikeudenmukainen asia, kun se kerran puhuu aina oikeudenmukaisuudesta (δικαιοσύνη). Mutta kun vähän myöhemmin sanoit, että puhuja (ῥήτωρ)",
+     "en": "this very same man, the rhetorician (ῥητορικός), turns out to be one who would never do injustice. Or is it not so?\nGorgias: So it appears.\nSocrates: And in our first exchanges, Gorgias, it was said that rhetoric (ῥητορική) is concerned with speeches (λόγος)—not those about the even and the odd, but those about the just and the unjust. Is that right?\nGorgias: Yes.\nSocrates: Well, when you said that then, I took it that rhetoric could never be an unjust thing, seeing that it is always making its speeches about justice (δικαιοσύνη); but when a little later you were saying that the orator (ῥήτωρ)"
+    }
+   ]
+  },
+  {
+   "luku": "462",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "462a",
+     "viite": "Grg. 462a",
+     "alku": "μοι ἀπιέναι καὶ μὴ ἀκούειν σου; ἀλλʼ εἴ τι κήδῃ τοῦ λόγου τοῦ εἰρημένου καὶ ἐπανορθώσασθαι αὐτὸν βούλει, ὥσπερ νυνδὴ ἔλεγον, ἀναθέμενος ὅτι σοι δοκεῖ, ἐν τῷ μέρει ἐρωτῶν τε καὶ ἐρωτώμενος, ὥσπερ ἐγώ τε καὶ Γοργίας, ἔλεγχέ τε καὶ ἐλέγχου. φῂς γὰρ δήπου καὶ σὺ ἐπίστασθαι ἅπερ Γοργίας· ἢ οὔ; ¶ ΠΩΛ. ἔγωγε. ¶ ΣΩ. οὐκοῦν καὶ σὺ κελεύεις σαυτὸν ἐρωτᾶν ἑκάστοτε ὅτι ἄν τις βούληται, ὡς ἐπιστάμενος ἀποκρίνεσθαι; ¶ ΠΩΛ. πάνυ μὲν οὖν.",
+     "fi": "minun lähteä pois ja olla kuuntelematta sinua? Mutta jos välität vähääkään siitä, mitä on sanottu, ja haluat oikaista sitä, niin peru, kuten juuri sanoin, mitä parhaaksi näet, ja vuoroin kysyen, vuoroin kysyttävänä, niin kuin minä ja Gorgias, osoita vääräksi ja anna osoittaa itsesi vääräksi (ἐλέγχειν). Väitäthän sinäkin kai osaavasi saman kuin Gorgias, vai etkö?\nPolos: Väitän.\nSokrates: Kehotat siis sinäkin kysymään itseltäsi joka kerta mitä kukin haluaa, koska katsot osaavasi vastata?\nPolos: Aivan niin.",
+     "en": "to go away and not listen to you? But if you care at all about the argument that has been stated and want to set it right, then, as I was saying just now, take back whatever you think fit, and, asking and being asked in turn, as Gorgias and I did, refute and be refuted (ἐλέγχειν). For you too surely claim to know the very things Gorgias knows—or do you not?\nPolus: I do.\nSocrates: And so you too invite people to ask you, on each occasion, whatever anyone wants, as one who knows how to answer?\nPolus: Certainly."
+    },
+    {
+     "id": "462b",
+     "viite": "Grg. 462b",
+     "alku": "ΣΩ. καὶ νῦν δὴ τούτων ὁπότερον βούλει ποίει, ἐρώτα ἢ ἀποκρίνου. ¶ ΠΩΛ. ἀλλὰ ποιήσω ταῦτα. καί μοι ἀπόκριναι, ὦ Σώκρατες· ἐπειδὴ Γοργίας ἀπορεῖν σοι δοκεῖ περὶ τῆς ῥητορικῆς, σὺ αὐτὴν τίνα φῂς εἶναι; ¶ ΣΩ. ἆρα ἐρωτᾷς ἥντινα τέχνην φημὶ εἶναι; ¶ ΠΩΛ. ἔγωγε. ¶ ΣΩ. οὐδεμία ἔμοιγε δοκεῖ, ὦ Πῶλε, ὥς γε πρὸς σὲ τἀληθῆ εἰρῆσθαι. ¶ ΠΩΛ. ἀλλὰ τί σοι δοκεῖ ἡ ῥητορικὴ εἶναι; ¶ ΣΩ. πρᾶγμα ὃ φῂς σὺ ποιῆσαι τέχνην ἐν τῷ συγγράμματι",
+     "fi": "Sokrates: Tee siis nytkin kumpaa näistä haluat: kysy tai vastaa.\nPolos: Niin teenkin. Ja vastaa minulle, Sokrates: koska Gorgias on mielestäsi ymmällään puhetaidon (ῥητορική) suhteen, mikä sinä itse sanot sen olevan?\nSokrates: Kysytkö, mikä taito (τέχνη) sanon sen olevan?\nPolos: Kysyn.\nSokrates: Ei minun mielestäni mikään, Polos, jos sinulle saa sanoa totuuden.\nPolos: Mikä puhetaito sitten on mielestäsi?\nSokrates: Asia, ⟦?: josta sinä sanot tehneesi taidon | jonka sinä sanot synnyttäneen taidon⟧ siinä kirjoituksessa,",
+     "en": "Socrates: Then now do whichever of these you want: ask or answer.\nPolus: Well, I will do that. And answer me, Socrates: since you think Gorgias is at a loss about rhetoric (ῥητορική), what do you yourself say it is?\nSocrates: Are you asking what art (τέχνη) I say it is?\nPolus: I am.\nSocrates: None at all, in my opinion, Polus—to tell you the truth, at least.\nPolus: Then what do you think rhetoric is?\nSocrates: A thing ⟦?: which you claim to have made into an art | which you say has produced art⟧ in the treatise"
+    },
+    {
+     "id": "462c",
+     "viite": "Grg. 462c",
+     "alku": "ὃ ἐγὼ ἔναγχος ἀνέγνων. ¶ ΠΩΛ. τί τοῦτο λέγεις; ¶ ΣΩ. ἐμπειρίαν ἔγωγέ τινα. ¶ ΠΩΛ. ἐμπειρία ἄρα σοι δοκεῖ ἡ ῥητορικὴ εἶναι; ¶ ΣΩ. ἔμοιγε, εἰ μή τι σὺ ἄλλο λέγεις. ¶ ΠΩΛ. τίνος ἐμπειρία; ¶ ΣΩ. χάριτός τινος καὶ ἡδονῆς ἀπεργασίας. ¶ ΠΩΛ. οὐκοῦν καλόν σοι δοκεῖ ἡ ῥητορικὴ εἶναι, χαρίζεσθαι οἷόν τε εἶναι ἀνθρώποις; ¶ ΣΩ. τί δέ, ὦ Πῶλε; ἤδη πέπυσαι παρʼ ἐμοῦ ὅτι φημὶ",
+     "fi": "jonka hiljattain luin.\nPolos: Mitä sillä tarkoitat?\nSokrates: Eräänlaista harjaantumusta (ἐμπειρία).\nPolos: Puhetaito (ῥητορική) on siis mielestäsi harjaantumusta?\nSokrates: On, ellet sinä sano muuta.\nPolos: Harjaantumusta missä?\nSokrates: Jonkinlaisen mielihyvän (χάρις) ja nautinnon (ἡδονή) tuottamisessa.\nPolos: Eikö puhetaito siis ole mielestäsi kaunis asia, kun se pystyy tekemään ihmisille mieliksi?\nSokrates: Mitä, Polos? Oletko jo saanut minulta tietää, mikä sanon",
+     "en": "that I read recently.\nPolus: What do you mean by that?\nSocrates: A kind of experience (ἐμπειρία), I say.\nPolus: So you think rhetoric (ῥητορική) is experience?\nSocrates: I do, unless you say it is something else.\nPolus: Experience in what?\nSocrates: In producing a certain gratification (χάρις) and pleasure (ἡδονή).\nPolus: Then do you not think rhetoric is a fine thing, being able to gratify people?\nSocrates: What is this, Polus? Have you already found out from me what I say"
+    },
+    {
+     "id": "462d",
+     "viite": "Grg. 462d",
+     "alku": "αὐτὴν εἶναι, ὥστε τὸ μετὰ τοῦτο ἐρωτᾷς εἰ οὐ καλή μοι δοκεῖ εἶναι; ¶ ΠΩΛ. οὐ γὰρ πέπυσμαι ὅτι ἐμπειρίαν τινὰ αὐτὴν φῂς εἶναι; ¶ ΣΩ. βούλει οὖν, ἐπειδὴ τιμᾷς τὸ χαρίζεσθαι, σμικρόν τί μοι χαρίσασθαι; ¶ ΠΩΛ. ἔγωγε. ¶ ΣΩ. ἐροῦ νῦν με, ὀψοποιία ἥτις μοι δοκεῖ τέχνη εἶναι. ¶ ΠΩΛ. ἐρωτῶ δή, τίς τέχνη ὀψοποιία; ¶ ΣΩ. οὐδεμία, ὦ Πῶλε. ¶ ΠΩΛ. ἀλλὰ τί; φάθι. ¶ ΣΩ. φημὶ δή, ἐμπειρία τις. ¶ ΠΩΛ. τίς; φάθι. ¶ ΣΩ. φημὶ δή, χάριτος καὶ ἡδονῆς",
+     "fi": "sen olevan, kun kysyt jo seuraavaksi, eikö se ole mielestäni kaunis?\nPolos: Enkö sitten ole saanut tietää, että sanot sen olevan eräänlaista harjaantumusta (ἐμπειρία)?\nSokrates: Haluatko siis, kun kerran arvostat mieliksi tekemistä (χαρίζεσθαι), tehdä minulle mieliksi pienessä asiassa?\nPolos: Haluan.\nSokrates: Kysy nyt minulta, mikä taito (τέχνη) herkkuruokien laitto (ὀψοποιία) on mielestäni.\nPolos: Kysyn siis: mikä taito herkkuruokien laitto on?\nSokrates: Ei mikään, Polos.\nPolos: Mikä sitten? Sano.\nSokrates: Sanon siis: eräänlaista harjaantumusta.\nPolos: Millaista? Sano.\nSokrates: Sanon siis: harjaantumusta mielihyvän ja nautinnon",
+     "en": "it is, that you go on to ask the next question, whether I do not think it fine?\nPolus: Why, have I not found out that you say it is a kind of experience (ἐμπειρία)?\nSocrates: Then, since you set store by gratifying (χαρίζεσθαι), are you willing to gratify me in a small matter?\nPolus: I am.\nSocrates: Ask me now what art (τέχνη) I think cookery (ὀψοποιία) is.\nPolus: I ask, then: what art is cookery?\nSocrates: None, Polus.\nPolus: Then what? Say.\nSocrates: I say, then: a kind of experience.\nPolus: What kind? Say.\nSocrates: I say, then: experience in producing gratification and pleasure,"
+    },
+    {
+     "id": "462e",
+     "viite": "Grg. 462e",
+     "alku": "ἀπεργασίας, ὦ Πῶλε. ¶ ΠΩΛ. ταὐτὸν ἄρʼ ἐστὶν ὀψοποιία καὶ ῥητορική; ¶ ΣΩ. οὐδαμῶς γε, ἀλλὰ τῆς αὐτῆς μὲν ἐπιτηδεύσεως μόριον. ¶ ΠΩΛ. τίνος λέγεις ταύτης; ¶ ΣΩ. μὴ ἀγροικότερον ᾖ τὸ ἀληθὲς εἰπεῖν· ὀκνῶ γὰρ Γοργίου ἕνεκα λέγειν, μὴ οἴηταί με διακωμῳδεῖν τὸ ἑαυτοῦ ἐπιτήδευμα. ἐγὼ δέ, εἰ μὲν τοῦτό ἐστιν ἡ ῥητορικὴ ἣν Γοργίας",
+     "fi": "tuottamisessa, Polos.\nPolos: Herkkuruokien laitto (ὀψοποιία) ja puhetaito (ῥητορική) ovat siis sama asia?\nSokrates: Eivät suinkaan, mutta saman toiminnan (ἐπιτήδευσις) osa kylläkin.\nPolos: Minkä toiminnan?\nSokrates: Totuuden sanominen taitaa olla turhan karkeaa. Epäröin näet puhua Gorgiaan vuoksi: hän voi luulla, että teen pilaa hänen omasta alastaan (ἐπιτήδευμα). Onko tämä se puhetaito, jota Gorgias",
+     "en": "Polus.\nPolus: So cookery (ὀψοποιία) and rhetoric (ῥητορική) are the same thing?\nSocrates: Not at all, though a part of the same practice (ἐπιτήδευσις).\nPolus: What practice do you mean?\nSocrates: I fear it may be rather rude to say what is true; for I hesitate to speak on Gorgias’s account, in case he thinks I am ridiculing his own pursuit (ἐπιτήδευμα). For my part, whether this is the rhetoric that Gorgias"
+    }
+   ]
+  },
+  {
+   "luku": "463",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "463a",
+     "viite": "Grg. 463a",
+     "alku": "ἐπιτηδεύει, οὐκ οἶδα—καὶ γὰρ ἄρτι ἐκ τοῦ λόγου οὐδὲν ἡμῖν καταφανὲς ἐγένετο τί ποτε οὗτος ἡγεῖται—ὃ δʼ ἐγὼ καλῶ τὴν ῥητορικήν, πράγματός τινός ἐστι μόριον οὐδενὸς τῶν καλῶν. ¶ ΓΟΡ. τίνος, ὦ Σώκρατες; εἰπέ· μηδὲν ἐμὲ αἰσχυνθῇς. ¶ ΣΩ. δοκεῖ τοίνυν μοι, ὦ Γοργία, εἶναί τι ἐπιτήδευμα τεχνικὸν μὲν οὔ, ψυχῆς δὲ στοχαστικῆς καὶ ἀνδρείας καὶ φύσει δεινῆς προσομιλεῖν τοῖς ἀνθρώποις· καλῶ δὲ αὐτοῦ",
+     "fi": "harjoittaa, sitä minä en tiedä – äskeisestä keskustelustakaan meille ei näet käynyt lainkaan selväksi, mitä hän oikein ajattelee –, mutta se, mitä minä kutsun puhetaidoksi (ῥητορική), on osa erästä asiaa, joka ei kuulu kauniisiin.\nGorgias: Mitä asiaa, Sokrates? Sano, äläkä häpeile minun takiani.\nSokrates: Minusta se on, Gorgias, eräs ala (ἐπιτήδευμα), joka ei ole taidon mukainen (τεχνικός) vaan kuuluu sielulle (ψυχή), joka on hyvä arvaamaan, rohkea ja luonnostaan taitava seurustelemaan ihmisten kanssa. Sen",
+     "en": "practises, I do not know—for indeed from our discussion just now nothing became clear to us as to what he really thinks—but what I call rhetoric (ῥητορική) is a part of a certain thing that is not one of the fine ones.\nGorgias: Of what thing, Socrates? Say it; do not feel any shame on my account.\nSocrates: Well then, Gorgias, it seems to me to be a certain pursuit (ἐπιτήδευμα) that is not a matter of art (τεχνικός), but belongs to a soul (ψυχή) that is good at guessing, bold, and by nature clever at dealing with people; and"
+    },
+    {
+     "id": "463b",
+     "viite": "Grg. 463b",
+     "alku": "ἐγὼ τὸ κεφάλαιον κολακείαν. ταύτης μοι δοκεῖ τῆς ἐπιτηδεύσεως πολλὰ μὲν καὶ ἄλλα μόρια εἶναι, ἓν δὲ καὶ ἡ ὀψοποιική· ὃ δοκεῖ μὲν εἶναι τέχνη, ὡς δὲ ὁ ἐμὸς λόγος, οὐκ ἔστιν τέχνη ἀλλʼ ἐμπειρία καὶ τριβή. ταύτης μόριον καὶ τὴν ῥητορικὴν ἐγὼ καλῶ καὶ τήν γε κομμωτικὴν καὶ τὴν σοφιστικήν, τέτταρα ταῦτα μόρια ἐπὶ τέτταρσιν πράγμασιν. εἰ οὖν βούλεται πῶλος πυνθάνεσθαι, πυνθανέσθω· οὐ γάρ",
+     "fi": "ydintä minä kutsun imarteluksi (κολακεία). Tällä toiminnalla (ἐπιτήδευσις) on mielestäni monia muitakin osia, ja yksi niistä on herkkuruokien laitto (ὀψοποιική). Se näyttää olevan taito (τέχνη), mutta minun selitykseni mukaan se ei ole taito vaan harjaantumusta (ἐμπειρία) ja tottumusta (τριβή). Tämän saman toiminnan osaksi kutsun myös puhetaitoa (ῥητορική) sekä ehostusta (κομμωτική) ja sofistiikkaa (σοφιστική): nämä neljä osaa neljää asiaa varten. Jos siis Polos haluaa kysyä, kysyköön, sillä hän ei",
+     "en": "I call the sum of it flattery (κολακεία). Of this practice there seem to me to be many other parts as well, and one of them is cookery (ὀψοποιική); it seems to be an art (τέχνη), but on my account it is not an art but experience (ἐμπειρία) and routine (τριβή). I call rhetoric (ῥητορική) too a part of this, and cosmetics (κομμωτική) as well, and sophistry (σοφιστική)—these four parts, set over four things. So if Polus wants to inquire, let him inquire; for he has not"
+    },
+    {
+     "id": "463c",
+     "viite": "Grg. 463c",
+     "alku": "πω πέπυσται ὁποῖόν φημι ἐγὼ τῆς κολακείας μόριον εἶναι τὴν ῥητορικήν, ἀλλʼ αὐτὸν λέληθα οὔπω ἀποκεκριμένος, ὁ δὲ ἐπανερωτᾷ εἰ οὐ καλὸν ἡγοῦμαι εἶναι. ἐγὼ δὲ αὐτῷ οὐκ ἀποκρινοῦμαι πρότερον εἴτε καλὸν εἴτε αἰσχρὸν ἡγοῦμαι εἶναι τὴν ῥητορικὴν πρὶν ἂν πρῶτον ἀποκρίνωμαι ὅτι ἐστίν. οὐ γὰρ δίκαιον, ὦ Πῶλε· ἀλλʼ εἴπερ βούλει πυθέσθαι, ἐρώτα ὁποῖον μόριον τῆς κολακείας φημὶ εἶναι τὴν ῥητορικήν. ¶ ΠΩΛ. ἐρωτῶ δή, καὶ ἀπόκριναι ὁποῖον μόριον.",
+     "fi": "ole vielä saanut tietää, millaisen osan imartelusta (κολακεία) sanon puhetaidon (ῥητορική) olevan. Häneltä on jäänyt huomaamatta, etten ole vielä vastannut, ja hän kysyy jo lisää, enkö pidä sitä kauniina. Minä en kuitenkaan vastaa hänelle, pidänkö puhetaitoa kauniina vai häpeällisenä, ennen kuin olen ensin vastannut, mitä se on. Se ei näet olisi oikein, Polos. Mutta jos haluat tietää, kysy, millaisen osan imartelusta sanon puhetaidon olevan.\nPolos: Kysyn siis; vastaa, millaisen osan.",
+     "en": "yet found out what sort of part of flattery (κολακεία) I say rhetoric (ῥητορική) is; it has escaped him that I have not yet answered, and he goes on to ask whether I do not consider it to be fine. But I will not answer him whether I consider rhetoric to be fine or shameful before I first answer what it is. For that is not right, Polus; but if you do want to find out, ask what sort of part of flattery I say rhetoric is.\nPolus: I ask, then; answer what sort of part."
+    },
+    {
+     "id": "463d",
+     "viite": "Grg. 463d",
+     "alku": "ΣΩ. ἆρʼ οὖν ἂν μάθοις ἀποκριναμένου; ἔστιν γὰρ ἡ ῥητορικὴ κατὰ τὸν ἐμὸν λόγον πολιτικῆς μορίου εἴδωλον. ¶ ΠΩΛ. τί οὖν; καλὸν ἢ αἰσχρὸν λέγεις αὐτὴν εἶναι; ¶ ΣΩ. αἰσχρὸν ἔγωγε—τὰ γὰρ κακὰ αἰσχρὰ καλῶ—ἐπειδὴ δεῖ σοι ἀποκρίνασθαι ὡς ἤδη εἰδότι ἃ ἐγὼ λέγω. ¶ ΓΟΡ. μὰ τὸν Δία, ὦ Σώκρατες, ἀλλʼ ἐγὼ οὐδὲ αὐτὸς συνίημι ὅτι λέγεις.",
+     "fi": "Sokrates: Ymmärtäisitköhän, jos vastaisin? Puhetaito (ῥητορική) on näet minun selitykseni mukaan valtiotaidon (πολιτική) erään osan varjokuva (εἴδωλον).\nPolos: Entä sitten? Sanotko sen olevan kaunis vai häpeällinen?\nSokrates: Häpeällinen – pahaa minä näet kutsun häpeälliseksi –, kun minun kerran täytyy vastata sinulle niin kuin tietäisit jo, mitä tarkoitan.\nGorgias: Ei, Zeuksen kautta, Sokrates, en minä itsekään ymmärrä, mitä tarkoitat.",
+     "en": "Socrates: Would you understand, then, once I had answered? For rhetoric (ῥητορική), on my account, is an image (εἴδωλον) of a part of politics (πολιτική).\nPolus: Well then? Do you say it is fine or shameful?\nSocrates: Shameful, I say—for I call bad things shameful—since I have to answer you as though you already knew what I mean.\nGorgias: No, by Zeus, Socrates—I myself do not understand what you mean either."
+    },
+    {
+     "id": "463e",
+     "viite": "Grg. 463e",
+     "alku": "ΣΩ. εἰκότως γε, ὦ Γοργία· οὐδὲν γάρ πω σαφὲς λέγω, πῶλος δὲ ὅδε νέος ἐστὶ καὶ ὀξύς. ¶ ΓΟΡ. ἀλλὰ τοῦτον μὲν ἔα, ἐμοὶ δʼ εἰπὲ πῶς λέγεις πολιτικῆς μορίου εἴδωλον εἶναι τὴν ῥητορικήν. ¶ ΣΩ. ἀλλʼ ἐγὼ πειράσομαι φράσαι ὅ γέ μοι φαίνεται εἶναι ἡ ῥητορική· εἰ δὲ μὴ τυγχάνει ὂν τοῦτο, πῶλος ὅδε",
+     "fi": "Sokrates: Ei ihmekään, Gorgias, sillä en puhu vielä mitään selvää; mutta tämä Polos on nuori ja kiivas.\nGorgias: Anna hänen olla ja kerro minulle, missä mielessä sanot puhetaidon (ῥητορική) olevan valtiotaidon (πολιτική) erään osan varjokuva (εἴδωλον).\nSokrates: Minä yritän selittää, mitä puhetaito minusta näyttää olevan; ja jos se ei satu olemaan sitä, tämä Polos",
+     "en": "Socrates: And reasonably so, Gorgias; for I am not yet saying anything clear, but Polus here is young and impetuous.\nGorgias: Well, leave him be, and tell me how you mean that rhetoric (ῥητορική) is an image (εἴδωλον) of a part of politics (πολιτική).\nSocrates: Well, I shall try to explain what rhetoric appears to me, at least, to be; and if it is not in fact this, Polus here"
+    }
+   ]
+  },
+  {
+   "luku": "464",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "464a",
+     "viite": "Grg. 464a",
+     "alku": "ἐλέγξει. σῶμά που καλεῖς τι καὶ ψυχήν; ¶ ΓΟΡ. πῶς γὰρ οὔ; ¶ ΣΩ. οὐκοῦν καὶ τούτων οἴει τινὰ εἶναι ἑκατέρου εὐεξίαν; ¶ ΓΟΡ. ἔγωγε. ¶ ΣΩ. τί δέ; δοκοῦσαν μὲν εὐεξίαν, οὖσαν δʼ οὔ; οἷον τοιόνδε λέγω· πολλοὶ δοκοῦσιν εὖ ἔχειν τὰ σώματα, οὓς οὐκ ἂν ῥᾳδίως αἴσθοιτό τις ὅτι οὐκ εὖ ἔχουσιν, ἀλλʼ ἢ ἰατρός τε καὶ τῶν γυμναστικῶν τις. ¶ ΓΟΡ. ἀληθῆ λέγεις. ¶ ΣΩ. τὸ τοιοῦτον λέγω καὶ ἐν σώματι εἶναι καὶ ἐν ψυχῇ, ὃ ποιεῖ μὲν δοκεῖν εὖ ἔχειν τὸ σῶμα καὶ τὴν ψυχήν,",
+     "fi": "osoittaa minut vääräksi. Kutsut kai jotakin ruumiiksi (σῶμα) ja jotakin sieluksi (ψυχή)?\nGorgias: Tietysti.\nSokrates: Ja ajatteletko, että kummallakin niistä on myös jokin hyvä kunto (εὐεξία)?\nGorgias: Ajattelen.\nSokrates: Entä näennäinen hyvä kunto, joka ei ole todellinen? Tarkoitan esimerkiksi tällaista: monet näyttävät olevan ruumiiltaan hyvässä kunnossa, eikä kukaan helposti huomaisi, etteivät he ole, paitsi lääkäri tai joku voimistelun tuntija.\nGorgias: Totta puhut.\nSokrates: Tarkoitan, että sekä ruumiissa että sielussa on jotakin sellaista, mikä saa ruumiin ja sielun näyttämään hyväkuntoisilta,",
+     "en": "will refute me. There is something, I suppose, that you call body and something you call soul (ψυχή)?\nGorgias: Of course.\nSocrates: And do you think there is also a good condition (εὐεξία) of each of these?\nGorgias: I do.\nSocrates: And what about a good condition that seems so but is not? I mean something like this: many people seem to be in good bodily condition, and one would not easily perceive that they are not, unless one were a doctor or one of the experts in gymnastics.\nGorgias: What you say is true.\nSocrates: I say there is something of this kind both in body and in soul, which makes the body and the soul seem to be in good condition,"
+    },
+    {
+     "id": "464b",
+     "viite": "Grg. 464b",
+     "alku": "ἔχει δὲ οὐδὲν μᾶλλον. ¶ ΓΟΡ. ἔστι ταῦτα. ¶ ΣΩ. φέρε δή σοι, ἐὰν δύνωμαι, σαφέστερον ἐπιδείξω ὃ λέγω. δυοῖν ὄντοιν τοῖν πραγμάτοιν δύο λέγω τέχνας· τὴν μὲν ἐπὶ τῇ ψυχῇ πολιτικὴν καλῶ, τὴν δὲ ἐπὶ σώματι μίαν μὲν οὕτως ὀνομάσαι οὐκ ἔχω σοι, μιᾶς δὲ οὔσης τῆς τοῦ σώματος θεραπείας δύο μόρια λέγω, τὴν μὲν γυμναστικήν, τὴν δὲ ἰατρικήν· τῆς δὲ πολιτικῆς ἀντὶ μὲν τῆς γυμναστικῆς τὴν νομοθετικήν, ἀντίστροφον δὲ τῇ ἰατρικῇ τὴν δικαιοσύνην.",
+     "fi": "vaikka ne eivät sitä ole yhtään sen enempää.\nGorgias: Niin on.\nSokrates: No niin, näytän sinulle selvemmin, jos pystyn, mitä tarkoitan. Koska asioita on kaksi, sanon taitojakin (τέχνη) olevan kaksi. Sielua (ψυχή) koskevaa kutsun valtiotaidoksi (πολιτική); ruumista koskevalle en osaa sanoa sinulle samalla tavoin yhtä nimeä, mutta vaikka ruumiin hoito on yksi, sanon sillä olevan kaksi osaa, voimistelun (γυμναστική) ja lääkintätaidon (ἰατρική). Valtiotaidossa taas voimistelua vastaa lainsäädäntö (νομοθετική), ja lääkintätaidon vastine on oikeudenmukaisuus (δικαιοσύνη).",
+     "en": "though they are none the more so.\nGorgias: That is so.\nSocrates: Come then, if I can, I shall show you more clearly what I mean. As there are two things, I say there are two arts (τέχνη): the one set over the soul (ψυχή) I call politics (πολιτική); the one set over the body I cannot name for you as one in the same way, but, though the care of the body is one, I say it has two parts, gymnastics on the one hand and medicine on the other; and within politics, corresponding to gymnastics, legislation (νομοθετική), and, as the counterpart to medicine, justice (δικαιοσύνη)."
+    },
+    {
+     "id": "464c",
+     "viite": "Grg. 464c",
+     "alku": "ἐπικοινωνοῦσι μὲν δὴ ἀλλήλαις, ἅτε περὶ τὸ αὐτὸ οὖσαι, ἑκάτεραι τούτων, ἥ τε ἰατρικὴ τῇ γυμναστικῇ καὶ ἡ δικαιοσύνη τῇ νομοθετικῇ· ὅμως δὲ διαφέρουσίν τι ἀλλήλων. τεττάρων δὴ τούτων οὐσῶν, καὶ ἀεὶ πρὸς τὸ βέλτιστον θεραπευουσῶν τῶν μὲν τὸ σῶμα, τῶν δὲ τὴν ψυχήν, ἡ κολακευτικὴ αἰσθομένη —οὐ γνοῦσα λέγω ἀλλὰ στοχασαμένη—τέτραχα ἑαυτὴν διανείμασα, ὑποδῦσα ὑπὸ ἕκαστον τῶν μορίων, προσποιεῖται",
+     "fi": "Kummassakin parissa taidot ovat tekemisissä keskenään, koska ne koskevat samaa asiaa, lääkintätaito voimistelun ja oikeudenmukaisuus (δικαιοσύνη) lainsäädännön kanssa; silti ne eroavat jossain määrin toisistaan. Näitä on siis neljä, ja ne hoitavat aina parasta (τὸ βέλτιστον) silmällä pitäen toiset ruumista, toiset sielua. Imartelu (κολακευτική) on huomannut tämän – en sano tietämällä vaan arvaamalla –, jakanut itsensä neljään osaan ja pujahtanut kunkin osan asuun, ja se teeskentelee",
+     "en": "Now the members of each pair share common ground with one another, since they are concerned with the same thing—medicine with gymnastics and justice (δικαιοσύνη) with legislation; nevertheless they differ somewhat from one another. These, then, being four, and always giving their care with a view to what is best (τὸ βέλτιστον), the one pair to the body and the other to the soul, flattery (κολακευτική) perceives it—I do not mean by knowing but by guessing—and, having divided itself into four and slipped in under each of the parts, pretends"
+    },
+    {
+     "id": "464d",
+     "viite": "Grg. 464d",
+     "alku": "εἶναι τοῦτο ὅπερ ὑπέδυ, καὶ τοῦ μὲν βελτίστου οὐδὲν φροντίζει, τῷ δὲ ἀεὶ ἡδίστῳ θηρεύεται τὴν ἄνοιαν καὶ ἐξαπατᾷ, ὥστε δοκεῖ πλείστου ἀξία εἶναι. ὑπὸ μὲν οὖν τὴν ἰατρικὴν ἡ ὀψοποιικὴ ὑποδέδυκεν, καὶ προσποιεῖται τὰ βέλτιστα σιτία τῷ σώματι εἰδέναι, ὥστʼ εἰ δέοι ἐν παισὶ διαγωνίζεσθαι ὀψοποιόν τε καὶ ἰατρόν, ἢ ἐν ἀνδράσιν οὕτως ἀνοήτοις ὥσπερ οἱ παῖδες, πότερος ἐπαΐει περὶ τῶν χρηστῶν σιτίων καὶ",
+     "fi": "olevansa se, jonka asuun se pujahti. Parhaasta (τὸ βέλτιστον) se ei välitä vähääkään, vaan pyydystää ymmärtämättömyyttä sillä, mikä kulloinkin on miellyttävintä (τὸ ἥδιστον), ja pettää niin, että se näyttää olevan kaikkein arvokkain. Lääkintätaidon asuun on siis pujahtanut herkkuruokien laitto (ὀψοποιική), ja se teeskentelee tietävänsä ruumiille parhaat ruoat. Jos siis herkkukokin ja lääkärin pitäisi kilpailla lasten edessä, tai yhtä ymmärtämättömien miesten edessä kuin lapset ovat, siitä, kumpi ymmärtää hyödyllisiä ja",
+     "en": "to be that which it slipped in under; and it gives no thought to what is best (τὸ βέλτιστον), but with whatever is most pleasant (ἡδύς) at the moment it hunts after folly and deceives it, so that it seems to be of the highest worth. Under medicine, then, cookery (ὀψοποιική) has slipped in, and it pretends to know the best foods for the body, so that if a cook and a doctor had to compete among children, or among men as senseless as children, over which of the two understands about wholesome and"
+    },
+    {
+     "id": "464e",
+     "viite": "Grg. 464e",
+     "alku": "πονηρῶν, ὁ ἰατρὸς ἢ ὁ ὀψοποιός, λιμῷ ἂν ἀποθανεῖν τὸν ἰατρόν. κολακείαν μὲν οὖν αὐτὸ καλῶ, καὶ αἰσχρόν φημι",
+     "fi": "vahingollisia ruokia, lääkäri vai herkkukokki, lääkäri kuolisi nälkään. Kutsun sitä siis imarteluksi (κολακεία) ja sanon, että sellainen on häpeällistä,",
+     "en": "harmful foods, the doctor or the cook, the doctor would die of hunger. So I call it flattery (κολακεία), and shameful, I say,"
+    }
+   ]
+  },
+  {
+   "luku": "465",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "465a",
+     "viite": "Grg. 465a",
+     "alku": "εἶναι τὸ τοιοῦτον, ὦ Πῶλε—τοῦτο γὰρ πρὸς σὲ λέγω—ὅτι τοῦ ἡδέος στοχάζεται ἄνευ τοῦ βελτίστου· τέχνην δὲ αὐτὴν οὔ φημι εἶναι ἀλλʼ ἐμπειρίαν, ὅτι οὐκ ἔχει λόγον οὐδένα ᾧ προσφέρει ἃ προσφέρει ὁποῖʼ ἄττα τὴν φύσιν ἐστίν, ὥστε τὴν αἰτίαν ἑκάστου μὴ ἔχειν εἰπεῖν. ἐγὼ δὲ τέχνην οὐ καλῶ ὃ ἂν ᾖ ἄλογον πρᾶγμα· τούτων δὲ πέρι εἰ ἀμφισβητεῖς, ἐθέλω ὑποσχεῖν λόγον.",
+     "fi": "Polos – sinulle minä näet tämän sanon –, koska se tähtää miellyttävään (τὸ ἡδύ) välittämättä parhaasta (τὸ βέλτιστον). Taidoksi (τέχνη) en sano sitä vaan harjaantumukseksi (ἐμπειρία), koska sillä ei ole mitään selitystä (λόγος) ⟦?: jonka nojalla se tarjoaa sen, mitä tarjoaa – selitystä siitä, millaista se luonnoltaan on | siitä, millaisia luonnoltaan ovat se, jolle se tarjoaa, tai se, mitä se tarjoaa⟧, joten se ei pysty sanomaan kunkin syytä (αἰτία). Minä taas en kutsu taidoksi mitään, mikä on vailla selitystä (ἄλογος). Jos kiistät tämän, olen halukas tekemään siitä selkoa.",
+     "en": "is such a thing, Polus—for this I am saying to you—because it aims at the pleasant (τὸ ἡδύ) without what is best (τὸ βέλτιστον); and I say that it is not an art (τέχνη) but experience (ἐμπειρία), because it has no account (λόγος) ⟦?: by which it applies the things it applies, as to what sort of things they are in their nature | of the one to whom it applies them or of the things it applies, as to what sort of things they are in their nature⟧, so that it cannot state the cause (αἰτία) of each. And I do not call an art anything that is a thing without an account; but if you dispute these points, I am willing to render an account of them."
+    },
+    {
+     "id": "465b",
+     "viite": "Grg. 465b",
+     "alku": "τῇ μὲν οὖν ἰατρικῇ, ὥσπερ λέγω, ἡ ὀψοποιικὴ κολακεία ὑπόκειται· τῇ δὲ γυμναστικῇ κατὰ τὸν αὐτὸν τρόπον τοῦτον ἡ κομμωτική, κακοῦργός τε καὶ ἀπατηλὴ καὶ ἀγεννὴς καὶ ἀνελεύθερος, σχήμασιν καὶ χρώμασιν καὶ λειότητι καὶ ἐσθῆσιν ἀπατῶσα, ὥστε ποιεῖν ἀλλότριον κάλλος ἐφελκομένους τοῦ οἰκείου τοῦ διὰ τῆς γυμναστικῆς ἀμελεῖν. ἵνʼ οὖν μὴ μακρολογῶ, ἐθέλω σοι εἰπεῖν ὥσπερ οἱ γεωμέτραι—ἤδη γὰρ",
+     "fi": "Lääkintätaidon alla piilee siis, kuten sanon, herkkuruokien laitto (ὀψοποιική) imarteluna (κολακεία); ja voimistelun alla samalla tavoin ehostus (κομμωτική), vahingollinen, petollinen, halpamainen ja vapaalle ihmiselle sopimaton, joka pettää muodoilla, väreillä, sileydellä ja vaatteilla, niin että ihmiset vierasta kauneutta ylleen vetäessään laiminlyövät (ἀμελεῖν) sen oman, joka saadaan voimistelulla. Jotta en puhuisi pitkään, haluan sanoa sen sinulle geometrikkojen tapaan – nythän",
+     "en": "Under medicine, then, as I say, lies the flattery (κολακεία) that is cookery (ὀψοποιική); and under gymnastics, in this same manner, cosmetics (κομμωτική)—mischievous, deceptive, ignoble and unworthy of a free person, deceiving by shapes and colours and smoothness and clothing, so as to make people take on a beauty that is not their own and neglect (ἀμελεῖν) their own beauty, the one that comes through gymnastics. So, in order not to speak at length, I am willing to put it to you as the geometers do—for by now"
+    },
+    {
+     "id": "465c",
+     "viite": "Grg. 465c",
+     "alku": "ἂν ἴσως ἀκολουθήσαις—ὅτι ὃ κομμωτικὴ πρὸς γυμναστικήν, τοῦτο σοφιστικὴ πρὸς νομοθετικήν, καὶ ὅτι ὃ ὀψοποιικὴ πρὸς ἰατρικήν, τοῦτο ῥητορικὴ πρὸς δικαιοσύνην. ὅπερ μέντοι λέγω, διέστηκε μὲν οὕτω φύσει, ἅτε δʼ ἐγγὺς ὄντων φύρονται ἐν τῷ αὐτῷ καὶ περὶ ταὐτὰ σοφισταὶ καὶ ῥήτορες, καὶ οὐκ ἔχουσιν ὅτι χρήσονται οὔτε αὐτοὶ ἑαυτοῖς οὔτε οἱ ἄλλοι ἄνθρωποι τούτοις. καὶ γὰρ ἄν, εἰ μὴ ἡ ψυχὴ τῷ σώματι",
+     "fi": "sinä ehkä jo pystyisit seuraamaan –: mitä ehostus (κομμωτική) on voimisteluun nähden, sitä sofistiikka (σοφιστική) on lainsäädäntöön nähden, ja mitä herkkuruokien laitto (ὀψοποιική) on lääkintätaitoon nähden, sitä puhetaito (ῥητορική) on oikeudenmukaisuuteen (δικαιοσύνη) nähden. Kuten kuitenkin sanon, luonnostaan ne ovat näin erillään, mutta koska ne ovat lähellä toisiaan, sofistit ja puhujat sekoittuvat toisiinsa samalla alueella ja samojen asioiden parissa, eivätkä he itse tiedä, miten itseensä suhtautuisivat, eivätkä muut ihmiset, miten heihin. Sillä jos sielu (ψυχή) ei",
+     "en": "perhaps you could follow—that as cosmetics (κομμωτική) is to gymnastics, so sophistry (σοφιστική) is to legislation, and that as cookery (ὀψοποιική) is to medicine, so rhetoric (ῥητορική) is to justice (δικαιοσύνη). As I say, however, while they stand apart in this way by nature, yet, since they are close to one another, sophists and orators are jumbled together in the same place and about the same things, and they do not know what to make of themselves, nor do other people know what to make of them. For indeed, if the soul (ψυχή) were not"
+    },
+    {
+     "id": "465d",
+     "viite": "Grg. 465d",
+     "alku": "ἐπεστάτει, ἀλλʼ αὐτὸ αὑτῷ, καὶ μὴ ὑπὸ ταύτης κατεθεωρεῖτο καὶ διεκρίνετο ἥ τε ὀψοποιικὴ καὶ ἡ ἰατρική, ἀλλʼ αὐτὸ τὸ σῶμα ἔκρινε σταθμώμενον ταῖς χάρισι ταῖς πρὸς αὑτό, τὸ τοῦ Ἀναξαγόρου ἂν πολὺ ἦν, ὦ φίλε Πῶλε—σὺ γὰρ τούτων ἔμπειρος—ὁμοῦ ἂν πάντα χρήματα ἐφύρετο ἐν τῷ αὐτῷ, ἀκρίτων ὄντων τῶν τε ἰατρικῶν καὶ ὑγιεινῶν καὶ ὀψοποιικῶν. ὃ μὲν οὖν ἐγώ φημι τὴν ῥητορικὴν εἶναι, ἀκήκοας· ἀντίστροφον",
+     "fi": "hallitsisi ruumista vaan ruumis itse itseään, ja jos sielu ei tarkastelisi ja erottaisi toisistaan herkkuruokien laittoa (ὀψοποιική) ja lääkintätaitoa vaan ruumis itse ratkaisisi asian punniten niitä itselleen koituvan mielihyvän mukaan, Anaksagoraan sana pätisi laajalti, hyvä Polos – sinähän olet näihin harjaantunut (ἔμπειρος) –: kaikki asiat olisivat sekaisin yhdessä ja samassa, eikä lääkintään, terveyteen ja herkkuruokiin kuuluvia asioita erotettaisi toisistaan. Olet siis kuullut, mitä sanon puhetaidon (ῥητορική) olevan: se on",
+     "en": "set over the body, but the body over itself, and if cookery (ὀψοποιική) and medicine were not surveyed and told apart by the soul, but the body itself did the judging, weighing them by the gratifications they give it, then the saying of Anaxagoras would hold far and wide, my dear Polus—for you are experienced (ἔμπειρος) in these things—all things would be jumbled together in the same place, with the things of medicine and of health and of cookery left undistinguished. What I say rhetoric (ῥητορική) is, then, you have heard: the counterpart"
+    },
+    {
+     "id": "465e",
+     "viite": "Grg. 465e",
+     "alku": "ὀψοποιίας ἐν ψυχῇ, ὡς ἐκεῖνο ἐν σώματι. ἴσως μὲν οὖν ἄτοπον πεποίηκα, ὅτι σε οὐκ ἐῶν μακροὺς λόγους λέγειν αὐτὸς συχνὸν λόγον ἀποτέτακα. ἄξιον μὲν οὖν ἐμοὶ συγγνώμην ἔχειν ἐστίν· λέγοντος γάρ μου βραχέα οὐκ ἐμάνθανες, οὐδὲ χρῆσθαι τῇ ἀποκρίσει ἥν σοι ἀπεκρινάμην οὐδὲν οἷός τʼ ἦσθα, ἀλλʼ ἐδέου διηγήσεως. ἐὰν μὲν οὖν καὶ",
+     "fi": "sielussa (ψυχή) herkkuruokien laiton (ὀψοποιία) vastine, niin kuin tämä on sen vastine ruumiissa. Ehkä olen kyllä tehnyt jotain nurinkurista, kun en anna sinun pitää pitkiä puheita mutta olen itse venyttänyt puheeni pitkäksi. Minulle on kuitenkin syytä antaa anteeksi: kun puhuin lyhyesti, et ymmärtänyt etkä osannut tehdä mitään vastauksella, jonka sinulle annoin, vaan tarvitsit selostuksen. Jos siis minäkään",
+     "en": "of cookery (ὀψοποιία) in the soul, as that is in the body. Now perhaps I have done something absurd, in that, while not allowing you to make long speeches, I have myself stretched out a lengthy speech. Yet it is right to forgive me; for when I spoke briefly you did not understand, and you were not at all able to make use of the answer I gave you, but needed a full exposition. So if I too,"
+    }
+   ]
+  },
+  {
+   "luku": "466",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "466a",
+     "viite": "Grg. 466a",
+     "alku": "ἐγὼ σοῦ ἀποκρινομένου μὴ ἔχω ὅτι χρήσωμαι, ἀπότεινε καὶ σὺ λόγον, ἐὰν δὲ ἔχω, ἔα με χρῆσθαι· δίκαιον γάρ. καὶ νῦν ταύτῃ τῇ ἀποκρίσει εἴ τι ἔχεις χρῆσθαι, χρῶ. ¶ ΠΩΛ. τί οὖν φῄς; κολακεία δοκεῖ σοι εἶναι ἡ ῥητορική; ¶ ΣΩ. κολακείας μὲν οὖν ἔγωγε εἶπον μόριον. ἀλλʼ οὐ μνημονεύεις τηλικοῦτος ὤν, ὦ Πῶλε; τί τάχα δράσεις; ¶ ΠΩΛ. ἆρʼ οὖν δοκοῦσί σοι ὡς κόλακες ἐν ταῖς πόλεσι φαῦλοι νομίζεσθαι οἱ ἀγαθοὶ ῥήτορες;",
+     "fi": "en tiedä, mitä tehdä sinun vastauksellasi, venytä sinäkin puhettasi, mutta jos tiedän, anna minun käyttää sitä; se on näet oikein. Ja jos nyt osaat tehdä jotain tällä vastauksella, tee.\nPolos: Mitä siis sanot? Onko puhetaito (ῥητορική) mielestäsi imartelua (κολακεία)?\nSokrates: Ei, vaan imartelun osaksi minä sen sanoin. Etkö muista, vaikka olet noin nuori, Polos? Mitä teetkään kohta?\nPolos: Pidetäänkö siis mielestäsi hyviä puhujia (ῥήτωρ) kaupungeissa kehnoina, imartelijoina (κόλαξ)?",
+     "en": "when you answer, do not know what to make of it, you too stretch out a speech; but if I do, let me make use of it—for that is fair. And now, if you can make any use of this answer, do so.\nPolus: What are you saying, then? You think rhetoric (ῥητορική) is flattery (κολακεία)?\nSocrates: No, I said a part of flattery. Do you not remember, Polus, at your age? What will you do before long?\nPolus: Then do you think that good orators (ῥήτωρ) are regarded in their cities as worthless, as flatterers (κόλαξ)?"
+    },
+    {
+     "id": "466b",
+     "viite": "Grg. 466b",
+     "alku": "ΣΩ. ἐρώτημα τοῦτʼ ἐρωτᾷς ἢ λόγου τινὸς ἀρχὴν λέγεις; ¶ ΠΩΛ. ἐρωτῶ ἔγωγε. ¶ ΣΩ. οὐδὲ νομίζεσθαι ἔμοιγε δοκοῦσιν. ¶ ΠΩΛ. πῶς οὐ νομίζεσθαι; οὐ μέγιστον δύνανται ἐν ταῖς πόλεσιν; ¶ ΣΩ. οὔκ, εἰ τὸ δύνασθαί γε λέγεις ἀγαθόν τι εἶναι τῷ δυναμένῳ. ¶ ΠΩΛ. ἀλλὰ μὴν λέγω γε. ¶ ΣΩ. ἐλάχιστον τοίνυν μοι δοκοῦσι τῶν ἐν τῇ πόλει δύνασθαι οἱ ῥήτορες. ¶ ΠΩΛ. τί δέ; οὐχ, ὥσπερ οἱ τύραννοι, ἀποκτεινύασίν τε",
+     "fi": "Sokrates: Kysytkö tätä kysymyksenä vai aloitatko jonkin puheen?\nPolos: Kysyn.\nSokrates: Minusta heitä ei pidetä edes minään.\nPolos: Miten niin ei pidetä? Eikö heillä ole kaupungeissa suurin valta (δύνασθαι)?\nSokrates: Ei, jos tarkoitat vallalla jotakin, mikä on hyvää sille, jolla valta on.\nPolos: Sitä juuri tarkoitan.\nSokrates: Sitten puhujilla (ῥήτωρ) on mielestäni kaupungin asukkaista vähiten valtaa.\nPolos: Mitä? Eivätkö he tyrannien tavoin tapa",
+     "en": "Socrates: Is this a question you are asking, or are you beginning some speech?\nPolus: I am asking.\nSocrates: I think they are not regarded at all.\nPolus: How, not regarded? Do they not have the greatest power (δύνασθαι) in their cities?\nSocrates: No—not if by having power you mean something that is good for the one who has it.\nPolus: But that is what I mean.\nSocrates: Then I think the orators (ῥήτωρ) have the least power of anyone in the city.\nPolus: What? Do they not, like tyrants, put to death"
+    },
+    {
+     "id": "466c",
+     "viite": "Grg. 466c",
+     "alku": "ὃν ἂν βούλωνται, καὶ ἀφαιροῦνται χρήματα καὶ ἐκβάλλουσιν ἐκ τῶν πόλεων ὃν ἂν δοκῇ αὐτοῖς; ¶ ΣΩ. νὴ τὸν κύνα, ἀμφιγνοῶ μέντοι, ὦ Πῶλε, ἐφʼ ἑκάστου ὧν λέγεις πότερον αὐτὸς ταῦτα λέγεις καὶ γνώμην σαυτοῦ ἀποφαίνῃ, ἢ ἐμὲ ἐρωτᾷς. ¶ ΠΩΛ. ἀλλʼ ἔγωγε σὲ ἐρωτῶ. ¶ ΣΩ. εἶεν, ὦ φίλε· ἔπειτα δύο ἅμα με ἐρωτᾷς; ¶ ΠΩΛ. πῶς δύο; ¶ ΣΩ. οὐκ ἄρτι οὕτω πως ἔλεγες· ἦ οὐχὶ ἀποκτεινύασιν",
+     "fi": "kenet tahtovat, riistä omaisuutta (χρήματα) ja karkota kaupungeista kenet parhaaksi näkevät?\nSokrates: Koiran kautta, Polos, olen tosiaan jokaisen sanomasi kohdalla epävarma, sanotko tämän itse ja esitätkö oman mielipiteesi vai kysytkö minulta.\nPolos: Minä kysyn sinulta.\nSokrates: Hyvä on, ystäväni; kysytkö siis minulta kahta asiaa yhtä aikaa?\nPolos: Miten niin kahta?\nSokrates: Etkö juuri sanonut jotenkin näin: eivätkö puhujat (ῥήτωρ) tapa",
+     "en": "whomever they want, and take away property (χρήματα) and expel from their cities whomever they see fit?\nSocrates: By the dog, Polus, I really am in doubt, at each thing you say, whether you are saying these things yourself and declaring a view of your own, or asking me.\nPolus: But I am asking you.\nSocrates: Very well, my friend; then are you asking me two things at once?\nPolus: How two?\nSocrates: Were you not just now saying something like this: do the orators (ῥήτωρ) not put to death"
+    },
+    {
+     "id": "466d",
+     "viite": "Grg. 466d",
+     "alku": "οἱ ῥήτορες οὓς ἂν βούλωνται, ὥσπερ οἱ τύραννοι, καὶ χρήματα ἀφαιροῦνται καὶ ἐξελαύνουσιν ἐκ τῶν πόλεων ὃν ἂν δοκῇ αὐτοῖς; ¶ ΠΩΛ. ἔγωγε. ¶ ΣΩ. λέγω τοίνυν σοι ὅτι δύο ταῦτʼ ἐστιν τὰ ἐρωτήματα, καὶ ἀποκρινοῦμαί γέ σοι πρὸς ἀμφότερα. φημὶ γάρ, ὦ Πῶλε, ἐγὼ καὶ τοὺς ῥήτορας καὶ τοὺς τυράννους δύνασθαι μὲν ἐν ταῖς πόλεσιν σμικρότατον, ὥσπερ νυνδὴ ἔλεγον· οὐδὲν",
+     "fi": "keitä tahtovat, niin kuin tyrannit, riistä omaisuutta (χρήματα) ja aja kaupungeista kenet parhaaksi näkevät?\nPolos: Sanoin.\nSokrates: Sanon siis sinulle, että nämä ovat kaksi kysymystä, ja vastaan sinulle kumpaankin. Väitän näet, Polos, että sekä puhujilla (ῥήτωρ) että tyranneilla on kaupungeissa vähiten valtaa (δύνασθαι), kuten juuri sanoin: he eivät",
+     "en": "whomever they want, like tyrants, and take away property (χρήματα) and drive out of their cities whomever they see fit?\nPolus: I was.\nSocrates: Then I tell you that these are two questions, and I shall give you an answer to both. For I say, Polus, that both orators (ῥήτωρ) and tyrants have the very smallest power (δύνασθαι) in their cities, as I was saying just now; for they do nothing,"
+    },
+    {
+     "id": "466e",
+     "viite": "Grg. 466e",
+     "alku": "γὰρ ποιεῖν ὧν βούλονται ὡς ἔπος εἰπεῖν, ποιεῖν μέντοι ὅτι ἂν αὐτοῖς δόξῃ βέλτιστον εἶναι. ¶ ΠΩΛ. οὐκοῦν τοῦτο ἔστιν τὸ μέγα δύνασθαι; ¶ ΣΩ. οὔχ, ὥς γέ φησιν πῶλος. ¶ ΠΩΛ. ἐγὼ οὔ φημι; φημὶ μὲν οὖν ἔγωγε. ¶ ΣΩ. μὰ τὸν—οὐ σύ γε, ἐπεὶ τὸ μέγα δύνασθαι ἔφης ἀγαθὸν εἶναι τῷ δυναμένῳ. ¶ ΠΩΛ. φημὶ γὰρ οὖν. ¶ ΣΩ. ἀγαθὸν οὖν οἴει εἶναι, ἐάν τις ποιῇ ταῦτα ἃ ἂν δοκῇ αὐτῷ βέλτιστα εἶναι, νοῦν μὴ ἔχων; καὶ τοῦτο καλεῖς σὺ μέγα δύνασθαι; ¶ ΠΩΛ. οὐκ ἔγωγε. ¶ ΣΩ. οὐκοῦν ἀποδείξεις τοὺς ῥήτορας νοῦν ἔχοντας καὶ",
+     "fi": "näet tee niin sanoakseni mitään siitä, mitä tahtovat (βούλεσθαι), vaan tekevät sen, minkä katsovat (δοκεῖν) parhaaksi.\nPolos: Eikö juuri se ole suurta valtaa (δύνασθαι)?\nSokrates: Ei, ainakaan Poloksen mukaan.\nPolos: Minäkö sanon, ettei ole? Minähän sanon, että on.\nSokrates: Kautta sen – et sinä sano, koska sanoit suuren vallan olevan hyvää sille, jolla valta on.\nPolos: Niin sanonkin.\nSokrates: Pidätkö siis hyvänä sitä, että joku tekee sen, minkä katsoo parhaaksi, vaikka hänellä ei ole järkeä (νοῦς)? Ja sitäkö sinä kutsut suureksi vallaksi?\nPolos: En.\nSokrates: Sinä siis osoitat, että puhujilla (ῥήτωρ) on järkeä ja",
+     "en": "so to speak, of what they want (βούλεσθαι), though they do whatever seems to them (δοκεῖν) to be best.\nPolus: Well, is that not having great power (δύνασθαι)?\nSocrates: No—at least according to Polus.\nPolus: I say it is not? On the contrary, I say it is.\nSocrates: By the—no, you do not, since you said that having great power is good for the one who has it.\nPolus: Yes, I do say so.\nSocrates: Then do you think it is good if someone does those things that seem to him to be best when he has no intelligence (νοῦς)? And do you call that having great power?\nPolus: I do not.\nSocrates: Then will you show that the orators (ῥήτωρ) have intelligence and that"
+    }
+   ]
+  }
+ ]
+}

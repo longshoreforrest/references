@@ -1,0 +1,252 @@
+{
+ "teos": "platon/valtiomies",
+ "nimi": {
+  "alku": "Πολιτικός",
+  "la": "Politicus",
+  "fi": "Valtiomies",
+  "en": "Statesman",
+  "lyhenne": "Pl. Plt.",
+  "lyhenne_fi": "Valtiom."
+ },
+ "tekijä": {
+  "alku": "Πλάτων",
+  "la": "Plato",
+  "fi": "Platon",
+  "en": "Plato"
+ },
+ "alkukieli": "grc",
+ "lisenssi": "CC BY-SA 4.0",
+ "lähde": {
+  "editio": {
+   "nimi": "Platonis Opera",
+   "toimittaja": "John Burnet",
+   "kustantaja": "Clarendon Press",
+   "paikka": "Oxford",
+   "vuosi": "1905",
+   "sarja": "ei tiedossa",
+   "nide": "1"
+  },
+  "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0059/tlg008/tlg0059.tlg008.perseus-grc2.xml",
+  "repo": "PerseusDL/canonical-greekLit",
+  "commit": "7d430e754771db61a4ae6dc3e79965bf937623e9",
+  "polku": "data/tlg0059/tlg008/tlg0059.tlg008.perseus-grc2.xml",
+  "urn": "urn:cts:greekLit:tlg0059.tlg008.perseus-grc2",
+  "haettu": "2026-12-23",
+  "lisenssi": "CC-BY-SA-4.0",
+  "sha256": "87c46a79067e0edc552136cc12650f95f4893c8295201b21d4971117c20e8484"
+ },
+ "luvut": [
+  {
+   "luku": "258",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "258a",
+     "viite": "Plt. 258a",
+     "alku": "κλῆσις ὁμώνυμος οὖσα καὶ ἡ πρόσρησις παρέχεταί τινα οἰκειότητα. δεῖ δὴ τούς γε συγγενεῖς ἡμᾶς ἀεὶ προθύμως διὰ λόγων ἀναγνωρίζειν. Θεαιτήτῳ μὲν οὖν αὐτός τε συνέμειξα χθὲς διὰ λόγων καὶ νῦν ἀκήκοα ἀποκρινομένου, Σωκράτους δὲ οὐδέτερα· δεῖ δὲ σκέψασθαι καὶ τοῦτον. ἐμοὶ μὲν οὖν εἰς αὖθις, σοὶ δὲ νῦν ἀποκρινέσθω. ¶ ΞΕ. ταῦτʼ ἔσται. ὦ Σώκρατες, ἀκούεις δὴ Σωκράτους; ¶ ΝΕ. ΣΩ. ναί. ¶ ΞΕ. συγχωρεῖς οὖν οἷς λέγει; ¶ ΝΕ. ΣΩ. πάνυ μὲν οὖν.",
+     "fi": "nimi, joka on sama kuin minulla, ja puhuttelu luovat jonkinlaisen läheisyyden (οἰκειότης). Sukulaisiimme meidän täytyy toki aina innokkaasti tutustua keskustelun avulla. Theaitetoksen kanssa olin eilen itse tekemisissä keskustellen, ja nyt olen kuullut hänen vastaavan, mutta Sokrateen kanssa en ole tehnyt kumpaakaan. Häntäkin on kuitenkin tutkittava. Minulle hän vastatkoon toiste, sinulle nyt.\nVieras: Niin tehdään. Sokrates, kuuletko, mitä Sokrates sanoo?\nNuori Sokrates: Kuulen.\nVieras: Suostutko siis siihen, mitä hän sanoo?\nNuori Sokrates: Ilman muuta.",
+     "en": "name, being the same, and the form of address afford a certain kinship (οἰκειότης). And we must surely always be eager to get to know our kinsmen, at least, through conversation. Now with Theaetetus I myself both joined in conversation yesterday and have now heard him answering, but with Socrates I have done neither; yet he too must be examined. So let him answer me another time, but you now.\nStranger: That shall be done. Socrates, do you hear what Socrates says?\nYoung Socrates: Yes.\nStranger: Then do you agree to what he says?\nYoung Socrates: Certainly."
+    },
+    {
+     "id": "258b",
+     "viite": "Plt. 258b",
+     "alku": "ΞΕ. οὐ τὰ σὰ κωλύειν φαίνεται, δεῖ δὲ ἴσως ἔτι ἧττον τἀμὰ διακωλύειν. ἀλλὰ δὴ μετὰ τὸν σοφιστὴν ἀναγκαῖον, ὡς ἐμοὶ φαίνεται, πολιτικὸν [τὸν ἄνδρα] διαζητεῖν νῷν· καί μοι λέγε πότερον τῶν ἐπιστημόνων τινʼ ἡμῖν καὶ τοῦτον θετέον, ἢ πῶς; ¶ ΝΕ. ΣΩ. οὕτως. ¶ ΞΕ. τὰς ἐπιστήμας ἄρα διαληπτέον, ὥσπερ ἡνίκα τὸν πρότερον ἐσκοποῦμεν; ¶ ΝΕ. ΣΩ. τάχʼ ἄν. ¶ ΞΕ. οὐ μὲν δὴ κατὰ ταὐτόν γε, ὦ Σώκρατες, φαίνεταί μοι τμῆμα. ¶ ΝΕ. ΣΩ. τί μήν;",
+     "fi": "Vieras: Sinun puolestasi ei näytä olevan estettä, ja minun puolestani sitä pitänee olla vielä vähemmän. No niin, sofistin jälkeen meidän kahden on nähdäkseni välttämättä etsittävä valtiomies (πολιτικός) [se mies]. Sano minulle: onko meidän luettava hänetkin tietävien (ἐπιστήμων) joukkoon, vai miten?\nNuori Sokrates: Niin on.\nVieras: Tiedonalat (ἐπιστήμη) on siis jaoteltava, niin kuin silloin, kun tarkastelimme edellistä?\nNuori Sokrates: Kenties.\nVieras: Leikkaus ei kuitenkaan, Sokrates, minusta näytä kulkevan samasta kohdasta.\nNuori Sokrates: Mistä sitten?",
+     "en": "Stranger: There appears to be no obstacle on your side, and perhaps there ought to be still less on mine. Well then, after the sophist it is necessary, as it appears to me, for the two of us to search out the statesman (πολιτικός) [the man]; and tell me whether we must set him down too as one of those who possess knowledge (ἐπιστήμων), or how?\nYoung Socrates: Just so.\nStranger: Then the kinds of knowledge (ἐπιστήμη) must be divided, as when we were examining the previous one?\nYoung Socrates: Perhaps so.\nStranger: But the cut, Socrates, does not appear to me to run along the same line.\nYoung Socrates: How then?"
+    },
+    {
+     "id": "258c",
+     "viite": "Plt. 258c",
+     "alku": "ΞΕ. κατʼ ἄλλο. ¶ ΝΕ. ΣΩ. ἔοικέν γε. ¶ ΞΕ. τὴν οὖν πολιτικὴν ἀτραπὸν πῇ τις ἀνευρήσει; δεῖ γὰρ αὐτὴν ἀνευρεῖν, καὶ χωρὶς ἀφελόντας ἀπὸ τῶν ἄλλων ἰδέαν αὐτῇ μίαν ἐπισφραγίσασθαι, καὶ ταῖς ἄλλαις ἐκτροπαῖς ἓν ἄλλο εἶδος ἐπισημηναμένους πάσας τὰς ἐπιστήμας ὡς οὔσας δύο εἴδη διανοηθῆναι τὴν ψυχὴν ἡμῶν ποιῆσαι. ¶ ΝΕ. ΣΩ. τοῦτʼ ἤδη σὸν οἶμαι τὸ ἔργον, ὦ ξένε, ἀλλʼ οὐκ ἐμὸν γίγνεται.",
+     "fi": "Vieras: Toisesta.\nNuori Sokrates: Siltä näyttää.\nVieras: Mistä siis löytyy valtiomiestaidon polku (πολιτικὴ ἀτραπός)? Se meidän näet täytyy löytää, erottaa erilleen muista ja painaa siihen yhden hahmon (ἰδέα) leima, merkitä muut sivupolut yhdellä toisella muodolla (εἶδος) ja saada näin sielumme (ψυχή) ajattelemaan kaikkia tiedonaloja (ἐπιστήμη) kahtena muotona.\nNuori Sokrates: Tämä alkaa luullakseni jo olla sinun tehtäväsi, vieras, eikä minun.",
+     "en": "Stranger: Along another.\nYoung Socrates: So it seems, at least.\nStranger: Where, then, will one discover the statesman's path (πολιτικὴ ἀτραπός)? For we must discover it, and, having set it apart from the others, stamp a single character (ἰδέα) upon it, and, having marked the other turnings-off with one other form (εἶδος), make our soul (ψυχή) think of all the kinds of knowledge (ἐπιστήμη) as being two forms.\nYoung Socrates: That, I think, now becomes your task, stranger, and not mine."
+    },
+    {
+     "id": "258d",
+     "viite": "Plt. 258d",
+     "alku": "ΞΕ. δεῖ γε μήν, ὦ Σώκρατες, αὐτὸ εἶναι καὶ σόν, ὅταν ἐμφανὲς ἡμῖν γένηται. ¶ ΝΕ. ΣΩ. καλῶς εἶπες. ¶ ΞΕ. ἆρʼ οὖν οὐκ ἀριθμητικὴ μὲν καί τινες ἕτεραι ταύτῃ συγγενεῖς τέχναι ψιλαὶ τῶν πράξεών εἰσι, τὸ δὲ γνῶναι παρέσχοντο μόνον; ¶ ΝΕ. ΣΩ. ἔστιν οὕτως. ¶ ΞΕ. αἱ δέ γε περὶ τεκτονικὴν αὖ καὶ σύμπασαν χειρουργίαν ὥσπερ ἐν ταῖς πράξεσιν ἐνοῦσαν σύμφυτον τὴν",
+     "fi": "Vieras: Sen täytyy kuitenkin, Sokrates, olla myös sinun, kun se on käynyt meille selväksi.\nNuori Sokrates: Hyvin sanottu.\nVieras: Eivätkö siis lukuoppi (ἀριθμητική) ja jotkin muut sille sukua olevat taidot (τέχνη) ole vailla tekoja (πρᾶξις) ja tuota pelkästään tietämistä?\nNuori Sokrates: Niin on.\nVieras: Kirvesmiehen taitoon (τεκτονική) ja kaikkeen käsityöhön (χειρουργία) liittyvillä taidoilla taas on ikään kuin tekoihin sisältyvänä ja niiden kanssa yhteen kasvaneena",
+     "en": "Stranger: And yet, Socrates, it must be yours too, once it has become plain to us.\nYoung Socrates: Well said.\nStranger: Well then, are not arithmetic and certain other arts (τέχνη) akin to it bare of actions, providing only knowing (τὸ γνῶναι)?\nYoung Socrates: That is so.\nStranger: But those, in turn, concerned with carpentry and with handiwork (χειρουργία) as a whole possess, as though present in their actions and grown together with them, their"
+    },
+    {
+     "id": "258e",
+     "viite": "Plt. 258e",
+     "alku": "ἐπιστήμην κέκτηνται, καὶ συναποτελοῦσι τὰ γιγνόμενα ὑπʼ αὐτῶν σώματα πρότερον οὐκ ὄντα. ¶ ΝΕ. ΣΩ. τί μήν; ¶ ΞΕ. ταύτῃ τοίνυν συμπάσας ἐπιστήμας διαίρει, τὴν μὲν πρακτικὴν προσειπών, τὴν δὲ μόνον γνωστικήν. ¶ ΝΕ. ΣΩ. ἔστω σοι ταῦθʼ ὡς μιᾶς ἐπιστήμης τῆς ὅλης εἴδη δύο. ¶ ΞΕ. πότερον οὖν τὸν πολιτικὸν καὶ βασιλέα καὶ δεσπότην καὶ ἔτʼ οἰκονόμον θήσομεν ὡς ἓν πάντα ταῦτα προσαγορεύοντες, ἢ τοσαύτας τέχνας αὐτὰς εἶναι φῶμεν ὅσαπερ ὀνόματα ἐρρήθη; μᾶλλον δέ μοι δεῦρο ἕπου. ¶ ΝΕ. ΣΩ. πῇ;",
+     "fi": "tietonsa (ἐπιστήμη), ja ne ovat mukana saattamassa valmiiksi kappaleet, jotka syntyvät niiden työnä ja joita ei aiemmin ollut.\nNuori Sokrates: Kuinkas muuten?\nVieras: Jaa siis kaikki tiedonalat tällä tavoin ja nimitä toista käytännölliseksi (πρακτική), toista pelkästään tiedolliseksi (γνωστική).\nNuori Sokrates: Olkoon niin: pidä näitä yhden kokonaisen tiedon kahtena muotona (εἶδος).\nVieras: Pidämmekö siis valtiomiestä (πολιτικός), kuningasta (βασιλεύς), isäntää (δεσπότης) ja vielä taloudenhoitajaa (οἰκονόμος) yhtenä ja samana ja puhummeko heistä kaikista yhdellä nimellä, vai sanommeko, että nämä ovat yhtä monta eri taitoa (τέχνη) kuin nimiä mainittiin? Tai seuraa mieluummin minua tänne.\nNuori Sokrates: Minne?",
+     "en": "knowledge (ἐπιστήμη), and they join in bringing to completion the bodies that come into being through them, which did not exist before.\nYoung Socrates: Of course.\nStranger: In this way, then, divide all the kinds of knowledge, calling the one practical (πρακτική) and the other solely cognitive (γνωστική).\nYoung Socrates: Let these be granted you as two forms of knowledge that is one as a whole.\nStranger: Shall we then set down the statesman (πολιτικός) and king and master and, further, household manager (οἰκονόμος) as one thing, calling all these by one name, or are we to say that they are as many arts as the names that were spoken? But rather, follow me this way.\nYoung Socrates: Which way?"
+    }
+   ]
+  },
+  {
+   "luku": "259",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "259a",
+     "viite": "Plt. 259a",
+     "alku": "ΞΕ. τῇδε. εἴ τῴ τις τῶν δημοσιευόντων ἰατρῶν ἱκανὸς συμβουλεύειν ἰδιωτεύων αὐτός, ἆρʼ οὐκ ἀναγκαῖον αὐτῷ προσαγορεύεσθαι τοὔνομα τῆς τέχνης ταὐτὸν ὅπερ ᾧ συμβουλεύει; ¶ ΝΕ. ΣΩ. ναί. ¶ ΞΕ. τί δʼ; ὅστις βασιλεύοντι χώρας ἀνδρὶ παραινεῖν δεινὸς ἰδιώτης ὢν αὐτός, ἆρʼ οὐ φήσομεν ἔχειν αὐτὸν τὴν ἐπιστήμην ἣν ἔδει τὸν ἄρχοντα αὐτὸν κεκτῆσθαι; ¶ ΝΕ. ΣΩ. φήσομεν.",
+     "fi": "Vieras: Tänne. Jos joku, joka itse on yksityishenkilö, kykenee neuvomaan jotakuta julkisessa toimessa olevista lääkäreistä, eikö häntä ole välttämättä kutsuttava samalla taidon (τέχνη) nimellä kuin sitä, jota hän neuvoo?\nNuori Sokrates: On.\nVieras: Entä tämä: jos joku, joka itse on yksityishenkilö, on taitava antamaan neuvoja maata kuninkaana hallitsevalle miehelle, emmekö sano, että hänellä on se tieto (ἐπιστήμη), joka hallitsijalla (ἄρχων) itsellään pitäisi olla?\nNuori Sokrates: Sanomme.",
+     "en": "Stranger: This way. If someone, though himself in private station, is competent to advise one of the physicians in public practice, is it not necessary that he be called by the same name of the art (τέχνη) as the man he advises?\nYoung Socrates: Yes.\nStranger: And what of this? Whoever is clever at counselling a man who is king of a country, though he is himself a private person—shall we not say that he has the knowledge (ἐπιστήμη) which the ruler (ἄρχων) himself ought to possess?\nYoung Socrates: We shall."
+    },
+    {
+     "id": "259b",
+     "viite": "Plt. 259b",
+     "alku": "ΞΕ. ἀλλὰ μὴν ἥ γε ἀληθινοῦ βασιλέως βασιλική; ¶ ΝΕ. ΣΩ. ναί. ¶ ΞΕ. ταύτην δὲ ὁ κεκτημένος οὐκ, ἄντε ἄρχων ἄντε ἰδιώτης ὢν τυγχάνῃ, πάντως κατά γε τὴν τέχνην αὐτὴν βασιλικὸς ὀρθῶς προσρηθήσεται; ¶ ΝΕ. ΣΩ. δίκαιον γοῦν. ¶ ΞΕ. καὶ μὴν οἰκονόμος γε καὶ δεσπότης ταὐτόν. ¶ ΝΕ. ΣΩ. τί μήν; ¶ ΞΕ. τί δέ; μεγάλης σχῆμα οἰκήσεως ἢ σμικρᾶς αὖ πόλεως ὄγκος μῶν τι πρὸς ἀρχὴν διοίσετον; ¶ ΝΕ. ΣΩ. οὐδέν.",
+     "fi": "Vieras: Mutta todellisen kuninkaan tietohan on kuninkaan taito (βασιλική)?\nNuori Sokrates: On.\nVieras: Ja eikö sitä, jolla se on, sattuipa hän olemaan hallitsija (ἄρχων) tai yksityishenkilö, joka tapauksessa ainakin itse taidon (τέχνη) perusteella kutsuta oikein kuninkaaksi kykeneväksi (βασιλικός)?\nNuori Sokrates: Se on ainakin oikeudenmukaista.\nVieras: Ja taloudenhoitaja (οἰκονόμος) ja isäntä (δεσπότης) ovat tietenkin sama asia.\nNuori Sokrates: Kuinkas muuten?\nVieras: Entä sitten: eihän suuren talon ulkomuodolla ja toisaalta pienen kaupungin (πόλις) koolla ole mitään eroa hallitsemisen (ἀρχή) kannalta?\nNuori Sokrates: Ei mitään.",
+     "en": "Stranger: But surely the knowledge of a true king is kingly knowledge (βασιλική)?\nYoung Socrates: Yes.\nStranger: And will not the one who possesses this, whether he happens to be a ruler or a private person, in any case be rightly called kingly (βασιλικός), at least in respect of the art (τέχνη) itself?\nYoung Socrates: That is just, at any rate.\nStranger: And further, household manager and master are the same thing.\nYoung Socrates: Of course.\nStranger: And what of this? Surely the figure of a large household and, again, the bulk of a small city will not differ at all with regard to rule (ἀρχή)?\nYoung Socrates: Not at all."
+    },
+    {
+     "id": "259c",
+     "viite": "Plt. 259c",
+     "alku": "ΞΕ. οὐκοῦν, ὃ νυνδὴ διεσκοπούμεθα, φανερὸν ὡς ἐπιστήμη μία περὶ πάντʼ ἐστὶ ταῦτα· ταύτην δὲ εἴτε βασιλικὴν εἴτε πολιτικὴν εἴτε οἰκονομικήν τις ὀνομάζει, μηδὲν αὐτῷ διαφερώμεθα. ¶ ΝΕ. ΣΩ. τί γάρ; ¶ ΞΕ. ἀλλὰ μὴν τόδε γε δῆλον, ὡς βασιλεὺς ἅπας χερσὶ καὶ σύμπαντι τῷ σώματι σμίκρʼ ἄττα εἰς τὸ κατέχειν τὴν ἀρχὴν δύναται πρὸς τὴν τῆς ψυχῆς σύνεσιν καὶ ῥώμην. ¶ ΝΕ. ΣΩ. δῆλον. ¶ ΞΕ. τῆς δὴ γνωστικῆς μᾶλλον ἢ τῆς χειροτεχνικῆς καὶ",
+     "fi": "Vieras: Siihen, mitä äsken tarkastelimme, on siis selvä vastaus: kaikkia näitä koskee yksi tieto (ἐπιστήμη). Nimittääpä joku sitä kuninkaan taidoksi (βασιλική), valtiomiestaidoksi (πολιτική) tai taloudenhoidon taidoksi (οἰκονομική), älkäämme kiistelkö hänen kanssaan.\nNuori Sokrates: Miksi kiistelisimmekään?\nVieras: Mutta tämä ainakin on selvää: jokainen kuningas pystyy käsillään ja koko ruumiillaan vain vähään valtansa säilyttämiseksi verrattuna sielun (ψυχή) ymmärrykseen ja voimaan.\nNuori Sokrates: Selvää.\nVieras: Tahdotko siis meidän sanovan, että kuningas on läheisempää sukua tiedolliselle (γνωστική) kuin käsityöhön liittyvälle (χειροτεχνική) ja",
+     "en": "Stranger: So then, as to what we were examining just now, it is evident that there is one knowledge (ἐπιστήμη) concerning all these things; and whether someone names it kingly knowledge (βασιλική) or statesmanship (πολιτική) or household management (οἰκονομική), let us not quarrel with him at all.\nYoung Socrates: Why should we?\nStranger: But this, at least, is clear: that every king can do only some small things with his hands and his whole body towards holding on to his rule, compared with the understanding and strength of his soul (ψυχή).\nYoung Socrates: Clearly.\nStranger: Then is it to cognitive knowledge (γνωστική), rather than to manual and"
+    },
+    {
+     "id": "259d",
+     "viite": "Plt. 259d",
+     "alku": "ὅλως πρακτικῆς βούλει τὸν βασιλέα φῶμεν οἰκειότερον εἶναι; ¶ ΝΕ. ΣΩ. τί μήν; ¶ ΞΕ. τὴν ἄρα πολιτικὴν καὶ πολιτικὸν καὶ βασιλικὴν καὶ βασιλικὸν εἰς ταὐτὸν ὡς ἓν πάντα ταῦτα συνθήσομεν; ¶ ΝΕ. ΣΩ. δῆλον. ¶ ΞΕ. οὐκοῦν πορευοίμεθʼ ἂν ἑξῆς, εἰ μετὰ ταῦτα τὴν γνωστικὴν διοριζοίμεθα; ¶ ΝΕ. ΣΩ. πάνυ γε. ¶ ΞΕ. πρόσεχε δὴ τὸν νοῦν ἂν ἄρα ἐν αὐτῇ τινα διαφυὴν κατανοήσωμεν. ¶ ΝΕ. ΣΩ. φράζε ποίαν.",
+     "fi": "ylipäätään käytännölliselle (πρακτική) tiedolle?\nNuori Sokrates: Kuinkas muuten?\nVieras: Panemmeko siis valtiomiestaidon (πολιτική) ja valtiomiehen (πολιτικός), kuninkaan taidon (βασιλική) ja kuninkaaksi kykenevän (βασιλικός) yhteen ja pidämmekö näitä kaikkia yhtenä?\nNuori Sokrates: Se on selvää.\nVieras: Etenisimmekö siis oikeassa järjestyksessä, jos tämän jälkeen jakaisimme tiedollisen (γνωστική) tiedonalan?\nNuori Sokrates: Aivan niin.\nVieras: Tarkkaa siis, huomaammeko siinä jonkin luontaisen sauman.\nNuori Sokrates: Sano, millaisen.",
+     "en": "in general practical knowledge (πρακτική), that you would have us say the king is more closely akin?\nYoung Socrates: Of course.\nStranger: So we shall put statesmanship (πολιτική) and statesman (πολιτικός) and kingly knowledge (βασιλική) and kingly man (βασιλικός) together into the same, treating all these as one?\nYoung Socrates: Clearly.\nStranger: Then should we be proceeding in due order if, after this, we were to mark off the divisions of cognitive knowledge (γνωστική)?\nYoung Socrates: Certainly.\nStranger: Pay attention, then, to see whether we may perhaps detect some natural cleft in it.\nYoung Socrates: Tell me what sort."
+    },
+    {
+     "id": "259e",
+     "viite": "Plt. 259e",
+     "alku": "ΞΕ. τοιάνδε. λογιστική πού τις ἡμῖν ἦν τέχνη. ¶ ΝΕ. ΣΩ. ναί. ¶ ΞΕ. τῶν γνωστικῶν γε οἶμαι παντάπασι τεχνῶν. ¶ ΝΕ. ΣΩ. πῶς δʼ οὔ; ¶ ΞΕ. γνούσῃ δὴ λογιστικῇ τὴν ἐν τοῖς ἀριθμοῖς διαφορὰν μῶν τι πλέον ἔργον δώσομεν ἢ τὰ γνωσθέντα κρῖναι; ¶ ΝΕ. ΣΩ. τί μήν; ¶ ΞΕ. καὶ γὰρ ἀρχιτέκτων γε πᾶς οὐκ αὐτὸς ἐργατικὸς ἀλλʼ ἐργατῶν ἄρχων. ¶ ΝΕ. ΣΩ. ναί. ¶ ΞΕ. παρεχόμενός γέ που γνῶσιν ἀλλʼ οὐ χειρουργίαν. ¶ ΝΕ. ΣΩ. οὕτως.",
+     "fi": "Vieras: Tällaisen. Olihan meillä kai sellainen taito kuin laskutaito (λογιστική).\nNuori Sokrates: Oli.\nVieras: Ja se kuuluu luullakseni kokonaan tiedollisiin (γνωστική) taitoihin.\nNuori Sokrates: Kuinka ei kuuluisi?\nVieras: Kun laskutaito on tullut tuntemaan lukujen väliset erot, emmehän anna sille mitään muuta tehtävää kuin arvostella (κρίνειν) sen, minkä se on tullut tuntemaan?\nNuori Sokrates: Emme tietenkään.\nVieras: Eihän yksikään rakennusmestari (ἀρχιτέκτων) myöskään ole itse työn tekijä (ἐργατικός) vaan työmiesten (ἐργάτης) johtaja (ἄρχων).\nNuori Sokrates: Niin.\nVieras: Hän antaa kai tietämystä (γνῶσις) eikä kättensä työtä (χειρουργία).\nNuori Sokrates: Niin on.",
+     "en": "Stranger: This sort. We had, I suppose, a certain art of calculation (λογιστική).\nYoung Socrates: Yes.\nStranger: One belonging altogether, I think, to the cognitive (γνωστική) arts.\nYoung Socrates: How could it not?\nStranger: Now when calculation has come to know the difference among the numbers, surely we shall not give it any further task than to judge (κρίνειν) the things that have been known?\nYoung Socrates: Surely not.\nStranger: And indeed every master-builder (ἀρχιτέκτων), too, is not himself a doer of the work (ἐργατικός) but a ruler of workmen (ἐργάτης).\nYoung Socrates: Yes.\nStranger: Providing, I suppose, cognition (γνῶσις) and not handiwork (χειρουργία).\nYoung Socrates: Just so."
+    }
+   ]
+  },
+  {
+   "luku": "260",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "260a",
+     "viite": "Plt. 260a",
+     "alku": "ΞΕ. δικαίως δὴ μετέχειν ἂν λέγοιτο τῆς γνωστικῆς ἐπιστήμης. ¶ ΝΕ. ΣΩ. πάνυ γε. ¶ ΞΕ. τούτῳ δέ γε οἶμαι προσήκει κρίναντι μὴ τέλος ἔχειν μηδʼ ἀπηλλάχθαι, καθάπερ ὁ λογιστὴς ἀπήλλακτο, προστάττειν δὲ ἑκάστοις τῶν ἐργατῶν τό γε πρόσφορον ἕως ἂν ἀπεργάσωνται τὸ προσταχθέν. ¶ ΝΕ. ΣΩ. ὀρθῶς. ¶ ΞΕ. οὐκοῦν γνωστικαὶ μὲν αἵ τε τοιαῦται σύμπασαι καὶ ὁπόσαι συνέπονται τῇ λογιστικῇ, κρίσει δὲ καὶ ἐπιτάξει",
+     "fi": "Vieras: Hänen voitaisiin siis oikeutetusti sanoa olevan osallinen tiedollisesta tiedosta (γνωστικὴ ἐπιστήμη).\nNuori Sokrates: Aivan niin.\nVieras: Mutta hänen ei luullakseni sovi arvosteltuaan (κρίνειν) pitää työtään tehtynä ja jättää asiaa siihen, niin kuin laskija (λογιστής) jätti, vaan hänen on määrättävä (προστάττειν) kullekin työmiehelle (ἐργάτης) se, mikä tälle sopii, kunnes he ovat saaneet määrätyn työn valmiiksi.\nNuori Sokrates: Oikein.\nVieras: Kaikki tällaiset taidot ja kaikki laskutaitoa (λογιστική) seuraavat ovat siis tiedollisia (γνωστική), mutta arvostelemisen (κρίσις) ja käskemisen (ἐπίταξις) suhteen",
+     "en": "Stranger: So he would justly be said to share in cognitive knowledge (γνωστικὴ ἐπιστήμη).\nYoung Socrates: Certainly.\nStranger: But for him, I think, it is fitting, once he has judged (κρίνειν), not to be at an end nor to be quit of the matter, as the calculator was quit of it, but to order (προστάττειν) for each of the workmen (ἐργάτης) what is suitable, until they have completed what was ordered.\nYoung Socrates: Rightly.\nStranger: So then, all such kinds of knowledge and all those that go along with calculation are cognitive, but it is by judgment (κρίσις) and command (ἐπίταξις)"
+    },
+    {
+     "id": "260b",
+     "viite": "Plt. 260b",
+     "alku": "διαφέρετον ἀλλήλοιν τούτω τὼ γένη; ¶ ΝΕ. ΣΩ. φαίνεσθον. ¶ ΞΕ. ἆρʼ οὖν συμπάσης τῆς γνωστικῆς εἰ τὸ μὲν ἐπιτακτικὸν μέρος, τὸ δὲ κριτικὸν διαιρούμενοι προσείποιμεν, ἐμμελῶς ἂν φαῖμεν διῃρῆσθαι; ¶ ΝΕ. ΣΩ. κατά γε τὴν ἐμὴν δόξαν. ¶ ΞΕ. ἀλλὰ μὴν τοῖς γε κοινῇ τι πράττουσιν ἀγαπητὸν ὁμονοεῖν. ¶ ΝΕ. ΣΩ. πῶς δʼ οὔ; ¶ ΞΕ. τούτου τοίνυν μέχριπερ ἂν αὐτοὶ κοινωνῶμεν, ἐατέον τά γε τῶν ἄλλων δοξάσματα χαίρειν. ¶ ΝΕ. ΣΩ. τί μήν;",
+     "fi": "nämä kaksi lajia (γένος) eroavat toisistaan, eikö niin?\nNuori Sokrates: Siltä näyttää.\nVieras: Jos siis jakaisimme koko tiedollisen (γνωστική) tiedonalan ja nimittäisimme sen toista osaa käskeväksi (ἐπιτακτικός), toista arvostelevaksi (κριτικός), sanoisimmeko jakaneemme osuvasti?\nNuori Sokrates: Ainakin minun käsitykseni (δόξα) mukaan.\nVieras: Ja niiden, jotka tekevät jotakin yhdessä, on kyllä syytä olla tyytyväisiä, jos he ovat yksimielisiä.\nNuori Sokrates: Kuinka ei olisi?\nVieras: Niin kauan siis kuin me itse olemme tästä yhtä mieltä, muiden käsitykset on jätettävä omaan arvoonsa.\nNuori Sokrates: Kuinkas muuten?",
+     "en": "that these two kinds (γένος) differ from one another?\nYoung Socrates: They appear to.\nStranger: Then if, in dividing cognitive knowledge (γνωστική) as a whole, we were to call one part commanding (ἐπιτακτικόν) and the other judging (κριτικόν), should we say that it had been divided fittingly?\nYoung Socrates: In my opinion, at least.\nStranger: But surely those who are doing something in common must be content to be of one mind.\nYoung Socrates: How could it not be?\nStranger: So for as long as we ourselves share in this, we must bid farewell to the opinions of everyone else.\nYoung Socrates: Of course."
+    },
+    {
+     "id": "260c",
+     "viite": "Plt. 260c",
+     "alku": "ΞΕ. φέρε δή, τούτοιν τοῖν τέχναιν ἡμῖν τὸν βασιλικὸν ἐν ποτέρᾳ θετέον; ἆρʼ ἐν τῇ κριτικῇ, καθάπερ τινὰ θεατήν, ἢ μᾶλλον τῆς ἐπιτακτικῆς ὡς ὄντα αὐτὸν τέχνης θήσομεν, δεσπόζοντά γε; ¶ ΝΕ. ΣΩ. πῶς γὰρ οὐ μᾶλλον; ¶ ΞΕ. τὴν ἐπιτακτικὴν δὴ τέχνην πάλιν ἂν εἴη θεατέον εἴ πῃ διέστηκεν. καί μοι δοκεῖ τῇδέ πῃ, καθάπερ ἡ τῶν καπήλων τέχνη τῆς τῶν αὐτοπωλῶν διώρισται τέχνης, καὶ",
+     "fi": "Vieras: No niin, kumpaan näistä kahdesta taidosta (τέχνη) meidän on sijoitettava kuninkaaksi kykenevä (βασιλικός)? Arvostelevaanko (κριτική), ikään kuin jonkinlainen katsoja, vai luemmeko hänet pikemminkin käskevään (ἐπιτακτική) taitoon kuuluvaksi, kun hän kerran on isäntänä (δεσπόζειν)?\nNuori Sokrates: Totta kai pikemminkin siihen.\nVieras: Nyt olisi siis vuorostaan katsottava, onko käskevässä taidossa (ἐπιτακτικὴ τέχνη) jossakin kohdin jako. Minusta se on jotenkin tässä: niin kuin jälleenmyyjien (κάπηλος) taito on erotettu omien tuotteidensa myyjien (αὐτοπώλης) taidosta, niin",
+     "en": "Stranger: Come then, in which of these two arts must we place the kingly man (βασιλικός)? In the judging art (κριτική), like some spectator, or shall we rather set him down as belonging to the commanding art (ἐπιτακτική), since he is, after all, a master?\nYoung Socrates: Rather the latter, surely.\nStranger: Then the commanding art must in its turn be looked at, to see whether it stands divided anywhere. And it seems to me that it does, somewhere here: just as the art of the retailers is marked off from the art of those who sell their own goods (αὐτοπώλης), so too"
+    },
+    {
+     "id": "260d",
+     "viite": "Plt. 260d",
+     "alku": "τὸ βασιλικὸν γένος ἔοικεν ἀπὸ τοῦ τῶν κηρύκων γένους ἀφωρίσθαι. ¶ ΝΕ. ΣΩ. πῶς; ¶ ΞΕ. πωληθέντα που πρότερον ἔργα ἀλλότρια παραδεχόμενοι δεύτερον πωλοῦσι πάλιν οἱ κάπηλοι. ¶ ΝΕ. ΣΩ. πάνυ μὲν οὖν. ¶ ΞΕ. οὐκοῦν καὶ τὸ κηρυκικὸν φῦλον ἐπιταχθέντʼ ἀλλότρια νοήματα παραδεχόμενον αὐτὸ δεύτερον ἐπιτάττει πάλιν ἑτέροις. ¶ ΝΕ. ΣΩ. ἀληθέστατα. ¶ ΞΕ. τί οὖν; εἰς ταὐτὸν μείξομεν βασιλικὴν ἑρμηνευτικῇ,",
+     "fi": "näyttää kuninkaiden laji (βασιλικὸν γένος) olevan rajattu erilleen kuuluttajien (κῆρυξ) lajista.\nNuori Sokrates: Miten?\nVieras: Jälleenmyyjäthän ottavat vastaan toisten tuotteita, jotka on jo kerran myyty, ja myyvät ne toiseen kertaan edelleen.\nNuori Sokrates: Aivan niin.\nVieras: Eikö siis myös kuuluttajien heimo ota vastaan toisten ajatuksia, jotka on annettu sille käskyinä, ja anna niitä itse toiseen kertaan käskyinä (ἐπιτάττειν) edelleen muille?\nNuori Sokrates: Aivan totta.\nVieras: Entä sitten? Sekoitammeko kuninkaan taidon (βασιλική) yhteen tulkin taidon,",
+     "en": "the kingly kind (βασιλικὸν γένος) seems to be set apart from the kind of the heralds.\nYoung Socrates: How?\nStranger: Retailers, I suppose, take over the products of others, which have been sold once before, and sell them again a second time.\nYoung Socrates: Certainly.\nStranger: So too the tribe of heralds takes over the thoughts of others, which have been given as commands, and itself gives them as commands (ἐπιτάττειν) again, a second time, to others.\nYoung Socrates: Very true.\nStranger: What then? Shall we mix the kingly art (βασιλική) into the same with the interpreter's art (ἑρμηνευτική),"
+    },
+    {
+     "id": "260e",
+     "viite": "Plt. 260e",
+     "alku": "κελευστικῇ, μαντικῇ, κηρυκικῇ, καὶ πολλαῖς ἑτέραις τούτων τέχναις συγγενέσιν, αἳ σύμπασαι τό γʼ ἐπιτάττειν ἔχουσιν; ἢ βούλει, καθάπερ ᾐκάζομεν νυνδή, καὶ τοὔνομα παρεικάσωμεν, ἐπειδὴ καὶ σχεδὸν ἀνώνυμον ὂν τυγχάνει τὸ τῶν αὐτεπιτακτῶν γένος, καὶ ταύτῃ ταῦτα διελώμεθα, τὸ μὲν τῶν βασιλέων γένος εἰς τὴν αὐτεπιτακτικὴν θέντες, τοῦ δὲ ἄλλου παντὸς ἀμελήσαντες, ὄνομα ἕτερον αὐτοῖς παραχωρήσαντες θέσθαι τινά; τοῦ γὰρ ἄρχοντος ἕνεκα ἡμῖν ἡ μέθοδος ἦν",
+     "fi": "soutajien tahdinantajan taidon, ennustajan taidon, kuuluttajan taidon ja monien muiden näille sukua olevien taitojen (τέχνη) kanssa, joille kaikille käskeminen (ἐπιτάττειν) sentään kuuluu? Vai tahdotko, että niin kuin äsken vertasimme, muodostamme vertauksen mukaan nimenkin, koska omien käskyjensä antajien (αὐτεπιτάκτης) laji (γένος) sattuu olemaan miltei nimetön, ja jaamme nämä tällä tavoin: sijoitamme kuninkaiden lajin omien käskyjen antamisen taitoon (αὐτεπιτακτική), jätämme kaiken muun huomiotta ja annamme jonkun toisen keksiä niille toisen nimen? Tutkimuksemmehan koski hallitsijaa (ἄρχων)",
+     "en": "the boatswain's art (κελευστική), the art of divination, the herald's art, and many other arts akin to these, all of which have commanding (ἐπιτάττειν), at least, as theirs? Or would you have us, just as we were drawing a likeness just now, fashion the name by a likeness too, since the kind of those who command on their own account (αὐτεπιτάκτης) happens to be pretty well nameless, and divide these things in this way: placing the kind of kings in the self-commanding art (αὐτεπιτακτική), and, disregarding all the rest, leaving it to someone else to give them another name? For our inquiry was for the sake of the one who rules (ἄρχων)"
+    }
+   ]
+  },
+  {
+   "luku": "261",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "261a",
+     "viite": "Plt. 261a",
+     "alku": "ἀλλʼ οὐχὶ τοῦ ἐναντίου. ¶ ΝΕ. ΣΩ. πάνυ μὲν οὖν. ¶ ΞΕ. οὐκοῦν ἐπειδὴ τοῦτο μετρίως ἀφέστηκεν ἀπʼ ἐκείνων, ἀλλοτριότητι διορισθὲν πρὸς οἰκειότητα, τοῦτο αὐτὸ πάλιν αὖ διαιρεῖν ἀναγκαῖον, εἴ τινα τομὴν ἔτι ἔχομεν ὑπείκουσαν ἐν τούτῳ; ¶ ΝΕ. ΣΩ. πάνυ γε. ¶ ΞΕ. καὶ μὴν φαινόμεθα ἔχειν· ἀλλʼ ἐπακολουθῶν σύντεμνε. ¶ ΝΕ. ΣΩ. πῇ; ¶ ΞΕ. πάντας ὁπόσους ἂν ἄρχοντας διανοηθῶμεν ἐπιτάξει",
+     "fi": "eikä tämän vastakohtaa.\nNuori Sokrates: Aivan niin.\nVieras: Kun siis tämä laji on riittävän selvästi erillään noista muista, erotettuna sen mukaan, mikä on toisen (ἀλλοτριότης) ja mikä omaa (οἰκειότης), eikö juuri sitä ole taas välttämättä jaettava edelleen, jos meillä on siinä vielä jokin periksi antava leikkauskohta?\nNuori Sokrates: Aivan niin.\nVieras: Ja näyttää siltä, että on. Seuraa siis mukana ja leikkaa kanssani.\nNuori Sokrates: Mistä?\nVieras: Keitä tahansa käskemistä (ἐπίταξις) käyttäviä hallitsijoita (ἄρχων) ajattelemmekin,",
+     "en": "and not of his opposite.\nYoung Socrates: Certainly.\nStranger: So then, since this stands sufficiently apart from those, marked off by what is another's as against what is one's own, is it necessary to divide this very thing again in its turn, if we still have some cut in it that gives way?\nYoung Socrates: Certainly.\nStranger: And indeed we appear to have one; but follow along and help make the cut.\nYoung Socrates: Where?\nStranger: All the rulers (ἄρχων) we may think of as making use of command (ἐπίταξις),"
+    },
+    {
+     "id": "261b",
+     "viite": "Plt. 261b",
+     "alku": "προσχρωμένους ἆρʼ οὐχ εὑρήσομεν γενέσεώς τινος ἕνεκα προστάττοντας; ¶ ΝΕ. ΣΩ. πῶς δʼ οὔ; ¶ ΞΕ. καὶ μὴν τά γε γιγνόμενα πάντα δίχα διαλαβεῖν οὐ παντάπασι χαλεπόν. ¶ ΝΕ. ΣΩ. πῇ; ¶ ΞΕ. τὰ μὲν ἄψυχα αὐτῶν ἐστί που συμπάντων, τὰ δʼ ἔμψυχα. ¶ ΝΕ. ΣΩ. ναί. ¶ ΞΕ. τούτοις δέ γε αὐτοῖς τὸ τοῦ γνωστικοῦ μέρος ἐπιτακτικὸν ὄν, εἴπερ βουλόμεθα τέμνειν, τεμοῦμεν. ¶ ΝΕ. ΣΩ. κατὰ τί; ¶ ΞΕ. τὸ μὲν ἐπὶ ταῖς τῶν ἀψύχων γενέσεσιν αὐτοῦ τάττοντες,",
+     "fi": "emmekö havaitse heidän kaikkien antavan määräyksensä (προστάττειν) jonkin syntymisen (γένεσις) vuoksi?\nNuori Sokrates: Kuinka emme havaitsisi?\nVieras: Eikä kaiken syntyvän jakaminen kahtia ole kovinkaan vaikeaa.\nNuori Sokrates: Miten?\nVieras: Kaikesta siitä osa on kai elotonta (ἄψυχος), osa elollista (ἔμψυχος).\nNuori Sokrates: Niin.\nVieras: Juuri näiden mukaan me leikkaamme, jos tahdomme leikata, tiedollisen (γνωστικός) alan käskevän (ἐπιτακτικός) osan.\nNuori Sokrates: Millä perusteella?\nVieras: Osoitamme siitä yhden osan elottomien syntymiselle (γένεσις),",
+     "en": "shall we not find that they give their orders for the sake of some coming-into-being (γένεσις)?\nYoung Socrates: How could we not?\nStranger: And further, to divide all the things that come into being in two is not altogether difficult.\nYoung Socrates: How?\nStranger: Some of them all, I suppose, are without soul (ἄψυχος), and others ensouled (ἔμψυχος).\nYoung Socrates: Yes.\nStranger: And it is by these very things that we shall cut the part of the cognitive (γνωστικόν) that is commanding (ἐπιτακτικόν), if indeed we want to cut it.\nYoung Socrates: In what respect?\nStranger: By assigning one part of it to the comings-into-being of things without soul,"
+    },
+    {
+     "id": "261c",
+     "viite": "Plt. 261c",
+     "alku": "τὸ δʼ ἐπὶ ⟨ταῖς⟩ τῶν ἐμψύχων· καὶ πᾶν οὕτως ἤδη διαιρήσεται δίχα. ¶ ΝΕ. ΣΩ. παντάπασί γε. ¶ ΞΕ. τὸ μὲν τοίνυν αὐτῶν παραλίπωμεν, τὸ δʼ ἀναλάβωμεν, ἀναλαβόντες δὲ μερισώμεθα εἰς δύο τὸ σύμπαν. ¶ ΝΕ. ΣΩ. λέγεις δʼ αὐτοῖν ἀναληπτέον εἶναι πότερον; ¶ ΞΕ. πάντως που τὸ περὶ τὰ ζῷα ἐπιτακτικόν. οὐ γὰρ δὴ τό γε τῆς βασιλικῆς ἐπιστήμης ἐστί ποτε τῶν ἀψύχων ἐπιστατοῦν, οἷον ἀρχιτεκτονικόν, ἀλλὰ γενναιότερον, ἐν τοῖς",
+     "fi": "toisen elollisten (ἔμψυχος) syntymiselle; näin kokonaisuus tulee jo jaetuksi kahtia.\nNuori Sokrates: Aivan täysin.\nVieras: Jättäkäämme siis niistä toinen sivuun ja ottakaamme toinen käsiteltäväksi, ja otettuamme sen jakakaamme se kokonaisuudessaan kahteen osaan.\nNuori Sokrates: Kumpi niistä sinun mukaasi on otettava?\nVieras: Varmastikin se, joka käskee eläviä olentoja (ζῷον). Kuninkaan tietoon (βασιλικὴ ἐπιστήμη) kuuluva osa ei näet koskaan valvo elottomia, kuten rakennusmestarin taitoon kuuluva (ἀρχιτεκτονικός), vaan se on jalompi, ja sen voima on aina",
+     "en": "and the other to those of ensouled things; and in this way the whole will at once be divided in two.\nYoung Socrates: Entirely so.\nStranger: Then let us leave one of them aside and take up the other, and having taken it up let us part the whole of it into two.\nYoung Socrates: Which of the two do you say must be taken up?\nStranger: Surely, I suppose, the one that commands (ἐπιτακτικόν) concerning living beings (ζῷον). For what belongs to kingly knowledge (βασιλικὴ ἐπιστήμη) is certainly never something that presides over things without soul, like what belongs to the master-builder (ἀρχιτεκτονικόν), but something nobler, which always has its power among"
+    },
+    {
+     "id": "261d",
+     "viite": "Plt. 261d",
+     "alku": "ζῴοις καὶ περὶ αὐτὰ ταῦτα τὴν δύναμιν ἀεὶ κεκτημένον. ¶ ΝΕ. ΣΩ. ὀρθῶς. ¶ ΞΕ. τήν γε μὴν τῶν ζῴων γένεσιν καὶ τροφὴν τὴν μέν τις ἂν ἴδοι μονοτροφίαν οὖσαν, τὴν δὲ κοινὴν τῶν ἐν ταῖς ἀγέλαις θρεμμάτων ἐπιμέλειαν. ¶ ΝΕ. ΣΩ. ὀρθῶς. ¶ ΞΕ. ἀλλʼ οὐ μὴν τόν γε πολιτικὸν εὑρήσομεν ἰδιοτρόφον, ὥσπερ βοηλάτην ἤ τινα ἱπποκόμον, ἀλλʼ ἱπποφορβῷ τε καὶ βουφορβῷ μᾶλλον προσεοικότα. ¶ ΝΕ. ΣΩ. φαίνεταί γε δὴ ῥηθὲν νῦν.",
+     "fi": "elävissä olennoissa (ζῷον) ja kohdistuu juuri niihin.\nNuori Sokrates: Oikein.\nVieras: Elävien olentojen syntymisessä ja kasvattamisessa (τροφή) taas voi nähdä yhtäältä yksittäisen eläimen kasvattamisen (μονοτροφία), toisaalta yhteisen huolenpidon (ἐπιμέλεια) laumoissa kasvatettavista eläimistä.\nNuori Sokrates: Oikein.\nVieras: Mutta valtiomiestä (πολιτικός) emme varmastikaan havaitse yksittäisen eläimen kasvattajaksi (ἰδιοτρόφος), sellaiseksi kuin häränajaja tai jokin hevosenhoitaja, vaan hän muistuttaa pikemminkin hevoslauman ja karjalauman paimenta.\nNuori Sokrates: Siltä ainakin näyttää, nyt kun se on sanottu.",
+     "en": "living beings and concerning these very things.\nYoung Socrates: Rightly.\nStranger: Now as for the coming-into-being and rearing of living beings, one may see that the one is single-rearing (μονοτροφία), and the other the common care (ἐπιμέλεια) of the creatures reared in herds.\nYoung Socrates: Rightly.\nStranger: But surely we shall not find the statesman (πολιτικός) to be a rearer of single animals (ἰδιοτρόφος), like an ox-driver or some groom, but rather resembling a keeper of horse-herds and a keeper of cattle-herds.\nYoung Socrates: So it appears, now that it has been said."
+    },
+    {
+     "id": "261e",
+     "viite": "Plt. 261e",
+     "alku": "ΞΕ. πότερον οὖν τῆς ζῳοτροφίας τὴν τῶν συμπόλλων κοινὴν τροφὴν ἀγελαιοτροφίαν ἢ κοινοτροφικήν τινα ὀνομάζομεν; ¶ ΝΕ. ΣΩ. ὁπότερον ἂν ἐν τῷ λόγῳ συμβαίνῃ. ¶ ΞΕ. καλῶς γε, ὦ Σώκρατες· κἂν διαφυλάξῃς τὸ μὴ σπουδάζειν ἐπὶ τοῖς ὀνόμασιν, πλουσιώτερος εἰς τὸ γῆρας ἀναφανήσῃ φρονήσεως. νῦν δὲ τοῦτο μέν, καθάπερ διακελεύῃ, ποιητέον· τὴν δὲ ἀγελαιοτροφικὴν ἆρʼ ἐννοεῖς πῇ",
+     "fi": "Vieras: Nimitämmekö siis elävien olentojen kasvattamisessa (ζῳοτροφία) monien yhteistä kasvattamista laumankasvatukseksi (ἀγελαιοτροφία) vai jonkinlaiseksi yhteiskasvatuksen taidoksi (κοινοτροφική)?\nNuori Sokrates: Kummaksi vain, miten keskustelussa sattuu käymään.\nVieras: Hyvä, Sokrates! Jos vielä pidät kiinni siitä, ettet suhtaudu nimiin vakavasti, osoittaudut vanhuuteen tullessasi rikkaammaksi ymmärrykseltäsi (φρόνησις). Nyt on kuitenkin tehtävä niin kuin kehotat. Mutta huomaatko, millä tavoin laumankasvatuksen taidon (ἀγελαιοτροφική)",
+     "en": "Stranger: Then, within the rearing of living beings, shall we name the common rearing of many together herd-rearing (ἀγελαιοτροφία) or a kind of art of common rearing (κοινοτροφική)?\nYoung Socrates: Whichever comes about in the course of the argument.\nStranger: Well said, Socrates; and if you keep a firm guard on this, not being earnest about names, you will show yourself richer in wisdom (φρόνησις) as you come to old age. But for now this must be done as you bid; and as for the art of herd-rearing (ἀγελαιοτροφική), do you see in what way"
+    }
+   ]
+  }
+ ]
+}

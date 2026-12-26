@@ -1,0 +1,729 @@
+{
+ "teos": "platon/faidros",
+ "nimi": {
+  "alku": "Φαῖδρος",
+  "la": "Phaedrus",
+  "fi": "Faidros",
+  "en": "Phaedrus",
+  "lyhenne": "Pl. Phdr.",
+  "lyhenne_fi": "Faidr."
+ },
+ "tekijä": {
+  "alku": "Πλάτων",
+  "la": "Plato",
+  "fi": "Platon",
+  "en": "Plato"
+ },
+ "alkukieli": "grc",
+ "lisenssi": "CC BY-SA 4.0",
+ "lähde": {
+  "editio": {
+   "nimi": "Platonis Opera",
+   "toimittaja": "John Burnet",
+   "kustantaja": "Clarendon Press",
+   "paikka": "Oxford",
+   "vuosi": "1910",
+   "sarja": "ei tiedossa",
+   "nide": "2"
+  },
+  "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0059/tlg012/tlg0059.tlg012.perseus-grc2.xml",
+  "repo": "PerseusDL/canonical-greekLit",
+  "commit": "7d430e754771db61a4ae6dc3e79965bf937623e9",
+  "polku": "data/tlg0059/tlg012/tlg0059.tlg012.perseus-grc2.xml",
+  "urn": "urn:cts:greekLit:tlg0059.tlg012.perseus-grc2",
+  "haettu": "2026-12-23",
+  "lisenssi": "CC-BY-SA-4.0",
+  "sha256": "88adfe015464189a02af827e5e48856c8c18bbc8590ccfdc063a1b4224034a53"
+ },
+ "luvut": [
+  {
+   "luku": "245",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "245a",
+     "viite": "Phdr. 245a",
+     "alku": "τῶν παρόντων κακῶν εὑρομένη. τρίτη δὲ ἀπὸ Μουσῶν κατοκωχή τε καὶ μανία, λαβοῦσα ἁπαλὴν καὶ ἄβατον ψυχήν, ἐγείρουσα καὶ ἐκβακχεύουσα κατά τε ᾠδὰς καὶ κατὰ τὴν ἄλλην ποίησιν, μυρία τῶν παλαιῶν ἔργα κοσμοῦσα τοὺς ἐπιγιγνομένους παιδεύει· ὃς δʼ ἂν ἄνευ μανίας Μουσῶν ἐπὶ ποιητικὰς θύρας ἀφίκηται, πεισθεὶς ὡς ἄρα ἐκ τέχνης ἱκανὸς ποιητὴς ἐσόμενος, ἀτελὴς αὐτός τε καὶ ἡ ποίησις ὑπὸ τῆς τῶν μαινομένων ἡ τοῦ σωφρονοῦντος ἠφανίσθη.",
+     "fi": "käsillä olevista vaivoista. Kolmas on Muusien valtaan joutuminen ja niiltä tuleva hulluus (μανία). Kun se saa otteen herkästä ja koskemattomasta sielusta (ψυχή), se herättää sen ja saattaa sen bakkhiseen hurmioon lauluissa ja muussa runoudessa, ja kaunistamalla muinaisten lukemattomia tekoja se kasvattaa jälkipolvia. Mutta se, joka saapuu runouden oville ilman Muusien hulluutta, vakuuttuneena siitä, että hänestä muka tulee taidon (τέχνη) voimalla kelvollinen runoilija, jää itse vajavaiseksi, ja itsensä hillitsevän (σωφρονεῖν) runous katoaa näkyvistä hullujen runouden rinnalla.",
+     "en": "from the evils at hand. The third kind is possession and madness (μανία) from the Muses: seizing a tender and untrodden soul (ψυχή), rousing it and stirring it to bacchic frenzy in songs and in the rest of poetry, it adorns countless deeds of the ancients and so educates those who come after. But whoever arrives at the doors of poetry without the Muses’ madness, persuaded that by art (τέχνη) he will, it seems, be an adequate poet, is himself unfulfilled, and the poetry of the self-controlled (σωφρονεῖν) man is eclipsed by that of the mad."
+    },
+    {
+     "id": "245b",
+     "viite": "Phdr. 245b",
+     "alku": "τοσαῦτα μέν σοι καὶ ἔτι πλείω ἔχω μανίας γιγνομένης ἀπὸ θεῶν λέγειν καλὰ ἔργα. ὥστε τοῦτό γε αὐτὸ μὴ φοβώμεθα, μηδέ τις ἡμᾶς λόγος θορυβείτω δεδιττόμενος ὡς πρὸ τοῦ κεκινημένου τὸν σώφρονα δεῖ προαιρεῖσθαι φίλον· ἀλλὰ τόδε πρὸς ἐκείνῳ δείξας φερέσθω τὰ νικητήρια, ὡς οὐκ ἐπʼ ὠφελίᾳ ὁ ἔρως τῷ ἐρῶντι καὶ τῷ ἐρωμένῳ ἐκ θεῶν ἐπιπέμπεται. ἡμῖν δὲ ἀποδεικτέον αὖ τοὐναντίον, ὡς ἐπʼ εὐτυχίᾳ τῇ μεγίστῃ",
+     "fi": "Näin monta jumalilta tulevan hulluuden (μανία) kaunista tekoa voin sinulle kertoa, ja vielä useampiakin. Älkäämme siis pelätkö ainakaan juuri tätä, älköönkä mikään puhe hämmentäkö meitä pelottelemalla, että ystäväksi on valittava mieluummin itsensä hillitsevä (σώφρων) kuin kuohuksissa oleva. Vieköön se voitonpalkinnon vasta, kun se on tuon lisäksi osoittanut tämän: että jumalat eivät lähetä rakkautta (ἔρως) rakastavan ja rakastetun hyödyksi. Meidän taas on todistettava päinvastaista: että suurimmaksi onneksi",
+     "en": "So many, and still more, are the fine deeds I can tell you of madness (μανία) that comes from gods. So let us not be afraid of this point at least, and let no argument throw us into confusion by scaring us into thinking that one ought to choose the self-controlled (σώφρων) man as a friend in preference to the one who is stirred. Rather, let it carry off the prize of victory only when it has shown this as well: that love (ἔρως) is not sent from the gods to the lover and the beloved for their benefit. We, for our part, must demonstrate the opposite: that it is for the greatest good fortune"
+    },
+    {
+     "id": "245c",
+     "viite": "Phdr. 245c",
+     "alku": "παρὰ θεῶν ἡ τοιαύτη μανία δίδοται· ἡ δὲ δὴ ἀπόδειξις ἔσται δεινοῖς μὲν ἄπιστος, σοφοῖς δὲ πιστή. δεῖ οὖν πρῶτον ψυχῆς φύσεως πέρι θείας τε καὶ ἀνθρωπίνης ἰδόντα πάθη τε καὶ ἔργα τἀληθὲς νοῆσαι· ἀρχὴ δὲ ἀποδείξεως ἥδε. ¶ ψυχὴ πᾶσα ἀθάνατος. τὸ γὰρ ἀεικίνητον ἀθάνατον· τὸ δʼ ἄλλο κινοῦν καὶ ὑπʼ ἄλλου κινούμενον, παῦλαν ἔχον κινήσεως, παῦλαν ἔχει ζωῆς. μόνον δὴ τὸ αὑτὸ κινοῦν, ἅτε οὐκ ἀπολεῖπον ἑαυτό, οὔποτε λήγει κινούμενον, ἀλλὰ καὶ τοῖς ἄλλοις ὅσα κινεῖται τοῦτο πηγὴ καὶ ἀρχὴ κινήσεως.",
+     "fi": "jumalat tällaisen hulluuden (μανία) antavat. Todistus ei tosin vakuuta nokkelia, mutta viisaat se vakuuttaa. Ensin on siis käsitettävä totuus sielun (ψυχή) luonnosta, sekä jumalallisen että inhimillisen, tarkastelemalla, mitä se kokee ja mitä se tekee. Todistuksen alku (ἀρχή) on tämä.\n⟦?: Kaikki sielu on kuolematonta | Jokainen sielu on kuolematon⟧ (ἀθάνατος). Sillä se, mikä on aina liikkeessä (ἀεικίνητος), on kuolematon. Mutta sen, mikä liikuttaa muuta ja mitä jokin muu liikuttaa, liike lakkaa, ja koska sen liike lakkaa, lakkaa myös sen elämä. Vain itseään liikuttava (τὸ αὑτὸ κινοῦν) ei siis koskaan lakkaa liikkumasta, koska se ei hylkää itseään; ja kaikelle muullekin, mikä liikkuu, juuri se on liikkeen lähde ja alku.",
+     "en": "that such madness (μανία) is given by the gods. The demonstration will be unconvincing to the clever, but convincing to the wise. First, then, one must grasp the truth about the nature of soul (ψυχή), divine and human, by observing what it undergoes and what it does. And the beginning (ἀρχή) of the demonstration is this.\n⟦?: All soul | Every soul⟧ is immortal (ἀθάνατος). For that which is always in motion (ἀεικίνητος) is immortal; but that which moves something else and is moved by something else, since it has a cessation of motion, has a cessation of life. Only that which moves itself (τὸ αὑτὸ κινοῦν), then, because it does not abandon itself, never ceases to be in motion; rather, for all the other things that are moved as well, this is the fount and origin (ἀρχή) of motion."
+    },
+    {
+     "id": "245d",
+     "viite": "Phdr. 245d",
+     "alku": "ἀρχὴ δὲ ἀγένητον. ἐξ ἀρχῆς γὰρ ἀνάγκη πᾶν τὸ γιγνόμενον γίγνεσθαι, αὐτὴν δὲ μηδʼ ἐξ ἑνός· εἰ γὰρ ἔκ του ἀρχὴ γίγνοιτο, οὐκ ἂν ἔτι ἀρχὴ γίγνοιτο. ἐπειδὴ δὲ ἀγένητόν ἐστιν, καὶ ἀδιάφθορον αὐτὸ ἀνάγκη εἶναι. ἀρχῆς γὰρ δὴ ἀπολομένης οὔτε αὐτή ποτε ἔκ του οὔτε ἄλλο ἐξ ἐκείνης γενήσεται, εἴπερ ἐξ ἀρχῆς δεῖ τὰ πάντα γίγνεσθαι. οὕτω δὴ κινήσεως μὲν ἀρχὴ τὸ αὐτὸ αὑτὸ κινοῦν. τοῦτο δὲ οὔτʼ ἀπόλλυσθαι οὔτε γίγνεσθαι δυνατόν, ἢ πάντα τε οὐρανὸν",
+     "fi": "Alku (ἀρχή) taas on syntymätön. Sillä kaiken syntyvän täytyy syntyä alusta, mutta alun itsensä ei mistään; jos näet alku syntyisi jostakin, ⟦?: se ei enää olisi alku | se ei syntyisi alusta⟧. Ja koska se on syntymätön, sen täytyy olla myös tuhoutumaton. Sillä jos alku tuhoutuu, se ei itse koskaan synny mistään eikä mikään muukaan synny siitä, jos kerran kaiken täytyy syntyä alusta. Näin siis liikkeen alku on se, mikä itse liikuttaa itseään (τὸ αὐτὸ αὑτὸ κινοῦν). Se taas ei voi tuhoutua eikä syntyä; muuten koko taivas",
+     "en": "And an origin (ἀρχή) is ungenerated. For everything that comes to be must come to be from an origin, but the origin itself from nothing at all; for if an origin came to be from something, ⟦?: what came to be would no longer be an origin | it would not be from an origin that it came to be⟧. And since it is ungenerated, it must also be indestructible. For once an origin has been destroyed, neither will it itself ever come to be from anything, nor will anything else come to be from it, if indeed all things must come to be from an origin. Thus, then, the origin of motion is that which itself moves itself (τὸ αὐτὸ αὑτὸ κινοῦν). And this can neither be destroyed nor come to be; otherwise the whole heaven"
+    },
+    {
+     "id": "245e",
+     "viite": "Phdr. 245e",
+     "alku": "πᾶσάν τε γῆν εἰς ἓν συμπεσοῦσαν στῆναι καὶ μήποτε αὖθις ἔχειν ὅθεν κινηθέντα γενήσεται. ἀθανάτου δὲ πεφασμένου τοῦ ὑφʼ ἑαυτοῦ κινουμένου, ψυχῆς οὐσίαν τε καὶ λόγον τοῦτον αὐτόν τις λέγων οὐκ αἰσχυνεῖται. πᾶν γὰρ σῶμα, ᾧ μὲν ἔξωθεν τὸ κινεῖσθαι, ἄψυχον, ᾧ δὲ ἔνδοθεν αὐτῷ ἐξ αὑτοῦ, ἔμψυχον, ὡς ταύτης οὔσης φύσεως ψυχῆς· εἰ δʼ ἔστιν τοῦτο οὕτως ἔχον, μὴ ἄλλο τι εἶναι τὸ αὐτὸ ἑαυτὸ",
+     "fi": "ja koko maa luhistuisivat yhteen ja pysähtyisivät, eikä niillä enää koskaan olisi mitään, mistä ne liikkeen saatuaan syntyisivät. Kun nyt on käynyt ilmi, että se, mikä saa liikkeensä itseltään, on kuolematon (ἀθάνατος), ei kenenkään tarvitse hävetä sanoa, että juuri tämä on sielun (ψυχή) olemus (οὐσία) ja määritelmä (λόγος). Sillä jokainen kappale (σῶμα), joka saa liikkeensä ulkoapäin, on sieluton (ἄψυχος), mutta se, joka saa sen sisältäpäin, itsestään, on sielullinen (ἔμψυχος), koska juuri tämä on sielun luonto. Ja jos asia on näin, ettei se, mikä itse liikuttaa itseään, ole mitään muuta",
+     "en": "and the whole earth would collapse into one and stand still, and would never again have a source from which, once moved, they would come to be. And now that what is moved by itself has been shown to be immortal (ἀθάνατος), no one will be ashamed to say that this very thing is the being (οὐσία) and definition (λόγος) of soul (ψυχή). For every body whose being moved comes from outside is soulless (ἄψυχος), while every body whose being moved comes from within, to itself from itself, is ensouled (ἔμψυχος), since this is the nature of soul. And if this is so, that what itself moves itself is nothing other"
+    }
+   ]
+  },
+  {
+   "luku": "246",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "246a",
+     "viite": "Phdr. 246a",
+     "alku": "κινοῦν ἢ ψυχήν, ἐξ ἀνάγκης ἀγένητόν τε καὶ ἀθάνατον ψυχὴ ἂν εἴη. ¶ περὶ μὲν οὖν ἀθανασίας αὐτῆς ἱκανῶς· περὶ δὲ τῆς ἰδέας αὐτῆς ὧδε λεκτέον. οἷον μέν ἐστι, πάντῃ πάντως θείας εἶναι καὶ μακρᾶς διηγήσεως, ᾧ δὲ ἔοικεν, ἀνθρωπίνης τε καὶ ἐλάττονος· ταύτῃ οὖν λέγωμεν. ἐοικέτω δὴ συμφύτῳ δυνάμει ὑποπτέρου ζεύγους τε καὶ ἡνιόχου. θεῶν μὲν οὖν ἵπποι τε καὶ ἡνίοχοι πάντες αὐτοί τε ἀγαθοὶ καὶ ἐξ ἀγαθῶν,",
+     "fi": "kuin sielu (ψυχή), niin sielu olisi välttämättä sekä syntymätön että kuolematon (ἀθάνατος).\nSen kuolemattomuudesta riittäköön tämä; sen hahmosta (ἰδέα) taas on puhuttava näin. Sen kertominen, millainen se on, vaatisi kaikin puolin ja kaikin tavoin jumalallisen ja pitkän esityksen, mutta sen kertomiseen, mitä se muistuttaa, riittää inhimillinen ja lyhyempi; puhukaamme siis tällä tavalla. Olkoon se nyt kuin siivekkään valjakon (ζεῦγος) ja ohjastajan (ἡνίοχος) yhteen kasvanut voima. Jumalten hevoset ja ohjastajat ovat kaikki sekä itse hyviä että hyvistä syntyneitä,",
+     "en": "than soul (ψυχή), then of necessity soul would be ungenerated and immortal (ἀθάνατος).\nAbout its immortality, then, that is enough; about its character (ἰδέα) we must speak as follows. To say what sort of thing it is would take an altogether divine and long exposition; to say what it resembles, a human and shorter one. So let us speak in that way. Let it be likened, then, to the naturally united power of a winged team (ζεῦγος) and a charioteer (ἡνίοχος). Now the horses and charioteers of the gods are all both good themselves and of good stock,"
+    },
+    {
+     "id": "246b",
+     "viite": "Phdr. 246b",
+     "alku": "τὸ δὲ τῶν ἄλλων μέμεικται. καὶ πρῶτον μὲν ἡμῶν ὁ ἄρχων συνωρίδος ἡνιοχεῖ, εἶτα τῶν ἵππων ὁ μὲν αὐτῷ καλός τε καὶ ἀγαθὸς καὶ ἐκ τοιούτων, ὁ δʼ ἐξ ἐναντίων τε καὶ ἐναντίος· χαλεπὴ δὴ καὶ δύσκολος ἐξ ἀνάγκης ἡ περὶ ἡμᾶς ἡνιόχησις. πῇ δὴ οὖν θνητόν τε καὶ ἀθάνατον ζῷον ἐκλήθη πειρατέον εἰπεῖν. ψυχὴ πᾶσα παντὸς ἐπιμελεῖται τοῦ ἀψύχου, πάντα δὲ οὐρανὸν περιπολεῖ, ἄλλοτʼ ἐν ἄλλοις εἴδεσι γιγνομένη. τελέα",
+     "fi": "mutta muiden hevoset ja ohjastajat ovat sekoitusta. Ensinnäkin meissä hallitsija ohjastaa (ἡνιοχεῖν) hevosparia, ja toiseksi hevosista toinen on hänellä jalo ja hyvä (καλός τε καὶ ἀγαθός) ja sellaisista syntynyt, toinen taas päinvastaisista syntynyt ja itse päinvastainen. Meidän kohdallamme ohjastaminen on siis väistämättä vaikeaa ja hankalaa. Nyt on yritettävä sanoa, millä perusteella elävää olentoa on kutsuttu kuolevaiseksi ja kuolemattomaksi (ἀθάνατος). Kaikki sielu (ψυχή) pitää huolta (ἐπιμελεῖσθαι) kaikesta sieluttomasta (ἄψυχος) ja kiertää koko taivasta ja ilmaantuu milloin missäkin muodossa (εἶδος). Kun se on täydellinen",
+     "en": "while those of the others are mixed. First, in our case the ruler drives a pair (συνωρίς) as charioteer (ἡνιοχεῖν); next, of his horses one is noble and good (καλός τε καὶ ἀγαθός) and of such stock, while the other is of the opposite stock and is itself the opposite. In our case, therefore, the driving is of necessity hard and troublesome. Now we must try to say how a living being came to be called mortal and immortal (ἀθάνατος). All soul (ψυχή) has the care (ἐπιμελεῖσθαι) of all that is soulless (ἄψυχος), and it ranges over the whole heaven, coming to be now in one form (εἶδος), now in another. When it is perfect"
+    },
+    {
+     "id": "246c",
+     "viite": "Phdr. 246c",
+     "alku": "μὲν οὖν οὖσα καὶ ἐπτερωμένη μετεωροπορεῖ τε καὶ πάντα τὸν κόσμον διοικεῖ, ἡ δὲ πτερορρυήσασα φέρεται ἕως ἂν στερεοῦ τινος ἀντιλάβηται, οὗ κατοικισθεῖσα, σῶμα γήϊνον λαβοῦσα, αὐτὸ αὑτὸ δοκοῦν κινεῖν διὰ τὴν ἐκείνης δύναμιν, ζῷον τὸ σύμπαν ἐκλήθη, ψυχὴ καὶ σῶμα παγέν, θνητόν τʼ ἔσχεν ἐπωνυμίαν· ἀθάνατον δὲ οὐδʼ ἐξ ἑνὸς λόγου λελογισμένου, ἀλλὰ πλάττομεν οὔτε ἰδόντες οὔτε ἱκανῶς νοήσαντες",
+     "fi": "ja siivekäs, se kulkee korkeuksissa ja hallitsee koko maailmankaikkeutta. Siipensä pudottanut (πτερορρυεῖν) sielu sen sijaan ajelehtii, kunnes tarttuu johonkin kiinteään; siihen se asettuu asumaan ja ottaa maisen ruumiin (σῶμα), joka sielun voiman ansiosta näyttää itse liikuttavan itseään. Tätä kokonaisuutta, yhteen liitettyä sielua (ψυχή) ja ruumista, on kutsuttu eläväksi olennoksi, ja se on saanut lisänimen kuolevainen. Kuolemattomaksi (ἀθάνατος) sitä taas ei sanota yhdenkään harkitun päättelyn perusteella, vaan me, jotka emme ole jumalaa nähneet emmekä riittävästi käsittäneet, kuvittelemme",
+     "en": "and winged (πτεροῦσθαι), then, it travels on high and governs the whole cosmos; but the soul that has shed its wings is carried along until it lays hold of something solid, and there it settles and takes on an earthly body, which seems to move itself because of that soul’s power; the whole, soul (ψυχή) and body fastened together, was called a living being and got the name “mortal”. “Immortal” (ἀθάνατος) it is called on the basis of no reasoned account whatever; rather, without having seen or adequately conceived a god, we fashion"
+    },
+    {
+     "id": "246d",
+     "viite": "Phdr. 246d",
+     "alku": "θεόν, ἀθάνατόν τι ζῷον, ἔχον μὲν ψυχήν, ἔχον δὲ σῶμα, τὸν ἀεὶ δὲ χρόνον ταῦτα συμπεφυκότα. ἀλλὰ ταῦτα μὲν δή, ὅπῃ τῷ θεῷ φίλον, ταύτῃ ἐχέτω τε καὶ λεγέσθω· τὴν δὲ αἰτίαν τῆς τῶν πτερῶν ἀποβολῆς, διʼ ἣν ψυχῆς ἀπορρεῖ, λάβωμεν. ἔστι δέ τις τοιάδε. ¶ πέφυκεν ἡ πτεροῦ δύναμις τὸ ἐμβριθὲς ἄγειν ἄνω μετεωρίζουσα ᾗ τὸ τῶν θεῶν γένος οἰκεῖ, κεκοινώνηκε δέ πῃ μάλιστα τῶν περὶ τὸ σῶμα τοῦ θείου [ψυχή], τὸ δὲ θεῖον",
+     "fi": "jumalan jonkinlaiseksi kuolemattomaksi (ἀθάνατος) eläväksi olennoksi, jolla on sielu (ψυχή) ja jolla on ruumis ja jossa nämä ovat kasvaneet yhteen ikuisiksi ajoiksi. Mutta olkoon tämän laita niin ja puhuttakoon siitä niin kuin jumalalle on mieleen. Ottakaamme sen sijaan selvää siipien menettämisen syystä (αἰτία), siitä, miksi ne varisevat sielusta. Syy on jotakuinkin tällainen.\nSiiven (πτερόν) voima on luonnostaan sellainen, että se vie painavan ylös ja kohottaa sen sinne, missä jumalten suku asuu, ja kaikesta ruumiiseen kuuluvasta sillä on tavallaan eniten osaa jumalalliseen [sielu]. Jumalallinen taas on",
+     "en": "him as some immortal (ἀθάνατος) living being, having a soul (ψυχή) and having a body, the two grown together for all time. But let these things be, and be spoken of, in whatever way is pleasing to the god; let us grasp the cause (αἰτία) of the loss of the wings, the reason why they fall away from a soul. It is something like this.\nThe natural power of a wing (πτερόν) is to carry what is heavy upward, raising it aloft to where the race of the gods dwells, and of all the things connected with the body it has, in a way, the greatest share in the divine [soul]; and the divine is"
+    },
+    {
+     "id": "246e",
+     "viite": "Phdr. 246e",
+     "alku": "καλόν, σοφόν, ἀγαθόν, καὶ πᾶν ὅτι τοιοῦτον· τούτοις δὴ τρέφεταί τε καὶ αὔξεται μάλιστά γε τὸ τῆς ψυχῆς πτέρωμα, αἰσχρῷ δὲ καὶ κακῷ καὶ τοῖς ἐναντίοις φθίνει τε καὶ διόλλυται. ὁ μὲν δὴ μέγας ἡγεμὼν ἐν οὐρανῷ Ζεύς, ἐλαύνων πτηνὸν ἅρμα, πρῶτος πορεύεται, διακοσμῶν πάντα καὶ ἐπιμελούμενος· τῷ δʼ ἕπεται στρατιὰ θεῶν τε καὶ δαιμόνων,",
+     "fi": "kaunista, viisasta, hyvää ja kaikkea sen kaltaista. Juuri näistä sielun (ψυχή) siivet (πτέρωμα) saavat eniten ravintoa ja kasvavat, kun taas ruma ja paha ja muu päinvastainen saa ne kuihtumaan ja tuhoutumaan. Taivaan suuri johtaja Zeus ajaa siivekkäitä vaunuja ja kulkee ensimmäisenä; hän järjestää kaiken ja pitää kaikesta huolta (ἐπιμελεῖσθαι). Häntä seuraa jumalten ja daimonien sotajoukko,",
+     "en": "beautiful, wise, good, and everything of that kind. By these, then, the plumage of the soul (ψυχή) is nourished and grows most of all, while by the ugly and the bad and the other opposites it wastes away and perishes. Now the great leader in heaven, Zeus, driving a winged chariot, goes first, ordering all things and caring (ἐπιμελεῖσθαι) for them; and he is followed by an army of gods and daimons,"
+    }
+   ]
+  },
+  {
+   "luku": "247",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "247a",
+     "viite": "Phdr. 247a",
+     "alku": "κατὰ ἕνδεκα μέρη κεκοσμημένη. μένει γὰρ Ἑστία ἐν θεῶν οἴκῳ μόνη· τῶν δὲ ἄλλων ὅσοι ἐν τῷ τῶν δώδεκα ἀριθμῷ τεταγμένοι θεοὶ ἄρχοντες ἡγοῦνται κατὰ τάξιν ἣν ἕκαστος ἐτάχθη. πολλαὶ μὲν οὖν καὶ μακάριαι θέαι τε καὶ διέξοδοι ἐντὸς οὐρανοῦ, ἃς θεῶν γένος εὐδαιμόνων ἐπιστρέφεται πράττων ἕκαστος αὐτῶν τὸ αὑτοῦ, ἕπεται δὲ ὁ ἀεὶ ἐθέλων τε καὶ δυνάμενος· φθόνος γὰρ ἔξω θείου χοροῦ ἵσταται. ὅταν δὲ δὴ πρὸς δαῖτα καὶ ἐπὶ θοίνην ἴωσιν, ἄκραν ἐπὶ τὴν",
+     "fi": "joka on järjestetty yhteentoista osastoon. Vain Hestia jää näet jumalten taloon. Muista jumalista ne, jotka on asetettu kahdentoista joukkoon, johtavat päällikköinä kukin sillä paikalla (τάξις), jolle hänet on määrätty. Taivaan sisäpuolella on siis monia autuaita näkyjä ja kulkureittejä, joita onnellisten jumalten suku kiertää, ja kukin heistä hoitaa oman tehtävänsä; heitä seuraa se, joka kulloinkin on halukas (ἐθέλειν) ja kykenee, sillä kateus pysyy jumalten kuoron ulkopuolella. Mutta kun he menevät pitoihin ja juhla-aterialle, he nousevat jyrkkää rinnettä",
+     "en": "marshalled in eleven divisions. For Hestia alone remains in the house of the gods; of the rest, all who have been appointed among the number of the twelve lead as ruling gods, each in the station to which he was appointed. Many and blessed, then, are the sights and the pathways within heaven along which the race of happy gods moves to and fro, each of them doing his own work; and whoever at any time is willing (ἐθέλειν) and able follows, for envy stands outside the divine chorus. But when they go to feast and to banquet, they travel to the summit of the"
+    },
+    {
+     "id": "247b",
+     "viite": "Phdr. 247b",
+     "alku": "ὑπουράνιον ἁψῖδα πορεύονται πρὸς ἄναντες, ᾗ δὴ τὰ μὲν θεῶν ὀχήματα ἰσορρόπως εὐήνια ὄντα ῥᾳδίως πορεύεται, τὰ δὲ ἄλλα μόγις· βρίθει γὰρ ὁ τῆς κάκης ἵππος μετέχων, ἐπὶ τὴν γῆν ῥέπων τε καὶ βαρύνων ᾧ μὴ καλῶς ἦν τεθραμμένος τῶν ἡνιόχων. ἔνθα δὴ πόνος τε καὶ ἀγὼν ἔσχατος ψυχῇ πρόκειται. αἱ μὲν γὰρ ἀθάνατοι καλούμεναι, ἡνίκʼ ἂν πρὸς ἄκρῳ γένωνται, ἔξω πορευθεῖσαι ἔστησαν ἐπὶ τῷ τοῦ οὐρανοῦ",
+     "fi": "taivaanalaisen holvin laelle. Siellä jumalten vaunut, jotka ovat tasapainossa ja tottelevat hyvin ohjaksia, kulkevat helposti, mutta muut vaivoin. Sillä se hevonen, jossa on huonoutta, painaa alaspäin: se vetää maata kohti ja on taakkana sille ohjastajalle (ἡνίοχος), joka ei ole kasvattanut sitä hyvin. Siinä sielua (ψυχή) odottaa äärimmäinen vaiva ja kamppailu. Sillä ne sielut, joita kutsutaan kuolemattomiksi (ἀθάνατος), kulkevat laelle päästyään ulos ja asettuvat seisomaan taivaan",
+     "en": "vault beneath heaven, climbing steeply, where the chariots of the gods, being evenly balanced and obedient to the rein, travel easily, but the others with difficulty; for the horse that has a share of badness is heavy, sinking toward the earth and weighing down any charioteer (ἡνίοχος) by whom he has not been well trained. There the utmost toil and struggle awaits a soul (ψυχή). For the souls that are called immortal (ἀθάνατος), when they come to the top, go outside and take their stand on the"
+    },
+    {
+     "id": "247c",
+     "viite": "Phdr. 247c",
+     "alku": "νώτῳ, στάσας δὲ αὐτὰς περιάγει ἡ περιφορά, αἱ δὲ θεωροῦσι τὰ ἔξω τοῦ οὐρανοῦ. ¶ τὸν δὲ ὑπερουράνιον τόπον οὔτε τις ὕμνησέ πω τῶν τῇδε ποιητὴς οὔτε ποτὲ ὑμνήσει κατʼ ἀξίαν. ἔχει δὲ ὧδε—τολμητέον γὰρ οὖν τό γε ἀληθὲς εἰπεῖν, ἄλλως τε καὶ περὶ ἀληθείας λέγοντα—ἡ γὰρ ἀχρώματός τε καὶ ἀσχημάτιστος καὶ ἀναφὴς οὐσία ὄντως οὖσα, ψυχῆς κυβερνήτῃ μόνῳ θεατὴ νῷ, περὶ ἣν τὸ τῆς ἀληθοῦς ἐπιστήμης γένος, τοῦτον ἔχει",
+     "fi": "selälle, ja kun ne seisovat siinä, kiertoliike kuljettaa niitä ympäri, ja ne katselevat sitä, mikä on taivaan ulkopuolella.\nTaivaan yläpuolista paikkaa (ὑπερουράνιος τόπος) ei yksikään täkäläinen runoilija ole vielä ylistänyt eikä koskaan ylistä sen arvon mukaisesti. Se on tällainen – totuus on näet uskallettava sanoa, varsinkin kun puhuu totuudesta. Väritön, muodoton ja koskettamaton olevainen (οὐσία), joka todella on, jonka vain sielun (ψυχή) perämies, järki (νοῦς), voi nähdä ja jota tosi tiedon (ἐπιστήμη) suku koskee, pitää hallussaan tätä",
+     "en": "back of heaven, and as they stand there the revolution carries them round, and they behold the things outside heaven.\nThe place beyond the heavens (ὑπερουράνιος τόπος) no poet here has ever yet hymned, nor will any ever hymn it, as it deserves. But it is like this (for one must dare to speak the truth, especially when one is speaking about truth): the colourless, shapeless and intangible being (οὐσία) that really is, visible only to intellect (νοῦς), the steersman of the soul (ψυχή), the being with which the class of true knowledge (ἐπιστήμη) is concerned, occupies this"
+    },
+    {
+     "id": "247d",
+     "viite": "Phdr. 247d",
+     "alku": "τὸν τόπον. ἅτʼ οὖν θεοῦ διάνοια νῷ τε καὶ ἐπιστήμῃ ἀκηράτῳ τρεφομένη, καὶ ἁπάσης ψυχῆς ὅσῃ ἂν μέλῃ τὸ προσῆκον δέξασθαι, ἰδοῦσα διὰ χρόνου τὸ ὂν ἀγαπᾷ τε καὶ θεωροῦσα τἀληθῆ τρέφεται καὶ εὐπαθεῖ, ἕως ἂν κύκλῳ ἡ περιφορὰ εἰς ταὐτὸν περιενέγκῃ. ἐν δὲ τῇ περιόδῳ καθορᾷ μὲν αὐτὴν δικαιοσύνην, καθορᾷ δὲ σωφροσύνην, καθορᾷ δὲ ἐπιστήμην, οὐχ ᾗ γένεσις πρόσεστιν, οὐδʼ ἥ ἐστίν που ἑτέρα",
+     "fi": "paikkaa. Koska siis jumalan ajattelu (διάνοια) saa ravintonsa järjestä ja puhtaasta tiedosta (ἐπιστήμη), samoin kuin jokaisen sellaisen sielun (ψυχή) ajattelu, jolle on tärkeää saada se, mikä sille kuuluu, se iloitsee nähdessään pitkästä aikaa olevan, ja totta katsellessaan se saa ravintoa ja voi hyvin, kunnes kiertoliike on kuljettanut sen kehässä takaisin samaan kohtaan. Kierroksen aikana se näkee oikeudenmukaisuuden (δικαιοσύνη) itsensä, näkee kohtuullisuuden (σωφροσύνη), näkee tiedon – ei sitä tietoa, johon liittyy syntyminen, eikä sitä, joka on kaiketi eri tieto",
+     "en": "place. Now since a god’s thought is nourished by intellect and unmixed knowledge (ἐπιστήμη), as is that of every soul (ψυχή) that cares to receive what befits it, when after a time it sees what is, it is glad, and beholding the true things it is nourished and fares well, until the revolution brings it round in a circle to the same point. In the circuit it sees justice (δικαιοσύνη) itself, it sees self-control (σωφροσύνη), it sees knowledge: not the knowledge to which coming-to-be attaches, nor that which is, I suppose, different"
+    },
+    {
+     "id": "247e",
+     "viite": "Phdr. 247e",
+     "alku": "ἐν ἑτέρῳ οὖσα ὧν ἡμεῖς νῦν ὄντων καλοῦμεν, ἀλλὰ τὴν ἐν τῷ ὅ ἐστιν ὂν ὄντως ἐπιστήμην οὖσαν· καὶ τἆλλα ὡσαύτως τὰ ὄντα ὄντως θεασαμένη καὶ ἑστιαθεῖσα, δῦσα πάλιν εἰς τὸ εἴσω τοῦ οὐρανοῦ, οἴκαδε ἦλθεν. ἐλθούσης δὲ αὐτῆς ὁ ἡνίοχος πρὸς τὴν φάτνην τοὺς ἵππους στήσας παρέβαλεν ἀμβροσίαν τε καὶ ἐπʼ αὐτῇ νέκταρ ἐπότισεν.",
+     "fi": "eri kohteessa niiden joukossa, joita me nyt kutsumme oleviksi, vaan sen tiedon (ἐπιστήμη), joka on siinä, mikä todella on olevaa. Ja kun se on samalla tavoin katsellut muutkin todella olevat ja nauttinut niistä ateriansa, se sukeltaa takaisin taivaan sisäpuolelle ja palaa kotiin. Kun se on tullut perille, ohjastaja (ἡνίοχος) asettaa hevoset seimen ääreen, heittää niiden eteen ambrosiaa ja juottaa niille sen päälle nektaria.",
+     "en": "as it is in different things among those we now call beings, but the knowledge (ἐπιστήμη) that is in what really is being. And when it has in the same way beheld and feasted on the other things that really are, it sinks back into the inside of heaven and goes home. And when it has come, the charioteer (ἡνίοχος) stations the horses at the manger, throws ambrosia before them and after it gives them nectar to drink."
+    }
+   ]
+  },
+  {
+   "luku": "248",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "248a",
+     "viite": "Phdr. 248a",
+     "alku": "καὶ οὗτος μὲν θεῶν βίος· αἱ δὲ ἄλλαι ψυχαί, ἡ μὲν ἄριστα θεῷ ἑπομένη καὶ εἰκασμένη ὑπερῆρεν εἰς τὸν ἔξω τόπον τὴν τοῦ ἡνιόχου κεφαλήν, καὶ συμπεριηνέχθη τὴν περιφοράν, θορυβουμένη ὑπὸ τῶν ἵππων καὶ μόγις καθορῶσα τὰ ὄντα· ἡ δὲ τοτὲ μὲν ἦρεν, τοτὲ δʼ ἔδυ, βιαζομένων δὲ τῶν ἵππων τὰ μὲν εἶδεν, τὰ δʼ οὔ. αἱ δὲ δὴ ἄλλαι γλιχόμεναι μὲν ἅπασαι τοῦ ἄνω ἕπονται, ἀδυνατοῦσαι δέ, ὑποβρύχιαι συμπεριφέρονται, πατοῦσαι ἀλλήλας καὶ ἐπιβάλλουσαι, ἑτέρα",
+     "fi": "Tällaista on jumalten elämä. Muista sieluista (ψυχή) taas se, joka parhaiten seuraa jumalaa ja on eniten tämän kaltainen, nostaa ohjastajan (ἡνίοχος) pään ulkopuoliseen paikkaan ja kulkee kiertoliikkeen mukana ympäri, mutta hevoset hämmentävät sitä, ja se näkee olevat vain vaivoin. Toinen taas välillä nousee, välillä vajoaa, ja koska hevoset tempovat väkisin, se näkee osan mutta osaa ei. Muut sielut pyrkivät kyllä kaikki ylös ja seuraavat mukana, mutta koska ne eivät siihen kykene, ne kiertävät mukana pinnan alla, tallovat toisiaan ja syöksyvät toistensa päälle, kun kukin",
+     "en": "And this is the life of gods. Of the other souls (ψυχή), the one that follows a god best and has made itself most like him lifts the head of its charioteer (ἡνίοχος) up into the outer place and is carried round in the revolution, thrown into confusion by the horses and barely seeing the things that are; another now rises and now sinks, and, because the horses force it, sees some things but not others. The rest all follow, straining for what is above, but being unable to reach it they are carried round together beneath the surface, trampling and jostling one another, each trying to get"
+    },
+    {
+     "id": "248b",
+     "viite": "Phdr. 248b",
+     "alku": "πρὸ τῆς ἑτέρας πειρωμένη γενέσθαι. θόρυβος οὖν καὶ ἅμιλλα καὶ ἱδρὼς ἔσχατος γίγνεται, οὗ δὴ κακίᾳ ἡνιόχων πολλαὶ μὲν χωλεύονται, πολλαὶ δὲ πολλὰ πτερὰ θραύονται· πᾶσαι δὲ πολὺν ἔχουσαι πόνον ἀτελεῖς τῆς τοῦ ὄντος θέας ἀπέρχονται, καὶ ἀπελθοῦσαι τροφῇ δοξαστῇ χρῶνται. οὗ δʼ ἕνεχʼ ἡ πολλὴ σπουδὴ τὸ ἀληθείας ἰδεῖν πεδίον οὗ ἐστιν, ἥ τε δὴ προσήκουσα ψυχῆς τῷ ἀρίστῳ νομὴ ἐκ τοῦ ἐκεῖ",
+     "fi": "yrittää päästä toisen edelle. Syntyy siis äärimmäinen sekasorto, kilvoittelu ja hiki, ja siinä monet rampautuvat ohjastajien (ἡνίοχος) huonouden vuoksi ja monilta murtuu paljon sulkia (πτερόν). Kaikki ne lähtevät kovan vaivan nähtyään pois osattomina olevan näkemisestä, ja pois lähdettyään ne käyttävät ravintonaan käsitystä (δοξαστός). Suuri into nähdä, missä totuuden tasanko on, johtuu siitä, että sielun parhaalle osalle sopiva laidun on peräisin juuri sikäläiseltä",
+     "en": "ahead of the other. So there is uproar and rivalry and the utmost sweat, and here, through the badness of charioteers (ἡνίοχος), many are lamed and many have many feathers (πτερόν) broken; and all, after much toil, go away without being initiated into the sight of what is, and having gone away they feed on opinion (δοξαστός). The reason for the great eagerness to see where the plain of truth is, is this: the pasture that befits the best part of a soul (ψυχή) comes from the"
+    },
+    {
+     "id": "248c",
+     "viite": "Phdr. 248c",
+     "alku": "λειμῶνος τυγχάνει οὖσα, ἥ τε τοῦ πτεροῦ φύσις, ᾧ ψυχὴ κουφίζεται, τούτῳ τρέφεται. θεσμός τε Ἀδραστείας ὅδε. ἥτις ἂν ψυχὴ θεῷ συνοπαδὸς γενομένη κατίδῃ τι τῶν ἀληθῶν, μέχρι τε τῆς ἑτέρας περιόδου εἶναι ἀπήμονα, κἂν ἀεὶ τοῦτο δύνηται ποιεῖν, ἀεὶ ἀβλαβῆ εἶναι· ὅταν δὲ ἀδυνατήσασα ἐπισπέσθαι μὴ ἴδῃ, καί τινι συντυχίᾳ χρησαμένη λήθης τε καὶ κακίας πλησθεῖσα βαρυνθῇ, βαρυνθεῖσα δὲ πτερορρυήσῃ τε καὶ ἐπὶ τὴν γῆν πέσῃ, τότε νόμος ταύτην",
+     "fi": "niityltä ja että siiven (πτερόν) luonto, jonka ansiosta sielu (ψυχή) kevenee, saa ravintonsa siitä. Ja Adrasteian säädös on tämä: jokainen sielu, joka jumalan seuralaiseksi päästyään näkee jotakin siitä, mikä on totta, säästyy kärsimyksiltä seuraavaan kierrokseen asti, ja jos se pystyy tekemään näin aina, se pysyy aina vahingoittumattomana. Mutta kun se ei kykene seuraamaan eikä näe ja kun se jonkin onnettoman sattuman kohdattuaan täyttyy unohduksesta ja huonoudesta ja käy raskaaksi ja raskaaksi käytyään pudottaa siipensä ja putoaa maahan, silloin laki (νόμος) määrää, ettei tätä sielua",
+     "en": "meadow there, and the nature of the wing (πτερόν), by which a soul (ψυχή) is lightened, is nourished by this. And this is the ordinance of Adrasteia: whatever soul has become a god’s attendant and caught sight of something of the true things shall be free from harm until the next circuit, and if it can always do this, it shall always be unharmed. But when, unable to follow, it fails to see, and through some mischance is filled with forgetfulness and badness and weighed down, and being weighed down sheds its wings and falls to the earth, then the law (νόμος) is that this soul"
+    },
+    {
+     "id": "248d",
+     "viite": "Phdr. 248d",
+     "alku": "μὴ φυτεῦσαι εἰς μηδεμίαν θήρειον φύσιν ἐν τῇ πρώτῃ γενέσει, ἀλλὰ τὴν μὲν πλεῖστα ἰδοῦσαν εἰς γονὴν ἀνδρὸς γενησομένου φιλοσόφου ἢ φιλοκάλου ἢ μουσικοῦ τινος καὶ ἐρωτικοῦ, τὴν δὲ δευτέραν εἰς βασιλέως ἐννόμου ἢ πολεμικοῦ καὶ ἀρχικοῦ, τρίτην εἰς πολιτικοῦ ἤ τινος οἰκονομικοῦ ἢ χρηματιστικοῦ, τετάρτην εἰς φιλοπόνου ⟨ἢ⟩ γυμναστικοῦ ἢ περὶ σώματος ἴασίν τινος ἐσομένου, πέμπτην μαντικὸν βίον",
+     "fi": "istuteta ensimmäisessä syntymässä minkään eläimen luontoon, vaan eniten nähnyt istutetaan sellaisen miehen siemeneen, josta tulee filosofi (φιλόσοφος) tai kauneuden rakastaja (φιλόκαλος) tai joku Muusien ja rakkauden mies (ἐρωτικός); toinen lakia noudattavan kuninkaan tai sotaisan ja johtamiskykyisen (ἀρχικός) miehen siemeneen; kolmas valtiomiehen tai jonkun taloudenhoidon taitavan (οἰκονομικός) tai rahanansaitsijan; neljäs vaivannäköä rakastavan tai voimistelun taitajan tai jonkun sellaisen, josta tulee ruumiin parantaja; viides saa ennustajan elämän",
+     "en": "is not to be planted in any animal nature in its first birth; rather, the soul that has seen most is to be planted in the seed of a man who will become a lover of wisdom (φιλόσοφος) or a lover of beauty, or someone devoted to the Muses and to love; the second, in that of a law-abiding king or one warlike and fit to rule (ἀρχικός); the third, in that of a statesman or some household manager (οἰκονομικός) or money-maker; the fourth, in that of a lover of toil or a gymnastic trainer or someone who will be concerned with healing the body; the fifth is to have the life of a seer"
+    },
+    {
+     "id": "248e",
+     "viite": "Phdr. 248e",
+     "alku": "ἤ τινα τελεστικὸν ἕξουσαν· ἕκτῃ ποιητικὸς ἢ τῶν περὶ μίμησίν τις ἄλλος ἁρμόσει, ἑβδόμῃ δημιουργικὸς ἢ γεωργικός, ὀγδόῃ σοφιστικὸς ἢ δημοκοπικός, ἐνάτῃ τυραννικός. ἐν δὴ τούτοις ἅπασιν ὃς μὲν ἂν δικαίως διαγάγῃ ἀμείνονος μοίρας μεταλαμβάνει, ὃς δʼ ἂν ἀδίκως, χείρονος· εἰς μὲν γὰρ τὸ αὐτὸ ὅθεν ἥκει ἡ ψυχὴ ἑκάστη οὐκ ἀφικνεῖται ἐτῶν μυρίων—",
+     "fi": "tai jonkin vihkimysmenoihin liittyvän elämän. Kuudennelle sopii runoilijan tai jonkun muun jäljittelyn parissa toimivan elämä, seitsemännelle käsityöläisen tai maanviljelijän (γεωργικός), kahdeksannelle sofistin tai kansankosiskelijan, yhdeksännelle tyrannin. Kaikissa näissä se, joka elää elämänsä oikeudenmukaisesti, saa osakseen paremman kohtalon, ja se, joka elää väärin, huonomman. Sillä samaan paikkaan, josta se on tullut, yksikään sielu (ψυχή) ei saavu kymmeneentuhanteen vuoteen –",
+     "en": "or of some practitioner of rites; to the sixth the life of a poet, or of some other of those concerned with imitation, will be suited; to the seventh that of a craftsman or farmer (γεωργικός); to the eighth that of a sophist or demagogue; to the ninth that of a tyrant. In all of these, whoever lives justly receives a better lot, and whoever lives unjustly, a worse. For no soul (ψυχή) arrives at the same place from which it came for ten thousand years"
+    }
+   ]
+  },
+  {
+   "luku": "249",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "249a",
+     "viite": "Phdr. 249a",
+     "alku": "οὐ γὰρ πτεροῦται πρὸ τοσούτου χρόνου—πλὴν ἡ τοῦ φιλοσοφήσαντος ἀδόλως ἢ παιδεραστήσαντος μετὰ φιλοσοφίας, αὗται δὲ τρίτῃ περιόδῳ τῇ χιλιετεῖ, ἐὰν ἕλωνται τρὶς ἐφεξῆς τὸν βίον τοῦτον, οὕτω πτερωθεῖσαι τρισχιλιοστῷ ἔτει ἀπέρχονται. αἱ δὲ ἄλλαι, ὅταν τὸν πρῶτον βίον τελευτήσωσιν, κρίσεως ἔτυχον, κριθεῖσαι δὲ αἱ μὲν εἰς τὰ ὑπὸ γῆς δικαιωτήρια ἐλθοῦσαι δίκην ἐκτίνουσιν, αἱ δʼ εἰς τοὐρανοῦ τινα τόπον ὑπὸ τῆς Δίκης κουφισθεῖσαι διάγουσιν ἀξίως οὗ ἐν",
+     "fi": "se ei näet saa siipiä (πτεροῦσθαι) ennen kuin niin pitkän ajan kuluttua – paitsi sen sielu, joka on vilpittömästi harjoittanut filosofiaa (φιλοσοφεῖν) tai yhdistänyt poikien rakastamisen filosofiaan. Jos nämä sielut valitsevat tämän elämän kolme kertaa peräkkäin, ne saavat näin siivet kolmannella tuhatvuotisella kierroksella ja lähtevät pois kolmantenatuhantena vuonna. Muut sielut joutuvat ensimmäisen elämänsä päätettyään tuomiolle, ja tuomion saatuaan toiset menevät maanalaisiin rangaistuspaikkoihin ja kärsivät rangaistuksensa, toiset taas Oikeus (Δίκη) kohottaa johonkin taivaan paikkaan, ja siellä ne elävät sen elämän arvoisella tavalla, jonka ne",
+     "en": "(for it does not grow wings (πτεροῦσθαι) before that length of time), except the soul of one who has loved wisdom without guile or loved boys together with philosophy (φιλοσοφία); these, in the third thousand-year circuit, if they choose this life three times in succession, become winged in this way and depart in the three-thousandth year. The others, when they have ended their first life, come to judgment, and after being judged some go to the places of correction beneath the earth and pay the penalty, while others, lifted by Justice to some place in heaven, live in a manner worthy of the life they"
+    },
+    {
+     "id": "249b",
+     "viite": "Phdr. 249b",
+     "alku": "ἀνθρώπου εἴδει ἐβίωσαν βίου. τῷ δὲ χιλιοστῷ ἀμφότεραι ἀφικνούμεναι ἐπὶ κλήρωσίν τε καὶ αἵρεσιν τοῦ δευτέρου βίου αἱροῦνται ὃν ἂν θέλῃ ἑκάστη· ἔνθα καὶ εἰς θηρίου βίον ἀνθρωπίνη ψυχὴ ἀφικνεῖται, καὶ ἐκ θηρίου ὅς ποτε ἄνθρωπος ἦν πάλιν εἰς ἄνθρωπον. οὐ γὰρ ἥ γε μήποτε ἰδοῦσα τὴν ἀλήθειαν εἰς τόδε ἥξει τὸ σχῆμα. δεῖ γὰρ ἄνθρωπον συνιέναι κατʼ εἶδος λεγόμενον, ἐκ πολλῶν ἰὸν αἰσθήσεων",
+     "fi": "ihmisen muodossa (εἶδος) elivät. Tuhannentena vuonna kummatkin saapuvat arpomaan ja valitsemaan toista elämäänsä, ja kukin valitsee sen, jonka haluaa. Silloin ihmisen sielu (ψυχή) päätyy myös eläimen elämään, ja se, joka on joskus ollut ihminen, palaa eläimestä jälleen ihmiseksi. Sillä ainakaan se sielu, joka ei ole koskaan nähnyt totuutta, ei tule tähän hahmoon (σχῆμα). Ihmisen täytyy näet ymmärtää se, mitä sanotaan muodon mukaan ⟦?: ja mikä kulkee monista aistimuksista | hänen kulkiessaan monista aistimuksista⟧",
+     "en": "lived in human form (εἶδος). In the thousandth year both groups come to a drawing of lots and a choice of their second life, and each chooses whichever life it wishes; there a human soul (ψυχή) passes even into the life of a beast, and one who was once a human being passes from a beast back into a human being. For the soul that has never seen the truth will not come into this shape. For a human being must understand what is said according to form, ⟦?: which passes from many perceptions | as he passes from many perceptions⟧"
+    },
+    {
+     "id": "249c",
+     "viite": "Phdr. 249c",
+     "alku": "εἰς ἓν λογισμῷ συναιρούμενον· τοῦτο δʼ ἐστὶν ἀνάμνησις ἐκείνων ἅ ποτʼ εἶδεν ἡμῶν ἡ ψυχὴ συμπορευθεῖσα θεῷ καὶ ὑπεριδοῦσα ἃ νῦν εἶναί φαμεν, καὶ ἀνακύψασα εἰς τὸ ὂν ὄντως. διὸ δὴ δικαίως μόνη πτεροῦται ἡ τοῦ φιλοσόφου διάνοια· πρὸς γὰρ ἐκείνοις ἀεί ἐστιν μνήμῃ κατὰ δύναμιν, πρὸς οἷσπερ θεὸς ὢν θεῖός ἐστιν. τοῖς δὲ δὴ τοιούτοις ἀνὴρ ὑπομνήμασιν ὀρθῶς χρώμενος, τελέους ἀεὶ τελετὰς τελούμενος, τέλεος ὄντως μόνος γίγνεται· ἐξιστάμενος δὲ τῶν",
+     "fi": "kohti yhtä, jonka päättely kokoaa. Tämä taas on sen mieleen palauttamista (ἀνάμνησις), minkä sielumme (ψυχή) kerran näki, kun se kulki jumalan mukana, katsoi yli sen, minkä nyt sanomme olevan, ja kohotti päänsä siihen, mikä todella on. Siksi onkin oikein, että vain filosofin ajattelu (διάνοια) saa siivet (πτεροῦσθαι): se on näet muistinsa avulla voimiensa mukaan aina niiden luona, joiden luona oleminen tekee jumalasta jumalallisen. Mies, joka käyttää tällaisia muistutuksia oikein ja vihkiytyy aina täydellisiin vihkimyksiin, on ainoa, josta tulee todella täydellinen. Mutta kun hän irtautuu",
+     "en": "to a one gathered together by reasoning; and this is recollection (ἀνάμνησις) of those things which our soul (ψυχή) once saw when it journeyed with a god, looked past the things we now say are, and raised its head up into what really is. Hence it is just that only the thought of the philosopher grows wings (πτεροῦσθαι); for it is always, as far as it is able, close in memory to those things by being close to which a god is divine. And a man who uses such reminders rightly, always being initiated into perfect rites, alone becomes truly perfect; but since he stands apart from"
+    },
+    {
+     "id": "249d",
+     "viite": "Phdr. 249d",
+     "alku": "ἀνθρωπίνων σπουδασμάτων καὶ πρὸς τῷ θείῳ γιγνόμενος, νουθετεῖται μὲν ὑπὸ τῶν πολλῶν ὡς παρακινῶν, ἐνθουσιάζων δὲ λέληθεν τοὺς πολλούς. ¶ ἔστι δὴ οὖν δεῦρο ὁ πᾶς ἥκων λόγος περὶ τῆς τετάρτης μανίας—ἣν ὅταν τὸ τῇδέ τις ὁρῶν κάλλος, τοῦ ἀληθοῦς ἀναμιμνῃσκόμενος, πτερῶταί τε καὶ ἀναπτερούμενος προθυμούμενος ἀναπτέσθαι, ἀδυνατῶν δέ, ὄρνιθος δίκην βλέπων ἄνω, τῶν κάτω δὲ ἀμελῶν, αἰτίαν ἔχει ὡς μανικῶς διακείμενος—ὡς",
+     "fi": "ihmisten pyrinnöistä ja asettuu jumalallisen luo, suuri joukko nuhtelee häntä ja pitää häntä järkkyneenä, mutta sitä, että hän on jumalan vallassa, suuri joukko ei huomaa.\nTähän on siis nyt päätynyt koko puhe neljännestä hulluudesta (μανία) – siitä, jossa ihminen täkäläistä kauneutta (κάλλος) nähdessään palauttaa mieleensä (ἀναμιμνῄσκεσθαι) todellisen kauneuden, saa siivet ja haluaa siipiään kohotellen kiihkeästi lentää ylös mutta ei kykene, vaan katselee linnun tavoin ylös ja lyö laimin (ἀμελεῖν) sen, mikä on alhaalla, niin että häntä syytetään hulluudesta – nimittäin siihen, että",
+     "en": "human concerns and draws close to the divine, he is admonished by the many for being deranged, while the many fail to notice that he is possessed by a god.\nHere, then, is where the whole account of the fourth madness (μανία) has arrived, the madness in which someone, when he sees the beauty (κάλλος) here and is reminded of the true beauty, grows wings (πτεροῦσθαι), and with his wings fluttering is eager to fly up but unable to, looking upward like a bird and neglecting (ἀμελεῖν) the things below, and so is charged with being in a mad condition: namely, that"
+    },
+    {
+     "id": "249e",
+     "viite": "Phdr. 249e",
+     "alku": "ἄρα αὕτη πασῶν τῶν ἐνθουσιάσεων ἀρίστη τε καὶ ἐξ ἀρίστων τῷ τε ἔχοντι καὶ τῷ κοινωνοῦντι αὐτῆς γίγνεται, καὶ ὅτι ταύτης μετέχων τῆς μανίας ὁ ἐρῶν τῶν καλῶν ἐραστὴς καλεῖται. καθάπερ γὰρ εἴρηται, πᾶσα μὲν ἀνθρώπου ψυχὴ φύσει τεθέαται τὰ ὄντα, ἢ οὐκ ἂν ἦλθεν",
+     "fi": "tämä on kaikista jumalan valtaan joutumisen muodoista paras ja parhaista lähtöisin sekä sille, jolla se on, että sille, joka pääsee siitä osalliseksi, ja että kauniita rakastavaa (ἐρᾶν) kutsutaan rakastajaksi (ἐραστής) siksi, että hänellä on osansa tästä hulluudesta (μανία). Sillä kuten on sanottu, jokainen ihmisen sielu (ψυχή) on luonnostaan katsellut olevia, tai muuten se ei olisi tullut",
+     "en": "this, of all forms of divine possession, proves to be the best and of the best origin, both for the one who has it and for the one who shares in it, and that it is by partaking of this madness (μανία) that the one who loves (ἐρᾶν) the beautiful is called a lover. For, as has been said, every human soul (ψυχή) has by nature beheld the things that are, or it would not have come"
+    }
+   ]
+  },
+  {
+   "luku": "250",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "250a",
+     "viite": "Phdr. 250a",
+     "alku": "εἰς τόδε τὸ ζῷον· ἀναμιμνῄσκεσθαι δὲ ἐκ τῶνδε ἐκεῖνα οὐ ῥᾴδιον ἁπάσῃ, οὔτε ὅσαι βραχέως εἶδον τότε τἀκεῖ, οὔθʼ αἳ δεῦρο πεσοῦσαι ἐδυστύχησαν, ὥστε ὑπό τινων ὁμιλιῶν ἐπὶ τὸ ἄδικον τραπόμεναι λήθην ὧν τότε εἶδον ἱερῶν ἔχειν. ὀλίγαι δὴ λείπονται αἷς τὸ τῆς μνήμης ἱκανῶς πάρεστιν· αὗται δέ, ὅταν τι τῶν ἐκεῖ ὁμοίωμα ἴδωσιν, ἐκπλήττονται καὶ οὐκέτʼ ⟨ἐν⟩ αὑτῶν γίγνονται, ὃ δʼ ἔστι τὸ πάθος ἀγνοοῦσι",
+     "fi": "tähän elävään olentoon. Mutta kaikkien sielujen ei ole helppo palauttaa noita mieleensä (ἀναμιμνῄσκεσθαι) täkäläisten avulla: ei niiden, jotka näkivät sikäläiset silloin vain lyhyesti, eikä niiden, joita tänne pudottuaan kohtasi huono onni, niin että ne kääntyivät jonkinlaisen seuran vaikutuksesta vääryyteen ja unohtivat ne pyhät asiat, jotka ne silloin näkivät. Jäljelle jää siis vain harvoja, joilla muistia on riittävästi. Kun nämä näkevät jonkin sikäläisten jäljennöksen, ne hämmästyvät suuresti eivätkä ole enää omassa vallassaan, mutta sitä, mikä tämä kokemus on, ne eivät tiedä,",
+     "en": "into this living being; but to be reminded of those things from the things here is not easy for every soul: neither for those that saw the things there only briefly at that time, nor for those that, having fallen here, met with misfortune, so that, turned by certain associations toward injustice, they have forgotten the sacred things they saw then. Few indeed are left in whom memory is sufficiently present; and these, when they see some likeness of the things there, are struck with amazement and are no longer in possession of themselves, but they do not know what this experience is,"
+    },
+    {
+     "id": "250b",
+     "viite": "Phdr. 250b",
+     "alku": "διὰ τὸ μὴ ἱκανῶς διαισθάνεσθαι. δικαιοσύνης μὲν οὖν καὶ σωφροσύνης καὶ ὅσα ἄλλα τίμια ψυχαῖς οὐκ ἔνεστι φέγγος οὐδὲν ἐν τοῖς τῇδε ὁμοιώμασιν, ἀλλὰ διʼ ἀμυδρῶν ὀργάνων μόγις αὐτῶν καὶ ὀλίγοι ἐπὶ τὰς εἰκόνας ἰόντες θεῶνται τὸ τοῦ εἰκασθέντος γένος· κάλλος δὲ τότʼ ἦν ἰδεῖν λαμπρόν, ὅτε σὺν εὐδαίμονι χορῷ μακαρίαν ὄψιν τε καὶ θέαν, ἑπόμενοι μετὰ μὲν Διὸς ἡμεῖς, ἄλλοι δὲ μετʼ ἄλλου θεῶν, εἶδόν τε καὶ ἐτελοῦντο τῶν τελετῶν ἣν θέμις λέγειν",
+     "fi": "koska eivät havaitse sitä riittävän selvästi. Täkäläisissä oikeudenmukaisuuden (δικαιοσύνη), kohtuullisuuden (σωφροσύνη) ja kaiken muun sieluille arvokkaan jäljennöksissä ei ole lainkaan loistetta, vaan himmeiden elinten avulla vain harvat, ja hekin vaivoin, pääsevät kuvien äärelle ja näkevät kuvatun lajin. Kauneus (κάλλος) sen sijaan oli silloin loistava nähdä, kun onnellisen kuoron mukana – me Zeuksen seurueessa, toiset jonkun muun jumalan – nähtiin autuas näky ja näkymä ja vihkiydyttiin siihen vihkimykseen, jota on lupa sanoa",
+     "en": "because they do not perceive it adequately. Now of justice (δικαιοσύνη) and self-control (σωφροσύνη) and all the other things precious to souls there is no radiance in the likenesses here; rather, through dim organs, with difficulty, a few approach the images and behold the kind of the thing imaged. But beauty (κάλλος) was radiant to see at that time when, with a happy chorus, they saw a blessed sight and vision, we following with Zeus and others with another of the gods, and were initiated into the rite that it is right to call"
+    },
+    {
+     "id": "250c",
+     "viite": "Phdr. 250c",
+     "alku": "μακαριωτάτην, ἣν ὠργιάζομεν ὁλόκληροι μὲν αὐτοὶ ὄντες καὶ ἀπαθεῖς κακῶν ὅσα ἡμᾶς ἐν ὑστέρῳ χρόνῳ ὑπέμενεν, ὁλόκληρα δὲ καὶ ἁπλᾶ καὶ ἀτρεμῆ καὶ εὐδαίμονα φάσματα μυούμενοί τε καὶ ἐποπτεύοντες ἐν αὐγῇ καθαρᾷ, καθαροὶ ὄντες καὶ ἀσήμαντοι τούτου ὃ νῦν δὴ σῶμα περιφέροντες ὀνομάζομεν, ὀστρέου τρόπον δεδεσμευμένοι. ¶ ταῦτα μὲν οὖν μνήμῃ κεχαρίσθω, διʼ ἣν πόθῳ τῶν τότε νῦν μακρότερα εἴρηται· περὶ δὲ κάλλους, ὥσπερ εἴπομεν,",
+     "fi": "kaikkein autuaimmaksi. Sitä me vietimme itse eheinä ja kokematta niitä vaivoja, jotka odottivat meitä myöhempänä aikana; eheitä, yksinkertaisia, järkkymättömiä ja onnellisia olivat myös ne näyt, joihin meidät vihittiin ja joita vihittyinä katselimme puhtaassa valossa. Olimme itse puhtaita emmekä olleet haudattuina tähän, jota nyt kannamme mukanamme ja kutsumme ruumiiksi (σῶμα), osterin tavoin siihen kahlittuina.\nOlkoon tämä sanottu kunnianosoitukseksi muistille, jonka vuoksi nyt on silloista kaivaten puhuttu tavallista pidempään. Kauneus (κάλλος) taas, kuten sanoimme,",
+     "en": "the most blessed, which we celebrated, being whole ourselves and untouched by the evils that awaited us in later time, and being initiated into, and gazing as full initiates upon, apparitions whole and simple and untrembling and happy, in a pure light, being pure ourselves and not entombed in this thing that we now carry around and name “body”, bound to it like an oyster.\nLet this, then, be our tribute to memory, because of which, in longing for the things of that time, we have now spoken at too great length. But as for beauty (κάλλος), as we said,"
+    },
+    {
+     "id": "250d",
+     "viite": "Phdr. 250d",
+     "alku": "μετʼ ἐκείνων τε ἔλαμπεν ὄν, δεῦρό τʼ ἐλθόντες κατειλήφαμεν αὐτὸ διὰ τῆς ἐναργεστάτης αἰσθήσεως τῶν ἡμετέρων στίλβον ἐναργέστατα. ὄψις γὰρ ἡμῖν ὀξυτάτη τῶν διὰ τοῦ σώματος ἔρχεται αἰσθήσεων, ᾗ φρόνησις οὐχ ὁρᾶται—δεινοὺς γὰρ ἂν παρεῖχεν ἔρωτας, εἴ τι τοιοῦτον ἑαυτῆς ἐναργὲς εἴδωλον παρείχετο εἰς ὄψιν ἰόν—καὶ τἆλλα ὅσα ἐραστά· νῦν δὲ κάλλος μόνον ταύτην ἔσχε μοῖραν, ὥστʼ ἐκφανέστατον εἶναι",
+     "fi": "loisti noiden joukossa ollessaan, ja tänne tultuamme olemme tavoittaneet sen selkeimmällä aistillamme, kaikkein selkeimmin kimaltavana. Näkö on näet terävin niistä aistimuksista, jotka tulevat meille ruumiin kautta. Viisautta (φρόνησις) sillä ei nähdä – se herättäisi näet hirmuisen rakkauden (ἔρως), jos se tarjoaisi itsestään jonkin tällaisen selkeän kuvan, joka tulisi näön ulottuville – eikä muutakaan rakastettavaa. Nyt kuitenkin vain kauneus (κάλλος) on saanut tämän osan, niin että se on kaikkein näkyvin",
+     "en": "it shone as it was among those things, and having come here we have grasped it gleaming most clearly through the clearest of our senses. For sight comes to us as the sharpest of the perceptions that come through the body, though wisdom (φρόνησις) is not seen by it (for it would arouse terrible loves (ἔρως) if it offered some such clear image of itself coming to sight), nor are the other things that are lovable; as it is, beauty (κάλλος) alone has this lot, so as to be the most manifest"
+    },
+    {
+     "id": "250e",
+     "viite": "Phdr. 250e",
+     "alku": "καὶ ἐρασμιώτατον. ὁ μὲν οὖν μὴ νεοτελὴς ἢ διεφθαρμένος οὐκ ὀξέως ἐνθένδε ἐκεῖσε φέρεται πρὸς αὐτὸ τὸ κάλλος, θεώμενος αὐτοῦ τὴν τῇδε ἐπωνυμίαν, ὥστʼ οὐ σέβεται προσορῶν, ἀλλʼ ἡδονῇ παραδοὺς τετράποδος νόμον βαίνειν ἐπιχειρεῖ καὶ παιδοσπορεῖν, καὶ ὕβρει προσομιλῶν οὐ δέδοικεν",
+     "fi": "ja rakastettavin. Se, jonka vihkimys ei ole tuore tai joka on turmeltunut, ei siirry täältä nopeasti sinne, itse kauneuden (κάλλος) luo, kun hän katselee sitä, mikä täällä kantaa sen nimeä. Siksi hän ei katsoessaan kunnioita sitä, vaan antautuu nautinnolle ja yrittää nelijalkaisen tapaan astua ja siittää lapsia, ja röyhkeyden (ὕβρις) seurassa hän ei pelkää",
+     "en": "and the most lovable. Now the one who is not newly initiated, or who has been corrupted, is not carried swiftly from here to there, toward beauty (κάλλος) itself, when he beholds its namesake here; so he does not revere it as he looks at it, but, surrendering to pleasure, he tries to mount in the manner of a four-footed beast and to sow children, and consorting with wantonness (ὕβρις) he is not afraid"
+    }
+   ]
+  },
+  {
+   "luku": "251",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "251a",
+     "viite": "Phdr. 251a",
+     "alku": "οὐδʼ αἰσχύνεται παρὰ φύσιν ἡδονὴν διώκων· ὁ δὲ ἀρτιτελής, ὁ τῶν τότε πολυθεάμων, ὅταν θεοειδὲς πρόσωπον ἴδῃ κάλλος εὖ μεμιμημένον ἤ τινα σώματος ἰδέαν, πρῶτον μὲν ἔφριξε καί τι τῶν τότε ὑπῆλθεν αὐτὸν δειμάτων, εἶτα προσορῶν ὡς θεὸν σέβεται, καὶ εἰ μὴ ἐδεδίει τὴν τῆς σφόδρα μανίας δόξαν, θύοι ἂν ὡς ἀγάλματι καὶ θεῷ τοῖς παιδικοῖς. ἰδόντα δʼ αὐτὸν οἷον ἐκ τῆς φρίκης μεταβολή τε",
+     "fi": "eikä häpeä tavoitella nautintoa vastoin luontoa. Kun taas vastavihitty, joka näki silloin paljon, näkee jumalankaltaiset kasvot, jotka jäljittelevät kauneutta (κάλλος) hyvin, tai jonkin ruumiin hahmon (ἰδέα), hän ensin värisee ja jokin silloisista peloista hiipii häneen; sitten hän katsoo ja kunnioittaa tätä kuin jumalaa, ja ellei hän pelkäisi täyden hulluuden (μανία) mainetta, hän uhraisi mielitietylleen (παιδικά) kuin jumalankuvalle ja jumalalle. Ja kun hän on tämän nähnyt, hänet valtaa, niin kuin väristyksen jälkeen käy, muutos,",
+     "en": "or ashamed to pursue pleasure contrary to nature. But the one who is freshly initiated, who beheld much of the things of that time, when he sees a godlike face that has imitated beauty (κάλλος) well, or some bodily form (ἰδέα), first he shudders and something of the dreads of that time comes over him; then, gazing at it, he reveres it as a god, and if he were not afraid of a reputation for utter madness (μανία), he would sacrifice to the boy he loves as to a statue and a god. And when he has seen him, a change comes over him, as happens after the shudder,"
+    },
+    {
+     "id": "251b",
+     "viite": "Phdr. 251b",
+     "alku": "καὶ ἱδρὼς καὶ θερμότης ἀήθης λαμβάνει· δεξάμενος γὰρ τοῦ κάλλους τὴν ἀπορροὴν διὰ τῶν ὀμμάτων ἐθερμάνθη ᾗ ἡ τοῦ πτεροῦ φύσις ἄρδεται, θερμανθέντος δὲ ἐτάκη τὰ περὶ τὴν ἔκφυσιν, ἃ πάλαι ὑπὸ σκληρότητος συμμεμυκότα εἶργε μὴ βλαστάνειν, ἐπιρρυείσης δὲ τῆς τροφῆς ᾤδησέ τε καὶ ὥρμησε φύεσθαι ἀπὸ τῆς ῥίζης ὁ τοῦ πτεροῦ καυλὸς ὑπὸ πᾶν τὸ τῆς ψυχῆς εἶδος· πᾶσα γὰρ ἦν τὸ πάλαι πτερωτή.",
+     "fi": "hiki ja outo kuumuus. Sillä kun hän on ottanut silmiensä kautta vastaan kauneuden (κάλλος) virtauksen, josta siiven (πτερόν) luonto saa kosteutensa, hän lämpenee, ja kun hän on lämmennyt, sulaa se, mikä ympäröi siiven kasvukohtaa ja mikä aikoja sitten kovettuneena ja umpeutuneena esti sitä versomasta. Kun ravintoa virtaa sisään, sulan ruoti turpoaa ja lähtee kasvamaan juuresta koko sielun (ψυχή) muodon (εἶδος) alla; sielu oli näet muinoin kokonaan siivekäs.",
+     "en": "and sweat and unaccustomed heat seize him; for as he receives the effluence of beauty (κάλλος) through his eyes he is warmed, and by it the nature of the wing (πτερόν) is watered; and when he has been warmed, the parts around the place of outgrowth melt, which long ago had closed up from hardness and kept it from sprouting; and as the nourishment flows in, the shaft of the feather swells and starts to grow from the root, beneath the whole form (εἶδος) of the soul (ψυχή); for long ago the soul was winged all over."
+    },
+    {
+     "id": "251c",
+     "viite": "Phdr. 251c",
+     "alku": "ζεῖ οὖν ἐν τούτῳ ὅλη καὶ ἀνακηκίει, καὶ ὅπερ τὸ τῶν ὀδοντοφυούντων πάθος περὶ τοὺς ὀδόντας γίγνεται ὅταν ἄρτι φύωσιν, κνῆσίς τε καὶ ἀγανάκτησις περὶ τὰ οὖλα, ταὐτὸν δὴ πέπονθεν ἡ τοῦ πτεροφυεῖν ἀρχομένου ψυχή· ζεῖ τε καὶ ἀγανακτεῖ καὶ γαργαλίζεται φύουσα τὰ πτερά. ὅταν μὲν οὖν βλέπουσα πρὸς τὸ τοῦ παιδὸς κάλλος, ἐκεῖθεν μέρη ἐπιόντα καὶ ῥέοντʼ—ἃ δὴ διὰ ταῦτα ἵμερος καλεῖται—δεχομένη [τὸν ἵμερον] ἄρδηταί τε καὶ θερμαίνηται, λωφᾷ τε τῆς ὀδύνης",
+     "fi": "Tässä tilassa se siis kiehuu kauttaaltaan ja pulppuaa, ja sama, mitä hampaitaan saavat kokevat hampaissaan, kun nämä juuri puhkeavat – kutinaa ja ärsytystä ikenissä –, juuri sen kokee sen sielu (ψυχή), jolle alkaa kasvaa siipiä: se kiehuu, ärtyy ja kutiaa kasvattaessaan sulkiaan (πτερόν). Kun se siis katsoo pojan kauneutta (κάλλος) ja ottaa vastaan sieltä tulevia ja virtaavia hiukkasia – joita juuri tämän vuoksi kutsutaan kaihoksi (ἵμερος) – [kaihon], se kostuu ja lämpenee, sen tuska hellittää",
+     "en": "So in this state the whole soul seethes and bubbles up; and just what teething children experience around their teeth when they are just growing them, an itching and irritation around the gums, this same thing the soul (ψυχή) of one who is beginning to grow wings experiences: it seethes and is irritated and feels a tickling as it grows its feathers (πτερόν). Now when it looks at the boy’s beauty (κάλλος) and receives the particles that come at it and flow from there (which is why they are called “yearning” (ἵμερος)), [receiving the yearning] it is watered and warmed, and it gets relief from its pain"
+    },
+    {
+     "id": "251d",
+     "viite": "Phdr. 251d",
+     "alku": "καὶ γέγηθεν· ὅταν δὲ χωρὶς γένηται καὶ αὐχμήσῃ, τὰ τῶν διεξόδων στόματα ᾗ τὸ πτερὸν ὁρμᾷ, συναυαινόμενα μύσαντα ἀποκλῄει τὴν βλάστην τοῦ πτεροῦ, ἡ δʼ ἐντὸς μετὰ τοῦ ἱμέρου ἀποκεκλῃμένη, πηδῶσα οἷον τὰ σφύζοντα, τῇ διεξόδῳ ἐγχρίει ἑκάστη τῇ καθʼ αὑτήν, ὥστε πᾶσα κεντουμένη κύκλῳ ἡ ψυχὴ οἰστρᾷ καὶ ὀδυνᾶται, μνήμην δʼ αὖ ἔχουσα τοῦ καλοῦ γέγηθεν. ἐκ δὲ ἀμφοτέρων μεμειγμένων ἀδημονεῖ τε τῇ ἀτοπίᾳ τοῦ πάθους καὶ ἀποροῦσα λυττᾷ, καὶ ἐμμανὴς",
+     "fi": "ja se iloitsee. Mutta kun se joutuu erilleen ja kuivuu, niiden käytävien suut, joista sulka (πτερόν) pyrkii esiin, kuivettuvat ja menevät umpeen ja salpaavat sulan verson. Kukin verso jää kaihon (ἵμερος) kanssa suljetuksi sisään, sykkii kuin valtimo ja pistelee omaa käytäväänsä, niin että koko sielu (ψυχή), jota pistellään joka puolelta, on vimmoissaan ja kärsii tuskaa; mutta koska se muistaa kauniin, se toisaalta iloitsee. Näiden kahden sekoittuessa se on hädissään kokemuksensa outoudesta ja raivoaa neuvottomana, ja koska se on hulluuden vallassa (ἐμμανής),",
+     "en": "and rejoices. But when it is apart and becomes parched, the mouths of the passages where the feather (πτερόν) pushes out dry up together and close, and shut off the shoot of the feather; and the shoot, shut up inside together with the yearning (ἵμερος), throbbing like pulsing arteries, pricks at the passage, each shoot at its own, so that the whole soul (ψυχή), stung all round, is goaded to frenzy and is in pain; and yet, having the memory of the beautiful one, it rejoices. From the mixture of the two it is distressed at the strangeness of its condition, and being at a loss it raves, and in its madness (ἐμμανής)"
+    },
+    {
+     "id": "251e",
+     "viite": "Phdr. 251e",
+     "alku": "οὖσα οὔτε νυκτὸς δύναται καθεύδειν οὔτε μεθʼ ἡμέραν οὗ ἂν ᾖ μένειν, θεῖ δὲ ποθοῦσα ὅπου ἂν οἴηται ὄψεσθαι τὸν ἔχοντα τὸ κάλλος· ἰδοῦσα δὲ καὶ ἐποχετευσαμένη ἵμερον ἔλυσε μὲν τὰ τότε συμπεφραγμένα, ἀναπνοὴν δὲ λαβοῦσα κέντρων τε καὶ ὠδίνων ἔληξεν, ἡδονὴν δʼ αὖ ταύτην γλυκυτάτην ἐν τῷ",
+     "fi": "se ei pysty nukkumaan yöllä eikä pysymään päivällä paikallaan siellä, missä on, vaan juoksee kaipauksen vallassa sinne, missä uskoo näkevänsä sen, jolla tuo kauneus (κάλλος) on. Kun se on hänet nähnyt ja johtanut itseensä kaihoa (ἵμερος), se avaa sen, mikä oli siihen asti tukossa, saa hengähtää ja pääsee pistoksista ja poltoista, ja tämän suloisimman nautinnon se taas",
+     "en": "it can neither sleep at night nor stay where it is by day, but runs, longing, to wherever it thinks it will see the one who has the beauty (κάλλος); and when it has seen him and channelled yearning (ἵμερος) into itself, it opens what was blocked up before, and getting a breath it ceases from stings and pangs, and this pleasure in turn, the sweetest of all, it reaps for the"
+    }
+   ]
+  },
+  {
+   "luku": "252",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "252a",
+     "viite": "Phdr. 252a",
+     "alku": "παρόντι καρποῦται. ὅθεν δὴ ἑκοῦσα εἶναι οὐκ ἀπολείπεται, οὐδέ τινα τοῦ καλοῦ περὶ πλείονος ποιεῖται, ἀλλὰ μητέρων τε καὶ ἀδελφῶν καὶ ἑταίρων πάντων λέλησται, καὶ οὐσίας διʼ ἀμέλειαν ἀπολλυμένης παρʼ οὐδὲν τίθεται, νομίμων δὲ καὶ εὐσχημόνων, οἷς πρὸ τοῦ ἐκαλλωπίζετο, πάντων καταφρονήσασα δουλεύειν ἑτοίμη καὶ κοιμᾶσθαι ὅπου ἂν ἐᾷ τις ἐγγυτάτω τοῦ πόθου· πρὸς γὰρ τῷ σέβεσθαι τὸν τὸ κάλλος",
+     "fi": "sillä hetkellä korjaa. Siksi se ei omasta tahdostaan jää hänestä erilleen eikä pidä ketään tuota kaunista tärkeämpänä, vaan unohtaa äidit, veljet ja kaikki toverit, ei välitä vähääkään, vaikka sen varallisuus (οὐσία) hupenee huolimattomuuden (ἀμέλεια) vuoksi, ja halveksii kaikkia niitä tapoja ja säädyllisyyksiä, joilla se ennen koreili. Se on valmis olemaan orjana ja nukkumaan missä tahansa, missä sen sallitaan olla lähimpänä kaipauksensa kohdetta. Sillä sen lisäksi, että se kunnioittaa sitä, jolla tuo kauneus (κάλλος)",
+     "en": "present moment. Hence it is not willing to be left behind, nor does it value anyone above the beautiful one; it has forgotten mothers and brothers and all companions, and when its property (οὐσία) is being lost through negligence (ἀμέλεια) it counts that as nothing; and despising all the customs and proprieties on which it formerly prided itself, it is ready to be a slave and to sleep wherever it is allowed, as near as possible to the one it longs for; for besides revering the one who has the beauty (κάλλος),"
+    },
+    {
+     "id": "252b",
+     "viite": "Phdr. 252b",
+     "alku": "ἔχοντα ἰατρὸν ηὕρηκε μόνον τῶν μεγίστων πόνων. τοῦτο δὲ τὸ πάθος, ὦ παῖ καλέ, πρὸς ὃν δή μοι ὁ λόγος, ἄνθρωποι μὲν ἔρωτα ὀνομάζουσιν, θεοὶ δὲ ὃ καλοῦσιν ἀκούσας εἰκότως διὰ νεότητα γελάσῃ. λέγουσι δὲ οἶμαί τινες Ὁμηριδῶν ἐκ τῶν ἀποθέτων ἐπῶν δύο ἔπη εἰς τὸν ἔρωτα, ὧν τὸ ἕτερον ὑβριστικὸν πάνυ καὶ οὐ σφόδρα τι ἔμμετρον· ὑμνοῦσι δὲ ὧδε—",
+     "fi": "on, se on löytänyt hänestä ainoan lääkärin suurimpiin vaivoihinsa. Tätä kokemusta, kaunis poika, jolle puheeni on osoitettu, ihmiset nimittävät rakkaudeksi (ἔρως), mutta kun kuulet, miksi jumalat sitä kutsuvat, sinä ymmärrettävästi naurat, koska olet nuori. Jotkut homerideista lausuvat luullakseni kätketyistä runoista kaksi Erosta koskevaa säettä, joista toinen on kovin röyhkeä (ὑβριστικός) eikä mitaltaankaan aivan moitteeton. He laulavat näin:",
+     "en": "it has found in him the only physician for its greatest sufferings. This experience, beautiful boy, you to whom my speech is addressed, human beings name love (ἔρως); but when you hear what the gods call it you will naturally laugh, because of your youth. Some of the Homeridae, I believe, recite two verses on Love from the verses kept in store, of which the second is quite wanton (ὑβριστικός) and not very metrical. They sing as follows:"
+    },
+    {
+     "id": "252c",
+     "viite": "Phdr. 252c",
+     "alku": "τὸν δʼ ἤτοι θνητοὶ μὲν ἔρωτα καλοῦσι ποτηνόν, / ἀθάνατοι δὲ Πτέρωτα, διὰ πτεροφύτορʼ ἀνάγκην. τούτοις δὴ ἔξεστι μὲν πείθεσθαι, ἔξεστιν δὲ μή· ὅμως δὲ ἥ γε αἰτία καὶ τὸ πάθος τῶν ἐρώντων τοῦτο ἐκεῖνο τυγχάνει ὄν. ¶ τῶν μὲν οὖν Διὸς ὀπαδῶν ὁ ληφθεὶς ἐμβριθέστερον δύναται φέρειν τὸ τοῦ πτερωνύμου ἄχθος· ὅσοι δὲ Ἄρεώς τε θεραπευταὶ καὶ μετʼ ἐκείνου περιεπόλουν, ὅταν ὑπʼ Ἔρωτος ἁλῶσι καί τι οἰηθῶσιν ἀδικεῖσθαι ὑπὸ τοῦ ἐρωμένου, φονικοὶ καὶ ἕτοιμοι καθιερεύειν αὑτούς τε καὶ τὰ παιδικά.",
+     "fi": "”Häntä kuolevaiset kutsuvat siivekkääksi Erokseksi, / kuolemattomat taas Pterokseksi, siipiä kasvattavan pakon vuoksi.” Näitä säkeitä saa uskoa tai olla uskomatta; joka tapauksessa rakastavien kokemus ja sen syy (αἰτία) ovat juuri tällaiset.\nJos nyt vallatuksi joutunut on Zeuksen seuralaisia, hän pystyy kantamaan siivestä nimensä saaneen taakan vakaammin. Mutta kun ne, jotka olivat Areen palvelijoita ja kiersivät hänen kanssaan, joutuvat Eroksen (Ἔρως) vangeiksi ja luulevat rakastettunsa tekevän heille jotakin vääryyttä, he ovat murhanhimoisia ja valmiita uhraamaan sekä itsensä että mielitiettynsä (παιδικά).",
+     "en": "“Him mortals indeed call Eros the winged, / but immortals Pteros, because he must make wings grow.” One may believe these verses or not; nevertheless the cause (αἰτία) and the experience of lovers is in fact just this.\nNow of the attendants of Zeus, one who is seized can bear the burden of the one named from the wing (πτερώνυμος) more steadily; but those who were servants of Ares and went round with him, when they are captured by Love (Ἔρως) and think they are in some way being wronged by the beloved, are murderous and ready to sacrifice both themselves and the boy they love."
+    },
+    {
+     "id": "252d",
+     "viite": "Phdr. 252d",
+     "alku": "καὶ οὕτω καθʼ ἕκαστον θεόν, οὗ ἕκαστος ἦν χορευτής, ἐκεῖνον τιμῶν τε καὶ μιμούμενος εἰς τὸ δυνατὸν ζῇ, ἕως ἂν ᾖ ἀδιάφθορος καὶ τὴν τῇδε πρώτην γένεσιν βιοτεύῃ, καὶ τούτῳ τῷ τρόπῳ πρός τε τοὺς ἐρωμένους καὶ τοὺς ἄλλους ὁμιλεῖ τε καὶ προσφέρεται. τόν τε οὖν ἔρωτα τῶν καλῶν πρὸς τρόπου ἐκλέγεται ἕκαστος, καὶ ὡς θεὸν αὐτὸν ἐκεῖνον ὄντα ἑαυτῷ οἷον ἄγαλμα τεκταίνεταί τε καὶ κατακοσμεῖ, ὡς",
+     "fi": "Ja samoin on jokaisen jumalan laita: kukin elää kunnioittaen ja mahdollisuuksiensa mukaan jäljitellen sitä jumalaa, jonka kuoroon hän kuului, niin kauan kuin hän on turmeltumaton ja elää täällä ensimmäistä syntymäänsä, ja tällä tavalla hän seurustelee rakastettujensa ja muiden kanssa ja kohtelee heitä. Jokainen siis valitsee kauniiden joukosta rakkautensa (ἔρως) luonteensa mukaan, ja ikään kuin tuo itse olisi hänelle jumala, hän muovaa ja koristelee tätä kuin jumalankuvaa",
+     "en": "And so with each god: each person lives honouring and imitating, as far as he can, the god in whose chorus he was a dancer, as long as he is uncorrupted and is living out his first birth here, and in this manner he associates with and behaves toward those he loves and everyone else. So each chooses his love (ἔρως) from among the beautiful according to his own character, and, as if that person himself were a god for him, he fashions and adorns him like a statue, in order"
+    },
+    {
+     "id": "252e",
+     "viite": "Phdr. 252e",
+     "alku": "τιμήσων τε καὶ ὀργιάσων. οἱ μὲν δὴ οὖν Διὸς δῖόν τινα εἶναι ζητοῦσι τὴν ψυχὴν τὸν ὑφʼ αὑτῶν ἐρώμενον· σκοποῦσιν οὖν εἰ φιλόσοφός τε καὶ ἡγεμονικὸς τὴν φύσιν, καὶ ὅταν αὐτὸν εὑρόντες ἐρασθῶσι, πᾶν ποιοῦσιν ὅπως τοιοῦτος ἔσται. ἐὰν οὖν μὴ πρότερον ἐμβεβῶσι τῷ ἐπιτηδεύματι, τότε ἐπιχειρήσαντες μανθάνουσί τε ὅθεν ἄν τι δύνωνται καὶ αὐτοὶ μετέρχονται, ἰχνεύοντες δὲ παρʼ ἑαυτῶν ἀνευρίσκειν",
+     "fi": "kunnioittaakseen häntä ja viettääkseen hänen menojaan. Zeuksen seuraajat etsivät siis rakastetukseen jotakuta, joka on sielultaan (ψυχή) Zeuksen kaltainen. Niinpä he katsovat, onko tämä luonnoltaan filosofi (φιλόσοφος) ja johtaja, ja kun he ovat hänet löytäneet ja rakastuneet, he tekevät kaikkensa, että hänestä tulisi sellainen. Jos he eivät siis ole aiemmin antautuneet tähän pyrkimykseen, he käyvät nyt siihen käsiksi ja oppivat, mistä vain voivat, ja etsivät itsekin; ja kun he itsestään käsin jäljittävät",
+     "en": "to honour him and celebrate his rites. Those who are of Zeus, then, seek that the one loved by them be someone Zeus-like in soul (ψυχή); so they look to see whether he is by nature a lover of wisdom (φιλόσοφος) and a leader, and when they have found him and fallen in love, they do everything so that he will be such. So if they have not previously embarked on this pursuit, they then set their hand to it, learning from wherever they can learn anything and also pursuing it themselves; and as they track it down from within themselves, they find the means to discover"
+    }
+   ]
+  },
+  {
+   "luku": "253",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "253a",
+     "viite": "Phdr. 253a",
+     "alku": "τὴν τοῦ σφετέρου θεοῦ φύσιν εὐποροῦσι διὰ τὸ συντόνως ἠναγκάσθαι πρὸς τὸν θεὸν βλέπειν, καὶ ἐφαπτόμενοι αὐτοῦ τῇ μνήμῃ ἐνθουσιῶντες ἐξ ἐκείνου λαμβάνουσι τὰ ἔθη καὶ τὰ ἐπιτηδεύματα, καθʼ ὅσον δυνατὸν θεοῦ ἀνθρώπῳ μετασχεῖν· καὶ τούτων δὴ τὸν ἐρώμενον αἰτιώμενοι ἔτι τε μᾶλλον ἀγαπῶσι, κἂν ἐκ Διὸς ἀρύτωσιν ὥσπερ αἱ βάκχαι, ἐπὶ τὴν τοῦ ἐρωμένου ψυχὴν ἐπαντλοῦντες ποιοῦσιν ὡς δυνατὸν",
+     "fi": "oman jumalansa luontoa, heidän onnistuu löytää se, koska heidän on ollut pakko katsoa tiiviisti jumalaan; ja kun he muistillaan tavoittavat hänet, he omaksuvat jumalan valtaamina häneltä tapansa ja pyrkimyksensä, sikäli kuin ihmisen on mahdollista saada osaa jumalasta. Ja koska he pitävät rakastettuaan (ἐρώμενος) syynä tähän, he pitävät häntä vielä rakkaampana, ja jos he ammentavat Zeuksesta niin kuin bakkhantit, he valavat ammentamansa rakastettunsa sieluun (ψυχή) ja tekevät hänestä mahdollisimman",
+     "en": "the nature of their own god, because they have been compelled to gaze intently at the god; and laying hold of him by memory, possessed by him, they take from him their habits and pursuits, so far as it is possible for a human being to partake of a god. And holding the beloved (ἐρώμενος) responsible for these things, they cherish him still more; and if they draw from Zeus, like the bacchants, they pour what they draw over the soul (ψυχή) of the beloved and make him as like as possible"
+    },
+    {
+     "id": "253b",
+     "viite": "Phdr. 253b",
+     "alku": "ὁμοιότατον τῷ σφετέρῳ θεῷ. ὅσοι δʼ αὖ μεθʼ Ἥρας εἵποντο, βασιλικὸν ζητοῦσι, καὶ εὑρόντες περὶ τοῦτον πάντα δρῶσιν τὰ αὐτά. οἱ δὲ Ἀπόλλωνός τε καὶ ἑκάστου τῶν θεῶν οὕτω κατὰ τὸν θεὸν ἰόντες ζητοῦσι τὸν σφέτερον παῖδα πεφυκέναι, καὶ ὅταν κτήσωνται, μιμούμενοι αὐτοί τε καὶ τὰ παιδικὰ πείθοντες καὶ ῥυθμίζοντες εἰς τὸ ἐκείνου ἐπιτήδευμα καὶ ἰδέαν ἄγουσιν, ὅση ἑκάστῳ δύναμις, οὐ φθόνῳ οὐδʼ ἀνελευθέρῳ δυσμενείᾳ χρώμενοι πρὸς τὰ παιδικά, ἀλλʼ εἰς ὁμοιότητα",
+     "fi": "paljon oman jumalansa kaltaisen. Ne taas, jotka seurasivat Heraa, etsivät kuninkaaksi kykenevää (βασιλικός), ja löydettyään hänet he toimivat hänen suhteensa kaikessa samoin. Apollonin ja jokaisen muun jumalan seuraajat kulkevat samalla tavoin jumalansa mukaan ja etsivät poikaa, joka on luonnoltaan heidän jumalansa kaltainen; ja kun he ovat sellaisen saaneet, he jäljittelevät itse jumalaa ja taivuttelevat ja muovaavat mielitiettyään (παιδικά) ja johdattavat häntä tuon jumalan pyrkimyksiin ja hahmoon (ἰδέα), kukin kykynsä mukaan. He eivät ole mielitiettyään kohtaan kateellisia eivätkä halpamaisen pahansuopia, vaan toimivat näin, koska yrittävät kaikin tavoin ja niin paljon kuin suinkin johdattaa häntä täyteen",
+     "en": "to their own god. Those, in turn, who followed with Hera seek a kingly (βασιλικός) one, and when they have found him they do all the same things for him. And those who are of Apollo and of each of the other gods, proceeding in this way in accordance with their god, seek that their boy be of that nature; and when they have acquired one, by imitating the god themselves and by persuading and training the boy they love, they lead him into that god’s pursuit and character (ἰδέα), as far as each has the power, showing no envy or illiberal ill-will toward the boy, but trying as hard as they possibly can to lead him into every likeness"
+    },
+    {
+     "id": "253c",
+     "viite": "Phdr. 253c",
+     "alku": "αὑτοῖς καὶ τῷ θεῷ ὃν ἂν τιμῶσι πᾶσαν πάντως ὅτι μάλιστα πειρώμενοι ἄγειν οὕτω ποιοῦσι. προθυμία μὲν οὖν τῶν ὡς ἀληθῶς ἐρώντων καὶ τελετή, ἐάν γε διαπράξωνται ὃ προθυμοῦνται ᾗ λέγω, οὕτω καλή τε καὶ εὐδαιμονικὴ ὑπὸ τοῦ διʼ ἔρωτα μανέντος φίλου τῷ φιληθέντι γίγνεται, ἐὰν αἱρεθῇ· ἁλίσκεται δὲ δὴ ὁ αἱρεθεὶς τοιῷδε τρόπῳ. ¶ καθάπερ ἐν ἀρχῇ τοῦδε τοῦ μύθου τριχῇ διείλομεν ψυχὴν ἑκάστην, ἱππομόρφω μὲν δύο τινὲ εἴδη, ἡνιοχικὸν δὲ εἶδος",
+     "fi": "itsensä ja kunnioittamansa jumalan kaltaisuuteen. Todella rakastavien into ja vihkimys – jos he vain saavat aikaan sen, mihin pyrkivät, sillä tavalla kuin sanon – on siis näin kaunis ja tuo onnen, kun se tulee rakkauden (ἔρως) hulluksi tekemältä (μαίνεσθαι) ystävältä ystävyyden saaneelle, jos tämä joutuu vallatuksi. Ja vallatuksi joutuva jää kiinni seuraavalla tavalla.\nNiin kuin tämän tarun alussa jaoimme jokaisen sielun (ψυχή) kolmeen osaan, kahteen hevosen hahmoiseen muotoon (εἶδος) ja kolmanteen, ohjastajan muotoon,",
+     "en": "to themselves and to the god they honour; that is how they act. So the eagerness of those who truly love (ἐρᾶν), and the initiation, if they accomplish what they are eager for in the way I describe, comes thus, beautiful and bringing happiness, from the friend who is mad (μαίνεσθαι) through love (ἔρως) to the one befriended, if he is caught; and the one who is caught is captured in the following way.\nJust as at the beginning of this tale we divided each soul (ψυχή) in three, into two forms (εἶδος) shaped like horses and a third form like a charioteer (ἡνιοχικός),"
+    },
+    {
+     "id": "253d",
+     "viite": "Phdr. 253d",
+     "alku": "τρίτον, καὶ νῦν ἔτι ἡμῖν ταῦτα μενέτω. τῶν δὲ δὴ ἵππων ὁ μέν, φαμέν, ἀγαθός, ὁ δʼ οὔ· ἀρετὴ δὲ τίς τοῦ ἀγαθοῦ ἢ κακοῦ κακία, οὐ διείπομεν, νῦν δὲ λεκτέον. ὁ μὲν τοίνυν αὐτοῖν ἐν τῇ καλλίονι στάσει ὢν τό τε εἶδος ὀρθὸς καὶ διηρθρωμένος, ὑψαύχην, ἐπίγρυπος, λευκὸς ἰδεῖν, μελανόμματος, τιμῆς ἐραστὴς μετὰ σωφροσύνης τε καὶ αἰδοῦς, καὶ ἀληθινῆς δόξης ἑταῖρος, ἄπληκτος, κελεύσματι μόνον καὶ",
+     "fi": "niin pysyköön tämä meillä nytkin voimassa. Hevosista toinen on, sanomme, hyvä, toinen ei. Sitä, mikä on hyvän hevosen kunto (ἀρετή) tai huonon huonous, emme selvittäneet, mutta nyt se on sanottava. Se niistä, joka on jalommalla paikalla, on muodoltaan suora ja selväpiirteinen, korkeakaulainen, hieman kyömynenäinen, näöltään valkoinen ja mustasilmäinen; se rakastaa kunniaa kohtuullisuuden (σωφροσύνη) ja häveliäisyyden (αἰδώς) kera ja on ⟦?: todellisen maineen | toden käsityksen⟧ (δόξα) toveri; sitä ei tarvitse lyödä, vaan sitä ohjataan pelkällä käskyllä ja",
+     "en": "so let these stand for us now as well. Of the horses, we say, one is good and the other is not; but what the excellence (ἀρετή) of the good one is, or the badness of the bad one, we did not explain, and we must say it now. Well then, the one of them that is in the nobler position is upright in form and clean-limbed, high-necked, somewhat hook-nosed, white to look at, black-eyed, a lover of honour together with self-control (σωφροσύνη) and a sense of shame (αἰδώς), and a companion of ⟦?: genuine repute | true opinion⟧ (δόξα), needing no whip, driven by command alone and"
+    },
+    {
+     "id": "253e",
+     "viite": "Phdr. 253e",
+     "alku": "λόγῳ ἡνιοχεῖται· ὁ δʼ αὖ σκολιός, πολύς, εἰκῇ συμπεφορημένος, κρατεραύχην, βραχυτράχηλος, σιμοπρόσωπος, μελάγχρως, γλαυκόμματος, ὕφαιμος, ὕβρεως καὶ ἀλαζονείας ἑταῖρος, περὶ ὦτα λάσιος, κωφός, μάστιγι μετὰ κέντρων μόγις ὑπείκων. ὅταν δʼ οὖν ὁ ἡνίοχος ἰδὼν τὸ ἐρωτικὸν ὄμμα, πᾶσαν αἰσθήσει διαθερμήνας τὴν ψυχήν, γαργαλισμοῦ τε καὶ πόθου",
+     "fi": "sanalla (λόγος). Toinen taas on käyrä, kookas ja miten sattuu kokoon kyhätty, vahvaniskainen, lyhytkaulainen, lyttynenäinen, mustanpuhuva, harmaasilmäinen ja verestävä, röyhkeyden (ὕβρις) ja kerskailun (ἀλαζονεία) toveri, korviensa ympäriltä karvainen, kuuro, ja se tottelee hädin tuskin ruoskaa ja piikkejä. Kun nyt ohjastaja (ἡνίοχος) näkee rakkautta herättävät kasvot, lämmittää aistimuksellaan koko sielun (ψυχή) ja alkaa täyttyä kutituksen ja kaipauksen",
+     "en": "by word (λόγος). The other, in turn, is crooked, bulky, put together anyhow, thick-necked, short-throated, snub-faced, dark-skinned, grey-eyed, bloodshot, a companion of wantonness (ὕβρις) and boastfulness (ἀλαζονεία), shaggy about the ears, deaf, barely yielding to whip and goads together. Now when the charioteer (ἡνίοχος), seeing the face that stirs love, has warmed the whole soul (ψυχή) through with the perception and begins to be filled with the tickling and the goads of longing,"
+    }
+   ]
+  },
+  {
+   "luku": "254",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "254a",
+     "viite": "Phdr. 254a",
+     "alku": "κέντρων ὑποπλησθῇ, ὁ μὲν εὐπειθὴς τῷ ἡνιόχῳ τῶν ἵππων, ἀεί τε καὶ τότε αἰδοῖ βιαζόμενος, ἑαυτὸν κατέχει μὴ ἐπιπηδᾶν τῷ ἐρωμένῳ· ὁ δὲ οὔτε κέντρων ἡνιοχικῶν οὔτε μάστιγος ἔτι ἐντρέπεται, σκιρτῶν δὲ βίᾳ φέρεται, καὶ πάντα πράγματα παρέχων τῷ σύζυγί τε καὶ ἡνιόχῳ ἀναγκάζει ἰέναι τε πρὸς τὰ παιδικὰ καὶ μνείαν ποιεῖσθαι τῆς τῶν ἀφροδισίων χάριτος. τὼ δὲ κατʼ ἀρχὰς μὲν ἀντιτείνετον",
+     "fi": "pistoksista, ohjastajalle (ἡνίοχος) kuuliainen hevonen, jota häveliäisyys (αἰδώς) pitää kurissa silloinkin niin kuin aina, pidättelee itseään, ettei hyökkäisi rakastetun kimppuun. Toinen taas ei enää välitä ohjastajan piikeistä eikä ruoskasta, vaan syöksyy hyppien väkisin eteenpäin; se tuottaa valjakkotoverilleen ja ohjastajalle kaikenlaista vaivaa ja pakottaa nämä menemään mielitietyn (παιδικά) luo ja ottamaan puheeksi lemmennautintojen suloisuuden. Nämä kaksi panevat aluksi vastaan",
+     "en": "the horse that is obedient to the charioteer (ἡνίοχος), constrained then as always by a sense of shame (αἰδώς), holds himself back from leaping on the beloved; but the other no longer heeds the charioteer’s goads or whip, but leaps and is carried forward by force, and, giving every kind of trouble to his yoke-mate and the charioteer, he compels them to go toward the boy and to make mention of the delight of sexual pleasures. At first the two pull against him,"
+    },
+    {
+     "id": "254b",
+     "viite": "Phdr. 254b",
+     "alku": "ἀγανακτοῦντε, ὡς δεινὰ καὶ παράνομα ἀναγκαζομένω· τελευτῶντε δέ, ὅταν μηδὲν ᾖ πέρας κακοῦ, πορεύεσθον ἀγομένω, εἴξαντε καὶ ὁμολογήσαντε ποιήσειν τὸ κελευόμενον. καὶ πρὸς αὐτῷ τʼ ἐγένοντο καὶ εἶδον τὴν ὄψιν τὴν τῶν παιδικῶν ἀστράπτουσαν. ἰδόντος δὲ τοῦ ἡνιόχου ἡ μνήμη πρὸς τὴν τοῦ κάλλους φύσιν ἠνέχθη, καὶ πάλιν εἶδεν αὐτὴν μετὰ σωφροσύνης ἐν ἁγνῷ βάθρῳ βεβῶσαν· ἰδοῦσα δὲ ἔδεισέ τε καὶ σεφθεῖσα ἀνέπεσεν ὑπτία, καὶ ἅμα ἠναγκάσθη εἰς",
+     "fi": "suuttuneina siitä, että niitä pakotetaan kauheisiin ja lainvastaisiin tekoihin. Mutta lopulta, kun pahalle ei näy loppua, ne antavat viedä itseään eteenpäin: ne ovat antaneet periksi ja suostuneet tekemään sen, mitä käsketään. Niin ne tulevat hänen luokseen ja näkevät mielitietyn (παιδικά) säihkyvät kasvot. Kun ohjastaja (ἡνίοχος) näkee ne, hänen muistinsa kulkeutuu kauneuden (κάλλος) luontoon ja näkee sen jälleen seisomassa kohtuullisuuden (σωφροσύνη) rinnalla pyhällä jalustalla. Sen nähtyään muisti pelästyy ja kaatuu kunnioituksen valtaamana selälleen, ja samalla sen on pakko",
+     "en": "indignant at being compelled to do terrible and unlawful things; but in the end, when there is no limit to the evil, they go on, being led, having yielded and agreed to do what is bidden. And they come up to him and see the face of the boy, flashing like lightning. And as the charioteer (ἡνίοχος) sees it, his memory is carried to the nature of beauty (κάλλος), and sees it again standing together with self-control (σωφροσύνη) on a holy pedestal; and having seen it, it is afraid, and in reverence falls back supine, and at the same time is compelled to pull the reins"
+    },
+    {
+     "id": "254c",
+     "viite": "Phdr. 254c",
+     "alku": "τοὐπίσω ἑλκύσαι τὰς ἡνίας οὕτω σφόδρα, ὥστʼ ἐπὶ τὰ ἰσχία ἄμφω καθίσαι τὼ ἵππω, τὸν μὲν ἑκόντα διὰ τὸ μὴ ἀντιτείνειν, τὸν δὲ ὑβριστὴν μάλʼ ἄκοντα. ἀπελθόντε δὲ ἀπωτέρω, ὁ μὲν ὑπʼ αἰσχύνης τε καὶ θάμβους ἱδρῶτι πᾶσαν ἔβρεξε τὴν ψυχήν, ὁ δὲ λήξας τῆς ὀδύνης, ἣν ὑπὸ τοῦ χαλινοῦ τε ἔσχεν καὶ τοῦ πτώματος, μόγις ἐξαναπνεύσας ἐλοιδόρησεν ὀργῇ, πολλὰ κακίζων τόν τε ἡνίοχον καὶ τὸν ὁμόζυγα ὡς δειλίᾳ τε καὶ ἀνανδρίᾳ λιπόντε τὴν τάξιν καὶ",
+     "fi": "vetää ohjaksia taaksepäin niin rajusti, että molemmat hevoset painuvat takamuksilleen, toinen vapaaehtoisesti, koska se ei pane vastaan, röyhkeä (ὑβριστής) taas kovin vastahakoisesti. Kun ne ovat vetäytyneet kauemmas, toinen kastelee häpeästä ja hämmästyksestä koko sielun (ψυχή) hiellä, toinen taas, kun kuolainten ja kaatumisen aiheuttama kipu on hellittänyt, puhkeaa töin tuskin henkeä saatuaan vihaisena herjaamaan ja haukkuu kovasti ohjastajaa (ἡνίοχος) ja valjakkotoveriaan siitä, että nämä ovat raukkamaisuuttaan ja miehuuttomuuttaan hylänneet paikkansa rivissä (τάξις) ja",
+     "en": "back so violently that both horses sit down on their haunches, the one willingly, because he does not resist, the wanton one (ὑβριστής) very much against his will. When the two have gone further off, the one drenches the whole soul (ψυχή) with sweat from shame and amazement, while the other, once he has got over the pain that he had from the bit and the fall, has barely recovered his breath when he reviles them in anger, heaping abuse on the charioteer (ἡνίοχος) and his yoke-mate for having, through cowardice and unmanliness, deserted their post and"
+    },
+    {
+     "id": "254d",
+     "viite": "Phdr. 254d",
+     "alku": "ὁμολογίαν· καὶ πάλιν οὐκ ἐθέλοντας προσιέναι ἀναγκάζων μόγις συνεχώρησεν δεομένων εἰς αὖθις ὑπερβαλέσθαι. ἐλθόντος δὲ τοῦ συντεθέντος χρόνου [οὗ] ἀμνημονεῖν προσποιουμένω ἀναμιμνῄσκων, βιαζόμενος, χρεμετίζων, ἕλκων ἠνάγκασεν αὖ προσελθεῖν τοῖς παιδικοῖς ἐπὶ τοὺς αὐτοὺς λόγους, καὶ ἐπειδὴ ἐγγὺς ἦσαν, ἐγκύψας καὶ ἐκτείνας τὴν κέρκον, ἐνδακὼν τὸν χαλινόν, μετʼ ἀναιδείας ἕλκει· ὁ δʼ",
+     "fi": "sopimuksen. Ja kun se taas yrittää pakottaa niitä lähestymään vastoin niiden tahtoa, se suostuu vaivoin, kun ne pyytävät lykkäämään asian toiseen kertaan. Kun sovittu aika tulee, [jonka] nuo kaksi teeskentelevät unohtaneensa, se muistuttaa niitä; se käyttää väkivaltaa, hirnuu ja kiskoo ja pakottaa ne taas lähestymään mielitiettyä (παιδικά) ja esittämään samat ehdotukset. Ja kun ne ovat lähellä, se painaa päänsä alas, ojentaa häntänsä suoraksi, puree kuolaimiin ja kiskoo häpeämättömästi. Mutta",
+     "en": "their agreement. And again he tries to compel them, unwilling as they are, to approach, and barely concedes when they beg to put it off to another time. And when the agreed time has come, [which] the two pretend not to remember, he reminds them; forcing, neighing, dragging, he compels them once more to approach the boy with the same proposals, and when they are near, he lowers his head and stretches out his tail, bites on the bit and drags them on shamelessly. But the"
+    },
+    {
+     "id": "254e",
+     "viite": "Phdr. 254e",
+     "alku": "ἡνίοχος ἔτι μᾶλλον ταὐτὸν πάθος παθών, ὥσπερ ἀπὸ ὕσπληγος ἀναπεσών, ἔτι μᾶλλον τοῦ ὑβριστοῦ ἵππου ἐκ τῶν ὀδόντων βίᾳ ὀπίσω σπάσας τὸν χαλινόν, τήν τε κακηγόρον γλῶτταν καὶ τὰς γνάθους καθῄμαξεν καὶ τὰ σκέλη τε καὶ τὰ ἰσχία πρὸς τὴν γῆν ἐρείσας ὀδύναις ἔδωκεν. ὅταν δὲ ταὐτὸν πολλάκις πάσχων ὁ πονηρὸς τῆς ὕβρεως λήξῃ, ταπεινωθεὶς ἕπεται ἤδη τῇ τοῦ ἡνιόχου προνοίᾳ, καὶ ὅταν ἴδῃ τὸν καλόν, φόβῳ διόλλυται· ὥστε συμβαίνει τότʼ ἤδη τὴν τοῦ ἐραστοῦ ψυχὴν τοῖς παιδικοῖς αἰδουμένην τε καὶ δεδιυῖαν",
+     "fi": "ohjastaja (ἡνίοχος) kokee saman vielä voimakkaammin: hän kavahtaa taaksepäin kuin lähtököydeltä ja nykäisee kuolaimet vielä rajummin väkisin taaksepäin röyhkeän (ὑβριστής) hevosen hampaista, saa sen herjaavan kielen ja leuat verille, painaa sen koivet ja takamuksen maahan ja jättää sen tuskien valtaan. Mutta kun kehno hevonen on kokenut saman monta kertaa ja luopuu röyhkeydestään (ὕβρις), se seuraa vihdoin nöyrtyneenä ohjastajan harkintaa, ja kun se näkee tuon kauniin, se on menehtyä pelkoon. Niin käy, että rakastajan sielu (ψυχή) silloin viimein häveliäänä ja peloissaan mielitiettyään (παιδικά)",
+     "en": "charioteer (ἡνίοχος), experiencing the same feeling even more strongly, falls back as if from the starting-rope, wrenches the bit back even more violently from the teeth of the wanton (ὑβριστής) horse, bloodies his abusive tongue and his jaws, forces his legs and haunches to the ground and gives him over to pains. And when the wicked horse, suffering the same thing many times, ceases from his wantonness (ὕβρις), he is humbled and from then on follows the charioteer’s forethought, and when he sees the beautiful one he is undone by fear; so that then at last it comes about that the lover’s soul (ψυχή), abashed (αἰδεῖσθαι) and afraid before the boy he loves,"
+    }
+   ]
+  },
+  {
+   "luku": "255",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "255a",
+     "viite": "Phdr. 255a",
+     "alku": "ἕπεσθαι. ἅτε οὖν πᾶσαν θεραπείαν ὡς ἰσόθεος θεραπευόμενος οὐχ ὑπὸ σχηματιζομένου τοῦ ἐρῶντος ἀλλʼ ἀληθῶς τοῦτο πεπονθότος, καὶ αὐτὸς ὢν φύσει φίλος τῷ θεραπεύοντι, ἐὰν ἄρα καὶ ἐν τῷ πρόσθεν ὑπὸ συμφοιτητῶν ἤ τινων ἄλλων διαβεβλημένος ᾖ, λεγόντων ὡς αἰσχρὸν ἐρῶντι πλησιάζειν, καὶ διὰ τοῦτο ἀπωθῇ τὸν ἐρῶντα, προϊόντος δὲ ἤδη τοῦ χρόνου ἥ τε ἡλικία καὶ τὸ χρεὼν ἤγαγεν εἰς",
+     "fi": "seuraa. Koska mielitiettyä siis palvellaan kaikin tavoin kuin jumalten vertaista eikä rakastava, joka häntä palvelee, teeskentele vaan on todella kokenut tämän, ja koska hän itsekin on luonnostaan palvelijansa ystävä, niin vaikka hänen koulutoverinsa tai jotkut muut olisivatkin aiemmin panettelullaan kääntäneet hänet rakastavaa vastaan sanomalla, että on häpeällistä olla tekemisissä rakastavan kanssa, ja vaikka hän siksi torjuisi rakastavan, niin ajan kuluessa ikä ja välttämättömyys johdattavat hänet",
+     "en": "follows him. So, since he is served with every kind of service as if he were equal to a god, by a lover who is not pretending but has truly experienced this, and since he is himself by nature friendly to the one who serves him, then even if earlier he has been set against him by schoolfellows or by others who say that it is shameful to associate with a lover (ἐρᾶν), and for that reason repels the lover, yet as time goes on his age and what must be lead him to"
+    },
+    {
+     "id": "255b",
+     "viite": "Phdr. 255b",
+     "alku": "τὸ προσέσθαι αὐτὸν εἰς ὁμιλίαν· οὐ γὰρ δήποτε εἵμαρται κακὸν κακῷ φίλον οὐδʼ ἀγαθὸν μὴ φίλον ἀγαθῷ εἶναι. προσεμένου δὲ καὶ λόγον καὶ ὁμιλίαν δεξαμένου, ἐγγύθεν ἡ εὔνοια γιγνομένη τοῦ ἐρῶντος ἐκπλήττει τὸν ἐρώμενον διαισθανόμενον ὅτι οὐδʼ οἱ σύμπαντες ἄλλοι φίλοι τε καὶ οἰκεῖοι μοῖραν φιλίας οὐδεμίαν παρέχονται πρὸς τὸν ἔνθεον φίλον. ὅταν δὲ χρονίζῃ τοῦτο δρῶν καὶ πλησιάζῃ μετὰ τοῦ ἅπτεσθαι ἔν τε γυμνασίοις καὶ ἐν ταῖς ἄλλαις ὁμιλίαις,",
+     "fi": "päästämään tämän seuraansa. Sillä kohtalo ei ole koskaan säätänyt, että paha olisi pahan ystävä tai ettei hyvä olisi hyvän ystävä. Kun hän on päästänyt rakastavan luokseen ja hyväksynyt tämän puheen ja seuran, rakastavan suopeus (εὔνοια) läheltä koettuna saa rakastetun hämmästyksen valtaan, sillä hän huomaa, etteivät kaikki muut ystävät ja omaiset yhteensäkään tarjoa ystävyyttä, joka olisi mitään jumalan valtaaman ystävän rinnalla. Ja kun rakastava jatkaa tätä pitkään ja on hänen lähellään ja koskettaakin häntä voimistelupaikoilla ja muissa tapaamisissa,",
+     "en": "admit him into his company; for it is surely never fated that bad be friend to bad, nor that good not be friend to good. And once he has admitted him and accepted his conversation and company, the lover’s goodwill (εὔνοια), coming to be close at hand, astounds the beloved, as he perceives that not even all his other friends and relatives together offer any portion of friendship compared with the friend who is possessed by a god. And when the lover continues doing this and comes close, with touching, in the gymnasia and in their other meetings,"
+    },
+    {
+     "id": "255c",
+     "viite": "Phdr. 255c",
+     "alku": "τότʼ ἤδη ἡ τοῦ ῥεύματος ἐκείνου πηγή, ὃν ἵμερον Ζεὺς Γανυμήδους ἐρῶν ὠνόμασε, πολλὴ φερομένη πρὸς τὸν ἐραστήν, ἡ μὲν εἰς αὐτὸν ἔδυ, ἡ δʼ ἀπομεστουμένου ἔξω ἀπορρεῖ· καὶ οἷον πνεῦμα ἤ τις ἠχὼ ἀπὸ λείων τε καὶ στερεῶν ἁλλομένη πάλιν ὅθεν ὡρμήθη φέρεται, οὕτω τὸ τοῦ κάλλους ῥεῦμα πάλιν εἰς τὸν καλὸν διὰ τῶν ὀμμάτων ἰόν, ᾗ πέφυκεν ἐπὶ τὴν ψυχὴν ἰέναι ἀφικόμενον καὶ ἀναπτερῶσαν,",
+     "fi": "silloin lähde, jonka virran Zeus Ganymedesta rakastaessaan nimesi kaihoksi (ἵμερος), tulvii runsaana rakastajaa (ἐραστής) kohti; osa siitä uppoaa häneen, osa taas virtaa ulos, kun hän on täyttynyt ääriään myöten. Ja niin kuin tuuli tai kaiku kimpoaa sileistä ja kovista pinnoista ja palaa sinne, mistä se lähti, niin kauneuden (κάλλος) virta palaa kauniiseen silmien kautta, joita pitkin sen on luontaista kulkea sieluun (ψυχή); perille tultuaan se saa sielun kohottamaan siipiään,",
+     "en": "then at last the spring of that stream which Zeus, in love with Ganymede, named “yearning” (ἵμερος) flows abundantly toward the lover; part of it sinks into him, and part, when he is filled to the brim, flows away outside; and as a breath of wind or an echo, rebounding from smooth and solid things, is carried back to where it started, so the stream of beauty (κάλλος) goes back into the beautiful one through his eyes, the natural route to the soul (ψυχή); and arriving there and setting it aflutter,"
+    },
+    {
+     "id": "255d",
+     "viite": "Phdr. 255d",
+     "alku": "τὰς διόδους τῶν πτερῶν ἄρδει τε καὶ ὥρμησε πτεροφυεῖν τε καὶ τὴν τοῦ ἐρωμένου αὖ ψυχὴν ἔρωτος ἐνέπλησεν. ἐρᾷ μὲν οὖν, ὅτου δὲ ἀπορεῖ· καὶ οὔθʼ ὅτι πέπονθεν οἶδεν οὐδʼ ἔχει φράσαι, ἀλλʼ οἷον ἀπʼ ἄλλου ὀφθαλμίας ἀπολελαυκὼς πρόφασιν εἰπεῖν οὐκ ἔχει, ὥσπερ δὲ ἐν κατόπτρῳ ἐν τῷ ἐρῶντι ἑαυτὸν ὁρῶν λέληθεν. καὶ ὅταν μὲν ἐκεῖνος παρῇ, λήγει κατὰ ταὐτὰ ἐκείνῳ τῆς ὀδύνης, ὅταν δὲ ἀπῇ, κατὰ ταὐτὰ αὖ ποθεῖ καὶ ποθεῖται, εἴδωλον",
+     "fi": "kastelee sulkien (πτερόν) käytävät, saa sulat kasvamaan ja täyttää vuorostaan rakastetun sielun (ψυχή) rakkaudella (ἔρως). Hän siis rakastaa, mutta mitä, siitä hän on ymmällään. Hän ei tiedä, mitä hänelle on tapahtunut, eikä osaa sitä selittää, vaan niin kuin toiselta silmätulehduksen saanut hän ei pysty sanomaan syytä (πρόφασις), eikä hän huomaa, että näkee rakastavassa itsensä kuin peilissä. Kun tämä on läsnä, hänen tuskansa hellittää samoin kuin tämänkin; kun tämä on poissa, hän taas samoin kaipaa ja on kaivattu, sillä hänessä on rakkauden kuva,",
+     "en": "it waters the passages of the feathers (πτερόν) and starts the growing of feathers, and fills the soul (ψυχή) of the beloved in his turn with love (ἔρως). So he is in love, but with what, he is at a loss; he neither knows what has happened to him nor can he explain it, but like someone who has caught an eye disease from another he cannot name the cause (πρόφασις), and it escapes him that he is seeing himself in the lover as in a mirror. And when that one is present, he ceases from his pain just as the other does; and when he is absent, in the same way again he longs and is longed for, having"
+    },
+    {
+     "id": "255e",
+     "viite": "Phdr. 255e",
+     "alku": "ἔρωτος ἀντέρωτα ἔχων· καλεῖ δὲ αὐτὸν καὶ οἴεται οὐκ ἔρωτα ἀλλὰ φιλίαν εἶναι. ἐπιθυμεῖ δὲ ἐκείνῳ παραπλησίως μέν, ἀσθενεστέρως δέ, ὁρᾶν, ἅπτεσθαι, φιλεῖν, συγκατακεῖσθαι· καὶ δή, οἷον εἰκός, ποιεῖ τὸ μετὰ τοῦτο ταχὺ ταῦτα. ἐν οὖν τῇ συγκοιμήσει τοῦ μὲν ἐραστοῦ ὁ ἀκόλαστος ἵππος ἔχει ὅτι λέγῃ πρὸς τὸν ἡνίοχον, καὶ ἀξιοῖ ἀντὶ πολλῶν πόνων",
+     "fi": "vastarakkaus (ἀντέρως). Hän ei kuitenkaan kutsu sitä rakkaudeksi (ἔρως) vaan ystävyydeksi (φιλία) ja uskoo sen olevan sitä. Hän haluaa jokseenkin samoin kuin tuo toinen, joskin heikommin, nähdä, koskettaa, suudella, maata vierellä; ja niin kuin arvata saattaa, pian sen jälkeen hän näin tekeekin. Kun he sitten makaavat yhdessä, rakastajan hillittömällä hevosella on sanottavaa ohjastajalle (ἡνίοχος), ja se vaatii monien vaivojen vastineeksi",
+     "en": "a return-love (ἀντέρως) that is an image of love (ἔρως); but he calls it, and thinks it to be, not love but friendship (φιλία). He desires, much as the other does but more weakly, to see, to touch, to kiss, to lie down with him; and indeed, as is likely, he soon afterwards does these things. So when they are lying together, the lover’s undisciplined horse has something to say to the charioteer (ἡνίοχος), and claims, in return for many toils,"
+    }
+   ]
+  },
+  {
+   "luku": "256",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "256a",
+     "viite": "Phdr. 256a",
+     "alku": "σμικρὰ ἀπολαῦσαι· ὁ δὲ τῶν παιδικῶν ἔχει μὲν οὐδὲν εἰπεῖν, σπαργῶν δὲ καὶ ἀπορῶν περιβάλλει τὸν ἐραστὴν καὶ φιλεῖ, ὡς σφόδρʼ εὔνουν ἀσπαζόμενος, ὅταν τε συγκατακέωνται, οἷός ἐστι μὴ ἂν ἀπαρνηθῆναι τὸ αὑτοῦ μέρος χαρίσασθαι τῷ ἐρῶντι, εἰ δεηθείη τυχεῖν· ὁ δὲ ὁμόζυξ αὖ μετὰ τοῦ ἡνιόχου πρὸς ταῦτα μετʼ αἰδοῦς καὶ λόγου ἀντιτείνει. ἐὰν μὲν δὴ οὖν εἰς τεταγμένην τε δίαιταν καὶ φιλοσοφίαν νικήσῃ τὰ βελτίω τῆς διανοίας ἀγαγόντα, μακάριον μὲν",
+     "fi": "pientä nautintoa. Mielitietyn (παιδικά) hevosella taas ei ole mitään sanottavaa, vaan se syleilee halusta paisuen ja neuvottomana rakastajaa ja suutelee tätä ja hellii näin sitä, jota pitää hyvin suopeana (εὔνους); ja kun he makaavat vierekkäin, se on sellaisessa tilassa, ettei se omasta puolestaan kieltäytyisi tekemästä rakastavalle mieliksi, jos tämä sitä pyytäisi. Mutta valjakkotoveri taas panee yhdessä ohjastajan (ἡνίοχος) kanssa tätä vastaan häveliäisyyden (αἰδώς) ja järkipuheen (λόγος) voimin. Jos nyt mielen (διάνοια) paremmat osat voittavat ja johdattavat heidät säännölliseen elämäntapaan ja filosofiaan (φιλοσοφία),",
+     "en": "a little enjoyment; while the boy’s horse has nothing to say, but swelling and at a loss he embraces the lover and kisses him, welcoming him as someone very well-disposed (εὔνους), and whenever they lie down together, he is such as would not refuse, for his own part, to gratify the lover, if he should ask to obtain it. But the yoke-mate in turn, together with the charioteer (ἡνίοχος), resists this with a sense of shame (αἰδώς) and reason (λόγος). Now if the better parts of the mind prevail and lead them into an ordered way of life and philosophy (φιλοσοφία), blessed"
+    },
+    {
+     "id": "256b",
+     "viite": "Phdr. 256b",
+     "alku": "καὶ ὁμονοητικὸν τὸν ἐνθάδε βίον διάγουσιν, ἐγκρατεῖς αὑτῶν καὶ κόσμιοι ὄντες, δουλωσάμενοι μὲν ᾧ κακία ψυχῆς ἐνεγίγνετο, ἐλευθερώσαντες δὲ ᾧ ἀρετή· τελευτήσαντες δὲ δὴ ὑπόπτεροι καὶ ἐλαφροὶ γεγονότες τῶν τριῶν παλαισμάτων τῶν ὡς ἀληθῶς Ὀλυμπιακῶν ἓν νενικήκασιν, οὗ μεῖζον ἀγαθὸν οὔτε σωφροσύνη ἀνθρωπίνη οὔτε θεία μανία δυνατὴ πορίσαι ἀνθρώπῳ. ἐὰν δὲ δὴ διαίτῃ φορτικωτέρᾳ τε καὶ",
+     "fi": "he viettävät täkäläisen elämänsä autuaina ja yksimielisinä, itsensä herroina (ἐγκρατής) ja säädyllisinä, orjuutettuaan sen, mistä sieluun (ψυχή) syntyi huonoutta, ja vapautettuaan sen, mistä hyvettä (ἀρετή). Ja kun he kuolevat, he ovat tulleet siivekkäiksi ja keveiksi ja voittaneet yhden kolmesta todella olympialaisesta painierästä; tätä suurempaa hyvää ei inhimillinen kohtuullisuus (σωφροσύνη) eikä jumalallinen hulluus (μανία) pysty ihmiselle hankkimaan. Mutta jos he elävät karkeampaa",
+     "en": "and harmonious is the life they lead here, being masters of themselves (ἐγκρατής) and orderly, having enslaved that by which badness of soul (ψυχή) was arising and set free that by which virtue (ἀρετή) arose; and when they have died, having become winged and light, they have won one of the three truly Olympic wrestling bouts, and neither human self-control (σωφροσύνη) nor divine madness (μανία) can provide a human being with a greater good than this. But if they adopt a way of life that is coarser and"
+    },
+    {
+     "id": "256c",
+     "viite": "Phdr. 256c",
+     "alku": "ἀφιλοσόφῳ, φιλοτίμῳ δὲ χρήσωνται, τάχʼ ἄν που ἐν μέθαις ἤ τινι ἄλλῃ ἀμελείᾳ τὼ ἀκολάστω αὐτοῖν ὑποζυγίω λαβόντε τὰς ψυχὰς ἀφρούρους, συναγαγόντε εἰς ταὐτόν, τὴν ὑπὸ τῶν πολλῶν μακαριστὴν αἵρεσιν εἱλέσθην τε καὶ διεπραξάσθην· καὶ διαπραξαμένω τὸ λοιπὸν ἤδη χρῶνται μὲν αὐτῇ, σπανίᾳ δέ, ἅτε οὐ πάσῃ δεδογμένα τῇ διανοίᾳ πράττοντες. φίλω μὲν οὖν καὶ τούτω, ἧττον δὲ ἐκείνων, ἀλλήλοιν",
+     "fi": "ja filosofiaa vailla olevaa mutta kunnianhimoista (φιλότιμος) elämää, niin ehkäpä joskus juovuksissa tai muuna huolimattomuuden (ἀμέλεια) hetkenä heidän kaksi hillitöntä vetojuhtaansa yllättävät sielut (ψυχή) vartioimattomina, vievät ne yhteen ja tekevät sen valinnan, jota suuri joukko pitää autuaana, ja toteuttavat sen. Ja sen kerran toteutettuaan he turvautuvat siihen vastedeskin, joskin harvoin, koska he tekevät sellaista, mitä koko mieli (διάνοια) ei ole hyväksynyt. Nämäkin kaksi elävät siis toistensa ystävinä, joskin vähemmässä määrin kuin nuo toiset,",
+     "en": "without philosophy, though honour-loving (φιλότιμος), then perhaps, in drunkenness or in some other moment of negligence (ἀμέλεια), the two undisciplined yoke-animals of the pair catch their souls (ψυχή) off guard, bring them together to the same place, and make the choice that the many deem blessed, and carry it through; and having carried it through, from then on they resort to it, but rarely, since they are doing things not approved by the whole mind. These two also, then, though less than the others, live as friends to each other"
+    },
+    {
+     "id": "256d",
+     "viite": "Phdr. 256d",
+     "alku": "διά τε τοῦ ἔρωτος καὶ ἔξω γενομένω διάγουσι, πίστεις τὰς μεγίστας ἡγουμένω ἀλλήλοιν δεδωκέναι τε καὶ δεδέχθαι, ἃς οὐ θεμιτὸν εἶναι λύσαντας εἰς ἔχθραν ποτὲ ἐλθεῖν. ἐν δὲ τῇ τελευτῇ ἄπτεροι μέν, ὡρμηκότες δὲ πτεροῦσθαι ἐκβαίνουσι τοῦ σώματος, ὥστε οὐ σμικρὸν ἆθλον τῆς ἐρωτικῆς μανίας φέρονται· εἰς γὰρ σκότον καὶ τὴν ὑπὸ γῆς πορείαν οὐ νόμος ἐστὶν ἔτι ἐλθεῖν τοῖς κατηργμένοις ἤδη τῆς ὑπουρανίου πορείας, ἀλλὰ φανὸν βίον διάγοντας εὐδαιμονεῖν",
+     "fi": "sekä rakkautensa (ἔρως) aikana että siitä päästyään, sillä he katsovat antaneensa toisilleen ja saaneensa toisiltaan suurimmat vakuudet, eikä niitä ole lupa rikkoa ja ajautua koskaan vihollisuuteen. Kuollessaan he lähtevät ruumiista siivettöminä, mutta siipien kasvun alkuun päässeinä, joten he saavat rakkauden hulluudesta (μανία) palkinnon, joka ei ole vähäinen. Sillä laki (νόμος) ei salli, että ne, jotka ovat jo aloittaneet taivaanalaisen vaelluksen, joutuisivat enää pimeyteen ja maanalaiselle vaellukselle, vaan säätää, että he elävät valoisaa elämää ja ovat onnellisia",
+     "en": "both during their love (ἔρως) and when they have passed beyond it, believing that they have given each other and received from each other the greatest pledges, which it is not right ever to break and so come into enmity. And at their end they leave the body wingless, but having started to grow wings, so that they carry off no small prize for their erotic madness (μανία); for it is not the law (νόμος) that those who have already begun the journey beneath heaven should go any more into darkness and the journey beneath the earth, but that they should live a bright life and be happy"
+    },
+    {
+     "id": "256e",
+     "viite": "Phdr. 256e",
+     "alku": "μετʼ ἀλλήλων πορευομένους, καὶ ὁμοπτέρους ἔρωτος χάριν, ὅταν γένωνται, γενέσθαι. ¶ ταῦτα τοσαῦτα, ὦ παῖ, καὶ θεῖα οὕτω σοι δωρήσεται ἡ παρʼ ἐραστοῦ φιλία· ἡ δὲ ἀπὸ τοῦ μὴ ἐρῶντος οἰκειότης, σωφροσύνῃ θνητῇ κεκραμένη, θνητά τε καὶ φειδωλὰ οἰκονομοῦσα, ἀνελευθερίαν ὑπὸ πλήθους ἐπαινουμένην ὡς ἀρετὴν",
+     "fi": "kulkiessaan yhdessä ja että he saavat rakkautensa (ἔρως) ansiosta samanlaiset siivet, kun he siivet saavat.\nNäin suuria ja näin jumalallisia lahjoja, poika, sinulle antaa rakastajan ystävyys. Sen sijaan läheinen suhde sellaiseen, joka ei rakasta, on laimennettu kuolevaisella kohtuullisuudella (σωφροσύνη) ja jakelee kuolevaista ja niukkaa antia; ja koska se synnyttää halpamaisuutta, jota väkijoukko kiittää hyveeksi (ἀρετή),",
+     "en": "travelling with one another, and, when they become winged, become alike in plumage thanks to their love (ἔρως).\nThese things, boy, so great and so divine, friendship from a lover will give you; but the intimacy that comes from one who is not in love, diluted with mortal self-control (σωφροσύνη) and dispensing (οἰκονομεῖν) mortal and niggardly things, having begotten in the dear soul an illiberality praised by the multitude as virtue (ἀρετή),"
+    }
+   ]
+  },
+  {
+   "luku": "257",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "257a",
+     "viite": "Phdr. 257a",
+     "alku": "τῇ φίλῃ ψυχῇ ἐντεκοῦσα, ἐννέα χιλιάδας ἐτῶν περὶ γῆν κυλινδουμένην αὐτὴν καὶ ὑπὸ γῆς ἄνουν παρέξει. ¶ αὕτη σοι, ὦ φίλε Ἔρως, εἰς ἡμετέραν δύναμιν ὅτι καλλίστη καὶ ἀρίστη δέδοταί τε καὶ ἐκτέτεισται παλινῳδία, τά τε ἄλλα καὶ τοῖς ὀνόμασιν ἠναγκασμένη ποιητικοῖς τισιν διὰ Φαῖδρον εἰρῆσθαι. ἀλλὰ τῶν προτέρων τε συγγνώμην καὶ τῶνδε χάριν ἔχων, εὐμενὴς καὶ ἵλεως τὴν ἐρωτικήν μοι τέχνην ἣν ἔδωκας μήτε ἀφέλῃ μήτε πηρώσῃς διʼ ὀργήν, δίδου τʼ ἔτι μᾶλλον ἢ νῦν παρὰ τοῖς καλοῖς τίμιον εἶναι.",
+     "fi": "rakkaaseen sieluun (ψυχή), se saa tämän kieriskelemään yhdeksäntuhatta vuotta maan ympärillä ja maan alla vailla järkeä.\nTämä, rakas Eros, on sinulle annettu ja täysin maksettu peruutuslaulu (παλινῳδία), niin kaunis ja hyvä kuin voimamme sallivat; sen oli Faidroksen vuoksi pakko olla muutenkin ja varsinkin sanoiltaan jokseenkin runollinen. Anna kuitenkin anteeksi aiempi ja ole tästä mielissäsi; ole hyväntahtoinen ja armollinen äläkä vihassa ota minulta pois äläkä runtele sitä rakkauden taitoa (τέχνη), jonka minulle annoit, vaan suo, että kauniit arvostavat minua vielä enemmän kuin nyt.",
+     "en": "will cause that soul (ψυχή) to roll around the earth and beneath the earth for nine thousand years, without intelligence.\nThis, dear Love (Ἔρως), is the finest and best palinode that lay in our power, given to you and paid in full, compelled as it was, in other respects and especially in its wording, to be put somewhat poetically because of Phaedrus. But granting pardon for what came before and favour for this, be kind and gracious: do not in anger take away or maim the art (τέχνη) of love that you gave me, and grant that I be held in honour among the beautiful even more than now."
+    },
+    {
+     "id": "257b",
+     "viite": "Phdr. 257b",
+     "alku": "ἐν τῷ πρόσθεν δʼ εἴ τι λόγῳ σοι ἀπηχὲς εἴπομεν Φαῖδρός τε καὶ ἐγώ, Λυσίαν τὸν τοῦ λόγου πατέρα αἰτιώμενος παῦε τῶν τοιούτων λόγων, ἐπὶ φιλοσοφίαν δέ, ὥσπερ ἁδελφὸς αὐτοῦ Πολέμαρχος τέτραπται, τρέψον, ἵνα καὶ ὁ ἐραστὴς ὅδε αὐτοῦ μηκέτι ἐπαμφοτερίζῃ καθάπερ νῦν, ἀλλʼ ἁπλῶς πρὸς ἔρωτα μετὰ φιλοσόφων λόγων τὸν βίον ποιῆται. ¶ ΦΑΙ. συνεύχομαί σοι, ὦ Σώκρατες, εἴπερ ἄμεινον ταῦθʼ",
+     "fi": "Ja jos Faidros ja minä sanoimme aiemmin puheessa jotakin, mikä särähti korvaasi, pidä siihen syypäänä Lysiasta, sen puheen isää, ja saa hänet lopettamaan tuollaiset puheet. Käännä hänet filosofiaan (φιλοσοφία), niin kuin hänen veljensä Polemarkhos on kääntynyt, jotta tämä hänen rakastajansakaan ei enää horjuisi kahtaalle niin kuin nyt, vaan omistaisi elämänsä varauksetta rakkaudelle (ἔρως) filosofisten puheiden parissa.\nFaidros: Yhdyn rukoukseesi, Sokrates: jos tämä kerran on meille parempi,",
+     "en": "And if in what went before Phaedrus and I said anything in our speech that jarred on you, blame Lysias, the father of the speech, and make him cease from such speeches; turn him toward philosophy (φιλοσοφία), as his brother Polemarchus has been turned, so that this lover of his here may no longer waver between two sides as he does now, but may direct his life simply toward love (ἔρως) accompanied by philosophical discourse.\nPhaedrus: I join you in praying, Socrates, that if indeed this is better"
+    },
+    {
+     "id": "257c",
+     "viite": "Phdr. 257c",
+     "alku": "ἡμῖν εἶναι, ταῦτα γίγνεσθαι. τὸν λόγον δέ σου πάλαι θαυμάσας ἔχω, ὅσῳ καλλίω τοῦ προτέρου ἀπηργάσω· ὥστε ὀκνῶ μή μοι ὁ Λυσίας ταπεινὸς φανῇ, ἐὰν ἄρα καὶ ἐθελήσῃ πρὸς αὐτὸν ἄλλον ἀντιπαρατεῖναι. καὶ γάρ τις αὐτόν, ὦ θαυμάσιε, ἔναγχος τῶν πολιτικῶν τοῦτʼ αὐτὸ λοιδορῶν ὠνείδιζε, καὶ διὰ πάσης τῆς λοιδορίας ἐκάλει λογογράφον· τάχʼ οὖν ἂν ὑπὸ φιλοτιμίας ἐπίσχοι ἡμῖν ἂν τοῦ γράφειν. ¶ ΣΩ. γελοῖόν γʼ, ὦ νεανία, τὸ δόγμα λέγεις, καὶ τοῦ",
+     "fi": "niin tapahtukoon näin. Puhettasi olen jo pitkään ihaillut, niin paljon kauniimman sait siitä aikaan kuin edellisestä. Siksi pelkään, että Lysias näyttää minusta vaatimattomalta, jos hän ylipäätään on halukas (ἐθέλειν) asettamaan sen rinnalle toisen puheen. Äskettäin näet, sinä ihmeellinen mies, eräs valtiomiehistä moitti häntä herjaten juuri tästä ja kutsui häntä koko herjauksensa ajan puheidenkirjoittajaksi (λογογράφος). Ehkä saamme siis nähdä, että hän kunnianhimosta (φιλοτιμία) lakkaa kirjoittamasta.\nSokrates: Naurettavan ajatuksen esität, nuori mies, ja",
+     "en": "for us, it may come about. As for your speech, I have long been marvelling at how much more beautiful you made it than the earlier one; so that I am afraid Lysias may appear a poor thing to me, if indeed he is even willing to set another speech against it. For just recently, you wonderful man, one of the politicians was abusing him and reproaching him with this very thing, and throughout the whole of his abuse kept calling him a speechwriter; so perhaps out of love of honour (φιλοτιμία) he may refrain from writing for us.\nSocrates: That is a ridiculous notion, young man, and you are quite"
+    },
+    {
+     "id": "257d",
+     "viite": "Phdr. 257d",
+     "alku": "ἑταίρου συχνὸν διαμαρτάνεις, εἰ αὐτὸν οὕτως ἡγῇ τινα ψοφοδεᾶ. ἴσως δὲ καὶ τὸν λοιδορούμενον αὐτῷ οἴει ὀνειδίζοντα λέγειν ἃ ἔλεγεν. ¶ ΦΑΙ. ἐφαίνετο γάρ, ὦ Σώκρατες· καὶ σύνοισθά που καὶ αὐτὸς ὅτι οἱ μέγιστον δυνάμενοί τε καὶ σεμνότατοι ἐν ταῖς πόλεσιν αἰσχύνονται λόγους τε γράφειν καὶ καταλείπειν συγγράμματα ἑαυτῶν, δόξαν φοβούμενοι τοῦ ἔπειτα χρόνου, μὴ σοφισταὶ καλῶνται. ¶ ΣΩ. γλυκὺς ἀγκών, ὦ Φαῖδρε, λέληθέν σε ὅτι ἀπὸ τοῦ",
+     "fi": "erehdyt toveristasi pahasti, jos luulet häntä noin säikyksi. Mutta ehkä uskot myös, että hänen herjaajansa tarkoitti moitteeksi sen, mitä sanoi.\nFaidros: Siltä se näytti, Sokrates. Ja tiedäthän itsekin, että kaupunkien (πόλις) vaikutusvaltaisimmat ja arvostetuimmat miehet häpeävät kirjoittaa puheita ja jättää jälkeensä omia kirjoituksiaan, koska pelkäävät jälkimaailman käsitystä (δόξα), sitä, että heitä kutsuttaisiin sofisteiksi.\nSokrates: ”Suloinen mutka”, Faidros – sinulta on jäänyt huomaamatta, että se on saanut nimensä",
+     "en": "mistaken about your companion, if you think him someone so frightened by noise. But perhaps you also think that the man who was abusing him meant what he said as a reproach.\nPhaedrus: He appeared to, Socrates; and you yourself surely know as well that those who have the greatest power and are most revered in the cities are ashamed to write speeches and to leave behind writings of their own, fearing the opinion (δόξα) of later time, lest they be called sophists.\nSocrates: “Sweet bend”, Phaedrus: it has escaped you that it was named from the"
+    },
+    {
+     "id": "257e",
+     "viite": "Phdr. 257e",
+     "alku": "μακροῦ ἀγκῶνος τοῦ κατὰ Νεῖλον ἐκλήθη· καὶ πρὸς τῷ ἀγκῶνι λανθάνει σε ὅτι οἱ μέγιστον φρονοῦντες τῶν πολιτικῶν μάλιστα ἐρῶσι λογογραφίας τε καὶ καταλείψεως συγγραμμάτων, οἵ γε καὶ ἐπειδάν τινα γράφωσι λόγον, οὕτως ἀγαπῶσι τοὺς ἐπαινέτας, ὥστε προσπαραγράφουσι πρώτους οἳ ἂν ἑκασταχοῦ ἐπαινῶσιν αὐτούς. ¶ ΦΑΙ. πῶς λέγεις τοῦτο; οὐ γὰρ μανθάνω.",
+     "fi": "Niilin pitkästä mutkasta. Ja mutkan lisäksi sinulta jää huomaamatta, että ne valtiomiehet, joilla on suurimmat luulot itsestään, rakastavat (ἐρᾶν) eniten puheiden kirjoittamista ja kirjoitusten jälkeensä jättämistä. Hehän pitävät aina jonkin puheen kirjoittaessaan kiittäjiään niin rakkaina, että kirjoittavat alkuun lisäksi niiden nimet, jotka heitä kulloinkin kiittävät.\nFaidros: Mitä tarkoitat tällä? En ymmärrä.",
+     "en": "long bend on the Nile; and besides the bend, it escapes you that the politicians who think most highly of themselves are most in love (ἐρᾶν) with speechwriting and with leaving writings behind, seeing that, whenever they write a speech, they are so fond of those who praise it that they add at the head the names of those who praise them on each occasion.\nPhaedrus: What do you mean by that? I do not understand."
+    }
+   ]
+  }
+ ]
+}

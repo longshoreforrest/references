@@ -1,0 +1,170 @@
+{
+ "teos": "aristoteles/metafysiikka",
+ "nimi": {
+  "alku": "Τὰ μετὰ τὰ φυσικά",
+  "la": "Metaphysica",
+  "fi": "Metafysiikka",
+  "en": "Metaphysics",
+  "lyhenne": "Arist. Metaph.",
+  "lyhenne_fi": "Met."
+ },
+ "tekijä": {
+  "alku": "Ἀριστοτέλης",
+  "la": "Aristoteles",
+  "fi": "Aristoteles",
+  "en": "Aristotle"
+ },
+ "alkukieli": "grc",
+ "lisenssi": "CC BY-SA 4.0",
+ "lähde": {
+  "editio": {
+   "nimi": "Aristotle's Metaphysics",
+   "toimittaja": "William David Ross",
+   "kustantaja": "Clarendon Press",
+   "paikka": "Oxford",
+   "vuosi": "1924",
+   "sarja": "Oxford Classical Texts",
+   "nide": "1-2"
+  },
+  "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/7d430e754771db61a4ae6dc3e79965bf937623e9/data/tlg0086/tlg025/tlg0086.tlg025.perseus-grc2.xml",
+  "repo": "PerseusDL/canonical-greekLit",
+  "commit": "7d430e754771db61a4ae6dc3e79965bf937623e9",
+  "polku": "data/tlg0086/tlg025/tlg0086.tlg025.perseus-grc2.xml",
+  "urn": "urn:cts:greekLit:tlg0086.tlg025.perseus-grc2",
+  "haettu": "2026-12-23",
+  "lisenssi": "CC-BY-SA-4.0",
+  "sha256": "81df0f59585259ea5f5312b4e4540e7b64e659b04614e5c32187420b90ecd528"
+ },
+ "luvut": [
+  {
+   "luku": "1.1",
+   "otsikko": {},
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "980a21",
+     "viite": "Metaph. 980a21",
+     "alku": "πάντες ἄνθρωποι τοῦ εἰδέναι ὀρέγονται φύσει. σημεῖον δʼ ἡ τῶν αἰσθήσεων ἀγάπησις· καὶ γὰρ χωρὶς τῆς χρείας ἀγαπῶνται διʼ αὑτάς, καὶ μάλιστα τῶν ἄλλων ἡ διὰ τῶν ὀμμάτων.",
+     "fi": "Kaikki ihmiset tavoittelevat luonnostaan tietämistä (εἰδέναι). Merkki (σημεῖον) tästä on mieltymys aisteihin (αἴσθησις): niistä näet pidetään hyödystä riippumattakin niiden itsensä vuoksi, ja kaikista eniten siitä, joka toimii silmien kautta.",
+     "en": "All human beings by nature reach out for knowing (εἰδέναι). A sign (σημεῖον) of this is the fondness for the senses (αἴσθησις); for even apart from their usefulness they are loved for themselves, and more than the others the one that works through the eyes."
+    },
+    {
+     "id": "980a25",
+     "viite": "Metaph. 980a25",
+     "alku": "οὐ γὰρ μόνον ἵνα πράττωμεν ἀλλὰ καὶ μηθὲν μέλλοντες πράττειν τὸ ὁρᾶν αἱρούμεθα ἀντὶ πάντων ὡς εἰπεῖν τῶν ἄλλων. αἴτιον δʼ ὅτι μάλιστα ποιεῖ γνωρίζειν ἡμᾶς αὕτη τῶν αἰσθήσεων καὶ πολλὰς δηλοῖ διαφοράς.",
+     "fi": "Pidämme näet näkemistä niin sanoakseni kaikkea muuta parempana, emme vain toimiaksemme vaan silloinkin, kun emme aio tehdä mitään. Syy (αἴτιον) on se, että aisteista (αἴσθησις) juuri tämä saa meidät eniten tuntemaan asioita ja tuo ilmi monia eroja.",
+     "en": "For not only in order to act, but even when we are not going to do anything, we choose seeing in preference to, so to speak, everything else. The cause (αἴτιον) is that this one, most of all the senses (αἴσθησις), makes us come to know things and reveals many differences."
+    },
+    {
+     "id": "980b21",
+     "viite": "Metaph. 980b21–980b25",
+     "alku": "φύσει μὲν οὖν αἴσθησιν ἔχοντα γίγνεται τὰ ζῷα, ἐκ δὲ ταύτης τοῖς μὲν αὐτῶν οὐκ ἐγγίγνεται μνήμη, τοῖς δʼ ἐγγίγνεται. καὶ διὰ τοῦτο ταῦτα φρονιμώτερα καὶ μαθητικώτερα τῶν μὴ δυναμένων μνημονεύειν ἐστί, φρόνιμα μὲν ἄνευ τοῦ μανθάνειν ὅσα μὴ δύναται τῶν ψόφων ἀκούειν (οἷον μέλιττα κἂν εἴ τι τοιοῦτον ἄλλο γένος ζῴων ἔστι), μανθάνει δʼ ὅσα πρὸς τῇ μνήμῃ καὶ ταύτην ἔχει τὴν αἴσθησιν.",
+     "fi": "Eläimet siis syntyvät luonnostaan aistimiskykyisinä (αἴσθησις), mutta toisille niistä aistimisesta ei synny muistia (μνήμη), toisille syntyy. Siksi jälkimmäiset ovat älykkäämpiä (φρόνιμος) ja oppivaisempia kuin ne, jotka eivät kykene muistamaan. Älykkäitä mutta vailla oppimista ovat ne, jotka eivät pysty kuulemaan ääniä (esimerkiksi mehiläinen ja mikä muu sellainen eläinlaji lieneekin), kun taas oppimaan pystyvät ne, joilla on muistin lisäksi tämäkin aisti.",
+     "en": "By nature, then, animals are born having sense-perception (αἴσθησις), and from this memory (μνήμη) does not arise in some of them, while in others it does. And because of this the latter are more intelligent (φρόνιμος) and better at learning than those that cannot remember: intelligent without learning are all those that cannot hear sounds (such as the bee, and any other such kind of animal there may be), while all those learn that, in addition to memory, have this sense too."
+    },
+    {
+     "id": "981a1",
+     "viite": "Metaph. 981a1",
+     "alku": "τὰ μὲν οὖν ἄλλα ταῖς φαντασίαις ζῇ καὶ ταῖς μνήμαις, ἐμπειρίας δὲ μετέχει μικρόν· τὸ δὲ τῶν ἀνθρώπων γένος καὶ τέχνῃ καὶ λογισμοῖς. γίγνεται δʼ ἐκ τῆς μνήμης ἐμπειρία τοῖς ἀνθρώποις· αἱ γὰρ πολλαὶ μνῆμαι τοῦ αὐτοῦ πράγματος μιᾶς ἐμπειρίας δύναμιν ἀποτελοῦσιν. καὶ δοκεῖ σχεδὸν ἐπιστήμῃ καὶ τέχνῃ ὅμοιον εἶναι καὶ ἐμπειρία, ἀποβαίνει δʼ ἐπιστήμη καὶ τέχνη διὰ τῆς ἐμπειρίας τοῖς ἀνθρώποις·",
+     "fi": "Muut eläimet elävät siis mielikuvien (φαντασία) ja muistojen (μνήμη) varassa, ja kokemuksesta (ἐμπειρία) niillä on vain vähän osaa; ihmissuku taas elää myös taidon (τέχνη) ja päättelyn varassa. Ihmisille kokemus syntyy muistista: monet muistot samasta asiasta tuottavat näet lopulta yhden kokemuksen voiman. Kokemus näyttääkin olevan lähes samanlaista kuin tieto (ἐπιστήμη) ja taito, mutta ihmiset saavuttavat tiedon ja taidon kokemuksen kautta;",
+     "en": "The other animals, then, live by appearances (φαντασία) and memories, and have only a small share of experience (ἐμπειρία); but the human race lives also by art (τέχνη) and reasonings. Experience arises for human beings from memory (μνήμη); for the many memories of the same thing bring about the force of a single experience. And experience seems to be something nearly like knowledge (ἐπιστήμη) and art, but knowledge and art come to human beings through experience;"
+    },
+    {
+     "id": "981a5",
+     "viite": "Metaph. 981a5",
+     "alku": "ἡ μὲν γὰρ ἐμπειρία τέχνην ἐποίησεν, ὡς φησὶ Πῶλος, ἡ δʼ ἀπειρία τύχην. γίγνεται δὲ τέχνη ὅταν ἐκ πολλῶν τῆς ἐμπειρίας ἐννοημάτων μία καθόλου γένηται περὶ τῶν ὁμοίων ὑπόληψις.",
+     "fi": "kokemus (ἐμπειρία) näet loi taidon (τέχνη), kuten Polos sanoo, kokemattomuus (ἀπειρία) taas sattuman (τύχη). Taito syntyy, kun monista kokemuksen tuottamista ajatuksista muodostuu yksi yleinen (καθόλου) käsitys (ὑπόληψις) samankaltaisista tapauksista.",
+     "en": "for experience (ἐμπειρία) produced art (τέχνη), as Polus says, and inexperience chance. Art arises whenever, from many notions gained by experience, a single universal judgment (ὑπόληψις) about similar things comes to be."
+    },
+    {
+     "id": "981a10",
+     "viite": "Metaph. 981a10–981a15",
+     "alku": "τὸ μὲν γὰρ ἔχειν ὑπόληψιν ὅτι Καλλίᾳ κάμνοντι τηνδὶ τὴν νόσον τοδὶ συνήνεγκε καὶ Σωκράτει καὶ καθʼ ἕκαστον οὕτω πολλοῖς, ἐμπειρίας ἐστίν· τὸ δʼ ὅτι πᾶσι τοῖς τοιοῖσδε κατʼ εἶδος ἓν ἀφορισθεῖσι, κάμνουσι τηνδὶ τὴν νόσον, συνήνεγκεν, οἷον τοῖς φλεγματώδεσιν ἢ χολώδεσι [ἢ] πυρέττουσι καύσῳ, τέχνης.—πρὸς μὲν οὖν τὸ πράττειν ἐμπειρία τέχνης οὐδὲν δοκεῖ διαφέρειν, ἀλλὰ καὶ μᾶλλον ἐπιτυγχάνουσιν οἱ ἔμπειροι τῶν ἄνευ τῆς ἐμπειρίας λόγον ἐχόντων (αἴτιον δʼ ὅτι ἡ μὲν ἐμπειρία τῶν καθʼ ἕκαστόν ἐστι γνῶσις ἡ δὲ τέχνη τῶν καθόλου, αἱ δὲ πράξεις καὶ αἱ γενέσεις πᾶσαι περὶ τὸ καθʼ ἕκαστόν εἰσιν·",
+     "fi": "Kun näet on käsitys, että tätä tautia sairastavaa Kalliasta auttoi tämä keino ja samoin Sokratesta ja monia yksitellen, se kuuluu kokemukseen (ἐμπειρία); mutta käsitys, että se auttoi kaikkia tietynlaisia, yhdeksi lajiksi (εἶδος) rajattuja ihmisiä, jotka sairastivat tätä tautia, esimerkiksi limaisia tai sappisia [tai] polttokuumeessa olevia, kuuluu taitoon (τέχνη). — Toiminnan kannalta kokemus ei näytä eroavan taidosta mitenkään; kokeneet päinvastoin onnistuvat paremmin kuin ne, joilla on selitys (λόγος) mutta ei kokemusta (syy (αἴτιον) on se, että kokemus on yksittäisen (καθ' ἕκαστον) tuntemista, taito taas yleisen (καθόλου), ja kaikki toiminta ja kaikki syntyminen koskee yksittäistä;",
+     "en": "For to have a judgment that this benefited Callias when he was sick with this disease, and Socrates, and likewise many individually, belongs to experience (ἐμπειρία); but to judge that it benefited all persons of such a sort, marked off as one in kind (εἶδος), when they were sick with this disease — for instance the phlegmatic or the bilious [or] those burning with fever — belongs to art (τέχνη).—With regard to acting, then, experience seems to differ in no way from art; rather, the experienced even hit the mark more than those who have the account (λόγος) without experience (the cause (αἴτιον) is that experience is knowledge of particulars and art of universals, and actions and comings-to-be are all concerned with the particular;"
+    },
+    {
+     "id": "981a20",
+     "viite": "Metaph. 981a20",
+     "alku": "οὐ γὰρ ἄνθρωπον ὑγιάζει ὁ ἰατρεύων ἀλλʼ ἢ κατὰ συμβεβηκός, ἀλλὰ Καλλίαν ἢ Σωκράτην ἢ τῶν ἄλλων τινὰ τῶν οὕτω λεγομένων ᾧ συμβέβηκεν ἀνθρώπῳ εἶναι·",
+     "fi": "lääkäri ei näet tee terveeksi ihmistä muuten kuin satunnaisessa mielessä (κατὰ συμβεβηκός), vaan Kalliaan tai Sokrateen tai jonkun muun näin nimetyn, joka sattuu olemaan ihminen;",
+     "en": "for the one who treats does not make a human being healthy, except incidentally, but Callias or Socrates or some other of those so called, who happens to be a human being;"
+    },
+    {
+     "id": "981a25",
+     "viite": "Metaph. 981a25",
+     "alku": "ἐὰν οὖν ἄνευ τῆς ἐμπειρίας ἔχῃ τις τὸν λόγον, καὶ τὸ καθόλου μὲν γνωρίζῃ τὸ δʼ ἐν τούτῳ καθʼ ἕκαστον ἀγνοῇ, πολλάκις διαμαρτήσεται τῆς θεραπείας· θεραπευτὸν γὰρ τὸ καθʼ ἕκαστον)· ἀλλʼ ὅμως τό γε εἰδέναι καὶ τὸ ἐπαΐειν τῇ τέχνῃ τῆς ἐμπειρίας ὑπάρχειν οἰόμεθα μᾶλλον, καὶ σοφωτέρους τοὺς τεχνίτας τῶν ἐμπείρων ὑπολαμβάνομεν, ὡς κατὰ τὸ εἰδέναι μᾶλλον ἀκολουθοῦσαν τὴν σοφίαν πᾶσι·",
+     "fi": "jos siis jollakulla on selitys (λόγος) ilman kokemusta (ἐμπειρία) ja hän tuntee yleisen mutta ei tunne siihen sisältyvää yksittäistä, hän erehtyy usein hoidossa, sillä hoidettava on yksittäinen). Silti katsomme, että tietäminen (εἰδέναι) ja asiantuntemus kuuluvat pikemmin taitoon (τέχνη) kuin kokemukseen, ja pidämme taidon haltijoita viisaampina (σοφός) kuin kokeneita, siinä käsityksessä, että viisaus (σοφία) seuraa kaikilla pikemmin tietämistä;",
+     "en": "if, then, someone has the account (λόγος) without experience (ἐμπειρία), and knows the universal but is ignorant of the particular within it, he will often go wrong in the treatment; for it is the particular that is to be treated); but nevertheless we think that knowing (εἰδέναι) and understanding belong to art (τέχνη) more than to experience, and we take those who have the art to be wiser than the experienced, on the ground that wisdom (σοφία) attends everyone rather in accordance with knowing;"
+    },
+    {
+     "id": "981a30",
+     "viite": "Metaph. 981a30",
+     "alku": "τοῦτο δʼ ὅτι οἱ μὲν τὴν αἰτίαν ἴσασιν οἱ δʼ οὔ. οἱ μὲν γὰρ ἔμπειροι τὸ ὅτι μὲν ἴσασι, διότι δʼ οὐκ ἴσασιν· οἱ δὲ τὸ διότι καὶ τὴν αἰτίαν γνωρίζουσιν.",
+     "fi": "ja tämä johtuu siitä, että toiset tuntevat syyn (αἰτία), toiset eivät. Kokeneet näet tietävät, että jokin on niin (τὸ ὅτι), mutta eivät tiedä, miksi (διότι); toiset taas tuntevat sen, miksi on niin (τὸ διότι), eli syyn.",
+     "en": "and this is because the former know the cause (αἰτία) and the latter do not. For the experienced know the that (τὸ ὅτι) but do not know the why (διότι); whereas the others know the why and the cause."
+    },
+    {
+     "id": "981b1",
+     "viite": "Metaph. 981b1–981b5",
+     "alku": "διὸ καὶ τοὺς ἀρχιτέκτονας περὶ ἕκαστον τιμιωτέρους καὶ μᾶλλον εἰδέναι νομίζομεν τῶν χειροτεχνῶν καὶ σοφωτέρους, ὅτι τὰς αἰτίας τῶν ποιουμένων ἴσασιν (τοὺς δʼ, ὥσπερ καὶ τῶν ἀψύχων ἔνια ποιεῖ μέν, οὐκ εἰδότα δὲ ποιεῖ ἃ ποιεῖ, οἷον καίει τὸ πῦρ—τὰ μὲν οὖν ἄψυχα φύσει τινὶ ποιεῖν τούτων ἕκαστον τοὺς δὲ χειροτέχνας διʼ ἔθος), ὡς οὐ κατὰ τὸ πρακτικοὺς εἶναι σοφωτέρους ὄντας ἀλλὰ κατὰ τὸ λόγον ἔχειν αὐτοὺς καὶ τὰς αἰτίας γνωρίζειν.",
+     "fi": "Siksi pidämme myös työnjohtajia (ἀρχιτέκτων) kullakin alalla arvostetumpina kuin käsityöläisiä (χειροτέχνης) ja katsomme heidän tietävän enemmän ja olevan viisaampia (σοφός), koska he tuntevat sen syyt (αἰτία), mitä tehdään (käsityöläiset taas ovat kuin jotkin elottomat (ἄψυχος) oliot, jotka kyllä tekevät jotakin mutta tekevät tekemänsä tietämättä, niin kuin tuli polttaa; elottomat tosin tekevät kutakin näistä jonkinlaisen luontonsa vaikutuksesta, käsityöläiset taas tottumuksesta (ἔθος)). Katsomme siis, etteivät he ole viisaampia siksi, että kykenevät toimimaan, vaan siksi, että heillä itsellään on selitys (λόγος) ja he tuntevat syyt.",
+     "en": "That is also why we consider the master-craftsmen (ἀρχιτέκτων) in each field to be more honourable and to know more than the manual workers (χειροτέχνης), and to be wiser, because they know the causes (αἰτία) of the things that are done (while the latter, just as some lifeless things also do, act, but act without knowing what they do, as fire burns — the lifeless things, then, do each of these things by a certain nature, and the manual workers through habit (ἔθος)), on the ground that they are wiser not by virtue of being able to act but by virtue of having the account (λόγος) themselves and knowing the causes."
+    },
+    {
+     "id": "981b10",
+     "viite": "Metaph. 981b10",
+     "alku": "ὅλως τε σημεῖον τοῦ εἰδότος καὶ μὴ εἰδότος τὸ δύνασθαι διδάσκειν ἐστίν, καὶ διὰ τοῦτο τὴν τέχνην τῆς ἐμπειρίας ἡγούμεθα μᾶλλον ἐπιστήμην εἶναι· δύνανται γάρ, οἱ δὲ οὐ δύνανται διδάσκειν. ἔτι δὲ τῶν αἰσθήσεων οὐδεμίαν ἡγούμεθα εἶναι σοφίαν·",
+     "fi": "Ylipäätään merkki (σημεῖον), joka erottaa tietävän tietämättömästä, on kyky opettaa, ja siksi katsomme, että taito (τέχνη) on enemmän tietoa (ἐπιστήμη) kuin kokemus (ἐμπειρία): edelliset näet pystyvät opettamaan, jälkimmäiset eivät pysty. Emme myöskään pidä mitään aisteista (αἴσθησις) viisautena (σοφία),",
+     "en": "And in general a sign (σημεῖον) of the one who knows and the one who does not know is the ability to teach, and for this reason we hold that art (τέχνη) is knowledge (ἐπιστήμη) more than experience (ἐμπειρία) is; for the former can teach, and the latter cannot. Further, we hold none of the senses (αἴσθησις) to be wisdom (σοφία);"
+    },
+    {
+     "id": "981b15",
+     "viite": "Metaph. 981b15",
+     "alku": "καίτοι κυριώταταί γʼ εἰσὶν αὗται τῶν καθʼ ἕκαστα γνώσεις· ἀλλʼ οὐ λέγουσι τὸ διὰ τί περὶ οὐδενός, οἷον διὰ τί θερμὸν τὸ πῦρ, ἀλλὰ μόνον ὅτι θερμόν. τὸ μὲν οὖν πρῶτον εἰκὸς τὸν ὁποιανοῦν εὑρόντα τέχνην παρὰ τὰς κοινὰς αἰσθήσεις θαυμάζεσθαι ὑπὸ τῶν ἀνθρώπων μὴ μόνον διὰ τὸ χρήσιμον εἶναί τι τῶν εὑρεθέντων ἀλλʼ ὡς σοφὸν καὶ διαφέροντα τῶν ἄλλων·",
+     "fi": "vaikka juuri ne ovat ratkaisevin tapa tuntea yksittäiset asiat; ne eivät kuitenkaan kerro mistään, miksi (τὸ διὰ τί), esimerkiksi miksi tuli on kuumaa, vaan ainoastaan, että se on kuumaa. On siis todennäköistä (εἰκός), että aluksi ihmiset ihailivat sitä, joka keksi minkä tahansa taidon (τέχνη), joka ylitti kaikille yhteiset aistihavainnot (αἴσθησις), eivät ainoastaan siksi, että jokin keksitystä oli hyödyllistä, vaan viisaana (σοφός) ja muista erottuvana;",
+     "en": "and yet these are the most authoritative kinds of knowledge of particulars; but they do not tell the why (τὸ διὰ τί) about anything — for instance why fire is hot — but only that it is hot. At first, then, it is probable (εἰκός) that the one who discovered any art (τέχνη) whatever beyond the common perceptions (αἴσθησις) was admired by people, not only because something among the things discovered was useful, but as wise (σοφός) and superior to the rest;"
+    },
+    {
+     "id": "981b20",
+     "viite": "Metaph. 981b20",
+     "alku": "πλειόνων δʼ εὑρισκομένων τεχνῶν καὶ τῶν μὲν πρὸς τἀναγκαῖα τῶν δὲ πρὸς διαγωγὴν οὐσῶν, ἀεὶ σοφωτέρους τοὺς τοιούτους ἐκείνων ὑπολαμβάνεσθαι διὰ τὸ μὴ πρὸς χρῆσιν εἶναι τὰς ἐπιστήμας αὐτῶν.",
+     "fi": "ja kun taitoja (τέχνη) keksittiin lisää, toisia välttämättömiin tarpeisiin ja toisia ajanvietteeksi (διαγωγή), jälkimmäisten keksijöitä pidettiin aina viisaampina (σοφός) kuin edellisten, koska heidän tiedonalansa (ἐπιστήμη) eivät tähdänneet hyötyyn.",
+     "en": "and that, as more arts (τέχνη) were discovered, some directed to the necessities and others to the passing of one's time, such men as these last were always taken to be wiser than those others, because their sciences (ἐπιστήμη) were not directed to use."
+    },
+    {
+     "id": "981b25",
+     "viite": "Metaph. 981b25",
+     "alku": "ὅθεν ἤδη πάντων τῶν τοιούτων κατεσκευασμένων αἱ μὴ πρὸς ἡδονὴν μηδὲ πρὸς τἀναγκαῖα τῶν ἐπιστημῶν εὑρέθησαν, καὶ πρῶτον ἐν τούτοις τοῖς τόποις οὗ πρῶτον ἐσχόλασαν· διὸ περὶ Αἴγυπτον αἱ μαθηματικαὶ πρῶτον τέχναι συνέστησαν, ἐκεῖ γὰρ ἀφείθη σχολάζειν τὸ τῶν ἱερέων ἔθνος.",
+     "fi": "Niinpä kun kaikki tällaiset taidot oli jo saatu aikaan, keksittiin ne tiedonalat (ἐπιστήμη), jotka eivät tähtää mielihyvään eivätkä välttämättömiin tarpeisiin, ja ensiksi niillä seuduilla, joilla ihmisillä ensiksi oli joutilasta aikaa (σχολάζειν). Siksi matemaattiset taidot (τέχνη) muodostuivat ensiksi Egyptissä, sillä siellä pappien säädyn sallittiin elää joutilaana.",
+     "en": "Hence, when all such things had already been established, those of the sciences (ἐπιστήμη) that are directed neither to pleasure nor to the necessities were discovered, and first in those places where people first had leisure; which is why the mathematical arts (τέχνη) were first formed in the region of Egypt, for there the priestly caste was allowed to be at leisure."
+    },
+    {
+     "id": "981b30",
+     "viite": "Metaph. 981b30",
+     "alku": "εἴρηται μὲν οὖν ἐν τοῖς ἠθικοῖς τίς διαφορὰ τέχνης καὶ ἐπιστήμης καὶ τῶν ἄλλων τῶν ὁμογενῶν· οὗ δʼ ἕνεκα νῦν ποιούμεθα τὸν λόγον τοῦτʼ ἐστίν, ὅτι τὴν ὀνομαζομένην σοφίαν περὶ τὰ πρῶτα αἴτια καὶ τὰς ἀρχὰς ὑπολαμβάνουσι πάντες· ὥστε, καθάπερ εἴρηται πρότερον, ὁ μὲν ἔμπειρος τῶν ὁποιανοῦν ἐχόντων αἴσθησιν εἶναι δοκεῖ σοφώτερος, ὁ δὲ τεχνίτης τῶν ἐμπείρων, χειροτέχνου δὲ ἀρχιτέκτων, αἱ δὲ θεωρητικαὶ τῶν ποιητικῶν μᾶλλον.",
+     "fi": "Etiikassa on sanottu, mikä ero on taidolla (τέχνη), tiedolla (ἐπιστήμη) ja muilla samansukuisilla. Syy siihen, että nyt käsittelemme asiaa, on kuitenkin se, että kaikki käsittävät viisaudeksi (σοφία) kutsutun koskevan ensimmäisiä syitä (αἴτιον) ja alkuperusteita (ἀρχή). Niinpä, kuten aiemmin sanottiin, kokenut (ἔμπειρος) näyttää olevan viisaampi kuin ne, joilla on mikä tahansa aistimiskyky, taidon haltija (τεχνίτης) viisaampi kuin kokeneet, työnjohtaja (ἀρχιτέκτων) viisaampi kuin käsityöläinen (χειροτέχνης), ja teoreettiset (θεωρητικός) tiedonalat ovat viisautta enemmän kuin tuottavat (ποιητικός).",
+     "en": "Now it has been said in the Ethics what the difference is between art (τέχνη) and knowledge (ἐπιστήμη) and the other things of the same genus; but that for the sake of which we are now making our argument is this: that all take what is called wisdom (σοφία) to be concerned with the first causes and the principles (ἀρχή); so that, as was said before, the experienced person seems to be wiser than those who have any sense-perception whatever, the one who has the art wiser than the experienced, the master-craftsman (ἀρχιτέκτων) than the manual worker (χειροτέχνης), and the theoretical sciences more so than the productive."
+    },
+    {
+     "id": "982a1",
+     "viite": "Metaph. 982a1",
+     "alku": "ὅτι μὲν οὖν ἡ σοφία περί τινας ἀρχὰς καὶ αἰτίας ἐστὶν ἐπιστήμη, δῆλον.",
+     "fi": "On siis selvää, että viisaus (σοφία) on tietoa (ἐπιστήμη) joistakin alkuperusteista (ἀρχή) ja syistä (αἰτία).",
+     "en": "That wisdom (σοφία), then, is knowledge (ἐπιστήμη) concerning certain principles (ἀρχή) and causes (αἰτία) is clear."
+    }
+   ]
+  }
+ ]
+}

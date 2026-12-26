@@ -1,0 +1,159 @@
+{
+ "teos": "ovidius/muodonmuutoksia",
+ "nimi": {
+  "alku": "Metamorphoses",
+  "la": "Metamorphoses",
+  "fi": "Muodonmuutoksia",
+  "en": "Metamorphoses",
+  "lyhenne": "Ov. Met.",
+  "lyhenne_fi": "Ov. Met."
+ },
+ "tekijä": {
+  "alku": "Publius Ovidius Naso",
+  "la": "Publius Ovidius Naso",
+  "fi": "Ovidius",
+  "en": "Ovid"
+ },
+ "alkukieli": "lat",
+ "lisenssi": "CC BY-SA 4.0",
+ "lähde": {
+  "editio": {
+   "nimi": "Die Metamorphosen des P. Ovidius Naso",
+   "toimittaja": "Hugo Magnus",
+   "kustantaja": "F.A. Perthes",
+   "paikka": "Gotha",
+   "vuosi": "1892",
+   "sarja": "ei tiedossa",
+   "nide": "1-3"
+  },
+  "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/ef6463e8d3297c8e5ff55558013eea8b51ea6132/data/phi0959/phi006/phi0959.phi006.perseus-lat2.xml",
+  "repo": "PerseusDL/canonical-latinLit",
+  "commit": "ef6463e8d3297c8e5ff55558013eea8b51ea6132",
+  "polku": "data/phi0959/phi006/phi0959.phi006.perseus-lat2.xml",
+  "urn": "urn:cts:latinLit:phi0959.phi006.perseus-lat2",
+  "haettu": "2026-12-23",
+  "lisenssi": "CC-BY-SA-4.0",
+  "sha256": "8719b7d375018d4f519561287badb7bc55de57341c136e6ff4c3141bad45d407"
+ },
+ "luvut": [
+  {
+   "luku": "11",
+   "otsikko": {
+    "fi": "Midas ja Keyks",
+    "en": "Midas and Ceyx"
+   },
+   "käännös": {
+    "fi": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    },
+    "en": {
+     "päivä": "2026-12-23",
+     "versio": 2,
+     "tila": "tarkistettu"
+    }
+   },
+   "kohdat": [
+    {
+     "id": "11.83",
+     "viite": "Met. 11.83–88",
+     "alku": "robora sunt umeri, porrectaque bracchia veros / esse putes ramos, et non fallere putando. / ¶ Nec satis hoc Baccho est: ipsos quoque deserit agros / cumque choro meliore sui vineta Timoli / Pactolonque petit, quamvis non aureus illo / tempore nec caris erat invidiosus harenis.",
+     "fi": "olkapäät ovat tammea, ja ojennettuja käsivarsia luulisi oikeiksi oksiksi, eikä niin luullessaan erehtyisi. Eikä tämä riitä Bacchukselle: hän jättää koko seudunkin ja lähtee paremman seurueen kanssa oman Tmoloksensa viinitarhoille ja Paktolokselle, vaikka se ei tuohon aikaan ollut kultainen eikä kadehdittu kallisarvoisen hiekkansa vuoksi.",
+     "en": "her shoulders are oak, and her outstretched arms you would think were real branches—and you would not be mistaken in thinking so.\n\nNor is this enough for Bacchus: he abandons the very fields as well, and with a better band of followers makes for the vineyards of his own Timolus and for the Pactolus, although it was not golden at that time, nor envied for its precious sands."
+    },
+    {
+     "id": "11.89",
+     "viite": "Met. 11.89–96",
+     "alku": "Hunc adsueta cohors satyri bacchaeque frequentant, / at Silenus abest: titubantem annisque meroque / ruricolae cepere Phryges vinctumque coronis / ad regem duxere Midan, cui Thracius Orpheus / orgia tradiderat cum Cecropio Eumolpo. / Quem simul agnovit socium comitemque sacrorum, / hospitis adventu festum genialiter egit / per bis quinque dies et iunctas ordine noctes.",
+     "fi": "Hänen ympärillään parveilee tuttu joukko, satyyrit ja bakkhantit, mutta Silenos puuttuu: fryygialaiset maalaiset olivat ottaneet hänet kiinni, kun hän hoiperteli vuosien ja viinin painosta, ja vieneet hänet seppelein sidottuna kuningas Midaan luo, jolle traakialainen Orfeus ja kekropialainen Eumolpos olivat opettaneet salaiset menot. Heti kun Midas tunnisti hänet pyhien menojen toveriksi ja kumppaniksi, hän vietti vieraan tulon kunniaksi iloista juhlaa kahdesti viisi päivää ja niihin järjestyksessä liittyvät yöt.",
+     "en": "Him his accustomed troop, satyrs and bacchants, attend in throngs, but Silenus is missing: as he staggered with years and wine, Phrygian country folk caught him and led him, bound with garlands, to King Midas, to whom Thracian Orpheus had handed down the secret rites, together with Cecropian Eumolpus. As soon as Midas recognised him as an associate and companion in the sacred rites, he held a merry festival for the arrival of his guest, for twice five days and the nights joined to them in succession."
+    },
+    {
+     "id": "11.97",
+     "viite": "Met. 11.97–105",
+     "alku": "Et iam stellarum sublime coegerat agmen / Lucifer undecimus, Lydos cum laetus in agros / rex venit et iuveni Silenum reddit alumno. / ¶ Huic deus optandi gratum, sed inutile, fecit / muneris arbitrium, gaudens altore recepto. / Ille male usurus donis ait “effice, quidquid / corpore contigero fulvum vertatur in aurum.” / Adnuit optatis nocituraque munera solvit / Liber, et indoluit, quod non meliora petisset.",
+     "fi": "Jo yhdestoista Lucifer oli ajanut tähtien korkean joukon taivaalta, kun kuningas saapuu iloisena Lydian maille ja palauttaa Silenoksen tämän nuorelle kasvatille. Jumala, iloisena siitä, että oli saanut kasvattajansa takaisin, antoi hänelle vallan toivoa lahjan, mieluisan mutta hyödyttömän vallan. Midas, joka oli käyttävä lahjansa huonosti, sanoo: ”Tee niin, että kaikki, mihin ruumiillani kosken, muuttuu kellanhohtoiseksi kullaksi.” Liber suostui toiveeseen ja antoi lahjan, josta koituisi vahinkoa, ja oli pahoillaan, ettei Midas ollut pyytänyt parempaa.",
+     "en": "And now the eleventh Lucifer had driven off the lofty host of the stars, when the king comes joyfully into the Lydian fields and restores Silenus to his young foster-son.\n\nTo him the god, glad to have his foster-father back, gave the free choice of a gift to wish for—welcome, but useless. He, who was going to make bad use of the gift, says: “Bring it about that whatever I touch with my body is turned into tawny gold.” Liber assented to his wish and paid out the gift that would do him harm, and was grieved that he had not asked for something better."
+    },
+    {
+     "id": "11.106",
+     "viite": "Met. 11.106–115",
+     "alku": "Laetus abit gaudetque malo Berecyntius heros / pollicitique fidem tangendo singula temptat / Vixque sibi credens non alta fronde virentem / ilice detraxit virgam: virga aurea facta est. / Tollit humo saxum: saxum quoque palluit auro. / Contigit et glaebam: contactu glaeba potenti / massa fit. Arentes Cereris decerpsit aristas: / aurea messis erat. Demptum tenet arbore pomum: / Hesperidas donasse putes. Si postibus altis / admovit digitos, postes radiare videntur.",
+     "fi": "Berekyntoksen sankari lähtee iloisena ja riemuitsee onnettomuudestaan, ja hän koettelee lupauksen pitävyyttä koskettelemalla esineitä yksi kerrallaan. Tuskin itseään uskoen hän taittoi matalasta rautatammesta lehtevänä vihertävän oksan: oksasta tuli kultainen. Hän nostaa maasta kiven: kivikin kalpeni kullaksi. Hän koski myös multakokkareeseen: voimallisesta kosketuksesta kokkareesta tulee kultaharkko. Hän poimi Cereksen kuivia tähkiä: sato oli kultainen. Hän pitää kädessään puusta otettua hedelmää: luulisi Hesperidien lahjoittaneen sen. Jos hän vei sormensa korkeisiin ovenpieliin, ovenpielet näyttävät säteilevän.",
+     "en": "The Berecyntian hero goes away happy and rejoices in his misfortune, and tests the truth of the promise by touching one thing after another. Scarcely believing himself, he pulled down from a low holm-oak a twig green with leaves: the twig became gold. He lifts a stone from the ground: the stone too grew pale with gold. He touched a clod as well: at the powerful touch the clod becomes a lump of metal. He plucked dry ears of Ceres’ grain: the harvest was golden. He holds an apple taken from a tree: you would think the Hesperides had given it. If he put his fingers to the tall doorposts, the doorposts are seen to shine."
+    },
+    {
+     "id": "11.116",
+     "viite": "Met. 11.116–124",
+     "alku": "Ille etiam liquidis palmas ubi laverat undis, / unda fluens palmis Danaen eludere posset. / Vix spes ipse suas animo capit aurea fingens / omnia. Gaudenti mensas posuere ministri / exstructas dapibus nec tostae frugis egentes. / ¶ Tum vero, sive ille sua Cerealia dextra / munera contigerat, Cerealia dona rigebant, / sive dapes avido convellere dente parabat, / lammina fulva dapes admoto dente premebat.",
+     "fi": "Kun hän vielä oli pessyt kätensä kirkkaassa vedessä, käsistä valuva vesi olisi voinut pettää Danaen. Hän itse tuskin mahduttaa toiveitaan mieleensä kuvitellessaan kaiken kultaiseksi. Hänen riemuitessaan palvelijat kattoivat pöydät, jotka oli lastattu herkuilla ja joilta ei puuttunut paahdettua viljaa. Mutta silloin, jos hän oli koskenut oikealla kädellään Cereksen antimiin, Cereksen lahjat jäykistyivät; jos hän taas valmistautui raastamaan ruokaa ahnain hampain, kellanhohtoinen metallilevy peitti ruoan heti, kun hammas siihen osui.",
+     "en": "Even when he had washed his hands in clear water, the water flowing from his hands could have deceived Danaë. He himself can scarcely contain his hopes in his mind, picturing everything as golden. As he rejoiced, his servants set before him tables heaped with dishes and not lacking in baked grain.\n\nBut then, if he had touched the gifts of Ceres with his right hand, Ceres’ gifts grew stiff; or if he made ready to tear the food with greedy teeth, a tawny sheet of metal covered the food as his teeth came near."
+    },
+    {
+     "id": "11.125",
+     "viite": "Met. 11.125–133",
+     "alku": "Miscuerat puris auctorem muneris undis: / fusile per rictus aurum fluitare videres. / ¶ Attonitus novitate mali, divesque miserque, / effugere optat opes et, quae modo voverat, odit. / Copia nulla famem relevat; sitis arida guttur / urit, et inviso meritus torquetur ab auro / Ad caelumque manus et splendida bracchia tollens / “da veniam, Lenaee pater! peccavimus,” inquit, / “sed miserere, precor, speciosoque eripe damno.”",
+     "fi": "Hän oli sekoittanut lahjan antajaa puhtaaseen veteen: olisit nähnyt sulan kullan virtaavan hänen ammottavan suunsa läpi. Tyrmistyneenä onnettomuuden outoudesta, rikkaana ja kurjana, hän toivoo pääsevänsä pakoon rikkauksiaan ja vihaa sitä, mitä äsken oli toivonut. Mikään yltäkylläisyys ei lievitä nälkää; kuiva jano polttaa kurkkua, ja vihattu kulta kiduttaa häntä ansaitusti. Hän kohottaa kätensä ja kiiltävät käsivartensa taivasta kohti ja sanoo: ”Anna anteeksi, isä Lenaeus! Olen tehnyt väärin, mutta armahda, rukoilen, ja tempaa minut pois tästä loisteliaasta turmiosta.”",
+     "en": "He had mixed the author of his gift with pure water: you could have seen molten gold flowing through his open jaws.\n\nStunned by the strangeness of his misfortune, both rich and wretched, he longs to escape his wealth and hates what he had just now prayed for. No abundance relieves his hunger; parching thirst burns his throat, and he is deservedly tortured by the hated gold. Lifting his hands and gleaming arms to heaven, he says: “Grant pardon, father Lenaeus! I have sinned; but have pity, I pray, and rescue me from this fair-seeming ruin.”"
+    },
+    {
+     "id": "11.134",
+     "viite": "Met. 11.134–143",
+     "alku": "Mite deum numen: Bacchus peccasse fatentem / restituit factique fide data munera solvit / “Neve male optato maneas circumlitus auro, / vade” ait “ad magnis vicinum Sardibus amnem / perque iugum ripae labentibus obvius undis / carpe viam, donec venias ad fluminis ortus, / spumigeroque tuum fonti, qua plurimus exit, / subde caput corpusque simul, simul elue crimen.” / ¶ Rex iussae succedit aquae: vis aurea tinxit / flumen et humano de corpore cessit in amnem.",
+     "fi": "Jumalten mahti on lempeä: Bacchus palautti ennalleen miehen, joka tunnusti tehneensä väärin, ⟦?: ja purki lahjan, jonka oli antanut lupauksensa täyttäen | ja purki antamansa lahjan osoitukseksi siitä, että niin oli tapahtunut⟧. ”Ja jottet jäisi huonosti toivomasi kullan peittoon, mene”, hän sanoo, ”joelle, joka on lähellä suurta Sardesta, ja kulje rannan harjannetta pitkin alas liukuvaa vettä vastaan, kunnes tulet joen alkulähteille; työnnä pääsi ja samalla ruumiisi vaahtoavan lähteen alle siinä, missä se purkautuu runsaimpana, ja huuhdo samalla pois rikkomuksesi.” Kuningas astuu veden alle, kuten käskettiin: kullan voima värjäsi joen ja siirtyi ihmisruumiista virtaan.",
+     "en": "Gentle is the divine power of the gods: Bacchus restored him as he confessed his fault, and cancelled the gift he had given ⟦?: in keeping his promise | as proof of the deed⟧. “And so that you may not remain coated in the gold you so badly wished for,” he says, “go to the river that neighbours great Sardis, and make your way along the ridge of the bank, against the gliding waters, until you come to the river’s source; and under the foaming spring, where it comes out most abundantly, plunge your head and your body at the same time, and at the same time wash away your offence.”\n\nThe king goes under the water as he was told: the golden power tinged the river and passed from the human body into the stream."
+    },
+    {
+     "id": "11.144",
+     "viite": "Met. 11.144–152",
+     "alku": "Nunc quoque iam veteris percepto semine venae / arva rigent auro madidis pallentia glaebis. / ¶ Ille, perosus opes, silvas et rura colebat / Panaque montanis habitantem semper in antris. / Pingue sed ingenium mansit, nocituraque, ut ante, / rursus erant domino stultae praecordia mentis. / Nam freta prospiciens late riget arduus alto / Tmolus in adscensu, clivoque extensus utroque / Sardibus hinc, illinc parvis finitur Hypaepis.",
+     "fi": "Vielä nytkin pellot, jotka ovat saaneet tuon jo vanhan suonen siemenen, ovat kullasta kovia ja kalpeita, ja niiden kokkareet ovat sen kostuttamia. Midas, joka nyt inhosi rikkauksia, viihtyi metsissä ja maaseudulla ja palvoi Pania, joka asuu aina vuorten luolissa. Mutta hän pysyi hidasälyisenä, ja hänen typerä mielensä oli jälleen, kuten ennenkin, koituva omistajansa vahingoksi. Sillä kauas merelle katsoen kohoaa jyrkkänä ja jäykkänä korkearinteinen Tmolos; se levittäytyy kummallekin rinteelleen ja päättyy toisaalla Sardeeseen, toisaalla pieneen Hypaipaan.",
+     "en": "Even now, having received the seed of the by now ancient vein, the fields are stiff with gold, pale in their sodden clods.\n\nHe, loathing wealth, devoted himself to the woods and the countryside and to Pan, who always dwells in mountain caves. But his wits remained dull, and his foolish mind was once again, as before, going to do harm to its owner. For Tmolus, looking far out over the sea, stands stiff and steep with its lofty ascent, and, stretching out on either slope, ends on one side at Sardis, on the other at little Hypaepa."
+    },
+    {
+     "id": "11.153",
+     "viite": "Met. 11.153–159",
+     "alku": "Pan ibi dum teneris iactat sua carmina nymphis / et leve cerata modulatur harundine carmen, / ausus Apollineos prae se contemnere cantus, / iudice sub Tmolo certamen venit ad impar. / ¶ Monte suo senior iudex consedit et aures / liberat arboribus: quercu coma caerula tantum / cingitur, et pendent circum cava tempora glandes.",
+     "fi": "Kun Pan siellä kerskuu lauluillaan hennoille nymfeille ja soittaa kevyttä sävelmää vahalla liitetyllä ruokopillillä, hän rohkeni väheksyä Apollon laulua omansa rinnalla ja joutui epätasaväkiseen kilpaan, jossa tuomarina oli Tmolos. Vanha tuomari istuutui omalle vuorelleen ja vapauttaa korvansa puista: hänen tummansinisiä hiuksiaan ympäröi vain tammi, ja terhot riippuvat hänen kuoppaisten ohimojensa ympärillä.",
+     "en": "There, while Pan shows off his songs to the tender nymphs and plays a light tune on his wax-joined reed, having dared to belittle Apollo’s music in comparison with his own, he came to an unequal contest with Tmolus as judge.\n\nThe aged judge took his seat on his own mountain and frees his ears of trees: his dark-blue hair is wreathed only with oak, and acorns hang around his hollow temples."
+    },
+    {
+     "id": "11.160",
+     "viite": "Met. 11.160–168",
+     "alku": "Isque deum pecoris spectans “in indice” dixit / “nulla mora est.” Calamis agrestibus insonat ille / barbaricoque Midan (aderat nam forte canenti) / carmine delenit. Post hunc sacer ora retorsit / Tmolus ad os Phoebi: vultum sua silva secuta est. / Ille caput flavum lauro Parnaside vinctus / verrit humum Tyrio saturata murice palla, / instrictamque fidem gemmis et dentibus Indis / sustinet a laeva; tenuit manus altera plectrum.",
+     "fi": "Hän katsoi karjan jumalaa ja sanoi: ”Tuomari ei viivytä.” Pan puhaltaa maalaispilleihinsä ja lumoaa barbaarisella sävelmällään Midaan (tämä sattui näet olemaan paikalla hänen soittaessaan). Hänen jälkeensä pyhä Tmolos käänsi kasvonsa Foiboksen kasvoja kohti: hänen metsänsä seurasi katsetta. Foibos, vaalea pää Parnassoksen laakerilla sidottuna, lakaisee maata Tyroksen purppuralla kyllästetyllä viitallaan ja kannattelee vasemmalla kädellään lyyraa, johon on upotettu jalokiviä ja intialaista norsunluuta; toinen käsi piti plektraa.",
+     "en": "And he, looking at the god of the flocks, said: “On the judge’s part there is no delay.” The other sounds his rustic pipes and with his barbarous song charms Midas (for he happened to be at hand as he played). After him the sacred Tmolus turned his face towards the face of Phoebus: his forest followed his gaze. Phoebus, his golden head bound with laurel of Parnassus, sweeps the ground with a mantle steeped in Tyrian purple, and holds up on his left a lyre inlaid with gems and Indian ivory; his other hand held the plectrum."
+    },
+    {
+     "id": "11.169",
+     "viite": "Met. 11.169–171",
+     "alku": "Artificis status ipse fuit. Tum stamina docto / pollice sollicitat, quorum dulcedine captus / Pana iubet Tmolus citharae submittere cannas.",
+     "fi": "Jo asento oli taiturin. Sitten hän näppäilee kieliä taitavalla peukalollaan, ja niiden suloisuuden valtaamana Tmolos käskee Pania alistamaan ruokopillinsä kitharalle.",
+     "en": "His very stance was that of an artist. Then he stirs the strings with skilled thumb, and Tmolus, captivated by their sweetness, orders Pan to lower his reeds before the lyre."
+    },
+    {
+     "id": "11.172",
+     "viite": "Met. 11.172–181",
+     "alku": "Iudicium sanctique placet sententia montis / omnibus, arguitur tamen atque iniusta vocatur / unius sermone Midae; nec Delius aures / humanam stolidas patitur retinere figuram, / sed trahit in spatium villisque albentibus implet / instabilesque imas facit et dat posse moveri, / cetera sunt hominis: partem damnatur in unam / induiturque aures lente gradientis aselli. / ¶ Ille quidem celare cupit, turpisque pudore / tempora purpureis temptat velare tiaris.",
+     "fi": "Pyhän vuoren tuomio ja ratkaisu miellyttää kaikkia; sitä kuitenkin arvostelee ja sanoo epäoikeudenmukaiseksi yksin Midas puheillaan. Eikä Deloksen jumala siedä, että tyhmät korvat säilyttävät ihmisen muodon, vaan venyttää ne pitkiksi, täyttää ne vaalealla karvalla, tekee ne tyvestään horjuviksi ja antaa niille kyvyn liikkua. Muu on ihmisen: tuomio kohdistuu yhteen ainoaan ruumiinosaan, ja hän saa ylleen hitaasti astelevan aasin korvat. Hän tosin haluaa salata ne ja yrittää rumentuneena ja häpeissään peittää ohimonsa purppuraisella tiaralla.",
+     "en": "The judgment and verdict of the sacred mountain pleases everyone; yet it is challenged and called unjust by the talk of Midas alone. And the Delian god does not allow such stupid ears to keep their human shape, but draws them out in length and fills them with whitish shaggy hair, and makes them unsteady at the base and gives them the power to move. The rest is human: he is condemned in one part only, and puts on the ears of the slow-stepping ass.\n\nHe, of course, wants to hide it, and, disfigured and ashamed, tries to veil his temples with a purple turban."
+    },
+    {
+     "id": "11.182",
+     "viite": "Met. 11.182–189",
+     "alku": "Sed solitus longos ferro resecare capillos / viderat hoc famulus. Qui cum nec prodere visum / dedecus auderet, cupiens efferre sub auras, / nec posset reticere tamen, secedit humumque / effodit et, domini quales adspexerit aures, / voce refert parva terraeque inmurmurat haustae, / indiciumque suae vocis tellure regesta / obruit et scrobibus tacitus discedit opertis.",
+     "fi": "Mutta palvelija, jolla oli tapana leikata hänen pitkät hiuksensa terällä, oli nähnyt tämän. Kun hän ei uskaltanut paljastaa näkemäänsä häpeää, vaikka halusi tuoda sen julki, eikä kuitenkaan pystynyt vaikenemaan, hän vetäytyy syrjään, kaivaa maahan kuopan ja kertoo hiljaisella äänellä, millaiset korvat oli nähnyt isännällään, ja kuiskaa sen kaivettuun maahan; sitten hän hautaa sanojensa todisteen luomalla mullan takaisin ja poistuu vaiti, kun kuoppa on peitetty.",
+     "en": "But the servant who used to trim his long hair with the blade had seen it. Since he did not dare to reveal the disgrace he had seen, though eager to bring it out into the open air, and yet could not keep silent, he goes off by himself and digs a hole in the ground, and what kind of ears he has seen on his master he reports in a low voice and murmurs into the scooped-out earth; then he buries the evidence of his voice by throwing the soil back, and with the pit covered over goes away in silence."
+    },
+    {
+     "id": "11.190",
+     "viite": "Met. 11.190–198",
+     "alku": "Creber harundinibus tremulis ibi surgere lucus / coepit et, ut primum pleno maturuit anno, / prodidit agricolam: leni nam motus ab austro / obruta verba refert dominique coarguit aures. / ¶ Ultus abit Tmolo liquidumque per aera vectus / angustum citra pontum Nepheleidos Helles / Laomedonteis Latoius adstitit arvis. / Dextera Sigei, Rhoetei laeva profundi / ara Panomphaeo vetus est sacrata Tonanti.",
+     "fi": "Sille paikalle alkoi kohota tiheä lehto huojuvia ruokoja, ja heti kun se oli täyden vuoden kuluttua kypsynyt, se kavalsi kylväjänsä: lempeän etelätuulen liikuttamana se näet toistaa haudatut sanat ja paljastaa isännän korvat. Kostettuaan Latonan poika lähtee Tmolokselta, kulkee kirkkaan ilman halki ja pysähtyy Laomedonin maille, tälle puolen Nefelen tyttären Hellen kapeaa merta. Sigeionin oikealla ja syvän Rhoiteionin vasemmalla puolella on vanha alttari, joka on pyhitetty Jylisijä Panomfaiokselle.",
+     "en": "A grove thick with quivering reeds began to rise there, and as soon as it had ripened at the full turn of the year, it betrayed the one who had sown it: for, stirred by the gentle south wind, it repeats the buried words and exposes the master’s ears.\n\nAvenged, Latona’s son leaves Tmolus and, borne through the clear air, came to rest on this side of the narrow sea of Helle, daughter of Nephele, in the fields of Laomedon. To the right of Sigeum, to the left of deep Rhoeteum, there is an ancient altar consecrated to the Thunderer Panomphaeus."
+    }
+   ]
+  }
+ ]
+}
