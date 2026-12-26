@@ -25,7 +25,7 @@ Lähteet alkuperäisessä muodossaan ja käännettyinä eri kielille. Luettava v
 | [On Interpretation](aristoteles/tulkinnasta/) | Aristotle | 16 of 125 (excerpt) | Aristotelis Opera, ed. Immanuel Bekker, Oxford University Press, Oxford, 1837 |
 | [Rhetoric](aristoteles/retoriikka/) | Aristotle | 954 | Aristotelis Ars Rhetorica, ed. William David Ross, Clarendon Press, Oxford, 1959 |
 | [Nicomachean Ethics](aristoteles/nikomakhoksen-etiikka/) | Aristotle | 1264 | Aristotelis Ethica Nicomachea, ed. Ingram Bywater, Clarendon Press, Oxford, 1894 |
-| [Politics](aristoteles/politiikka/) | Aristotle | 919 of 1399 (excerpt) | Aristotelis Politica, ed. William David Ross, Clarendon Press, Oxford, 1957 |
+| [Politics](aristoteles/politiikka/) | Aristotle | 1094 of 1399 (excerpt) | Aristotelis Politica, ed. William David Ross, Clarendon Press, Oxford, 1957 |
 | [Metaphysics](aristoteles/metafysiikka/) | Aristotle | 16 of 1615 (excerpt) | Aristotle's Metaphysics, ed. William David Ross, Clarendon Press, Oxford, 1924 |
 | [Katha Upanishad](upanisadit/katha/) | Anonymous | 7 of 120 (excerpt) | कठोपनिषत् |
 | [On the Ends of Good and Evil](cicero/de-finibus/) | Marcus Tullius Cicero | 10 of 443 (excerpt) | Scripta Quae Manserunt Omnia, Fasc. 43, ed. Theodor Schiche, Teubner, Leipzig, 1915 |

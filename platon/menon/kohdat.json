@@ -81,7 +81,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     },
     "en": {
@@ -95,7 +95,7 @@
      "id": "71a",
      "viite": "Men. 71a",
      "alku": "ἐκ τῶνδε τῶν τόπων παρʼ ὑμᾶς οἴχεσθαι ἡ σοφία. εἰ γοῦν τινα ἐθέλεις οὕτως ἐρέσθαι τῶν ἐνθάδε, οὐδεὶς ὅστις οὐ γελάσεται καὶ ἐρεῖ· ὦ ξένε, κινδυνεύω σοι δοκεῖν μακάριός τις εἶναι—ἀρετὴν γοῦν εἴτε διδακτὸν εἴθʼ ὅτῳ τρόπῳ παραγίγνεται εἰδέναι—ἐγὼ δὲ τοσοῦτον δέω εἴτε διδακτὸν εἴτε μὴ διδακτὸν εἰδέναι, ὥστʼ οὐδὲ αὐτὸ ὅτι ποτʼ ἐστὶ τὸ παράπαν ἀρετὴ τυγχάνω εἰδώς.",
-     "fi": "viisaus (σοφία) on lähtenyt näiltä seuduilta teidän luoksenne. Ainakin jos tahdot kysyä tuolla tavalla joltakulta täkäläiseltä, jokainen nauraa ja sanoo: ”Vieras, sinä taidat pitää minua jonkinlaisena autuaana, kun luulet minun tietävän ainakin hyveestä (ἀρετή), onko se opetettavissa (διδακτός) vai millä tavalla se tulee ihmisten osaksi. Mutta minä olen niin kaukana siitä, että tietäisin, onko se opetettavissa vai ei, etten tiedä edes sitä, mitä hyve itse ylipäänsä on.”",
+     "fi": "viisaus (σοφία) on lähtenyt näiltä seuduilta teidän luoksenne. Ainakin jos olet halukas kysymään tuolla tavalla joltakulta täkäläiseltä, jokainen nauraa ja sanoo: ”Vieras, sinä taidat pitää minua jonkinlaisena autuaana, kun luulet minun tietävän ainakin hyveestä (ἀρετή), onko se opetettavissa (διδακτός) vai millä tavalla se tulee ihmisten osaksi. Mutta minä olen niin kaukana siitä, että tietäisin, onko se opetettavissa vai ei, etten tiedä edes sitä, mitä hyve itse ylipäänsä on.”",
      "en": "wisdom (σοφία) has gone away from these regions to where you come from. At any rate, if you are willing to put such a question to any of the people here, there is no one who will not laugh and say: “Stranger, very likely I seem to you to be some blessed man—to know, at any rate, whether virtue (ἀρετή) can be taught (διδακτός) or in what way it comes to people—but I am so far from knowing whether it can be taught or cannot be taught that I do not even happen to know what virtue itself is at all.”"
     },
     {
@@ -187,7 +187,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     },
     "en": {
@@ -201,21 +201,21 @@
      "id": "73a",
      "viite": "Men. 73a",
      "alku": "ΣΩ. ἡ δὲ ἀρετὴ πρὸς τὸ ἀρετὴ εἶναι διοίσει τι, ἐάντε ἐν παιδὶ ᾖ ἐάντε ἐν πρεσβύτῃ, ἐάντε ἐν γυναικὶ ἐάντε ἐν ἀνδρί; ¶ ΜΕΝ. ἔμοιγέ πως δοκεῖ, ὦ Σώκρατες, τοῦτο οὐκέτι ὅμοιον εἶναι τοῖς ἄλλοις τούτοις. ¶ ΣΩ. τί δέ; οὐκ ἀνδρὸς μὲν ἀρετὴν ἔλεγες πόλιν εὖ διοικεῖν, γυναικὸς δὲ οἰκίαν; ¶ ΜΕΝ. ἔγωγε. ¶ ΣΩ. ἆρʼ οὖν οἷόν τε εὖ διοικεῖν ἢ πόλιν ἢ οἰκίαν ἢ ἄλλο ὁτιοῦν, μὴ σωφρόνως καὶ δικαίως διοικοῦντα; ¶ ΜΕΝ. οὐ δῆτα.",
-     "fi": "Sokrates: Entä hyve (ἀρετή), eroaako se hyveenä mitenkään sen mukaan, onko se lapsessa vai vanhuksessa, naisessa vai miehessä?\nMenon: Minusta tuntuu jotenkin, ettei tämä enää ole samanlaista kuin nuo muut, Sokrates.\nSokrates: Entä tämä: etkö sanonut, että miehen hyve on hoitaa hyvin kaupunkia ja naisen hyve hoitaa hyvin taloa?\nMenon: Sanoin.\nSokrates: Onko sitten mahdollista hoitaa hyvin kaupunkia, taloa tai mitään muuta, jos ei hoida sitä kohtuullisesti (σωφρόνως) ja oikeudenmukaisesti (δικαίως)?\nMenon: Ei tietenkään.",
+     "fi": "Sokrates: Entä hyve (ἀρετή), eroaako se hyveenä mitenkään sen mukaan, onko se lapsessa vai vanhuksessa, naisessa vai miehessä?\nMenon: Minusta tuntuu jotenkin, ettei tämä enää ole samanlaista kuin nuo muut, Sokrates.\nSokrates: Entä tämä: etkö sanonut, että miehen hyve on hoitaa hyvin kaupunkia ja naisen hyve hoitaa hyvin taloa?\nMenon: Sanoin.\nSokrates: Onko sitten mahdollista hoitaa hyvin kaupunkia, taloa tai mitään muuta, jos ei hoida sitä kohtuullisesti (σωφρόνως) ja oikeudenmukaisesti (δικαίως)?\nMenon: Ei toki.",
      "en": "Socrates: And will virtue (ἀρετή) differ at all in respect of being virtue, whether it is in a child or in an old man, in a woman or in a man?\nMeno: To me, Socrates, it somehow seems that this is no longer like those other cases.\nSocrates: What then? Did you not say that a man’s virtue is to administer a city well, and a woman’s to administer a house?\nMeno: I did.\nSocrates: Then is it possible to administer well either a city or a house or anything else whatever without administering it with self-control (σωφρόνως) and justly (δικαίως)?\nMeno: No indeed."
     },
     {
      "id": "73b",
      "viite": "Men. 73b",
      "alku": "ΣΩ. οὐκοῦν ἄνπερ δικαίως καὶ σωφρόνως διοικῶσιν, δικαιοσύνῃ καὶ σωφροσύνῃ διοικήσουσιν; ¶ ΜΕΝ. ἀνάγκη. ¶ ΣΩ. τῶν αὐτῶν ἄρα ἀμφότεροι δέονται, εἴπερ μέλλουσιν ἀγαθοὶ εἶναι, καὶ ἡ γυνὴ καὶ ὁ ἀνήρ, δικαιοσύνης καὶ σωφροσύνης. ¶ ΜΕΝ. φαίνονται. ¶ ΣΩ. τί δὲ παῖς καὶ πρεσβύτης; μῶν ἀκόλαστοι ὄντες καὶ ἄδικοι ἀγαθοὶ ἄν ποτε γένοιντο; ¶ ΜΕΝ. οὐ δῆτα. ¶ ΣΩ. ἀλλὰ σώφρονες καὶ",
-     "fi": "Sokrates: Jos he siis hoitavat sitä oikeudenmukaisesti (δικαίως) ja kohtuullisesti (σωφρόνως), eivätkö he hoida sitä oikeudenmukaisuuden (δικαιοσύνη) ja kohtuullisuuden (σωφροσύνη) avulla?\nMenon: Välttämättä.\nSokrates: Molemmat siis tarvitsevat samoja asioita, jos aikovat olla hyviä, niin nainen kuin mies: oikeudenmukaisuutta ja kohtuullisuutta.\nMenon: Siltä näyttää.\nSokrates: Entä lapsi ja vanhus? Voisiko heistä koskaan tulla hyviä, jos he ovat hillittömiä ja epäoikeudenmukaisia?\nMenon: Ei tietenkään.\nSokrates: Mutta jos he ovat kohtuullisia ja",
+     "fi": "Sokrates: Jos he siis hoitavat sitä oikeudenmukaisesti (δικαίως) ja kohtuullisesti (σωφρόνως), eivätkö he hoida sitä oikeudenmukaisuuden (δικαιοσύνη) ja kohtuullisuuden (σωφροσύνη) avulla?\nMenon: Välttämättä.\nSokrates: Molemmat siis tarvitsevat samoja asioita, jos aikovat olla hyviä, niin nainen kuin mies: oikeudenmukaisuutta ja kohtuullisuutta.\nMenon: Siltä näyttää.\nSokrates: Entä lapsi ja vanhus? Voisiko heistä koskaan tulla hyviä, jos he ovat hillittömiä ja epäoikeudenmukaisia?\nMenon: Ei toki.\nSokrates: Mutta jos he ovat kohtuullisia ja",
      "en": "Socrates: Then if they administer justly (δικαίως) and with self-control (σωφρόνως), they will administer with justice (δικαιοσύνη) and self-control (σωφροσύνη)?\nMeno: Necessarily.\nSocrates: Both, then, need the same things if they are to be good, both the woman and the man: justice and self-control.\nMeno: So they appear.\nSocrates: And what of a child and an old man? Surely they could never become good while being licentious and unjust?\nMeno: No indeed.\nSocrates: But by being self-controlled and"
     },
     {
      "id": "73c",
      "viite": "Men. 73c",
      "alku": "δίκαιοι; ¶ ΜΕΝ. ναί. ¶ ΣΩ. πάντες ἄρʼ ἄνθρωποι τῷ αὐτῷ τρόπῳ ἀγαθοί εἰσιν· τῶν αὐτῶν γὰρ τυχόντες ἀγαθοὶ γίγνονται. ¶ ΜΕΝ. ἔοικε. ¶ ΣΩ. οὐκ ἂν δήπου, εἴ γε μὴ ἡ αὐτὴ ἀρετὴ ἦν αὐτῶν, τῷ αὐτῷ ἂν τρόπῳ ἀγαθοὶ ἦσαν. ¶ ΜΕΝ. οὐ δῆτα. ¶ ΣΩ. ἐπειδὴ τοίνυν ἡ αὐτὴ ἀρετὴ πάντων ἐστίν, πειρῶ εἰπεῖν καὶ ἀναμνησθῆναι τί αὐτό φησι Γοργίας εἶναι καὶ σὺ μετʼ ἐκείνου. ¶ ΜΕΝ. τί ἄλλο γʼ ἢ ἄρχειν οἷόν τʼ εἶναι τῶν ἀνθρώπων;",
-     "fi": "oikeudenmukaisia?\nMenon: Kyllä.\nSokrates: Kaikki ihmiset ovat siis hyviä samalla tavalla, sillä he tulevat hyviksi, kun saavat osakseen samat asiat.\nMenon: Siltä vaikuttaa.\nSokrates: Eiväthän he kai olisi hyviä samalla tavalla, ellei heidän hyveensä (ἀρετή) olisi sama.\nMenon: Eivät tietenkään.\nSokrates: Kun hyve siis on kaikilla sama, yritä sanoa ja palauttaa mieleesi (ἀναμιμνῄσκεσθαι), mitä Gorgias sanoo sen olevan, ja sinä hänen kanssaan.\nMenon: Mitä muutakaan kuin kykyä hallita (ἄρχειν) ihmisiä,",
+     "fi": "oikeudenmukaisia?\nMenon: Kyllä.\nSokrates: Kaikki ihmiset ovat siis hyviä samalla tavalla, sillä he tulevat hyviksi, kun saavat osakseen samat asiat.\nMenon: Siltä vaikuttaa.\nSokrates: Eiväthän he kai olisi hyviä samalla tavalla, ellei heidän hyveensä (ἀρετή) olisi sama.\nMenon: Eivät toki.\nSokrates: Kun hyve siis on kaikilla sama, yritä sanoa ja palauttaa mieleesi (ἀναμιμνῄσκεσθαι), mitä Gorgias sanoo sen olevan, ja sinä hänen kanssaan.\nMenon: Mitä muutakaan kuin kykyä hallita (ἄρχειν) ihmisiä,",
      "en": "just?\nMeno: Yes.\nSocrates: Then all people are good in the same way; for they become good by obtaining the same things.\nMeno: So it seems.\nSocrates: Surely, if their virtue (ἀρετή) were not the same, they would not be good in the same way.\nMeno: No indeed.\nSocrates: Then since the virtue of all is the same, try to say and to recollect (ἀναμιμνῄσκεσθαι) what Gorgias says it is, and you along with him.\nMeno: What else but being able to rule (ἄρχειν) people,"
     },
     {
@@ -229,7 +229,7 @@
      "id": "73e",
      "viite": "Men. 73e",
      "alku": "ΣΩ. πότερον ἀρετή, ὦ Μένων, ἢ ἀρετή τις; ¶ ΜΕΝ. πῶς τοῦτο λέγεις; ¶ ΣΩ. ὡς περὶ ἄλλου ὁτουοῦν. οἷον, εἰ βούλει, στρογγυλότητος πέρι εἴποιμʼ ἂν ἔγωγε ὅτι σχῆμά τί ἐστιν, οὐχ οὕτως ἁπλῶς ὅτι σχῆμα. διὰ ταῦτα δὲ οὕτως ἂν εἴποιμι, ὅτι καὶ ἄλλα ἔστι σχήματα. ¶ ΜΕΝ. ὀρθῶς γε λέγων σύ, ἐπεὶ καὶ ἐγὼ λέγω οὐ μόνον δικαιοσύνην ἀλλὰ καὶ ἄλλας εἶναι ἀρετάς.",
-     "fi": "Sokrates: Hyve (ἀρετή), Menon, vai eräs hyve?\nMenon: Mitä tarkoitat?\nSokrates: Samaa kuin minkä tahansa muunkin kohdalla. Esimerkiksi pyöreydestä, jos tahdot, minä sanoisin, että se on eräs kuvio (σχῆμα), en yksinkertaisesti vain, että se on kuvio. Ja sanoisin niin siksi, että on muitakin kuvioita.\nMenon: Ja oikein sanoisitkin, sillä minäkin sanon, ettei ole vain oikeudenmukaisuutta (δικαιοσύνη) vaan muitakin hyveitä.",
+     "fi": "Sokrates: Hyve (ἀρετή), Menon, vai eräs hyve?\nMenon: Mitä tarkoitat tällä?\nSokrates: Samaa kuin minkä tahansa muunkin kohdalla. Esimerkiksi pyöreydestä, jos tahdot, minä sanoisin, että se on eräs kuvio (σχῆμα), en yksinkertaisesti vain, että se on kuvio. Ja sanoisin niin siksi, että on muitakin kuvioita.\nMenon: Ja oikein sanoisitkin, sillä minäkin sanon, ettei ole vain oikeudenmukaisuutta (δικαιοσύνη) vaan muitakin hyveitä.",
      "en": "Socrates: Virtue (ἀρετή), Meno, or a virtue?\nMeno: How do you mean that?\nSocrates: As with anything else. Take roundness, if you like: I would say that it is a shape (σχῆμα), not simply that it is shape. And I would say it in this way because there are other shapes too.\nMeno: And you would be right to say so; for I too say that there is not only justice (δικαιοσύνη) but other virtues as well."
     }
    ]
@@ -399,12 +399,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 2,
+     "versio": 3,
      "tila": "tarkistettu"
     }
    },
@@ -427,8 +427,8 @@
      "id": "77c",
      "viite": "Men. 77c",
      "alku": "ἀγαθῶν; οὐ πάντες, ὤριστε, δοκοῦσί σοι τῶν ἀγαθῶν ἐπιθυμεῖν; ¶ ΜΕΝ. οὐκ ἔμοιγε. ¶ ΣΩ. ἀλλά τινες τῶν κακῶν; ¶ ΜΕΝ. ναί. ¶ ΣΩ. οἰόμενοι τὰ κακὰ ἀγαθὰ εἶναι, λέγεις, ἢ καὶ γιγνώσκοντες ὅτι κακά ἐστιν ὅμως ἐπιθυμοῦσιν αὐτῶν; ¶ ΜΕΝ. ἀμφότερα ἔμοιγε δοκοῦσιν. ¶ ΣΩ. ἦ γὰρ δοκεῖ τίς σοι, ὦ Μένων, γιγνώσκων τὰ κακὰ ὅτι κακά ἐστιν ὅμως ἐπιθυμεῖν αὐτῶν; ¶ ΜΕΝ. μάλιστα. ¶ ΣΩ. τί ἐπιθυμεῖν λέγεις; ἦ γενέσθαι αὐτῷ; ¶ ΜΕΝ. γενέσθαι· τί γὰρ",
-     "fi": "hyviä? Eivätkö sinusta kaikki, paras mies, halua (ἐπιθυμεῖν) hyviä asioita?\nMenon: Ei minusta.\nSokrates: Vaan jotkut haluavat pahoja?\nMenon: Kyllä.\nSokrates: Tarkoitatko, että he luulevat pahoja asioita hyviksi, vai että he jopa tietävät ne pahoiksi ja haluavat niitä silti?\nMenon: Minusta kumpaakin.\nSokrates: Onko sinusta tosiaan joku, Menon, joka tietää pahat asiat pahoiksi ja silti haluaa niitä?\nMenon: Aivan varmasti.\nSokrates: Mitä tarkoitat haluamisella? Sitäkö, että ne tulisivat hänelle?\nMenon: Että tulisivat. Mitäpä",
-     "en": "good things? Do you not think, best of men, that all people desire (ἐπιθυμεῖν) good things?\nMeno: Not I.\nSocrates: But some desire bad things?\nMeno: Yes.\nSocrates: Supposing the bad things to be good, do you mean, or do they desire them all the same even though they recognize that they are bad?\nMeno: Both, it seems to me.\nSocrates: So it really seems to you, Meno, that someone who recognizes that bad things are bad desires them all the same?\nMeno: Certainly.\nSocrates: What do you mean by desiring? That they should come to him?\nMeno: That they should come to him; what"
+     "fi": "hyviä? Eivätkö sinusta kaikki, paras mies, halua (ἐπιθυμεῖν) hyviä asioita?\nMenon: Ei minusta.\nSokrates: Vaan jotkut haluavat pahoja?\nMenon: Kyllä.\nSokrates: Tarkoitatko, että he luulevat pahoja asioita hyviksi, vai että he jopa tietävät ne pahoiksi ja haluavat niitä silti?\nMenon: Minusta kumpaakin.\nSokrates: Onko sinusta tosiaan joku, Menon, joka tietää pahat asiat pahoiksi ja silti haluaa niitä?\nMenon: Mitä suurimmassa määrin.\nSokrates: Mitä tarkoitat haluamisella? Sitäkö, että ne tulisivat hänelle?\nMenon: Että tulisivat. Mitäpä",
+     "en": "good things? Do you not think, best of men, that all people desire (ἐπιθυμεῖν) good things?\nMeno: Not I.\nSocrates: But some desire bad things?\nMeno: Yes.\nSocrates: Supposing the bad things to be good, do you mean, or do they desire them all the same even though they recognize that they are bad?\nMeno: Both, it seems to me.\nSocrates: So it really seems to you, Meno, that someone who recognizes that bad things are bad desires them all the same?\nMeno: Very much so.\nSocrates: What do you mean by desiring? That they should come to him?\nMeno: That they should come to him; what"
     },
     {
      "id": "77d",
@@ -452,12 +452,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 2,
+     "versio": 3,
      "tila": "tarkistettu"
     }
    },
@@ -487,8 +487,8 @@
      "id": "78d",
      "viite": "Men. 78d",
      "alku": "πάντα λέγω τὰ τοιαῦτα. ¶ ΣΩ. εἶεν· χρυσίον δὲ δὴ καὶ ἀργύριον πορίζεσθαι ἀρετή ἐστιν, ὥς φησι Μένων ὁ τοῦ μεγάλου βασιλέως πατρικὸς ξένος. πότερον προστιθεῖς τούτῳ τῷ πόρῳ, ὦ Μένων, τὸ δικαίως καὶ ὁσίως, ἢ οὐδέν σοι διαφέρει, ἀλλὰ κἂν ἀδίκως τις αὐτὰ πορίζηται, ὁμοίως σὺ αὐτὰ ἀρετὴν καλεῖς; ¶ ΜΕΝ. οὐ δήπου, ὦ Σώκρατες. ¶ ΣΩ. ἀλλὰ κακίαν. ¶ ΜΕΝ. πάντως δήπου. ¶ ΣΩ. δεῖ ἄρα, ὡς ἔοικε, τούτῳ τῷ πόρῳ δικαιοσύνην ἢ σωφροσύνην ἢ",
-     "fi": "tarkoitan kaikkea tällaista.\nSokrates: Hyvä on. Kullan ja hopean hankkiminen on siis hyvettä (ἀρετή), niin kuin sanoo Menon, suurkuninkaan perinnäinen vierasystävä. Lisäätkö tähän hankkimiseen (πόρος), Menon, sanat ”oikeudenmukaisesti (δικαίως) ja hurskaasti”, vai onko se sinusta yhdentekevää? Vaikka joku hankkisi niitä epäoikeudenmukaisesti, kutsutko sitä yhtä lailla hyveeksi?\nMenon: En varmastikaan, Sokrates.\nSokrates: Vaan paheeksi (κακία).\nMenon: Aivan varmasti.\nSokrates: Tässä hankkimisessa täytyy siis nähtävästi olla mukana oikeudenmukaisuus (δικαιοσύνη), kohtuullisuus (σωφροσύνη) tai",
-     "en": "I mean all things of this kind.\nSocrates: Very well; procuring gold and silver, then, is virtue (ἀρετή), as Meno says, the hereditary guest-friend of the Great King. Do you add to this procuring (πόρος), Meno, “justly (δικαίως) and piously”, or does it make no difference to you, but even if someone procures these things unjustly, do you call it virtue all the same?\nMeno: Surely not, Socrates.\nSocrates: But rather vice (κακία).\nMeno: Most certainly, I suppose.\nSocrates: Then to this procuring, as it seems, there must be joined justice (δικαιοσύνη) or self-control (σωφροσύνη) or"
+     "fi": "tarkoitan kaikkea tällaista.\nSokrates: Hyvä on. Kullan ja hopean hankkiminen on siis hyvettä (ἀρετή), niin kuin sanoo Menon, suurkuninkaan perinnäinen vierasystävä. Lisäätkö tähän hankkimiseen (πόρος), Menon, sanat ”oikeudenmukaisesti (δικαίως) ja hurskaasti”, vai onko se sinusta yhdentekevää? Vaikka joku hankkisi niitä epäoikeudenmukaisesti, kutsutko sitä yhtä lailla hyveeksi?\nMenon: En varmastikaan, Sokrates.\nSokrates: Vaan paheeksi (κακία).\nMenon: Ilman muuta, luulisin.\nSokrates: Tässä hankkimisessa täytyy siis nähtävästi olla mukana oikeudenmukaisuus (δικαιοσύνη), kohtuullisuus (σωφροσύνη) tai",
+     "en": "I mean all things of this kind.\nSocrates: Very well; procuring gold and silver, then, is virtue (ἀρετή), as Meno says, the hereditary guest-friend of the Great King. Do you add to this procuring (πόρος), Meno, “justly (δικαίως) and piously”, or does it make no difference to you, but even if someone procures these things unjustly, do you call it virtue all the same?\nMeno: Surely not, Socrates.\nSocrates: But rather vice (κακία).\nMeno: Absolutely, I suppose.\nSocrates: Then to this procuring, as it seems, there must be joined justice (δικαιοσύνη) or self-control (σωφροσύνη) or"
     },
     {
      "id": "78e",
@@ -664,7 +664,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     },
     "en": {
@@ -706,7 +706,7 @@
      "id": "82e",
      "viite": "Men. 82e",
      "alku": "ἐκείνου ἡ γραμμὴ ἑκάστη. ἡ μὲν γὰρ τοῦδε δυοῖν ποδοῖν· τί δὲ ἡ ἐκείνου τοῦ διπλασίου; ¶ ΠΑΙ. δῆλον δή, ὦ Σώκρατες, ὅτι διπλασία. ¶ ΣΩ. ὁρᾷς, ὦ Μένων, ὡς ἐγὼ τοῦτον οὐδὲν διδάσκω, ἀλλʼ ἐρωτῶ πάντα; καὶ νῦν οὗτος οἴεται εἰδέναι ὁποία ἐστὶν ἀφʼ ἧς τὸ ὀκτώπουν χωρίον γενήσεται· ἢ οὐ δοκεῖ σοι; ¶ ΜΕΝ. ἔμοιγε. ¶ ΣΩ. οἶδεν οὖν; ¶ ΜΕΝ. οὐ δῆτα. ¶ ΣΩ. οἴεται δέ γε ἀπὸ τῆς διπλασίας; ¶ ΜΕΝ. ναί. ¶ ΣΩ. θεῶ δὴ αὐτὸν ἀναμιμνῃσκόμενον ἐφεξῆς, ὡς δεῖ ἀναμιμνῄσκεσθαι. ¶ σὺ δέ μοι λέγε· ἀπὸ τῆς διπλασίας γραμμῆς φῂς τὸ",
-     "fi": "tuon alan jokainen jana. Tämän janahan on kahden jalan mittainen. Entä tuon kaksinkertaisen?\nOrjapoika: Selvästi kaksinkertainen, Sokrates.\nSokrates: Näetkö, Menon, että minä en opeta hänelle mitään vaan kysyn kaiken? Ja nyt hän luulee tietävänsä, millainen on se jana, josta kahdeksan jalan ala syntyy. Vai eikö sinusta?\nMenon: Minusta kyllä.\nSokrates: Tietääkö hän siis?\nMenon: Ei tietenkään.\nSokrates: Mutta hän luulee, että se syntyy kaksinkertaisesta?\nMenon: Kyllä.\nSokrates: Katso nyt, kuinka hän palauttaa mieleensä (ἀναμιμνῄσκεσθαι) askel askeleelta, niin kuin mieleen pitääkin palauttaa. Sano sinä minulle: väitätkö, että kaksinkertaisesta janasta",
+     "fi": "tuon alan jokainen jana. Tämän janahan on kahden jalan mittainen. Entä tuon kaksinkertaisen?\nOrjapoika: Selvästi kaksinkertainen, Sokrates.\nSokrates: Näetkö, Menon, että minä en opeta hänelle mitään vaan kysyn kaiken? Ja nyt hän luulee tietävänsä, millainen on se jana, josta kahdeksan jalan ala syntyy. Vai eikö sinusta?\nMenon: Minusta kyllä.\nSokrates: Tietääkö hän siis?\nMenon: Ei toki.\nSokrates: Mutta hän luulee, että se syntyy kaksinkertaisesta?\nMenon: Kyllä.\nSokrates: Katso nyt, kuinka hän palauttaa mieleensä (ἀναμιμνῄσκεσθαι) askel askeleelta, niin kuin mieleen pitääkin palauttaa. Sano sinä minulle: väitätkö, että kaksinkertaisesta janasta",
      "en": "each line of that one will be. The line of this one is two feet; what about the line of that double one?\nSlave boy: Clearly, Socrates, it will be double.\nSocrates: Do you see, Meno, that I am teaching him nothing, but asking everything? And now he thinks he knows what sort of line it is from which the eight-foot area will come; or does it not seem so to you?\nMeno: It does.\nSocrates: Does he know, then?\nMeno: No indeed.\nSocrates: But he thinks it comes from the double line?\nMeno: Yes.\nSocrates: Now watch him recollecting (ἀναμιμνῄσκεσθαι) in order, as one ought to recollect. Now you tell me: do you say that from the double line"
     }
    ]
@@ -717,7 +717,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     },
     "en": {
@@ -759,7 +759,7 @@
      "id": "83e",
      "viite": "Men. 83e",
      "alku": "ΣΩ. πειρῶ δὴ λέγειν πηλίκην τινὰ φῂς αὐτὴν εἶναι. ¶ ΠΑΙ. τρίποδα. ¶ ΣΩ. οὐκοῦν ἄνπερ τρίπους ᾖ, τὸ ἥμισυ ταύτης προσληψόμεθα καὶ ἔσται τρίπους; δύο μὲν γὰρ οἵδε, ὁ δὲ εἷς· καὶ ἐνθένδε ὡσαύτως δύο μὲν οἵδε, ὁ δὲ εἷς· καὶ γίγνεται τοῦτο τὸ χωρίον ὃ φῄς. ¶ ΠΑΙ. ναί. ¶ ΣΩ. οὐκοῦν ἂν ᾖ τῇδε τριῶν καὶ τῇδε τριῶν, τὸ ὅλον χωρίον τριῶν τρὶς ποδῶν γίγνεται; ¶ ΠΑΙ. φαίνεται. ¶ ΣΩ. τρεῖς δὲ τρὶς πόσοι εἰσὶ πόδες; ¶ ΠΑΙ. ἐννέα. ¶ ΣΩ. ἔδει δὲ τὸ διπλάσιον πόσων εἶναι ποδῶν; ¶ ΠΑΙ. ὀκτώ. ¶ ΣΩ. οὐδʼ ἄρʼ ἀπὸ τῆς τρίποδός πω τὸ ὀκτώπουν χωρίον γίγνεται. ¶ ΠΑΙ. οὐ δῆτα. ¶ ΣΩ. ἀλλʼ ἀπὸ ποίας; πειρῶ ἡμῖν εἰπεῖν ἀκριβῶς· καὶ",
-     "fi": "Sokrates: Yritä sitten sanoa, kuinka pitkä se sinun mielestäsi on.\nOrjapoika: Kolmen jalan mittainen.\nSokrates: Jos sen siis pitää olla kolmen jalan mittainen, eikö oteta lisäksi puolet tästä, ja niin siitä tulee kolmen jalan mittainen? Tässähän on kaksi ja tässä yksi. Ja tästä samoin: tässä kaksi ja tässä yksi. Ja näin syntyy se ala, josta puhut.\nOrjapoika: Kyllä.\nSokrates: Jos siinä siis on tähän suuntaan kolme ja tähän suuntaan kolme, eikö koko alaksi tule kolmesti kolme jalkaa?\nOrjapoika: Siltä näyttää.\nSokrates: Ja montako jalkaa on kolmesti kolme?\nOrjapoika: Yhdeksän.\nSokrates: Entä montako jalkaa kaksinkertaisessa piti olla?\nOrjapoika: Kahdeksan.\nSokrates: Kahdeksan jalan ala ei siis synny vielä kolmen jalan janastakaan.\nOrjapoika: Ei tietenkään.\nSokrates: Mutta millaisesta sitten? Yritä sanoa se meille täsmällisesti, ja",
+     "fi": "Sokrates: Yritä sitten sanoa, kuinka pitkä se sinun mielestäsi on.\nOrjapoika: Kolmen jalan mittainen.\nSokrates: Jos sen siis pitää olla kolmen jalan mittainen, eikö oteta lisäksi puolet tästä, ja niin siitä tulee kolmen jalan mittainen? Tässähän on kaksi ja tässä yksi. Ja tästä samoin: tässä kaksi ja tässä yksi. Ja näin syntyy se ala, josta puhut.\nOrjapoika: Kyllä.\nSokrates: Jos siinä siis on tähän suuntaan kolme ja tähän suuntaan kolme, eikö koko alaksi tule kolmesti kolme jalkaa?\nOrjapoika: Siltä näyttää.\nSokrates: Ja montako jalkaa on kolmesti kolme?\nOrjapoika: Yhdeksän.\nSokrates: Entä montako jalkaa kaksinkertaisessa piti olla?\nOrjapoika: Kahdeksan.\nSokrates: Kahdeksan jalan ala ei siis synny vielä kolmen jalan janastakaan.\nOrjapoika: Ei toki.\nSokrates: Mutta millaisesta sitten? Yritä sanoa se meille täsmällisesti, ja",
      "en": "Socrates: Try to say, then, how long you say it is.\nSlave boy: Three feet.\nSocrates: Then if it is to be three-foot, shall we not take in addition half of this one, and it will be three-foot? For these are two feet, and this is one; and from here in the same way, these are two, and this is one; and this comes to be the area you speak of.\nSlave boy: Yes.\nSocrates: Then if it is three this way and three this way, does the whole area not come to three times three feet?\nSlave boy: So it appears.\nSocrates: And three times three feet are how many?\nSlave boy: Nine.\nSocrates: And how many feet was the double one supposed to be?\nSlave boy: Eight.\nSocrates: Then the eight-foot area does not yet come from the three-foot line either.\nSlave boy: No indeed.\nSocrates: But from what line? Try to tell us exactly; and"
     }
    ]
@@ -1247,7 +1247,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     },
     "en": {
@@ -1289,7 +1289,7 @@
      "id": "93e",
      "viite": "Men. 93e",
      "alku": "ΑΝ. ἴσως οὐκ ἄν. ¶ ΣΩ. τί δὲ τόδε; ὡς Κλεόφαντος ὁ Θεμιστοκλέους ἀνὴρ ἀγαθὸς καὶ σοφὸς ἐγένετο ἅπερ ὁ πατὴρ αὐτοῦ, ἤδη του ἀκήκοας ἢ νεωτέρου ἢ πρεσβυτέρου; ¶ ΑΝ. οὐ δῆτα. ¶ ΣΩ. ἆρʼ οὖν ταῦτα μὲν οἰόμεθα βούλεσθαι αὐτὸν τὸν αὑτοῦ ὑὸν παιδεῦσαι, ἣν δὲ αὐτὸς σοφίαν ἦν σοφός, οὐδὲν τῶν γειτόνων βελτίω ποιῆσαι, εἴπερ ἦν γε διδακτὸν ἡ ἀρετή; ¶ ΑΝ. ἴσως μὰ Δίʼ οὔ. ¶ ΣΩ. οὗτος μὲν δή σοι τοιοῦτος διδάσκαλος ἀρετῆς, ὃν καὶ σὺ ὁμολογεῖς ἐν τοῖς ἄριστον τῶν προτέρων εἶναι· ἄλλον",
-     "fi": "Anytos: Ei ehkä olisi.\nSokrates: Entä tämä: oletko koskaan kuullut keneltäkään, nuorelta tai vanhalta, että Themistokleen pojasta Kleofantoksesta olisi tullut hyvä ja viisas (σοφός) mies samassa, missä hänen isänsä oli?\nAnytos: En tietenkään.\nSokrates: Luulemmeko siis, että isä tahtoi kasvattaa poikansa noihin asioihin, mutta siinä viisaudessa (σοφία), jossa itse oli viisas, hän ei tahtonut tehdä tästä yhtään naapureita parempaa, jos hyve (ἀρετή) kerran oli opetettavissa (διδακτός)?\nAnytos: Emme ehkä, Zeuksen kautta.\nSokrates: Sellainen hyveen opettaja sinulla siis on hänessä, jonka sinäkin myönnät kuuluneen entisajan parhaisiin. Tarkastellaan nyt",
+     "fi": "Anytos: Ei ehkä olisi.\nSokrates: Entä tämä: oletko koskaan kuullut keneltäkään, nuorelta tai vanhalta, että Themistokleen pojasta Kleofantoksesta olisi tullut hyvä ja viisas (σοφός) mies samassa, missä hänen isänsä oli?\nAnytos: En toki.\nSokrates: Luulemmeko siis, että isä tahtoi kasvattaa poikansa noihin asioihin, mutta siinä viisaudessa (σοφία), jossa itse oli viisas, hän ei tahtonut tehdä tästä yhtään naapureita parempaa, jos hyve (ἀρετή) kerran oli opetettavissa (διδακτός)?\nAnytos: Emme ehkä, Zeuksen kautta.\nSokrates: Sellainen hyveen opettaja sinulla siis on hänessä, jonka sinäkin myönnät kuuluneen entisajan parhaisiin. Tarkastellaan nyt",
      "en": "Anytus: Perhaps not.\nSocrates: And what of this? That Cleophantus, the son of Themistocles, became a good and wise (σοφός) man in the very things in which his father was—have you ever yet heard that from anyone, either younger or older?\nAnytus: No indeed.\nSocrates: Do we think, then, that he wanted to educate his own son in those things, but in the wisdom (σοφία) in which he himself was wise to make him no better than his neighbours, if indeed virtue (ἀρετή) could be taught (διδακτός)?\nAnytus: Perhaps not, by Zeus.\nSocrates: Such, then, is this teacher of virtue of yours, who you too agree was among the best of the men of former times. But now another:"
     }
    ]
@@ -1300,12 +1300,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 2,
+     "versio": 3,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     }
    },
@@ -1314,8 +1314,8 @@
      "id": "94a",
      "viite": "Men. 94a",
      "alku": "δὲ δὴ σκεψώμεθα, Ἀριστείδην τὸν Λυσιμάχου· ἢ τοῦτον οὐχ ὁμολογεῖς ἀγαθὸν γεγονέναι; ¶ ΑΝ. ἔγωγε, πάντως δήπου. ¶ ΣΩ. οὐκοῦν καὶ οὗτος τὸν ὑὸν τὸν αὑτοῦ Λυσίμαχον, ὅσα μὲν διδασκάλων εἴχετο, κάλλιστα Ἀθηναίων ἐπαίδευσε, ἄνδρα δὲ βελτίω δοκεῖ σοι ὁτουοῦν πεποιηκέναι; τούτῳ γάρ που καὶ συγγέγονας καὶ ὁρᾷς οἷός ἐστιν. εἰ δὲ βούλει,",
-     "fi": "toista, Aristeidesta, Lysimakhoksen poikaa. Vai etkö myönnä, että hän oli hyvä?\nAnytos: Myönnän, aivan varmasti.\nSokrates: Eikö siis hänkin kasvattanut oman poikansa Lysimakhoksen ateenalaisista parhaiten kaikessa, mikä oli kiinni opettajista? Mutta onko hän sinusta tehnyt pojastaan yhtään parempaa miestä kuin kuka tahansa muu? Tämän seurassahan sinä olet ollutkin, ja näet, millainen hän on. Tai jos tahdot,",
-     "en": "let us examine Aristides, the son of Lysimachus. Or do you not agree that he was good?\nAnytus: I do, most certainly, I suppose.\nSocrates: Then did not he too educate his own son Lysimachus best of the Athenians in all that depended on teachers, but does he seem to you to have made him a better man than anyone whatever? For you have in fact associated with him, I suppose, and you see what sort of man he is. Or if you wish,"
+     "fi": "toista, Aristeidesta, Lysimakhoksen poikaa. Vai etkö myönnä, että hän oli hyvä?\nAnytos: Myönnän, ilman muuta, luulisin.\nSokrates: Eikö siis hänkin kasvattanut oman poikansa Lysimakhoksen ateenalaisista parhaiten kaikessa, mikä oli kiinni opettajista? Mutta onko hän sinusta tehnyt pojastaan yhtään parempaa miestä kuin kuka tahansa muu? Tämän seurassahan sinä olet ollutkin, ja näet, millainen hän on. Tai jos tahdot,",
+     "en": "let us examine Aristides, the son of Lysimachus. Or do you not agree that he was good?\nAnytus: I do, absolutely, I suppose.\nSocrates: Then did not he too educate his own son Lysimachus best of the Athenians in all that depended on teachers, but does he seem to you to have made him a better man than anyone whatever? For you have in fact associated with him, I suppose, and you see what sort of man he is. Or if you wish,"
     },
     {
      "id": "94b",
@@ -1406,7 +1406,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-23",
-     "versio": 5,
+     "versio": 6,
      "tila": "tarkistettu"
     },
     "en": {
@@ -1441,14 +1441,14 @@
      "id": "96d",
      "viite": "Men. 96d",
      "alku": "ΜΕΝ. οὐκ ἔοικεν, εἴπερ ὀρθῶς ἡμεῖς ἐσκέμμεθα. ὥστε καὶ θαυμάζω δή, ὦ Σώκρατες, πότερόν ποτε οὐδʼ εἰσὶν ἀγαθοὶ ἄνδρες, ἢ τίς ἂν εἴη τρόπος τῆς γενέσεως τῶν ἀγαθῶν γιγνομένων. ¶ ΣΩ. κινδυνεύομεν, ὦ Μένων, ἐγώ τε καὶ σὺ φαῦλοί τινες εἶναι ἄνδρες, καὶ σέ τε Γοργίας οὐχ ἱκανῶς πεπαιδευκέναι καὶ ἐμὲ Πρόδικος. παντὸς μᾶλλον οὖν προσεκτέον τὸν νοῦν ἡμῖν αὐτοῖς, καὶ ζητητέον ὅστις ἡμᾶς ἑνί γέ τῳ τρόπῳ βελτίους",
-     "fi": "Menon: Ei vaikuta olevan, jos kerran olemme tarkastelleet asiaa oikein. Niinpä ihmettelenkin, Sokrates, onko hyviä miehiä kenties olemassakaan, tai millä tavalla ne, joista hyviä tulee, voisivat sellaisiksi tulla.\nSokrates: Taidamme, Menon, olla aika kehnoja miehiä, sinä ja minä, eikä Gorgias ole tainnut kasvattaa sinua kyllin hyvin eikä Prodikos minua. Meidän on siis ennen kaikkea kiinnitettävä huomio itseemme ja etsittävä joku, joka edes jollakin tavalla",
+     "fi": "Menon: Ei vaikuta olevan, jos kerran olemme tarkastelleet asiaa oikein. Niinpä ihmettelenkin, Sokrates, onko hyviä miehiä kenties olemassakaan, tai millä tavalla ne, joista hyviä tulee, voisivat sellaisiksi tulla.\nSokrates: Taidamme, Menon, olla aika kehnoja miehiä, minä ja sinä, eikä Gorgias ole tainnut kasvattaa sinua kyllin hyvin eikä Prodikos minua. Meidän on siis ennen kaikkea kiinnitettävä huomio itseemme ja etsittävä joku, joka edes jollakin tavalla",
      "en": "Meno: It seems not, if indeed we have examined the matter correctly. So that I really do wonder, Socrates, whether perhaps there are not even any good men at all, or in what way those who do become good could come to be so.\nSocrates: Very likely, Meno, you and I are rather poor sorts of men, and Gorgias has not educated you adequately, nor Prodicus me. More than anything, then, we must turn our attention to ourselves, and search for someone who in some one way or other will make us"
     },
     {
      "id": "96e",
      "viite": "Men. 96e",
      "alku": "ποιήσει· λέγω δὲ ταῦτα ἀποβλέψας πρὸς τὴν ἄρτι ζήτησιν, ὡς ἡμᾶς ἔλαθεν καταγελάστως ὅτι οὐ μόνον ἐπιστήμης ἡγουμένης ὀρθῶς τε καὶ εὖ τοῖς ἀνθρώποις πράττεται τὰ πράγματα, ᾗ ἴσως καὶ διαφεύγει ἡμᾶς τὸ γνῶναι τίνα ποτὲ τρόπον γίγνονται οἱ ἀγαθοὶ ἄνδρες. ¶ ΜΕΝ. πῶς τοῦτο λέγεις, ὦ Σώκρατες; ¶ ΣΩ. ὧδε· ὅτι μὲν τοὺς ἀγαθοὺς ἄνδρας δεῖ ὠφελίμους εἶναι,",
-     "fi": "tekee meistä parempia. Sanon tämän äskeistä etsimistämme ajatellen: naurettavaa kyllä meiltä jäi huomaamatta, että ihmisten asiat eivät hoidu oikein ja hyvin ainoastaan silloin, kun tieto (ἐπιστήμη) on oppaana (ἡγεῖσθαι). Ehkä juuri siksi emme pääse selville siitäkään, millä tavalla miehistä ylipäänsä tulee hyviä.\nMenon: Mitä tarkoitat, Sokrates?\nSokrates: Tätä: että hyvien miesten täytyy olla hyödyllisiä (ὠφέλιμος),",
+     "fi": "tekee meistä parempia. Sanon tämän äskeistä etsimistämme ajatellen: naurettavaa kyllä meiltä jäi huomaamatta, että ihmisten asiat eivät hoidu oikein ja hyvin ainoastaan silloin, kun tieto (ἐπιστήμη) on oppaana (ἡγεῖσθαι). Ehkä juuri siksi emme pääse selville siitäkään, millä tavalla miehistä ylipäänsä tulee hyviä.\nMenon: Mitä tarkoitat tällä, Sokrates?\nSokrates: Tätä: että hyvien miesten täytyy olla hyödyllisiä (ὠφέλιμος),",
      "en": "better. I say this with an eye to our inquiry just now: how ridiculously it escaped us that it is not only under the guidance (ἡγεῖσθαι) of knowledge (ἐπιστήμη) that people’s affairs are conducted rightly and well—which is perhaps also why it escapes our recognition in what way good men ever come to be.\nMeno: How do you mean that, Socrates?\nSocrates: In this way: that good men must be beneficial (ὠφέλιμος)—"
     }
    ]
@@ -1512,12 +1512,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-23",
-     "versio": 5,
+     "versio": 6,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-23",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     }
    },
@@ -1547,8 +1547,8 @@
      "id": "98d",
      "viite": "Men. 98d",
      "alku": "οὔτε ἐπιστήμη οὔτε δόξα ἀληθής, οὔτʼ ἐπίκτητα—ἢ δοκεῖ σοι φύσει ὁποτερονοῦν αὐτοῖν εἶναι; ¶ ΜΕΝ. οὐκ ἔμοιγε. ¶ ΣΩ. οὐκοῦν ἐπειδὴ οὐ φύσει, οὐδὲ οἱ ἀγαθοὶ φύσει εἶεν ἄν. ¶ ΜΕΝ. οὐ δῆτα. ¶ ΣΩ. ἐπειδὴ δέ γε οὐ φύσει, ἐσκοποῦμεν τὸ μετὰ τοῦτο εἰ διδακτόν ἐστιν. ¶ ΜΕΝ. ναί. ¶ ΣΩ. οὐκοῦν διδακτὸν ἔδοξεν εἶναι, εἰ φρόνησις ἡ ἀρετή; ¶ ΜΕΝ. ναί. ¶ ΣΩ. κἂν εἴ γε διδακτὸν εἴη, φρόνησις ἂν εἶναι; ¶ ΜΕΝ. πάνυ γε.",
-     "fi": "ei tieto (ἐπιστήμη) eikä tosi käsitys (ἀληθὴς δόξα), ⟦?: eivätkä ne ole hankittujakaan | vaan ne ovat hankittuja⟧ – vai onko sinusta jompikumpi niistä luonnostaan (φύσις)?\nMenon: Ei minusta.\nSokrates: Koska ne siis eivät ole luonnostaan, eivät hyvätkään voi olla hyviä luonnostaan.\nMenon: Eivät tietenkään.\nSokrates: Ja koska se ei tule luonnostaan, tarkastelimme seuraavaksi, onko se opetettavissa (διδακτός).\nMenon: Kyllä.\nSokrates: Eikö näyttänyt siltä, että se on opetettavissa, jos hyve (ἀρετή) on ymmärrystä (φρόνησις)?\nMenon: Kyllä.\nSokrates: Ja että jos se olisi opetettavissa, se olisi ymmärrystä?\nMenon: Aivan niin.",
-     "en": "neither knowledge (ἐπιστήμη) nor true opinion (ἀληθὴς δόξα), ⟦?: nor are they acquired | but they are acquired⟧—or do you think either one of them is by nature (φύσις)?\nMeno: Not I.\nSocrates: Then since they are not by nature, the good would not be so by nature either.\nMeno: No indeed.\nSocrates: And since it is not by nature, we went on to consider next whether it can be taught (διδακτός).\nMeno: Yes.\nSocrates: And did it not seem that it can be taught, if virtue (ἀρετή) is understanding (φρόνησις)?\nMeno: Yes.\nSocrates: And that if it could be taught, it would be understanding?\nMeno: Certainly."
+     "fi": "ei tieto (ἐπιστήμη) eikä tosi käsitys (ἀληθὴς δόξα), eivätkä ne ole hankittujakaan – vai onko sinusta jompikumpi niistä luonnostaan (φύσις)?\nMenon: Ei minusta.\nSokrates: Koska ne siis eivät ole luonnostaan, eivät hyvätkään voi olla hyviä luonnostaan.\nMenon: Eivät toki.\nSokrates: Ja koska se ei tule luonnostaan, tarkastelimme seuraavaksi, onko se opetettavissa (διδακτός).\nMenon: Kyllä.\nSokrates: Eikö näyttänyt siltä, että se on opetettavissa, jos hyve (ἀρετή) on ymmärrystä (φρόνησις)?\nMenon: Kyllä.\nSokrates: Ja että jos se olisi opetettavissa, se olisi ymmärrystä?\nMenon: Aivan niin.",
+     "en": "neither knowledge (ἐπιστήμη) nor true opinion (ἀληθὴς δόξα), nor are they acquired—or do you think either one of them is by nature (φύσις)?\nMeno: Not I.\nSocrates: Then since they are not by nature, the good would not be so by nature either.\nMeno: No indeed.\nSocrates: And since it is not by nature, we went on to consider next whether it can be taught (διδακτός).\nMeno: Yes.\nSocrates: And did it not seem that it can be taught, if virtue (ἀρετή) is understanding (φρόνησις)?\nMeno: Yes.\nSocrates: And that if it could be taught, it would be understanding?\nMeno: Certainly."
     },
     {
      "id": "98e",

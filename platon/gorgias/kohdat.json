@@ -194,7 +194,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
@@ -208,7 +208,7 @@
      "id": "450a",
      "viite": "Grg. 450a",
      "alku": "ἣν νυνδὴ ἐλέγομεν, ἡ ἰατρικὴ περὶ τῶν καμνόντων ποιεῖ δυνατοὺς εἶναι φρονεῖν καὶ λέγειν; ¶ ΓΟΡ. ἀνάγκη. ¶ ΣΩ. καὶ ἡ ἰατρικὴ ἄρα, ὡς ἔοικεν, περὶ λόγους ἐστίν. ¶ ΓΟΡ. ναί. ¶ ΣΩ. τούς γε περὶ τὰ νοσήματα; ¶ ΓΟΡ. μάλιστα. ¶ ΣΩ. οὐκοῦν καὶ ἡ γυμναστικὴ περὶ λόγους ἐστὶν τοὺς περὶ εὐεξίαν τε τῶν σωμάτων καὶ καχεξίαν; ¶ ΓΟΡ. πάνυ γε. ¶ ΣΩ. καὶ μὴν καὶ αἱ ἄλλαι τέχναι, ὦ Γοργία, οὕτως",
-     "fi": "tekeekö lääkintätaito (ἰατρική), jonka juuri mainitsimme, ihmiset kykeneviksi ymmärtämään (φρονεῖν) sairaita koskevia asioita ja puhumaan niistä?\nGorgias: Välttämättä.\nSokrates: Lääkintätaitokin siis näköjään koskee puheita (λόγος).\nGorgias: Kyllä.\nSokrates: Nimittäin sairauksia käsitteleviä?\nGorgias: Mitä suurimmassa määrin.\nSokrates: Eikö voimistelukin (γυμναστική) koske puheita, nimittäin niitä, jotka käsittelevät ruumiin hyvää kuntoa (εὐεξία) ja huonoa kuntoa?\nGorgias: Aivan niin.\nSokrates: Ja samoin, Gorgias, on muidenkin taitojen (τέχνη)",
+     "fi": "tekeekö lääkärintaito (ἰατρική), jonka juuri mainitsimme, ihmiset kykeneviksi ymmärtämään (φρονεῖν) sairaita koskevia asioita ja puhumaan niistä?\nGorgias: Välttämättä.\nSokrates: Lääkärintaitokin siis näköjään koskee puheita (λόγος).\nGorgias: Kyllä.\nSokrates: Nimittäin sairauksia käsitteleviä?\nGorgias: Mitä suurimmassa määrin.\nSokrates: Eikö voimistelukin (γυμναστική) koske puheita, nimittäin niitä, jotka käsittelevät ruumiin hyvää kuntoa (εὐεξία) ja huonoa kuntoa?\nGorgias: Aivan niin.\nSokrates: Ja samoin, Gorgias, on muidenkin taitojen (τέχνη)",
      "en": "medicine (ἰατρική), which we were speaking of just now, make people able to understand (φρονεῖν) and speak about the sick?\nGorgias: Necessarily.\nSocrates: So medicine too, as it seems, is concerned with speeches (λόγος).\nGorgias: Yes.\nSocrates: Those about diseases, that is?\nGorgias: Very much so.\nSocrates: And gymnastics (γυμναστική) too is concerned with speeches, those about the good condition (εὐεξία) and the bad condition of bodies?\nGorgias: Certainly.\nSocrates: And indeed the other arts (τέχνη) too, Gorgias, are"
     },
     {
@@ -671,7 +671,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-23",
-     "versio": 5,
+     "versio": 6,
      "tila": "tarkistettu"
     },
     "en": {
@@ -713,7 +713,7 @@
      "id": "459e",
      "viite": "Grg. 459e",
      "alku": "μᾶλλον τοῦ εἰδότος; ἢ ἀνάγκη εἰδέναι, καὶ δεῖ προεπιστάμενον ταῦτα ἀφικέσθαι παρὰ σὲ τὸν μέλλοντα μαθήσεσθαι τὴν ῥητορικήν; εἰ δὲ μή, σὺ ὁ τῆς ῥητορικῆς διδάσκαλος τούτων μὲν οὐδὲν διδάξεις τὸν ἀφικνούμενον—οὐ γὰρ σὸν ἔργον —ποιήσεις δʼ ἐν τοῖς πολλοῖς δοκεῖν εἰδέναι αὐτὸν τὰ τοιαῦτα οὐκ εἰδότα καὶ δοκεῖν ἀγαθὸν εἶναι οὐκ ὄντα; ἢ τὸ παράπαν οὐχ οἷός τε ἔσῃ αὐτὸν διδάξαι τὴν ῥητορικήν, ἐὰν μὴ προειδῇ περὶ τούτων τὴν ἀλήθειαν; ἢ πῶς τὰ τοιαῦτα ἔχει, ὦ Γοργία;",
-     "fi": "enemmän kuin tietävä? Vai onko hänen pakko tietää, ja täytyykö sen, joka aikoo oppia puhetaidon (ῥητορική), tuntea nämä asiat jo ennalta tullessaan luoksesi? Ja jos hän ei tunne, onko niin, ettet sinä, puhetaidon opettaja, opeta tulijalle näistä mitään – sehän ei ole sinun tehtäväsi – vaan saat hänet näyttämään useimpien ihmisten silmissä siltä, että hän tietää tällaiset asiat, vaikka ei tiedä, ja näyttämään hyvältä, vaikka ei ole? Vai etkö pysty lainkaan opettamaan hänelle puhetaitoa, ellei hän ennalta tiedä totuutta näistä asioista? Vai miten näiden asioiden laita on, Gorgias?",
+     "fi": "enemmän kuin tietävä? Vai onko hänen pakko tietää, ja täytyykö sen, joka aikoo oppia puhetaidon (ῥητορική), tuntea nämä asiat jo ennalta tullessaan luoksesi? Ja jos hän ei tunne, onko niin, ettet sinä, puhetaidon opettaja, opeta tulijalle näistä mitään – sehän ei ole sinun tehtäväsi – vaan saat hänet näyttämään suuren yleisön silmissä siltä, että hän tietää tällaiset asiat, vaikka ei tiedä, ja näyttämään hyvältä, vaikka ei ole? Vai etkö pysty lainkaan opettamaan hänelle puhetaitoa, ellei hän ennalta tiedä totuutta näistä asioista? Vai miten näiden asioiden laita on, Gorgias?",
      "en": "more than the one who knows? Or is it necessary to know, and must anyone who is going to learn rhetoric (ῥητορική) already have knowledge of these things when he comes to you? And if he does not, will you, the teacher of rhetoric, teach the one who comes none of these things—for that is not your job—but make him seem among the many to know such things when he does not know them, and seem to be good when he is not? Or will you be altogether unable to teach him rhetoric unless he knows the truth about these things beforehand? Or how do such matters stand, Gorgias?"
     }
    ]
@@ -724,7 +724,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-23",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     },
     "en": {
@@ -745,7 +745,7 @@
      "id": "460b",
      "viite": "Grg. 460b",
      "alku": "ΓΟΡ. πάνυ γε. ¶ ΣΩ. τί οὖν; ὁ τὰ τεκτονικὰ μεμαθηκὼς τεκτονικός, ἢ οὔ; ¶ ΓΟΡ. ναί. ¶ ΣΩ. οὐκοῦν καὶ ὁ τὰ μουσικὰ μουσικός; ¶ ΓΟΡ. ναί. ¶ ΣΩ. καὶ ὁ τὰ ἰατρικὰ ἰατρικός; καὶ τἆλλα οὕτω κατὰ τὸν αὐτὸν λόγον, ὁ μεμαθηκὼς ἕκαστα τοιοῦτός ἐστιν οἷον ἡ ἐπιστήμη ἕκαστον ἀπεργάζεται; ¶ ΓΟΡ. πάνυ γε. ¶ ΣΩ. οὐκοῦν κατὰ τοῦτον τὸν λόγον καὶ ὁ τὰ δίκαια μεμαθηκὼς δίκαιος; ¶ ΓΟΡ. πάντως δήπου. ¶ ΣΩ. ὁ δὲ δίκαιος δίκαιά που πράττει. ¶ ΓΟΡ. ναί.",
-     "fi": "Gorgias: Aivan niin.\nSokrates: Entä sitten? Onko se, joka on oppinut puusepäntaidon, puuseppä, vai eikö?\nGorgias: On.\nSokrates: Ja musiikin oppinut on siis musiikkitaitoinen?\nGorgias: On.\nSokrates: Ja lääkintätaidon oppinut lääkintätaitoinen? Ja samoin muussakin, saman periaatteen mukaan: kunkin asian oppinut on sellainen, millaiseksi tieto (ἐπιστήμη) kunkin tekee?\nGorgias: Aivan niin.\nSokrates: Eikö siis tämän periaatteen mukaan myös se, joka on oppinut oikeudenmukaiset asiat, ole oikeudenmukainen (δίκαιος)?\nGorgias: Ilman muuta, luulisin.\nSokrates: Ja oikeudenmukainen kai tekee oikeudenmukaisia tekoja.\nGorgias: Niin.",
+     "fi": "Gorgias: Aivan niin.\nSokrates: Entä sitten? Onko se, joka on oppinut puusepäntaidon, puuseppä, vai eikö?\nGorgias: On.\nSokrates: Ja musiikin oppinut on siis musiikkitaitoinen?\nGorgias: On.\nSokrates: Ja lääkärintaidon oppinut lääkärintaitoinen? Ja samoin muussakin, saman periaatteen mukaan: kunkin asian oppinut on sellainen, millaiseksi tieto (ἐπιστήμη) kunkin tekee?\nGorgias: Aivan niin.\nSokrates: Eikö siis tämän periaatteen mukaan myös se, joka on oppinut oikeudenmukaiset asiat, ole oikeudenmukainen (δίκαιος)?\nGorgias: Ilman muuta, luulisin.\nSokrates: Ja oikeudenmukainen kai tekee oikeudenmukaisia tekoja.\nGorgias: Niin.",
      "en": "Gorgias: Certainly.\nSocrates: Well then: is one who has learned carpentry a carpenter, or not?\nGorgias: Yes.\nSocrates: And so one who has learned music is a musician?\nGorgias: Yes.\nSocrates: And one who has learned medicine a medical man? And so with the rest by the same reasoning: one who has learned each thing is such as the knowledge (ἐπιστήμη) of it makes each person?\nGorgias: Certainly.\nSocrates: Then by this reasoning one who has learned what is just is also just (δίκαιος)?\nGorgias: Absolutely, I suppose.\nSocrates: And the just man, I take it, does just things.\nGorgias: Yes."
     },
     {
@@ -936,7 +936,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-23",
-     "versio": 5,
+     "versio": 6,
      "tila": "tarkistettu"
     },
     "en": {
@@ -957,21 +957,21 @@
      "id": "464b",
      "viite": "Grg. 464b",
      "alku": "ἔχει δὲ οὐδὲν μᾶλλον. ¶ ΓΟΡ. ἔστι ταῦτα. ¶ ΣΩ. φέρε δή σοι, ἐὰν δύνωμαι, σαφέστερον ἐπιδείξω ὃ λέγω. δυοῖν ὄντοιν τοῖν πραγμάτοιν δύο λέγω τέχνας· τὴν μὲν ἐπὶ τῇ ψυχῇ πολιτικὴν καλῶ, τὴν δὲ ἐπὶ σώματι μίαν μὲν οὕτως ὀνομάσαι οὐκ ἔχω σοι, μιᾶς δὲ οὔσης τῆς τοῦ σώματος θεραπείας δύο μόρια λέγω, τὴν μὲν γυμναστικήν, τὴν δὲ ἰατρικήν· τῆς δὲ πολιτικῆς ἀντὶ μὲν τῆς γυμναστικῆς τὴν νομοθετικήν, ἀντίστροφον δὲ τῇ ἰατρικῇ τὴν δικαιοσύνην.",
-     "fi": "vaikka ne eivät sitä ole yhtään sen enempää.\nGorgias: Niin on.\nSokrates: No niin, näytän sinulle selvemmin, jos pystyn, mitä tarkoitan. Koska asioita on kaksi, sanon taitojakin (τέχνη) olevan kaksi. Sielua koskevaa kutsun valtiotaidoksi (πολιτική); ruumista koskevalle en osaa samalla tavoin antaa sinulle yhtä nimeä, mutta sanon, että vaikka ruumiin hoito on yksi, siinä on kaksi osaa, voimistelu (γυμναστική) ja lääkintätaito (ἰατρική). Valtiotaidossa taas voimistelua vastaa lainsäädäntö (νομοθετική), ja lääkintätaidon vastine on oikeudenmukaisuus (δικαιοσύνη).",
+     "fi": "vaikka ne eivät sitä ole yhtään sen enempää.\nGorgias: Niin on.\nSokrates: No niin, näytän sinulle selvemmin, jos pystyn, mitä tarkoitan. Koska asioita on kaksi, sanon taitojakin (τέχνη) olevan kaksi. Sielua koskevaa kutsun valtiotaidoksi (πολιτική); ruumista koskevalle en osaa samalla tavoin antaa sinulle yhtä nimeä, mutta sanon, että vaikka ruumiin hoito on yksi, siinä on kaksi osaa, voimistelu (γυμναστική) ja lääkärintaito (ἰατρική). Valtiotaidossa taas voimistelua vastaa lainsäädäntö (νομοθετική), ja lääkärintaidon vastine on oikeudenmukaisuus (δικαιοσύνη).",
      "en": "though they are none the more so.\nGorgias: That is so.\nSocrates: Come then, if I can, I shall show you more clearly what I mean. As there are two things, I say there are two arts (τέχνη): the one set over the soul I call politics (πολιτική); the one set over the body I cannot name for you as one in the same way, but, though the care of the body is one, I say it has two parts, gymnastics (γυμναστική) on the one hand and medicine (ἰατρική) on the other; and within politics, corresponding to gymnastics, legislation (νομοθετική), and, as the counterpart to medicine, justice (δικαιοσύνη)."
     },
     {
      "id": "464c",
      "viite": "Grg. 464c",
      "alku": "ἐπικοινωνοῦσι μὲν δὴ ἀλλήλαις, ἅτε περὶ τὸ αὐτὸ οὖσαι, ἑκάτεραι τούτων, ἥ τε ἰατρικὴ τῇ γυμναστικῇ καὶ ἡ δικαιοσύνη τῇ νομοθετικῇ· ὅμως δὲ διαφέρουσίν τι ἀλλήλων. τεττάρων δὴ τούτων οὐσῶν, καὶ ἀεὶ πρὸς τὸ βέλτιστον θεραπευουσῶν τῶν μὲν τὸ σῶμα, τῶν δὲ τὴν ψυχήν, ἡ κολακευτικὴ αἰσθομένη —οὐ γνοῦσα λέγω ἀλλὰ στοχασαμένη—τέτραχα ἑαυτὴν διανείμασα, ὑποδῦσα ὑπὸ ἕκαστον τῶν μορίων, προσποιεῖται",
-     "fi": "Kummassakin parissa taidot ovat tekemisissä keskenään, lääkintätaito voimistelun ja oikeudenmukaisuus (δικαιοσύνη) lainsäädännön kanssa, koska ne koskevat samaa asiaa; silti ne eroavat jossain määrin toisistaan. Näitä on siis neljä, ja ne hoitavat aina parasta (τὸ βέλτιστον) silmällä pitäen, toiset ruumista, toiset sielua. Imartelu (κολακευτική) on huomannut tämän – en tarkoita tietämällä vaan arvaamalla –, jakanut itsensä neljään osaan ja pujahtanut kunkin osan asuun, ja se teeskentelee",
+     "fi": "Kummassakin parissa taidot ovat tekemisissä keskenään, lääkärintaito voimistelun ja oikeudenmukaisuus (δικαιοσύνη) lainsäädännön kanssa, koska ne koskevat samaa asiaa; silti ne eroavat jossain määrin toisistaan. Näitä on siis neljä, ja ne hoitavat aina parasta (τὸ βέλτιστον) silmällä pitäen, toiset ruumista, toiset sielua. Imartelu (κολακευτική) on huomannut tämän – en tarkoita tietämällä vaan arvaamalla –, jakanut itsensä neljään osaan ja pujahtanut kunkin osan asuun, ja se teeskentelee",
      "en": "Now the members of each pair share common ground with one another, since they are concerned with the same thing—medicine with gymnastics and justice (δικαιοσύνη) with legislation; nevertheless they differ somewhat from one another. These, then, being four, and always giving their care with a view to what is best (τὸ βέλτιστον), the one pair to the body and the other to the soul, flattery (κολακευτική) perceives it—I do not mean by knowing but by guessing—and, having divided itself into four and slipped in under each of the parts, pretends"
     },
     {
      "id": "464d",
      "viite": "Grg. 464d",
      "alku": "εἶναι τοῦτο ὅπερ ὑπέδυ, καὶ τοῦ μὲν βελτίστου οὐδὲν φροντίζει, τῷ δὲ ἀεὶ ἡδίστῳ θηρεύεται τὴν ἄνοιαν καὶ ἐξαπατᾷ, ὥστε δοκεῖ πλείστου ἀξία εἶναι. ὑπὸ μὲν οὖν τὴν ἰατρικὴν ἡ ὀψοποιικὴ ὑποδέδυκεν, καὶ προσποιεῖται τὰ βέλτιστα σιτία τῷ σώματι εἰδέναι, ὥστʼ εἰ δέοι ἐν παισὶ διαγωνίζεσθαι ὀψοποιόν τε καὶ ἰατρόν, ἢ ἐν ἀνδράσιν οὕτως ἀνοήτοις ὥσπερ οἱ παῖδες, πότερος ἐπαΐει περὶ τῶν χρηστῶν σιτίων καὶ",
-     "fi": "olevansa se, jonka asuun se pujahti. Parhaasta (τὸ βέλτιστον) se ei välitä vähääkään, vaan pyydystää mielettömyyttä sillä, mikä kulloinkin on miellyttävintä (ἡδύς), ja pettää sitä niin, että näyttää olevan kaikkein arvokkain. Lääkintätaidon asuun on siis pujahtanut herkkuruokien laitto (ὀψοποιική), ja se teeskentelee tietävänsä ruumiille parhaat ruoat. Jos siis herkkukokin ja lääkärin pitäisi kilpailla lasten edessä, tai miesten, jotka ovat yhtä järjettömiä kuin lapset, siitä, kumpi ymmärtää jotakin hyödyllisistä ja",
+     "fi": "olevansa se, jonka asuun se pujahti. Parhaasta (τὸ βέλτιστον) se ei välitä vähääkään, vaan pyydystää mielettömyyttä sillä, mikä kulloinkin on miellyttävintä (ἡδύς), ja pettää sitä niin, että näyttää olevan kaikkein arvokkain. Lääkärintaidon asuun on siis pujahtanut herkkuruokien laitto (ὀψοποιική), ja se teeskentelee tietävänsä ruumiille parhaat ruoat. Jos siis herkkukokin ja lääkärin pitäisi kilpailla lasten edessä, tai miesten, jotka ovat yhtä järjettömiä kuin lapset, siitä, kumpi ymmärtää jotakin hyödyllisistä ja",
      "en": "to be that which it slipped in under; and it gives no thought to what is best (τὸ βέλτιστον), but with whatever is most pleasant (ἡδύς) at the moment it hunts after folly and deceives it, so that it seems to be of the highest worth. Under medicine, then, cookery (ὀψοποιική) has slipped in, and it pretends to know the best foods for the body, so that if a cook and a doctor had to compete among children, or among men as senseless as children, over which of the two understands about wholesome and"
     },
     {
@@ -989,12 +989,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-23",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-23",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     }
    },
@@ -1003,28 +1003,28 @@
      "id": "465a",
      "viite": "Grg. 465a",
      "alku": "εἶναι τὸ τοιοῦτον, ὦ Πῶλε—τοῦτο γὰρ πρὸς σὲ λέγω—ὅτι τοῦ ἡδέος στοχάζεται ἄνευ τοῦ βελτίστου· τέχνην δὲ αὐτὴν οὔ φημι εἶναι ἀλλʼ ἐμπειρίαν, ὅτι οὐκ ἔχει λόγον οὐδένα ᾧ προσφέρει ἃ προσφέρει ὁποῖʼ ἄττα τὴν φύσιν ἐστίν, ὥστε τὴν αἰτίαν ἑκάστου μὴ ἔχειν εἰπεῖν. ἐγὼ δὲ τέχνην οὐ καλῶ ὃ ἂν ᾖ ἄλογον πρᾶγμα· τούτων δὲ πέρι εἰ ἀμφισβητεῖς, ἐθέλω ὑποσχεῖν λόγον.",
-     "fi": "Polos – sinulle minä näet tämän sanon –, koska se tähtää miellyttävään (τὸ ἡδύ) välittämättä parhaasta (τὸ βέλτιστον). Taidoksi (τέχνη) en sano sitä vaan harjaantumukseksi (ἐμπειρία), koska sillä ei ole mitään selitystä (λόγος) ⟦?: jonka nojalla se tarjoaa sen, mitä tarjoaa – selitystä siitä, millaista se luonnoltaan on | siitä, millaisia luonnoltaan ovat se, jolle se tarjoaa, tai se, mitä se tarjoaa⟧, joten se ei pysty sanomaan kunkin syytä (αἰτία). Minä taas en kutsu taidoksi mitään, mikä on vailla selitystä. Jos kiistät tämän, olen halukas tekemään siitä selkoa.",
-     "en": "is such a thing, Polus—for this I am saying to you—because it aims at the pleasant (τὸ ἡδύ) without what is best (τὸ βέλτιστον); and I say that it is not an art (τέχνη) but experience (ἐμπειρία), because it has no account (λόγος) ⟦?: by which it applies the things it applies, as to what sort of things they are in their nature | of the one to whom it applies them or of the things it applies, as to what sort of things they are in their nature⟧, so that it cannot state the cause (αἰτία) of each. And I do not call an art anything that is a thing without an account; but if you dispute these points, I am willing to render an account of them."
+     "fi": "Polos – sinulle minä näet tämän sanon –, koska se tähtää miellyttävään (τὸ ἡδύ) välittämättä parhaasta (τὸ βέλτιστον). Taidoksi (τέχνη) en sano sitä vaan harjaantumukseksi (ἐμπειρία), koska sillä ei ole mitään selitystä (λόγος) jonka nojalla se tarjoaa sen, mitä tarjoaa – selitystä siitä, millaista se luonnoltaan on, joten se ei pysty sanomaan kunkin syytä (αἰτία). Minä taas en kutsu taidoksi mitään, mikä on vailla selitystä. Jos kiistät tämän, olen halukas tekemään siitä selkoa.",
+     "en": "is such a thing, Polus—for this I am saying to you—because it aims at the pleasant (τὸ ἡδύ) without what is best (τὸ βέλτιστον); and I say that it is not an art (τέχνη) but experience (ἐμπειρία), because it has no account (λόγος) by which it applies the things it applies, as to what sort of things they are in their nature, so that it cannot state the cause (αἰτία) of each. And I do not call an art anything that is a thing without an account; but if you dispute these points, I am willing to render an account of them."
     },
     {
      "id": "465b",
      "viite": "Grg. 465b",
      "alku": "τῇ μὲν οὖν ἰατρικῇ, ὥσπερ λέγω, ἡ ὀψοποιικὴ κολακεία ὑπόκειται· τῇ δὲ γυμναστικῇ κατὰ τὸν αὐτὸν τρόπον τοῦτον ἡ κομμωτική, κακοῦργός τε καὶ ἀπατηλὴ καὶ ἀγεννὴς καὶ ἀνελεύθερος, σχήμασιν καὶ χρώμασιν καὶ λειότητι καὶ ἐσθῆσιν ἀπατῶσα, ὥστε ποιεῖν ἀλλότριον κάλλος ἐφελκομένους τοῦ οἰκείου τοῦ διὰ τῆς γυμναστικῆς ἀμελεῖν. ἵνʼ οὖν μὴ μακρολογῶ, ἐθέλω σοι εἰπεῖν ὥσπερ οἱ γεωμέτραι—ἤδη γὰρ",
-     "fi": "Lääkintätaidon alla piilee siis, kuten sanon, herkkuruokien laitto (ὀψοποιική) imarteluna (κολακεία); ja voimistelun alla samalla tavoin ehostus (κομμωτική), vahingollinen, petollinen, halpamainen ja vapaalle ihmiselle sopimaton. Se pettää muodoilla, väreillä, sileydellä ja vaatteilla, niin että ihmiset vetävät ylleen vierasta kauneutta ja laiminlyövät (ἀμελεῖν) omansa, sen, joka saadaan voimistelulla. Jotta en puhuisi pitkään, olen halukas sanomaan sen sinulle geometrikkojen tapaan – nythän",
+     "fi": "Lääkärintaidon alla piilee siis, kuten sanon, herkkuruokien laitto (ὀψοποιική) imarteluna (κολακεία); ja voimistelun alla samalla tavoin ehostus (κομμωτική), vahingollinen, petollinen, halpamainen ja vapaalle ihmiselle sopimaton. Se pettää muodoilla, väreillä, sileydellä ja vaatteilla, niin että ihmiset vetävät ylleen vierasta kauneutta ja laiminlyövät (ἀμελεῖν) omansa, sen, joka saadaan voimistelulla. Jotta en puhuisi pitkään, olen halukas sanomaan sen sinulle geometrikkojen tapaan – nythän",
      "en": "Under medicine, then, as I say, lies the flattery (κολακεία) that is cookery (ὀψοποιική); and under gymnastics, in this same manner, cosmetics (κομμωτική)—mischievous, deceptive, ignoble and illiberal, deceiving by shapes and colours and smoothness and clothing, so as to make people take on a beauty that is not their own and neglect (ἀμελεῖν) their own beauty, the one that comes through gymnastics. So, in order not to speak at length, I am willing to put it to you as the geometers do—for by now"
     },
     {
      "id": "465c",
      "viite": "Grg. 465c",
      "alku": "ἂν ἴσως ἀκολουθήσαις—ὅτι ὃ κομμωτικὴ πρὸς γυμναστικήν, τοῦτο σοφιστικὴ πρὸς νομοθετικήν, καὶ ὅτι ὃ ὀψοποιικὴ πρὸς ἰατρικήν, τοῦτο ῥητορικὴ πρὸς δικαιοσύνην. ὅπερ μέντοι λέγω, διέστηκε μὲν οὕτω φύσει, ἅτε δʼ ἐγγὺς ὄντων φύρονται ἐν τῷ αὐτῷ καὶ περὶ ταὐτὰ σοφισταὶ καὶ ῥήτορες, καὶ οὐκ ἔχουσιν ὅτι χρήσονται οὔτε αὐτοὶ ἑαυτοῖς οὔτε οἱ ἄλλοι ἄνθρωποι τούτοις. καὶ γὰρ ἄν, εἰ μὴ ἡ ψυχὴ τῷ σώματι",
-     "fi": "sinä ehkä jo pystyisit seuraamaan –: mitä ehostus (κομμωτική) on voimisteluun nähden, sitä sofistiikka (σοφιστική) on lainsäädäntöön nähden, ja mitä herkkuruokien laitto (ὀψοποιική) on lääkintätaitoon nähden, sitä puhetaito (ῥητορική) on oikeudenmukaisuuteen (δικαιοσύνη) nähden. Luonnostaan ne tosin ovat, kuten sanon, näin erillään, mutta koska ne ovat lähellä toisiaan, sofistit ja puhujat sekoittuvat toisiinsa samalla alueella ja samojen asioiden parissa, eivätkä he itse tiedä, miten suhtautua itseensä, eivätkä muut ihmiset tiedä, miten suhtautua heihin. Sillä jos sielu (ψυχή) ei",
+     "fi": "sinä ehkä jo pystyisit seuraamaan –: mitä ehostus (κομμωτική) on voimisteluun nähden, sitä sofistiikka (σοφιστική) on lainsäädäntöön nähden, ja mitä herkkuruokien laitto (ὀψοποιική) on lääkärintaitoon nähden, sitä puhetaito (ῥητορική) on oikeudenmukaisuuteen (δικαιοσύνη) nähden. Luonnostaan ne tosin ovat, kuten sanon, näin erillään, mutta koska ne ovat lähellä toisiaan, sofistit ja puhujat sekoittuvat toisiinsa samalla alueella ja samojen asioiden parissa, eivätkä he itse tiedä, miten suhtautua itseensä, eivätkä muut ihmiset tiedä, miten suhtautua heihin. Sillä jos sielu (ψυχή) ei",
      "en": "perhaps you could follow—that as cosmetics (κομμωτική) is to gymnastics, so sophistry (σοφιστική) is to legislation, and that as cookery (ὀψοποιική) is to medicine, so rhetoric (ῥητορική) is to justice (δικαιοσύνη). As I say, however, while they stand apart in this way by nature, yet, since they are close to one another, sophists and orators are jumbled together in the same place and about the same things, and they do not know what to make of themselves, nor do other people know what to make of them. For indeed, if the soul (ψυχή) were not"
     },
     {
      "id": "465d",
      "viite": "Grg. 465d",
      "alku": "ἐπεστάτει, ἀλλʼ αὐτὸ αὑτῷ, καὶ μὴ ὑπὸ ταύτης κατεθεωρεῖτο καὶ διεκρίνετο ἥ τε ὀψοποιικὴ καὶ ἡ ἰατρική, ἀλλʼ αὐτὸ τὸ σῶμα ἔκρινε σταθμώμενον ταῖς χάρισι ταῖς πρὸς αὑτό, τὸ τοῦ Ἀναξαγόρου ἂν πολὺ ἦν, ὦ φίλε Πῶλε—σὺ γὰρ τούτων ἔμπειρος—ὁμοῦ ἂν πάντα χρήματα ἐφύρετο ἐν τῷ αὐτῷ, ἀκρίτων ὄντων τῶν τε ἰατρικῶν καὶ ὑγιεινῶν καὶ ὀψοποιικῶν. ὃ μὲν οὖν ἐγώ φημι τὴν ῥητορικὴν εἶναι, ἀκήκοας· ἀντίστροφον",
-     "fi": "hallitsisi ruumista vaan ruumis itse itseään, ja jos sielu ei tarkastelisi ja erottaisi toisistaan herkkuruokien laittoa (ὀψοποιική) ja lääkintätaitoa vaan ruumis itse ratkaisisi asian punniten niitä sen mielihyvän mukaan, jota se niistä saa, Anaksagoraan sana pätisi laajalti, rakas Polos – sinähän olet näihin harjaantunut (ἔμπειρος) –: kaikki asiat olisivat sekaisin yhdessä ja samassa, eikä lääkintään, terveyteen ja herkkuruokiin kuuluvia asioita erotettaisi toisistaan. Olet siis kuullut, mitä sanon puhetaidon (ῥητορική) olevan: se on",
+     "fi": "hallitsisi ruumista vaan ruumis itse itseään, ja jos sielu ei tarkastelisi ja erottaisi toisistaan herkkuruokien laittoa (ὀψοποιική) ja lääkärintaitoa vaan ruumis itse ratkaisisi asian punniten niitä sen mielihyvän mukaan, jota se niistä saa, Anaksagoraan sana pätisi laajalti, rakas Polos – sinähän olet näihin harjaantunut (ἔμπειρος) –: kaikki asiat olisivat sekaisin yhdessä ja samassa, eikä lääkintään, terveyteen ja herkkuruokiin kuuluvia asioita erotettaisi toisistaan. Olet siis kuullut, mitä sanon puhetaidon (ῥητορική) olevan: se on",
      "en": "set over the body, but the body over itself, and if cookery (ὀψοποιική) and medicine were not surveyed and told apart by the soul, but the body itself did the judging, weighing them by the gratifications they give it, then the saying of Anaxagoras would hold far and wide, my dear Polus—for you are experienced (ἔμπειρος) in these things—all things would be jumbled together in the same place, with the things of medicine and of health and of cookery left undistinguished. What I say rhetoric (ῥητορική) is, then, you have heard: the counterpart"
     },
     {
@@ -1201,7 +1201,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
@@ -1222,7 +1222,7 @@
      "id": "469b",
      "viite": "Grg. 469b",
      "alku": "ΣΩ. τὸν ἀδίκως γε, ὦ ἑταῖρε, ἀποκτείναντα, καὶ ἐλεινόν γε πρός· τὸν δὲ δικαίως ἀζήλωτον. ¶ ΠΩΛ. ἦ που ὅ γε ἀποθνῄσκων ἀδίκως ἐλεινός τε καὶ ἄθλιός ἐστιν. ¶ ΣΩ. ἧττον ἢ ὁ ἀποκτεινύς, ὦ Πῶλε, καὶ ἧττον ἢ ὁ δικαίως ἀποθνῄσκων. ¶ ΠΩΛ. πῶς δῆτα, ὦ Σώκρατες; ¶ ΣΩ. οὕτως, ὡς μέγιστον τῶν κακῶν τυγχάνει ὂν τὸ ἀδικεῖν. ¶ ΠΩΛ. ἦ γὰρ τοῦτο μέγιστον; οὐ τὸ ἀδικεῖσθαι μεῖζον; ¶ ΣΩ. ἥκιστά γε. ¶ ΠΩΛ. σὺ ἄρα βούλοιο ἂν ἀδικεῖσθαι μᾶλλον ἢ ἀδικεῖν;",
-     "fi": "Sokrates: Sanoin niin siitä, toverini, joka on tappanut epäoikeudenmukaisesti, ja säälittävä (ἐλεινός) hän on lisäksi; oikeudenmukaisesti tappaneessa taas ei ole kadehdittavaa.\nPolos: Kaiketi ainakin se, joka tapetaan epäoikeudenmukaisesti, on säälittävä ja kurja (ἄθλιος).\nSokrates: Vähemmän kuin tappaja, Polos, ja vähemmän kuin se, joka tapetaan oikeudenmukaisesti.\nPolos: Kuinka niin, Sokrates?\nSokrates: Siten, että suurin paha on vääryyden tekeminen (ἀδικεῖν).\nPolos: Sekö on suurin? Eikö vääryyden kärsiminen (ἀδικεῖσθαι) ole suurempi?\nSokrates: Ei vähääkään.\nPolos: Sinä siis tahtoisit (βούλεσθαι) mieluummin kärsiä vääryyttä kuin tehdä vääryyttä?",
+     "fi": "Sokrates: Sanoin niin siitä, toverini, joka on tappanut epäoikeudenmukaisesti, ja säälittävä (ἐλεινός) hän on lisäksi; oikeudenmukaisesti tappaneessa taas ei ole kadehdittavaa.\nPolos: Kaiketi ainakin se, joka tapetaan epäoikeudenmukaisesti, on säälittävä ja kurja (ἄθλιος).\nSokrates: Vähemmän kuin tappaja, Polos, ja vähemmän kuin se, joka tapetaan oikeudenmukaisesti.\nPolos: Kuinka niin, Sokrates?\nSokrates: Siten, että suurin paha on vääryyden tekeminen (ἀδικεῖν).\nPolos: Sekö on suurin? Eikö vääryyden kärsiminen (ἀδικεῖσθαι) ole suurempi?\nSokrates: Ei suinkaan.\nPolos: Sinä siis tahtoisit (βούλεσθαι) mieluummin kärsiä vääryyttä kuin tehdä vääryyttä?",
      "en": "Socrates: The one who puts to death unjustly, my comrade, and pitiable (ἐλεινός) as well; but the one who does so justly I called unenviable.\nPolus: Surely it is the one who is put to death unjustly who is pitiable and wretched (ἄθλιος).\nSocrates: Less so than the one who puts him to death, Polus, and less so than the one who is put to death justly.\nPolus: How can that be, Socrates?\nSocrates: In this way, that doing injustice (ἀδικεῖν) is in fact the greatest of evils.\nPolus: Is that really the greatest? Is not suffering injustice (ἀδικεῖσθαι) a greater one?\nSocrates: Not in the least.\nPolus: Then you would want (βούλεσθαι) to suffer injustice rather than do injustice?"
     },
     {
@@ -1360,7 +1360,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
@@ -1395,7 +1395,7 @@
      "id": "472d",
      "viite": "Grg. 472d",
      "alku": "ὅστις μή. αὐτίκα πρῶτον, περὶ οὗ νῦν ὁ λόγος ἐστίν, σὺ ἡγῇ οἷόν τε εἶναι μακάριον ἄνδρα ἀδικοῦντά τε καὶ ἄδικον ὄντα, εἴπερ Ἀρχέλαον ἄδικον μὲν ἡγῇ εἶναι, εὐδαίμονα δέ. ἄλλο τι ὡς οὕτω σου νομίζοντος διανοώμεθα; ¶ ΠΩΛ. πάνυ γε. ¶ ΣΩ. ἐγὼ δέ φημι ἀδύνατον. ἓν μὲν τουτὶ ἀμφισβητοῦμεν. εἶεν· ἀδικῶν δὲ δὴ εὐδαίμων ἔσται ἆρʼ, ἂν τυγχάνῃ δίκης τε καὶ τιμωρίας; ¶ ΠΩΛ. ἥκιστά γε, ἐπεὶ οὕτω γʼ ἂν ἀθλιώτατος εἴη.",
-     "fi": "kuka ei. Ensiksikin se, mistä nyt puhumme: sinä katsot, että mies voi olla autuas (μακάριος), vaikka tekee vääryyttä (ἀδικεῖν) ja on epäoikeudenmukainen (ἄδικος), jos kerran pidät Arkhelaosta epäoikeudenmukaisena mutta onnellisena (εὐδαίμων). Emmekö siis lähde siitä, että ajattelet näin?\nPolos: Aivan niin.\nSokrates: Minä taas sanon, että se on mahdotonta. Tästä yhdestä asiasta siis kiistelemme. Hyvä on. Mutta onko vääryyden tekijä onnellinen, jos hän kohtaa oikeuden (δίκη) ja kurituksen (τιμωρία)?\nPolos: Ei vähääkään, sillä silloinhan hän olisi kaikkein kurjin.",
+     "fi": "kuka ei. Ensiksikin se, mistä nyt puhumme: sinä katsot, että mies voi olla autuas (μακάριος), vaikka tekee vääryyttä (ἀδικεῖν) ja on epäoikeudenmukainen (ἄδικος), jos kerran pidät Arkhelaosta epäoikeudenmukaisena mutta onnellisena (εὐδαίμων). Emmekö siis lähde siitä, että ajattelet näin?\nPolos: Aivan niin.\nSokrates: Minä taas sanon, että se on mahdotonta. Tästä yhdestä asiasta siis kiistelemme. Hyvä on. Mutta onko vääryyden tekijä onnellinen, jos hän kohtaa oikeuden (δίκη) ja kurituksen (τιμωρία)?\nPolos: Ei suinkaan, sillä silloinhan hän olisi kaikkein kurjin.",
      "en": "who is not. To begin with, first, the matter our discussion is now about: you believe that a man can be blessed (μακάριος) while doing injustice (ἀδικεῖν) and being unjust (ἄδικος), since you believe that Archelaus is unjust, yet happy (εὐδαίμων). Are we not to take it that this is what you hold?\nPolus: Certainly.\nSocrates: And I say it is impossible. This is one thing we dispute. Very well; but will a man who does injustice then be happy, if he meets with justice (δίκη) and retribution (τιμωρία)?\nPolus: Not in the least, since in that case he would be most wretched."
     },
     {
@@ -1466,7 +1466,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
@@ -1480,7 +1480,7 @@
      "id": "474a",
      "viite": "Grg. 474a",
      "alku": "γέλωτα παρεῖχον καὶ οὐκ ἠπιστάμην ἐπιψηφίζειν. μὴ οὖν μηδὲ νῦν με κέλευε ἐπιψηφίζειν τοὺς παρόντας, ἀλλʼ εἰ μὴ ἔχεις τούτων βελτίω ἔλεγχον, ὅπερ νυνδὴ ἐγὼ ἔλεγον, ἐμοὶ ἐν τῷ μέρει παράδος, καὶ πείρασαι τοῦ ἐλέγχου οἷον ἐγὼ οἶμαι δεῖν εἶναι. ἐγὼ γὰρ ὧν ἂν λέγω ἕνα μὲν παρασχέσθαι μάρτυρα ἐπίσταμαι, αὐτὸν πρὸς ὃν ἄν μοι ὁ λόγος ᾖ, τοὺς δὲ πολλοὺς ἐῶ χαίρειν, καὶ ἕνα ἐπιψηφίζειν ἐπίσταμαι, τοῖς δὲ",
-     "fi": "jouduin naurunalaiseksi enkä osannut äänestyttää (ἐπιψηφίζειν). Älä siis käske minun nytkään äänestyttää läsnäolijoita, vaan jos sinulla ei ole näitä parempaa kumoamista (ἔλεγχος), anna vuoro minulle, kuten juuri sanoin, ja kokeile kumoamista, joka on sellaista kuin sen minusta pitää olla. Minä näet osaan tuoda sanojeni tueksi yhden todistajan (μάρτυς), juuri sen, jonka kanssa kulloinkin puhun, mutta useimpien ihmisten (οἱ πολλοί) annan olla, ja yhtä ihmistä osaan äänestyttää, mutta useimpien",
+     "fi": "jouduin naurunalaiseksi enkä osannut äänestyttää (ἐπιψηφίζειν). Älä siis käske minun nytkään äänestyttää läsnäolijoita, vaan jos sinulla ei ole näitä parempaa kumoamista (ἔλεγχος), anna vuoro minulle, kuten juuri sanoin, ja kokeile kumoamista, joka on sellaista kuin sen minusta pitää olla. Minä näet osaan tuoda sanojeni tueksi yhden todistajan (μάρτυς), juuri sen, jonka kanssa kulloinkin puhun, mutta suuren yleisön (οἱ πολλοί) annan olla, ja yhtä ihmistä osaan äänestyttää, mutta suuren yleisön",
      "en": "I gave cause for laughter and did not know how to put it to the vote (ἐπιψηφίζειν). So do not tell me now either to put it to the vote among those present, but if you have no better refutation (ἔλεγχος) than these, then, as I was saying just now, hand it over to me in my turn, and try out the kind of refutation that I think there should be. For I know how to provide one witness (μάρτυς) to what I say, the very man with whom I am having the discussion, and the many (οἱ πολλοί) I let go; and I know how to put the vote to one man, but with the"
     },
     {
@@ -1494,7 +1494,7 @@
      "id": "474c",
      "viite": "Grg. 474c",
      "alku": "ΣΩ. οὔκουν ἀποκρινῇ; ¶ ΠΩΛ. πάνυ μὲν οὖν· καὶ γὰρ ἐπιθυμῶ εἰδέναι ὅτι ποτʼ ἐρεῖς. ¶ ΣΩ. λέγε δή μοι, ἵνʼ εἰδῇς, ὥσπερ ἂν εἰ ἐξ ἀρχῆς σε ἠρώτων· πότερον δοκεῖ σοι, ὦ Πῶλε, κάκιον εἶναι, τὸ ἀδικεῖν ἢ τὸ ἀδικεῖσθαι; ¶ ΠΩΛ. τὸ ἀδικεῖσθαι ἔμοιγε. ¶ ΣΩ. τί δὲ δή; αἴσχιον πότερον τὸ ἀδικεῖν ἢ τὸ ἀδικεῖσθαι; ἀποκρίνου. ¶ ΠΩΛ. τὸ ἀδικεῖν. ¶ ΣΩ. οὐκοῦν καὶ κάκιον, εἴπερ αἴσχιον. ¶ ΠΩΛ. ἥκιστά γε. ¶ ΣΩ. μανθάνω· οὐ",
-     "fi": "Sokrates: Etkö siis vastaa?\nPolos: Vastaan toki; haluanhan kovasti tietää, mitä oikein aiot sanoa.\nSokrates: Sano siis minulle, jotta saat tietää, aivan kuin kysyisin sinulta alusta alkaen: kumpi on mielestäsi pahempaa (κακός), Polos, vääryyden tekeminen (ἀδικεῖν) vai vääryyden kärsiminen (ἀδικεῖσθαι)?\nPolos: Minusta vääryyden kärsiminen.\nSokrates: Entä sitten: kumpi on häpeällisempää (αἰσχρός), vääryyden tekeminen vai vääryyden kärsiminen? Vastaa.\nPolos: Vääryyden tekeminen.\nSokrates: Siis myös pahempaa, jos kerran häpeällisempää.\nPolos: Ei vähääkään.\nSokrates: Ymmärrän: sinä et",
+     "fi": "Sokrates: Etkö siis vastaa?\nPolos: Vastaan toki; haluanhan kovasti tietää, mitä oikein aiot sanoa.\nSokrates: Sano siis minulle, jotta saat tietää, aivan kuin kysyisin sinulta alusta alkaen: kumpi on mielestäsi pahempaa (κακός), Polos, vääryyden tekeminen (ἀδικεῖν) vai vääryyden kärsiminen (ἀδικεῖσθαι)?\nPolos: Minusta vääryyden kärsiminen.\nSokrates: Entä sitten: kumpi on häpeällisempää (αἰσχρός), vääryyden tekeminen vai vääryyden kärsiminen? Vastaa.\nPolos: Vääryyden tekeminen.\nSokrates: Siis myös pahempaa, jos kerran häpeällisempää.\nPolos: Ei suinkaan.\nSokrates: Ymmärrän: sinä et",
      "en": "Socrates: Will you not answer, then?\nPolus: By all means; indeed I desire to know what on earth you will say.\nSocrates: Then tell me, so that you may know, as though I were asking you from the beginning: which seems to you, Polus, to be worse (κακός), doing injustice (ἀδικεῖν) or suffering injustice (ἀδικεῖσθαι)?\nPolus: Suffering injustice, to me at least.\nSocrates: And what about this? Which is more shameful (αἰσχρός), doing injustice or suffering injustice? Answer.\nPolus: Doing injustice.\nSocrates: Then it is also worse, if it is more shameful.\nPolus: Not in the least.\nSocrates: I understand: you do not"
     },
     {
@@ -1519,7 +1519,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 5,
+     "versio": 6,
      "tila": "tarkistettu"
     },
     "en": {
@@ -1554,7 +1554,7 @@
      "id": "475d",
      "viite": "Grg. 475d",
      "alku": "ΣΩ. ἄλλο τι οὖν ὑπὸ μὲν τῶν πολλῶν ἀνθρώπων καὶ ὑπὸ σοῦ ὡμολογεῖτο ἡμῖν ἐν τῷ ἔμπροσθεν χρόνῳ αἴσχιον εἶναι τὸ ἀδικεῖν τοῦ ἀδικεῖσθαι; ¶ ΠΩΛ. ναί. ¶ ΣΩ. νῦν δέ γε κάκιον ἐφάνη. ¶ ΠΩΛ. ἔοικε. ¶ ΣΩ. δέξαιο ἂν οὖν σὺ μᾶλλον τὸ κάκιον καὶ τὸ αἴσχιον ἀντὶ τοῦ ἧττον; μὴ ὄκνει ἀποκρίνασθαι, ὦ Πῶλε· οὐδὲν γὰρ βλαβήσῃ· ἀλλὰ γενναίως τῷ λόγῳ ὥσπερ ἰατρῷ παρέχων ἀποκρίνου, καὶ ἢ",
-     "fi": "Sokrates: Eivätkö siis useimmat ihmiset ja sinä myöntäneet (ὁμολογεῖν) meille aiemmin, että vääryyden tekeminen (ἀδικεῖν) on häpeällisempää (αἰσχρός) kuin vääryyden kärsiminen (ἀδικεῖσθαι)?\nPolos: Kyllä.\nSokrates: Ja nyt se on osoittautunut pahemmaksi (κακός).\nPolos: Siltä vaikuttaa.\nSokrates: Ottaisitko sinä siis mieluummin sen, mikä on pahempaa ja häpeällisempää, kuin sen, mikä on sitä vähemmän? Älä epäröi vastata, Polos, ethän kärsi siitä mitään vahinkoa. Antaudu vain jalosti päättelyn (λόγος) käsiin niin kuin lääkärin ja vastaa: joko",
+     "fi": "Sokrates: Eivätkö siis suuri yleisö ja sinä myöntäneet (ὁμολογεῖν) meille aiemmin, että vääryyden tekeminen (ἀδικεῖν) on häpeällisempää (αἰσχρός) kuin vääryyden kärsiminen (ἀδικεῖσθαι)?\nPolos: Kyllä.\nSokrates: Ja nyt se on osoittautunut pahemmaksi (κακός).\nPolos: Siltä vaikuttaa.\nSokrates: Ottaisitko sinä siis mieluummin sen, mikä on pahempaa ja häpeällisempää, kuin sen, mikä on sitä vähemmän? Älä epäröi vastata, Polos, ethän kärsi siitä mitään vahinkoa. Antaudu vain jalosti päättelyn (λόγος) käsiin niin kuin lääkärin ja vastaa: joko",
      "en": "Socrates: Now was it not agreed (ὁμολογεῖν) with us earlier, by the many and by you, that doing injustice (ἀδικεῖν) is more shameful (αἰσχρός) than suffering injustice (ἀδικεῖσθαι)?\nPolus: Yes.\nSocrates: And now it has appeared to be worse (κακός).\nPolus: So it seems.\nSocrates: Would you, then, accept what is worse and more shameful rather than what is less so? Do not shrink from answering, Polus, for you will come to no harm; submit nobly to the argument (λόγος) as to a doctor, and answer, and either"
     },
     {
@@ -1625,7 +1625,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     },
     "en": {
@@ -1667,7 +1667,7 @@
      "id": "477e",
      "viite": "Grg. 477e",
      "alku": "τἆλλα ἡ τῆς ψυχῆς πονηρία αἴσχιστόν ἐστι πάντων, ἐπειδὴ οὐκ ἀλγηδόνι γε, ὡς ὁ σὸς λόγος. ¶ ΠΩΛ. φαίνεται. ¶ ΣΩ. ἀλλὰ μήν που τό γε μεγίστῃ βλάβῃ ὑπερβάλλον μέγιστον ἂν κακὸν εἴη τῶν ὄντων. ¶ ΠΩΛ. ναί. ¶ ΣΩ. ἡ ἀδικία ἄρα καὶ ἡ ἀκολασία καὶ ἡ ἄλλη ψυχῆς πονηρία μέγιστον τῶν ὄντων κακόν ἐστιν; ¶ ΠΩΛ. φαίνεται. ¶ ΣΩ. τίς οὖν τέχνη πενίας ἀπαλλάττει; οὐ χρηματιστική; ¶ ΠΩΛ. ναί. ¶ ΣΩ. τίς δὲ νόσου; οὐκ ἰατρική;",
-     "fi": "muut ja on siten kaikista häpeällisin (αἰσχρός), kun se ei kerran ylitä niitä kivulla (ἀλγηδών), kuten sinun väitteesi kuuluu.\nPolos: Siltä näyttää.\nSokrates: Mutta se, mikä ylittää muut suurimmalla vahingolla (βλάβη), olisi kai suurin paha, mitä on.\nPolos: Niin.\nSokrates: Epäoikeudenmukaisuus (ἀδικία), hillittömyys (ἀκολασία) ja muu sielun pahuus (πονηρία) on siis suurin paha, mitä on?\nPolos: Siltä näyttää.\nSokrates: Mikä taito sitten vapauttaa köyhyydestä? Eikö rahanansainta?\nPolos: Kyllä.\nSokrates: Entä mikä sairaudesta? Eikö lääkintätaito?",
+     "fi": "muut ja on siten kaikista häpeällisin (αἰσχρός), kun se ei kerran ylitä niitä kivulla (ἀλγηδών), kuten sinun väitteesi kuuluu.\nPolos: Siltä näyttää.\nSokrates: Mutta se, mikä ylittää muut suurimmalla vahingolla (βλάβη), olisi kai suurin paha, mitä on.\nPolos: Niin.\nSokrates: Epäoikeudenmukaisuus (ἀδικία), hillittömyys (ἀκολασία) ja muu sielun pahuus (πονηρία) on siis suurin paha, mitä on?\nPolos: Siltä näyttää.\nSokrates: Mikä taito sitten vapauttaa köyhyydestä? Eikö rahanansainta?\nPolos: Kyllä.\nSokrates: Entä mikä sairaudesta? Eikö lääkärintaito?",
      "en": "the wickedness (πονηρία) of the soul exceeds the rest and is the most shameful (αἰσχρός) of all, since it is not in ache (ἀλγηδών), as your argument has it.\nPolus: So it appears.\nSocrates: But surely what exceeds in the greatest harm (βλάβη) would be the greatest evil there is.\nPolus: Yes.\nSocrates: Then injustice (ἀδικία) and licentiousness (ἀκολασία) and the rest of the soul’s wickedness are the greatest evil there is?\nPolus: So it appears.\nSocrates: What art, then, releases us from poverty? Is it not money-making?\nPolus: Yes.\nSocrates: And what art releases us from disease? Is it not medicine?"
     }
    ]
@@ -1678,7 +1678,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     },
     "en": {
@@ -1699,7 +1699,7 @@
      "id": "478b",
      "viite": "Grg. 478b",
      "alku": "ἰατρικὴ δὲ νόσου, δίκη δὲ ἀκολασίας καὶ ἀδικίας. ¶ ΠΩΛ. φαίνεται. ¶ ΣΩ. τί οὖν τούτων κάλλιστόν ἐστιν [ὧν λέγεις]; ¶ ΠΩΛ. τίνων λέγεις; ¶ ΣΩ. χρηματιστικῆς, ἰατρικῆς, δίκης. ¶ ΠΩΛ. πολὺ διαφέρει, ὦ Σώκρατες, ἡ δίκη. ¶ ΣΩ. οὐκοῦν αὖ ἤτοι ἡδονὴν πλείστην ποιεῖ ἢ ὠφελίαν ἢ ἀμφότερα, εἴπερ κάλλιστόν ἐστιν; ¶ ΠΩΛ. ναί. ¶ ΣΩ. ἆρʼ οὖν τὸ ἰατρεύεσθαι ἡδύ ἐστιν, καὶ χαίρουσιν οἱ ἰατρευόμενοι; ¶ ΠΩΛ. οὐκ ἔμοιγε δοκεῖ. ¶ ΣΩ. ἀλλʼ ὠφέλιμόν γε. ἦ γάρ; ¶ ΠΩΛ.",
-     "fi": "lääkintätaito (ἰατρική) sairaudesta ja oikeudenkäyttö (δίκη) hillittömyydestä (ἀκολασία) ja epäoikeudenmukaisuudesta (ἀδικία).\nPolos: Siltä näyttää.\nSokrates: Mikä näistä siis on kaunein (καλός) [niistä, joista puhut]?\nPolos: Mitä tarkoitat näillä?\nSokrates: Rahanansaintaa, lääkintätaitoa ja oikeudenkäyttöä.\nPolos: Oikeudenkäyttö on paljon muita edellä, Sokrates.\nSokrates: Eikö se siis taas tuota joko suurimman nautinnon tai hyödyn (ὠφελία) tai kummankin, jos se kerran on kaunein?\nPolos: Kyllä.\nSokrates: Onko siis miellyttävää olla lääkärin hoidossa, ja iloitsevatko hoidettavat siitä?\nPolos: Ei minusta.\nSokrates: Mutta hyödyllistä se on. Eikö niin?",
+     "fi": "lääkärintaito (ἰατρική) sairaudesta ja oikeudenkäyttö (δίκη) hillittömyydestä (ἀκολασία) ja epäoikeudenmukaisuudesta (ἀδικία).\nPolos: Siltä näyttää.\nSokrates: Mikä näistä siis on kaunein (καλός) [niistä, joista puhut]?\nPolos: Mitä tarkoitat näillä?\nSokrates: Rahanansaintaa, lääkärintaitoa ja oikeudenkäyttöä.\nPolos: Oikeudenkäyttö on paljon muita edellä, Sokrates.\nSokrates: Eikö se siis taas tuota joko suurimman nautinnon tai hyödyn (ὠφελία) tai kummankin, jos se kerran on kaunein?\nPolos: Kyllä.\nSokrates: Onko siis miellyttävää olla lääkärin hoidossa, ja iloitsevatko hoidettavat siitä?\nPolos: Ei minusta.\nSokrates: Mutta hyödyllistä se on. Eikö niin?",
      "en": "medicine (ἰατρική) from disease, and justice (δίκη) from licentiousness (ἀκολασία) and injustice (ἀδικία).\nPolus: So it appears.\nSocrates: Which of these, then, is the finest (καλός) [of those you speak of]?\nPolus: Which do you mean?\nSocrates: Money-making, medicine, justice.\nPolus: Justice is far superior, Socrates.\nSocrates: Then, once again, does it produce either the most pleasure or benefit (ὠφελία) or both, if it is the finest?\nPolus: Yes.\nSocrates: Is being treated by a doctor pleasant, then, and do those who are being treated enjoy themselves?\nPolus: It does not seem so to me.\nSocrates: But it is beneficial. Is that not so?"
     },
     {
@@ -1713,7 +1713,7 @@
      "id": "478d",
      "viite": "Grg. 478d",
      "alku": "ΣΩ. τί δέ; ἀθλιώτερος πότερος δυοῖν ἐχόντοιν κακὸν εἴτʼ ἐν σώματι εἴτʼ ἐν ψυχῇ, ὁ ἰατρευόμενος καὶ ἀπαλλαττόμενος τοῦ κακοῦ, ἢ ὁ μὴ ἰατρευόμενος, ἔχων δέ; ¶ ΠΩΛ. φαίνεταί μοι ὁ μὴ ἰατρευόμενος. ¶ ΣΩ. οὐκοῦν τὸ δίκην διδόναι μεγίστου κακοῦ ἀπαλλαγὴ ἦν, πονηρίας; ¶ ΠΩΛ. ἦν γάρ. ¶ ΣΩ. σωφρονίζει γάρ που καὶ δικαιοτέρους ποιεῖ καὶ ἰατρικὴ γίγνεται πονηρίας ἡ δίκη. ¶ ΠΩΛ. ναί. ¶ ΣΩ. εὐδαιμονέστατος μὲν ἄρα ὁ μὴ ἔχων κακίαν ἐν ψυχῇ, ἐπειδὴ τοῦτο",
-     "fi": "Sokrates: Entä tämä: kumpi kahdesta on kurjempi, kun kummallakin on jokin paha joko ruumiissa tai sielussa: se, jota hoidetaan ja joka vapautuu pahasta, vai se, jota ei hoideta ja jolla se yhä on?\nPolos: Minusta näyttää, että se, jota ei hoideta.\nSokrates: Eikö rangaistuksen kärsiminen (δίκην διδόναι) ollut vapautumista (ἀπαλλαγή) suurimmasta pahasta, pahuudesta (πονηρία)?\nPolos: Oli.\nSokrates: Oikeudenkäyttöhän (δίκη) tekee kai ihmisistä kohtuullisia ja oikeudenmukaisempia, ja siitä tulee pahuuden lääkintätaito (ἰατρική).\nPolos: Niin.\nSokrates: Onnellisin on siis se, jolla ei ole huonoutta (κακία) sielussaan, koska tämä",
+     "fi": "Sokrates: Entä tämä: kumpi kahdesta on kurjempi, kun kummallakin on jokin paha joko ruumiissa tai sielussa: se, jota hoidetaan ja joka vapautuu pahasta, vai se, jota ei hoideta ja jolla se yhä on?\nPolos: Minusta näyttää, että se, jota ei hoideta.\nSokrates: Eikö rangaistuksen kärsiminen (δίκην διδόναι) ollut vapautumista (ἀπαλλαγή) suurimmasta pahasta, pahuudesta (πονηρία)?\nPolos: Oli.\nSokrates: Oikeudenkäyttöhän (δίκη) tekee kai ihmisistä kohtuullisia ja oikeudenmukaisempia, ja siitä tulee pahuuden lääkärintaito (ἰατρική).\nPolos: Niin.\nSokrates: Onnellisin on siis se, jolla ei ole huonoutta (κακία) sielussaan, koska tämä",
      "en": "Socrates: Well then, of two people who have an evil, whether in the body or in the soul, which is the more wretched, the one who is treated by a doctor and released from the evil, or the one who is not treated but goes on having it?\nPolus: The one who is not treated, it appears to me.\nSocrates: And was not paying the penalty (δίκην διδόναι) release (ἀπαλλαγή) from the greatest evil, wickedness (πονηρία)?\nPolus: It was.\nSocrates: Yes, for justice (δίκη), I suppose, makes people self-controlled and more just and becomes the art of medicine (ἰατρική) for wickedness.\nPolus: Yes.\nSocrates: Happiest, then, is the one who has no badness (κακία) in his soul, since this"
     },
     {
@@ -1837,7 +1837,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
@@ -1872,14 +1872,14 @@
      "id": "481d",
      "viite": "Grg. 481d",
      "alku": "ἐνδείξασθαι τῷ ἑτέρῳ τὸ ἑαυτοῦ πάθημα. λέγω δʼ ἐννοήσας ὅτι ἐγώ τε καὶ σὺ νῦν τυγχάνομεν ταὐτόν τι πεπονθότες, ἐρῶντε δύο ὄντε δυοῖν ἑκάτερος, ἐγὼ μὲν Ἀλκιβιάδου τε τοῦ Κλεινίου καὶ φιλοσοφίας, σὺ δὲ δυοῖν, τοῦ τε Ἀθηναίων δήμου καὶ τοῦ Πυριλάμπους. αἰσθάνομαι οὖν σου ἑκάστοτε, καίπερ ὄντος δεινοῦ, ὅτι ἂν φῇ σου τὰ παιδικὰ καὶ ὅπως ἂν φῇ ἔχειν, οὐ δυναμένου ἀντιλέγειν, ἀλλʼ ἄνω",
-     "fi": "osoittaa toiselle, mitä itse kokee (πάθημα). Sanon tämän, koska olen huomannut, että sinä ja minä koemme nyt jotakin samaa: olemme molemmat rakastuneita (ἐρᾶν), kumpikin kahteen, minä Alkibiadeeseen, Kleiniaan poikaan, ja filosofiaan (φιλοσοφία), sinä taas kahteen, Ateenan kansaan (δῆμος) ja Pyrilampeen poikaan Demokseen. Huomaankin joka kerta, että vaikka olet taitava (δεινός), et pysty väittämään vastaan, mitä lemmikkisi (παιδικά) sanookin ja miten hän sanookin asian olevan, vaan käännyt",
+     "fi": "osoittaa toiselle, mitä itse kokee (πάθημα). Sanon tämän, koska olen huomannut, että minä ja sinä koemme nyt jotakin samaa: olemme molemmat rakastuneita (ἐρᾶν), kumpikin kahteen, minä Alkibiadeeseen, Kleiniaan poikaan, ja filosofiaan (φιλοσοφία), sinä taas kahteen, Ateenan kansaan (δῆμος) ja Pyrilampeen poikaan Demokseen. Huomaankin joka kerta, että vaikka olet taitava (δεινός), et pysty väittämään vastaan, mitä mielitiettysi (παιδικά) sanookin ja miten hän sanookin asian olevan, vaan käännyt",
      "en": "to make one’s own feeling (πάθημα) plain to the other. I say this because I have noticed that you and I now happen to have the same feeling: we are two, and each of us is in love (ἐρᾶν) with two, I with Alcibiades son of Cleinias and with philosophy (φιλοσοφία), and you with two, the people (δῆμος) of Athens and Demos son of Pyrilampes. Now I notice on every occasion that, clever (δεινός) though you are, whatever your beloved (παιδικά) says, and however he says things are, you are unable to contradict him, but keep shifting back"
     },
     {
      "id": "481e",
      "viite": "Grg. 481e",
      "alku": "καὶ κάτω μεταβαλλομένου· ἔν τε τῇ ἐκκλησίᾳ, ἐάν τι σοῦ λέγοντος ὁ δῆμος ὁ Ἀθηναίων μὴ φῇ οὕτως ἔχειν, μεταβαλλόμενος λέγεις ἃ ἐκεῖνος βούλεται, καὶ πρὸς τὸν Πυριλάμπους νεανίαν τὸν καλὸν τοῦτον τοιαῦτα ἕτερα πέπονθας. τοῖς γὰρ τῶν παιδικῶν βουλεύμασίν τε καὶ λόγοις οὐχ οἷός τʼ εἶ ἐναντιοῦσθαι, ὥστε, εἴ τίς σου λέγοντος ἑκάστοτε ἃ διὰ τούτους λέγεις θαυμάζοι ὡς ἄτοπά ἐστιν, ἴσως εἴποις ἂν αὐτῷ, εἰ βούλοιο τἀληθῆ λέγειν, ὅτι εἰ μή τις παύσει τὰ",
-     "fi": "milloin sinne, milloin tänne. Jos kansankokouksessa (ἐκκλησία) sanot jotakin ja Ateenan kansa (δῆμος) sanoo, ettei asia ole niin, sinä käännyt ja sanot, mitä se haluaa, ja tuon kauniin nuorukaisen, Pyrilampeen pojan, edessä koet samanlaista. Et näet kykene vastustamaan lemmikkiesi (παιδικά) päätöksiä ja puheita, joten jos joku ihmettelisi, kuinka outoa (ἄτοπος) on se, mitä kulloinkin heidän takiaan sanot, sanoisit hänelle ehkä, jos haluaisit puhua totta, että ellei joku saa",
+     "fi": "milloin sinne, milloin tänne. Jos kansankokouksessa (ἐκκλησία) sanot jotakin ja Ateenan kansa (δῆμος) sanoo, ettei asia ole niin, sinä käännyt ja sanot, mitä se haluaa, ja tuon kauniin nuorukaisen, Pyrilampeen pojan, edessä koet samanlaista. Et näet kykene vastustamaan mielitiettyjesi (παιδικά) päätöksiä ja puheita, joten jos joku ihmettelisi, kuinka outoa (ἄτοπος) on se, mitä kulloinkin heidän takiaan sanot, sanoisit hänelle ehkä, jos haluaisit puhua totta, että ellei joku saa",
      "en": "and forth. In the assembly (ἐκκλησία), if you are saying something and the people (δῆμος) of Athens says that it is not so, you shift and say what it wants, and the same sort of thing happens to you with this beautiful young man, the son of Pyrilampes. For you are not able to oppose the resolutions and words of your beloveds (παιδικά), so that if someone, whenever you say the things you say because of them, were to wonder at how strange (ἄτοπος) they are, you would perhaps say to him, if you wanted to tell the truth, that unless someone stops"
     }
    ]
@@ -1890,7 +1890,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     },
     "en": {
@@ -1904,7 +1904,7 @@
      "id": "482a",
      "viite": "Grg. 482a",
      "alku": "σὰ παιδικὰ τούτων τῶν λόγων, οὐδὲ σὺ παύσῃ ποτὲ ταῦτα λέγων. νόμιζε τοίνυν καὶ παρʼ ἐμοῦ χρῆναι ἕτερα τοιαῦτα ἀκούειν, καὶ μὴ θαύμαζε ὅτι ἐγὼ ταῦτα λέγω, ἀλλὰ τὴν φιλοσοφίαν, τὰ ἐμὰ παιδικά, παῦσον ταῦτα λέγουσαν. λέγει γάρ, ὦ φίλε ἑταῖρε, ἃ νῦν ἐμοῦ ἀκούεις, καί μοί ἐστιν τῶν ἑτέρων παιδικῶν πολὺ ἧττον ἔμπληκτος· ὁ μὲν γὰρ Κλεινίειος οὗτος ἄλλοτε ἄλλων ἐστὶ λόγων, ἡ δὲ φιλοσοφία ἀεὶ",
-     "fi": "lemmikkiäsi (παιδικά) lakkaamaan näistä puheista (λόγος), et sinäkään koskaan lakkaa puhumasta näin. Usko siis, että sinun on kuultava minultakin samanlaista, äläkä ihmettele, että minä puhun näin, vaan saa filosofia (φιλοσοφία), minun lemmikkini, lakkaamaan puhumasta näin. Se näet sanoo, rakas toverini, sen, minkä nyt kuulet minulta, ja se on minulle paljon vähemmän oikukas (ἔμπληκτος) kuin toinen lemmikkini: tuo Kleiniaan poika puhuu milloin mitäkin, mutta filosofia aina",
+     "fi": "mielitiettyäsi (παιδικά) lakkaamaan näistä puheista (λόγος), et sinäkään koskaan lakkaa puhumasta näin. Usko siis, että sinun on kuultava minultakin samanlaista, äläkä ihmettele, että minä puhun näin, vaan saa filosofia (φιλοσοφία), minun mielitiettyni, lakkaamaan puhumasta näin. Se näet sanoo, rakas toverini, sen, minkä nyt kuulet minulta, ja se on minulle paljon vähemmän oikukas (ἔμπληκτος) kuin toinen mielitiettyni: tuo Kleiniaan poika puhuu milloin mitäkin, mutta filosofia aina",
      "en": "your beloved (παιδικά) from saying these words (λόγος), you too will never stop saying these things. Consider, then, that from me too you must hear other things of the same sort, and do not wonder that I say them, but stop philosophy (φιλοσοφία), my beloved, from saying them. For it says, my dear comrade, what you now hear from me, and to me it is far less capricious (ἔμπληκτος) than the other beloved. For this son of Cleinias holds now to some words, now to others, but philosophy always to"
     },
     {
@@ -2102,7 +2102,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     },
     "en": {
@@ -2130,7 +2130,7 @@
      "id": "486c",
      "viite": "Grg. 486c",
      "alku": "τῶν ἐχθρῶν περισυλᾶσθαι πᾶσαν τὴν οὐσίαν, ἀτεχνῶς δὲ ἄτιμον ζῆν ἐν τῇ πόλει; τὸν δὲ τοιοῦτον, εἴ τι καὶ ἀγροικότερον εἰρῆσθαι, ἔξεστιν ἐπὶ κόρρης τύπτοντα μὴ διδόναι δίκην. ἀλλʼ ὠγαθέ, ἐμοὶ πείθου, παῦσαι δὲ ἐλέγχων, πραγμάτων δʼ εὐμουσίαν ἄσκει, καὶ ἄσκει ὁπόθεν δόξεις φρονεῖν, ἄλλοις τὰ κομψὰ ταῦτα ἀφείς, εἴτε ληρήματα χρὴ φάναι εἶναι εἴτε φλυαρίας, ἐξ ὧν κενοῖσιν ἐγκατοικήσεις δόμοις· ζηλῶν οὐκ ἐλέγχοντας ἄνδρας τὰ μικρὰ",
-     "fi": "jolta vihamiehet (ἐχθρός) riistävät koko omaisuuden (οὐσία) ja joka elää kaupungissa suorastaan vailla kansalaisoikeuksia (ἄτιμος)? Tällaista miestä saa – vaikka se olisikin turhan karkeasti sanottu – lyödä korvalle (ἐπὶ κόρρης τύπτειν) ja jäädä rangaistuksetta. Mutta usko minua, hyvä mies, lakkaa kumoamasta (ἐλέγχειν), ”harjoita asioiden hyvää musiikkia (εὐμουσία)”, ja harjoita sitä, mistä saat ymmärtäväisen maineen, ”ja jätä muille nämä hienoudet”, pitipä niitä sitten sanoa hölynpölyksi tai joutavuuksiksi, ”joiden vuoksi tulet asumaan tyhjissä taloissa”. Älä pidä esikuvinasi miehiä, jotka kumoavat näitä pikkuasioita,",
+     "fi": "jolta vihamiehet (ἐχθρός) riistävät koko omaisuuden (οὐσία) ja joka elää kaupungissa suorastaan vailla kansalaisoikeuksia (ἄτιμος)? Tällaista miestä saa – vaikka se olisikin turhan karkeasti sanottu – lyödä korvalle (ἐπὶ κόρρης τύπτειν) ja jäädä rangaistuksetta. Mutta usko minua, hyvä mies, lakkaa kumoamasta (ἐλέγχειν), ”harjoita käytännön toimien kaunista musiikkia (εὐμουσία)”, ja harjoita sitä, mistä saat ymmärtäväisen maineen, ”ja jätä muille nämä hienoudet”, pitipä niitä sitten sanoa hölynpölyksi tai joutavuuksiksi, ”joiden vuoksi tulet asumaan tyhjissä taloissa”. Älä pidä esikuvinasi miehiä, jotka kumoavat näitä pikkuasioita,",
      "en": "stripped by his enemies (ἐχθρός) of all his property (οὐσία) and lives in the city simply without civic rights (ἄτιμος)? Such a man, to put it rather rudely, one may slap in the face (ἐπὶ κόρρης τύπτειν) without paying the penalty. But, my good man, be persuaded by me: stop refuting (ἐλέγχειν), ‘practise the fine music (εὐμουσία) of affairs’, and practise what will make you seem to have understanding, ‘leaving these subtleties to others’, whether one should call them silliness or nonsense, ‘from which you will come to dwell in empty houses’; and emulate, not men who refute these petty"
     },
     {
@@ -2160,7 +2160,7 @@
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 2,
+     "versio": 3,
      "tila": "tarkistettu"
     }
    },
@@ -2184,14 +2184,14 @@
      "viite": "Grg. 487c",
      "alku": "τίνι τεκμηρίῳ χρῶμαι; ἐγώ σοι ἐρῶ. οἶδα ὑμᾶς ἐγώ, ὦ Καλλίκλεις, τέτταρας ὄντας κοινωνοὺς γεγονότας σοφίας, σέ τε καὶ Τείσανδρον τὸν Ἀφιδναῖον καὶ Ἄνδρωνα τὸν Ἀνδροτίωνος καὶ Ναυσικύδην τὸν Χολαργέα· καί ποτε ὑμῶν ἐγὼ ἐπήκουσα βουλευομένων μέχρι ὅποι τὴν σοφίαν ἀσκητέον εἴη, καὶ οἶδα ὅτι ἐνίκα ἐν ὑμῖν τοιάδε τις δόξα, μὴ προθυμεῖσθαι εἰς τὴν ἀκρίβειαν φιλοσοφεῖν, ἀλλὰ εὐλαβεῖσθαι",
      "fi": "Mikä minulla on siitä todisteena (τεκμήριον)? Minä sanon sen sinulle. Tiedän, Kallikles, että teitä on neljä, joista on tullut viisauden (σοφία) kumppaneita (κοινωνός): sinä, Teisandros Afidnasta, Andron Androtionin poika ja Nausikydes Kholargoksesta. Kerran satuin kuulemaan, kun neuvottelitte siitä, mihin asti viisautta on harjoitettava, ja tiedän, että teidän joukossanne oli voitolla suunnilleen tällainen käsitys (δόξα): ei pidä innostua harjoittamaan filosofiaa (φιλοσοφεῖν) viimeistä tarkkuutta myöten, vaan te kehotitte toisianne varomaan,",
-     "en": "What evidence (τεκμήριον) do I have for this? I will tell you. I know, Callicles, that there are four of you who have become partners (κοινωνός) in wisdom (σοφία): you, Tisander of Aphidnae, Andron son of Androtion and Nausicydes of Cholargus. And I once overheard you deliberating how far wisdom should be practised, and I know that some such opinion (δόξα) as this was prevailing among you: that one should not be eager to practise philosophy (φιλοσοφεῖν) to the point of precision; instead, to be on your guard"
+     "en": "What proof (τεκμήριον) do I have of this? I will tell you. I know, Callicles, that there are four of you who have become partners (κοινωνός) in wisdom (σοφία): you, Tisander of Aphidnae, Andron son of Androtion and Nausicydes of Cholargus. And I once overheard you deliberating how far wisdom should be practised, and I know that some such opinion (δόξα) as this was prevailing among you: that one should not be eager to practise philosophy (φιλοσοφεῖν) to the point of precision; instead, to be on your guard"
     },
     {
      "id": "487d",
      "viite": "Grg. 487d",
      "alku": "παρεκελεύεσθε ἀλλήλοις ὅπως μὴ πέρα τοῦ δέοντος σοφώτεροι γενόμενοι λήσετε διαφθαρέντες. ἐπειδὴ οὖν σου ἀκούω ταὐτὰ ἐμοὶ συμβουλεύοντος ἅπερ τοῖς σεαυτοῦ ἑταιροτάτοις, ἱκανόν μοι τεκμήριόν ἐστιν ὅτι ὡς ἀληθῶς μοι εὔνους εἶ. καὶ μὴν ὅτι γε οἷος παρρησιάζεσθαι καὶ μὴ αἰσχύνεσθαι, αὐτός τε φῂς καὶ ὁ λόγος ὃν ὀλίγον πρότερον ἔλεγες ὁμολογεῖ σοι. ἔχει δὴ οὑτωσὶ δῆλον ὅτι τούτων πέρι νυνί·",
      "fi": "ettette huomaamattanne turmeltuisi (διαφθείρειν), kun teistä tulisi viisaampia (σοφός) kuin pitää. Kun siis kuulen sinun neuvovan minulle samaa kuin läheisimmille tovereillesi, se on minulle riittävä todiste (τεκμήριον) siitä, että olet minulle todella suopea (εὔνους). Ja että olet sellainen mies, joka puhuu suoraan (παρρησιάζεσθαι) eikä häpeä (αἰσχύνεσθαι), sen sanot itsekin, ja puhe, jonka vähän aikaisemmin pidit, sopii yhteen sen kanssa, mitä sanot. Näissä asioissa tilanne on siis nyt selvästi tämä:",
-     "en": "was what you urged on one another, lest by becoming wiser (σοφός) than you should you be corrupted (διαφθείρειν) without noticing it. So when I hear you giving me the same advice as you give your own closest comrades, that is sufficient evidence (τεκμήριον) for me that you truly have goodwill (εὔνους) towards me. And further, that you are the sort of man to speak frankly (παρρησιάζεσθαι) and not be ashamed (αἰσχύνεσθαι), you say yourself, and the speech you made a little earlier agrees with you. So this is clearly how matters now stand on these questions:"
+     "en": "was what you urged on one another, lest by becoming wiser (σοφός) than you should you be corrupted (διαφθείρειν) without noticing it. So when I hear you giving me the same advice as you give your own closest comrades, that is sufficient proof (τεκμήριον) for me that you truly have goodwill (εὔνους) towards me. And further, that you are the sort of man to speak frankly (παρρησιάζεσθαι) and not be ashamed (αἰσχύνεσθαι), you say yourself, and the speech you made a little earlier agrees with you. So this is clearly how matters now stand on these questions:"
     },
     {
      "id": "487e",
@@ -2266,7 +2266,7 @@
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 2,
+     "versio": 3,
      "tila": "tarkistettu"
     }
    },
@@ -2304,7 +2304,7 @@
      "viite": "Grg. 489e",
      "alku": "ΚΑΛ. εἰρωνεύῃ, ὦ Σώκρατες. ¶ ΣΩ. μὰ τὸν Ζῆθον, ὦ Καλλίκλεις, ᾧ σὺ χρώμενος πολλὰ νυνδὴ εἰρωνεύου πρός με· ἀλλʼ ἴθι εἰπέ, τίνας λέγεις τοὺς βελτίους εἶναι; ¶ ΚΑΛ. τοὺς ἀμείνους ἔγωγε. ¶ ΣΩ. ὁρᾷς ἄρα ὅτι σὺ αὐτὸς ὀνόματα λέγεις, δηλοῖς δὲ οὐδέν; οὐκ ἐρεῖς, τοὺς βελτίους καὶ κρείττους πότερον τοὺς φρονιμωτέρους λέγεις ἢ ἄλλους τινάς; ¶ ΚΑΛ. ἀλλὰ ναὶ μὰ Δία τούτους λέγω, καὶ σφόδρα γε.",
      "fi": "Kallikles: Sinä teeskentelet (εἰρωνεύεσθαι), Sokrates.\nSokrates: En, Kallikles, sen Zethoksen kautta, jonka avulla sinä juuri äsken teeskentelit minulle paljon. Mutta sano nyt: keiden sanot olevan parempia (βελτίων)?\nKallikles: Niiden, jotka ovat parempia (ἀμείνων).\nSokrates: Näetkö siis, että sinä itse lausut pelkkiä sanoja (ὄνομα) etkä selvennä mitään? Etkö sano, tarkoitatko paremmilla ja vahvemmilla (κρείττων) ymmärtäväisempiä (φρόνιμος) vai joitakin muita?\nKallikles: Kyllä, Zeuksen kautta, juuri heitä minä tarkoitan, ehdottomasti.",
-     "en": "Callicles: You are dissembling (εἰρωνεύεσθαι), Socrates.\nSocrates: No, by Zethus, Callicles, of whom you made use just now to do a great deal of dissembling towards me. But come, tell me: who do you say the better (βελτίων) are?\nCallicles: The better men (ἀμείνων), I say.\nSocrates: You see, then, that you yourself are uttering words (ὄνομα) and making nothing clear? Will you not say whether by the better and stronger (κρείττων) you mean those who have more understanding (φρόνιμος), or some others?\nCallicles: Why yes, by Zeus, those are the ones I mean, most certainly."
+     "en": "Callicles: You are being ironic (εἰρωνεύεσθαι), Socrates.\nSocrates: No, by Zethus, Callicles, of whom you made use just now to be very ironic towards me. But come, tell me: who do you say the better (βελτίων) are?\nCallicles: The better men (ἀμείνων), I say.\nSocrates: You see, then, that you yourself are uttering words (ὄνομα) and making nothing clear? Will you not say whether by the better and stronger (κρείττων) you mean those who have more understanding (φρόνιμος), or some others?\nCallicles: Why yes, by Zeus, those are the ones I mean, most certainly."
     }
    ]
   },
@@ -2367,7 +2367,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     },
     "en": {
@@ -2402,7 +2402,7 @@
      "id": "491d",
      "viite": "Grg. 491d",
      "alku": "προσήκει τῶν πόλεων ἄρχειν, καὶ τὸ δίκαιον τοῦτʼ ἐστίν, πλέον ἔχειν τούτους τῶν ἄλλων, τοὺς ἄρχοντας τῶν ἀρχομένων. ¶ ΣΩ. τί δέ; αὑτῶν, ὦ ἑταῖρε, τί; ἦ τι ἄρχοντας ἢ ἀρχομένους; ¶ ΚΑΛ. πῶς λέγεις; ¶ ΣΩ. ἕνα ἕκαστον λέγω αὐτὸν ἑαυτοῦ ἄρχοντα· ἢ τοῦτο μὲν οὐδὲν δεῖ, αὐτὸν ἑαυτοῦ ἄρχειν, τῶν δὲ ἄλλων; ¶ ΚΑΛ. πῶς ἑαυτοῦ ἄρχοντα λέγεις; ¶ ΣΩ. οὐδὲν ποικίλον ἀλλʼ ὥσπερ οἱ πολλοί, σώφρονα ὄντα καὶ ἐγκρατῆ αὐτὸν ἑαυτοῦ, τῶν ἡδονῶν καὶ ἐπιθυμιῶν",
-     "fi": "kuuluu hallita (ἄρχειν) kaupunkeja, ja oikeudenmukaista (δίκαιος) on se, että he saavat enemmän kuin muut, hallitsijat enemmän kuin hallittavat.\nSokrates: Entä itseensä nähden, toverini? Ovatko he jollakin tavoin hallitsijoita vai hallittavia?\nKallikles: Mitä tarkoitat?\nSokrates: Tarkoitan, että kukin hallitsee itse itseään. Vai eikö itsensä hallitsemista tarvita lainkaan, vaan ainoastaan muiden hallitsemista?\nKallikles: Mitä tarkoitat sillä, että hallitsee itseään?\nSokrates: En mitään mutkikasta vaan samaa kuin useimmat ihmiset: sitä, että ihminen on kohtuullinen (σώφρων) ja itsensä hillitsevä (ἐγκρατής) ja hallitsee niitä nautintoja (ἡδονή) ja haluja (ἐπιθυμία),",
+     "fi": "kuuluu hallita (ἄρχειν) kaupunkeja, ja oikeudenmukaista (δίκαιος) on se, että he saavat enemmän kuin muut, hallitsijat enemmän kuin hallittavat.\nSokrates: Entä itseensä nähden, toverini? Ovatko he jollakin tavoin hallitsijoita vai hallittavia?\nKallikles: Mitä tarkoitat?\nSokrates: Tarkoitan, että kukin hallitsee itse itseään. Vai eikö itsensä hallitsemista tarvita lainkaan, vaan ainoastaan muiden hallitsemista?\nKallikles: Mitä tarkoitat sillä, että hallitsee itseään?\nSokrates: En mitään mutkikasta vaan samaa kuin suuri yleisö: sitä, että ihminen on kohtuullinen (σώφρων) ja itsensä hillitsevä (ἐγκρατής) ja hallitsee niitä nautintoja (ἡδονή) ja haluja (ἐπιθυμία),",
      "en": "should rule (ἄρχειν) the cities, and this is what is just (δίκαιος): that these should have more than the others, the rulers than the ruled.\nSocrates: But what of themselves, my comrade? Rulers in any way, or ruled?\nCallicles: How do you mean?\nSocrates: I mean each one of them ruling himself. Or is there no need of this, that he rule himself, but only the others?\nCallicles: How do you mean, ruling himself?\nSocrates: Nothing subtle, but just what the many mean: being self-controlled (σώφρων) and master of oneself (ἐγκρατής), ruling the pleasures (ἡδονή) and desires (ἐπιθυμία)"
     },
     {
@@ -2420,7 +2420,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     },
     "en": {
@@ -2441,7 +2441,7 @@
      "id": "492b",
      "viite": "Grg. 492b",
      "alku": "καὶ τὴν δικαιοσύνην διὰ τὴν αὑτῶν ἀνανδρίαν. ἐπεὶ ὅσοις ἐξ ἀρχῆς ὑπῆρξεν ἢ βασιλέων ὑέσιν εἶναι ἢ αὐτοὺς τῇ φύσει ἱκανοὺς ἐκπορίσασθαι ἀρχήν τινα ἢ τυραννίδα ἢ δυναστείαν, ⟨τί ἂν⟩ τῇ ἀληθείᾳ αἴσχιον καὶ κάκιον εἴη σωφροσύνης καὶ δικαιοσύνης τούτοις τοῖς ἀνθρώποις, οἷς ἐξὸν ἀπολαύειν τῶν ἀγαθῶν καὶ μηδενὸς ἐμποδὼν ὄντος, αὐτοὶ ἑαυτοῖς δεσπότην ἐπαγάγοιντο τὸν τῶν πολλῶν ἀνθρώπων νόμον τε καὶ λόγον καὶ ψόγον; ἢ πῶς οὐκ ἂν ἄθλιοι γεγονότες",
-     "fi": "ja oikeudenmukaisuutta (δικαιοσύνη) oman rohkeuden puutteensa (ἀνανδρία) vuoksi. Sillä niille, jotka ovat alusta alkaen olleet joko kuninkaiden poikia tai itse luontonsa (φύσις) ansiosta kykeneviä hankkimaan itselleen jonkin hallitusvallan, tyranninvallan (τυραννίς) tai vallanpitäjän aseman – mikä olisi näille ihmisille todellisuudessa häpeällisempää ja pahempaa kuin kohtuullisuus (σωφροσύνη) ja oikeudenmukaisuus? He saisivat nauttia hyvistä asioista, eikä kukaan olisi tiellä – ja itsekö he ottaisivat niskoilleen isännän: useimpien ihmisten lain (νόμος), puheen ja moitteen? Tai kuinka heistä ei olisi tullut kurjia",
+     "fi": "ja oikeudenmukaisuutta (δικαιοσύνη) oman rohkeuden puutteensa (ἀνανδρία) vuoksi. Sillä niille, jotka ovat alusta alkaen olleet joko kuninkaiden poikia tai itse luontonsa (φύσις) ansiosta kykeneviä hankkimaan itselleen jonkin hallitusvallan, tyranninvallan (τυραννίς) tai vallanpitäjän aseman – mikä olisi näille ihmisille todellisuudessa häpeällisempää ja pahempaa kuin kohtuullisuus (σωφροσύνη) ja oikeudenmukaisuus? He saisivat nauttia hyvistä asioista, eikä kukaan olisi tiellä – ja itsekö he ottaisivat niskoilleen isännän: suuren yleisön lain (νόμος), puheen ja moitteen? Tai kuinka heistä ei olisi tullut kurjia",
      "en": "and justice (δικαιοσύνη) because of their own lack of courage (ἀνανδρία). For to those who from the beginning have had it in their lot either to be the sons of kings, or to be capable by their own nature (φύσις) of providing themselves with some rule or tyranny (τυραννίς) or a potentate’s power, what in truth could be more shameful and worse than self-control (σωφροσύνη) and justice, to these people who, when they are free to enjoy good things and no one stands in their way, should themselves bring in as a master over themselves the law (νόμος) and talk and blame of the many? Or how could they not have become wretched"
     },
     {
@@ -2632,7 +2632,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     },
     "en": {
@@ -2646,7 +2646,7 @@
      "id": "496a",
      "viite": "Grg. 496a",
      "alku": "σκόπει. νοσεῖ που ἄνθρωπος ὀφθαλμούς, ᾧ ὄνομα ὀφθαλμία; ¶ ΚΑΛ. πῶς γὰρ οὔ; ¶ ΣΩ. οὐ δήπου καὶ ὑγιαίνει γε ἅμα τοὺς αὐτούς; ¶ ΚΑΛ. οὐδʼ ὁπωστιοῦν. ¶ ΣΩ. τί δὲ ὅταν τῆς ὀφθαλμίας ἀπαλλάττηται; ἆρα τότε καὶ τῆς ὑγιείας ἀπαλλάττεται τῶν ὀφθαλμῶν καὶ τελευτῶν ἅμα ἀμφοτέρων ἀπήλλακται; ¶ ΚΑΛ. ἥκιστά γε. ¶ ΣΩ. θαυμάσιον γὰρ",
-     "fi": "ja tarkastele sitä. Voihan ihmisen silmissä olla sairaus (νοσεῖν), jonka nimi on silmätulehdus (ὀφθαλμία)?\nKallikles: Kuinkas muuten?\nSokrates: Samat silmät eivät kai ole silloin yhtä aikaa myös terveet (ὑγιαίνειν)?\nKallikles: Eivät millään tavoin.\nSokrates: Entä kun hän vapautuu (ἀπαλλάττεσθαι) silmätulehduksesta? Vapautuuko hän silloin myös silmiensä terveydestä, ja onko hän lopulta vapautunut kummastakin yhtä aikaa?\nKallikles: Ei vähääkään.\nSokrates: Sehän olisi ihmeellistä,",
+     "fi": "ja tarkastele sitä. Voihan ihmisen silmissä olla sairaus (νοσεῖν), jonka nimi on silmätulehdus (ὀφθαλμία)?\nKallikles: Kuinkas muuten?\nSokrates: Samat silmät eivät kai ole silloin yhtä aikaa myös terveet (ὑγιαίνειν)?\nKallikles: Eivät millään tavoin.\nSokrates: Entä kun hän vapautuu (ἀπαλλάττεσθαι) silmätulehduksesta? Vapautuuko hän silloin myös silmiensä terveydestä, ja onko hän lopulta vapautunut kummastakin yhtä aikaa?\nKallikles: Ei suinkaan.\nSokrates: Sehän olisi ihmeellistä,",
      "en": "and consider it. A person can be diseased (νοσεῖν) in the eyes, I suppose, which is called ophthalmia (ὀφθαλμία)?\nCallicles: Of course.\nSocrates: Surely he is not also healthy (ὑγιαίνειν) in those same eyes at the same time?\nCallicles: Not in any way whatsoever.\nSocrates: And what about when he is released (ἀπαλλάττεσθαι) from the ophthalmia? Is he then released from the health of his eyes too, and does he end up released from both at the same time?\nCallicles: Not in the least.\nSocrates: For that, I think, would be an astonishing"
     },
     {
@@ -2844,7 +2844,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     },
     "en": {
@@ -2865,7 +2865,7 @@
      "id": "500b",
      "viite": "Grg. 500b",
      "alku": "ὅτι εἶεν παρασκευαὶ αἱ μὲν μέχρι ἡδονῆς, αὐτὸ τοῦτο μόνον παρασκευάζουσαι, ἀγνοοῦσαι δὲ τὸ βέλτιον καὶ τὸ χεῖρον, αἱ δὲ γιγνώσκουσαι ὅτι τε ἀγαθὸν καὶ ὅτι κακόν· καὶ ἐτίθην τῶν μὲν περὶ τὰς ἡδονὰς τὴν μαγειρικὴν ἐμπειρίαν ἀλλὰ οὐ τέχνην, τῶν δὲ περὶ τὸ ἀγαθὸν τὴν ἰατρικὴν τέχνην. καὶ πρὸς Φιλίου, ὦ Καλλίκλεις, μήτε αὐτὸς οἴου δεῖν πρὸς ἐμὲ παίζειν μηδʼ ὅτι ἂν τύχῃς παρὰ τὰ δοκοῦντα ἀποκρίνου, μήτʼ",
-     "fi": "että on järjestelyjä (παρασκευή), joista toiset ulottuvat vain nautintoon (ἡδονή) asti, järjestävät pelkästään sitä eivätkä tiedä, mikä on parempaa ja mikä huonompaa, kun taas toiset tietävät, mikä on hyvää (ἀγαθός) ja mikä pahaa. Nautintoja koskeviin luin kokin harjaantumuksen (ἐμπειρία), joka ei ole taito (τέχνη), ja hyvää koskeviin lääkintätaidon (ἰατρική). Ja ystävyyden jumalan nimessä, Kallikles, älä itse luule, että sinun pitää laskea leikkiä minun kanssani, äläkä vastaa mitä sattuu vastoin omaa käsitystäsi, äläkä",
+     "fi": "että on järjestelyjä (παρασκευή), joista toiset ulottuvat vain nautintoon (ἡδονή) asti, järjestävät pelkästään sitä eivätkä tiedä, mikä on parempaa ja mikä huonompaa, kun taas toiset tietävät, mikä on hyvää (ἀγαθός) ja mikä pahaa. Nautintoja koskeviin luin kokin harjaantumuksen (ἐμπειρία), joka ei ole taito (τέχνη), ja hyvää koskeviin lääkärintaidon (ἰατρική). Ja ystävyyden jumalan nimessä, Kallikles, älä itse luule, että sinun pitää laskea leikkiä minun kanssani, äläkä vastaa mitä sattuu vastoin omaa käsitystäsi, äläkä",
      "en": "that there are kinds of provision (παρασκευή), some of which go as far as pleasure (ἡδονή), providing just that alone and knowing nothing of the better and the worse, while others know what is good (ἀγαθός) and what is bad; and among those concerned with pleasures I placed the cook’s experience (ἐμπειρία), not an art (τέχνη), and among those concerned with the good, the art of medicine (ἰατρική). And, by the god of friendship, Callicles, do not think that you should joke with me yourself, or answer whatever comes to you, contrary to what you think, or"
     },
     {
@@ -2897,7 +2897,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
@@ -2911,7 +2911,7 @@
      "id": "501a",
      "viite": "Grg. 501a",
      "alku": "ἡ δʼ ἰατρική, λέγων ὅτι ἡ μὲν τούτου οὗ θεραπεύει καὶ τὴν φύσιν ἔσκεπται καὶ τὴν αἰτίαν ὧν πράττει, καὶ λόγον ἔχει τούτων ἑκάστου δοῦναι, ἡ ἰατρική· ἡ δʼ ἑτέρα τῆς ἡδονῆς, πρὸς ἣν ἡ θεραπεία αὐτῇ ἐστιν ἅπασα, κομιδῇ ἀτέχνως ἐπʼ αὐτὴν ἔρχεται, οὔτε τι τὴν φύσιν σκεψαμένη τῆς ἡδονῆς οὔτε τὴν αἰτίαν, ἀλόγως τε παντάπασιν ὡς ἔπος εἰπεῖν οὐδὲν διαριθμησαμένη, τριβῇ καὶ ἐμπειρίᾳ μνήμην μόνον σῳζομένη",
-     "fi": "mutta lääkintätaito on taito. Sanoin näet, että tämä, siis lääkintätaito, on tutkinut sekä hoitamansa kohteen luonnon (φύσις) että syyn (αἰτία) siihen, mitä se tekee, ja pystyy antamaan kustakin näistä selityksen (λόγος). Toinen taas, jonka koko hoito kohdistuu nautintoon, tavoittelee sitä aivan vailla taitoa (ἀτέχνως). Se ei ole lainkaan tutkinut nautinnon luontoa eikä syytä, se on kerta kaikkiaan vailla selitystä eikä ole eritellyt juuri mitään, vaan säilyttää tottumuksen (τριβή) ja harjaantumuksen (ἐμπειρία) avulla pelkän muiston",
+     "fi": "mutta lääkärintaito on taito. Sanoin näet, että tämä, siis lääkärintaito, on tutkinut sekä hoitamansa kohteen luonnon (φύσις) että syyn (αἰτία) siihen, mitä se tekee, ja pystyy antamaan kustakin näistä selityksen (λόγος). Toinen taas, jonka koko hoito kohdistuu nautintoon, tavoittelee sitä aivan vailla taitoa (ἀτέχνως). Se ei ole lainkaan tutkinut nautinnon luontoa eikä syytä, se on kerta kaikkiaan vailla selitystä eikä ole eritellyt juuri mitään, vaan säilyttää tottumuksen (τριβή) ja harjaantumuksen (ἐμπειρία) avulla pelkän muiston",
      "en": "whereas medicine is, saying that the one has examined both the nature (φύσις) of that which it cares for and the cause (αἰτία) of the things it does, and can give an account (λόγος) of each of these—medicine, that is; but the other, in the matter of pleasure, to which its whole care is directed, goes after it in a way utterly without art (ἀτέχνως), without having examined at all either the nature of pleasure or its cause, altogether without an account, having counted up practically nothing distinctly, but by routine (τριβή) and experience (ἐμπειρία) preserving only a memory"
     },
     {
@@ -3745,7 +3745,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
@@ -3787,7 +3787,7 @@
      "id": "517e",
      "viite": "Grg. 517e",
      "alku": "τούτων, σιτοποιὸν ἢ ὀψοποιὸν ἢ ὑφάντην ἢ σκυτοτόμον ἢ σκυτοδεψόν, οὐδὲν θαυμαστόν ἐστιν ὄντα τοιοῦτον δόξαι καὶ αὑτῷ καὶ τοῖς ἄλλοις θεραπευτὴν εἶναι σώματος, παντὶ τῷ μὴ εἰδότι ὅτι ἔστιν τις παρὰ ταύτας ἁπάσας τέχνη γυμναστική τε καὶ ἰατρική, ἣ δὴ τῷ ὄντι γε ἐστὶν σώματος θεραπεία, ἥνπερ καὶ προσήκει τούτων ἄρχειν πασῶν τῶν τεχνῶν καὶ χρῆσθαι τοῖς τούτων ἔργοις διὰ τὸ εἰδέναι ὅτι χρηστὸν καὶ πονηρὸν τῶν σιτίων ἢ ποτῶν ἐστιν εἰς ἀρετὴν",
-     "fi": "leivänpaistajana, herkkukokkina (ὀψοποιός), kutojana, suutarina tai nahkurina, ei ole mikään ihme, että hän tällaisena näyttää ruumiin hoitajalta (θεραπευτής) sekä itsestään että muista, kaikista, jotka eivät tiedä, että näiden kaikkien rinnalla on eräs taito (τέχνη), voimistelu (γυμναστική) ja lääkintätaito (ἰατρική), joka todella on ruumiin hoitoa. Sen kuuluukin hallita kaikkia näitä taitoja ja käyttää niiden töitä, koska se tietää, mikä ruoista tai juomista on hyödyllistä ja mikä vahingollista sille hyveelle (ἀρετή), joka kuuluu",
+     "fi": "leivänpaistajana, herkkukokkina (ὀψοποιός), kutojana, suutarina tai nahkurina, ei ole mikään ihme, että hän tällaisena näyttää ruumiin hoitajalta (θεραπευτής) sekä itsestään että muista, kaikista, jotka eivät tiedä, että näiden kaikkien rinnalla on eräs taito (τέχνη), voimistelu (γυμναστική) ja lääkärintaito (ἰατρική), joka todella on ruumiin hoitoa. Sen kuuluukin hallita kaikkia näitä taitoja ja käyttää niiden töitä, koska se tietää, mikä ruoista tai juomista on hyödyllistä ja mikä vahingollista sille hyveelle (ἀρετή), joka kuuluu",
      "en": "very things, a baker or a cook (ὀψοποιός) or a weaver or a cobbler or a tanner, it is no wonder that, being such, he should seem both to himself and to others to be a carer (θεραπευτής) for the body—to everyone who does not know that there is, beside all these, an art (τέχνη) of gymnastics (γυμναστική) and of medicine (ἰατρική), which really is care of the body, and which it befits to rule all these arts and to use their works, because it knows what is wholesome and what is harmful among foods or drinks for the virtue (ἀρετή)"
     }
    ]
@@ -3798,7 +3798,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     },
     "en": {
@@ -3812,7 +3812,7 @@
      "id": "518a",
      "viite": "Grg. 518a",
      "alku": "σώματος, τὰς δʼ ἄλλας πάσας ταύτας ἀγνοεῖν· διὸ δὴ καὶ ταύτας μὲν δουλοπρεπεῖς τε καὶ διακονικὰς καὶ ἀνελευθέρους εἶναι περὶ σώματος πραγματείαν, τὰς ἄλλας τέχνας, τὴν δὲ γυμναστικὴν καὶ ἰατρικὴν κατὰ τὸ δίκαιον δεσποίνας εἶναι τούτων. ταὐτὰ οὖν ταῦτα ὅτι ἔστιν καὶ περὶ ψυχήν, τοτὲ μέν μοι δοκεῖς μανθάνειν ὅτι λέγω, καὶ ὁμολογεῖς ὡς εἰδὼς ὅτι ἐγὼ λέγω· ἥκεις δὲ ὀλίγον ὕστερον λέγων ὅτι ἄνθρωποι",
-     "fi": "ruumiille, kun taas mikään noista muista ei sitä tiedä. Siksi nämä muut taidot ovat ruumista koskevina toimintoina (πραγματεία) orjalle sopivia (δουλοπρεπής), palvelevia (διακονικός) ja vapaalle ihmiselle sopimattomia (ἀνελεύθερος), mutta voimistelu ja lääkintätaito ovat oikeuden mukaan niiden valtiattaria (δέσποινα). Aivan sama pätee myös sieluun (ψυχή). Välillä näytät minusta ymmärtävän, että sanon näin, ja myönnätkin sen ikään kuin tietäisit, mitä tarkoitan. Mutta vähän myöhemmin tulet sanomaan, että",
+     "fi": "ruumiille, kun taas mikään noista muista ei sitä tiedä. Siksi nämä muut taidot ovat ruumista koskevina toimintoina (πραγματεία) orjalle sopivia (δουλοπρεπής), palvelevia (διακονικός) ja vapaalle ihmiselle sopimattomia (ἀνελεύθερος), mutta voimistelu ja lääkärintaito ovat oikeuden mukaan niiden valtiattaria (δέσποινα). Aivan sama pätee myös sieluun (ψυχή). Välillä näytät minusta ymmärtävän, että sanon näin, ja myönnätkin sen ikään kuin tietäisit, mitä tarkoitan. Mutta vähän myöhemmin tulet sanomaan, että",
      "en": "of the body, while all these others do not know it. That is why these, the other arts, are slavish (δουλοπρεπής) and of service (διακονικός) and illiberal (ἀνελεύθερος) in their occupation (πραγματεία) with the body, while gymnastics and medicine are by right their mistresses (δέσποινα). Now, that these same things hold for the soul (ψυχή) as well, you seem to me at one moment to understand that I am saying, and you agree as though you knew what I mean; but a little later you come along saying that there have been people"
     },
     {
@@ -3904,7 +3904,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     },
     "en": {
@@ -3925,7 +3925,7 @@
      "id": "520b",
      "viite": "Grg. 520b",
      "alku": "τὸ μὲν πάγκαλόν τι οἴει εἶναι, τὴν ῥητορικήν, τοῦ δὲ καταφρονεῖς. τῇ δὲ ἀληθείᾳ κάλλιόν ἐστιν σοφιστικὴ ῥητορικῆς ὅσῳπερ νομοθετικὴ δικαστικῆς καὶ γυμναστικὴ ἰατρικῆς· μόνοις δʼ ἔγωγε καὶ ᾤμην τοῖς δημηγόροις τε καὶ σοφισταῖς οὐκ ἐγχωρεῖν μέμφεσθαι τούτῳ τῷ πράγματι ὃ αὐτοὶ παιδεύουσιν, ὡς πονηρόν ἐστιν εἰς σφᾶς, ἢ τῷ αὐτῷ λόγῳ τούτῳ ἅμα καὶ ἑαυτῶν κατηγορεῖν ὅτι οὐδὲν ὠφελήκασιν οὕς φασιν ὠφελεῖν. οὐχ οὕτως ἔχει;",
-     "fi": "luulet toista, puhetaitoa (ῥητορική), joksikin kauttaaltaan kauniiksi, ja toista halveksit. Todellisuudessa sofistiikka (σοφιστική) on puhetaitoa kauniimpi (καλός) samassa määrin kuin lainsäädäntö (νομοθετική) on kauniimpi tuomarintaitoa (δικαστική) ja voimistelu lääkintätaitoa. Minä jopa ajattelin, että kansanpuhujat (δημηγόρος) ja sofistit ovat ainoat, jotka eivät voi moittia sitä, mitä itse kasvattavat, pahaksi heitä itseään kohtaan. Muuten he samalla väitteellä syyttävät myös itseään siitä, etteivät ole lainkaan hyödyttäneet niitä, joita väittävät hyödyttävänsä. Eikö näin ole?",
+     "fi": "luulet toista, puhetaitoa (ῥητορική), joksikin kauttaaltaan kauniiksi, ja toista halveksit. Todellisuudessa sofistiikka (σοφιστική) on puhetaitoa kauniimpi (καλός) samassa määrin kuin lainsäädäntö (νομοθετική) on kauniimpi tuomarintaitoa (δικαστική) ja voimistelu lääkärintaitoa. Minä jopa ajattelin, että kansanpuhujat (δημηγόρος) ja sofistit ovat ainoat, jotka eivät voi moittia sitä, mitä itse kasvattavat, pahaksi heitä itseään kohtaan. Muuten he samalla väitteellä syyttävät myös itseään siitä, etteivät ole lainkaan hyödyttäneet niitä, joita väittävät hyödyttävänsä. Eikö näin ole?",
      "en": "think that the one, rhetoric (ῥητορική), is something altogether fine, and despise the other. But in truth sophistry (σοφιστική) is finer (καλός) than rhetoric by just as much as legislation (νομοθετική) is finer than the judge’s art (δικαστική), and gymnastics than medicine. And I for my part actually thought that popular orators (δημηγόρος) and sophists are the only ones to whom it is not open to find fault with this thing that they themselves educate, as being wicked towards them, or else by this same argument they must at the same time accuse themselves too of having brought no benefit to those whom they say they benefit. Is it not so?"
     },
     {
@@ -4222,7 +4222,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     },
     "en": {
@@ -4257,7 +4257,7 @@
      "id": "526d",
      "viite": "Grg. 526d",
      "alku": "σκῆπτρον, ὥς φησιν Ὀδυσσεὺς ὁ Ὁμήρου ἰδεῖν αὐτὸν—χρύσεον σκῆπτρον ἔχοντα, θεμιστεύοντα νέκυσσιν.ἐγὼ μὲν οὖν, ὦ Καλλίκλεις, ὑπό τε τούτων τῶν λόγων πέπεισμαι, καὶ σκοπῶ ὅπως ἀποφανοῦμαι τῷ κριτῇ ὡς ὑγιεστάτην τὴν ψυχήν· χαίρειν οὖν ἐάσας τὰς τιμὰς τὰς τῶν πολλῶν ἀνθρώπων, τὴν ἀλήθειαν ἀσκῶν πειράσομαι τῷ ὄντι ὡς ἂν δύνωμαι βέλτιστος ὢν καὶ ζῆν καὶ ἐπειδὰν ἀποθνῄσκω",
-     "fi": "valtikka, kuten Homeroksen Odysseus sanoo nähneensä hänet: ”kultainen valtikka kädessään jakamassa oikeutta vainajille”. Minä siis, Kallikles, olen vakuuttunut (πείθειν) näistä kertomuksista (λόγος) ja mietin, miten näytän tuomarille (κριτής) sieluni mahdollisimman terveenä (ὑγιής). Siksi jätän useimpien ihmisten kunnianosoitukset sikseen, harjoitan totuutta (ἀλήθεια) ja yritän todella olla niin hyvä kuin pystyn ja sellaisena sekä elää että, kun kuolemani tulee,",
+     "fi": "valtikka, kuten Homeroksen Odysseus sanoo nähneensä hänet: ”kultainen valtikka kädessään jakamassa oikeutta vainajille”. Minä siis, Kallikles, olen vakuuttunut (πείθειν) näistä kertomuksista (λόγος) ja mietin, miten näytän tuomarille (κριτής) sieluni mahdollisimman terveenä (ὑγιής). Siksi jätän suuren yleisön kunnianosoitukset sikseen, harjoitan totuutta (ἀλήθεια) ja yritän todella olla niin hyvä kuin pystyn ja sellaisena sekä elää että, kun kuolemani tulee,",
      "en": "sceptre, as Homer’s Odysseus says he saw him, ‘holding a golden sceptre, dispensing justice to the dead’. Now I, Callicles, have been persuaded (πείθειν) by these accounts (λόγος), and I consider how I shall show the judge (κριτής) my soul as healthy as possible (ὑγιής). So, bidding farewell to the honours of the many, and practising the truth (ἀλήθεια), I shall try really to be as good as I can, both in living and, when I die,"
     },
     {

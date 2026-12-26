@@ -406,12 +406,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-23",
-     "versio": 5,
+     "versio": 6,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-23",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     }
    },
@@ -448,8 +448,8 @@
      "id": "24e",
      "viite": "Apol. 24e",
      "alku": "ἀλλʼ οὐ τοῦτο ἐρωτῶ, ὦ βέλτιστε, ἀλλὰ τίς ἄνθρωπος, ὅστις πρῶτον καὶ αὐτὸ τοῦτο οἶδε, τοὺς νόμους; ¶ οὗτοι, ὦ Σώκρατες, οἱ δικασταί. ¶ πῶς λέγεις, ὦ Μέλητε; οἵδε τοὺς νέους παιδεύειν οἷοί τέ εἰσι καὶ βελτίους ποιοῦσιν; ¶ μάλιστα. ¶ πότερον ἅπαντες, ἢ οἱ μὲν αὐτῶν, οἱ δʼ οὔ; ¶ ἅπαντες. ¶ εὖ γε νὴ τὴν Ἥραν λέγεις καὶ πολλὴν ἀφθονίαν τῶν ὠφελούντων. τί δὲ δή; οἱ δὲ ἀκροαταὶ βελτίους ποιοῦσιν",
-     "fi": "– En minä sitä kysy, oivallinen ystäväni, vaan kuka ihminen, sellainen, joka ensinnäkin tuntee juuri tämänkin, lait (νόμος)? – Nämä tässä, Sokrates, tuomarit (δικαστής). – Mitä sanot, Meletos? Pystyvätkö nämä kasvattamaan (παιδεύειν) nuoria ja tekevätkö he heistä parempia? – Aivan varmasti. – Kaikkiko, vai jotkut heistä kyllä, toiset eivät? – Kaikki. – Hyvin puhut, Heran kautta, ja hyödyttäjiä on puheesi mukaan yllin kyllin. Entä sitten? Tekevätkö kuulijat heistä parempia",
-     "en": "“But that is not what I am asking, my excellent friend, but what person, who knows to begin with this very thing, the laws (νόμος)?” “These men, Socrates, the judges (δικαστής).” “What do you mean, Meletus? Are these men here able to educate (παιδεύειν) the young, and do they make them better?” “Certainly.” “All of them, or some of them and not others?” “All of them.” “Well said, by Hera, and a great abundance of benefactors you speak of. But what then? Do the listeners make them better"
+     "fi": "– En minä sitä kysy, oivallinen ystäväni, vaan kuka ihminen, sellainen, joka ensinnäkin tuntee juuri tämänkin, lait (νόμος)? – Nämä tässä, Sokrates, tuomarit (δικαστής). – Mitä sanot, Meletos? Pystyvätkö nämä kasvattamaan (παιδεύειν) nuoria ja tekevätkö he heistä parempia? – Mitä suurimmassa määrin. – Kaikkiko, vai jotkut heistä kyllä, toiset eivät? – Kaikki. – Hyvin puhut, Heran kautta, ja hyödyttäjiä on puheesi mukaan yllin kyllin. Entä sitten? Tekevätkö kuulijat heistä parempia",
+     "en": "“But that is not what I am asking, my excellent friend, but what person, who knows to begin with this very thing, the laws (νόμος)?” “These men, Socrates, the judges (δικαστής).” “What do you mean, Meletus? Are these men here able to educate (παιδεύειν) the young, and do they make them better?” “Very much so.” “All of them, or some of them and not others?” “All of them.” “Well said, by Hera, and a great abundance of benefactors you speak of. But what then? Do the listeners make them better"
     }
    ]
   },
@@ -459,12 +459,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 2,
+     "versio": 3,
      "tila": "tarkistettu"
     }
    },
@@ -494,8 +494,8 @@
      "id": "25d",
      "viite": "Apol. 25d",
      "alku": "ἔστιν οὖν ὅστις βούλεται ὑπὸ τῶν συνόντων βλάπτεσθαι μᾶλλον ἢ ὠφελεῖσθαι; ἀποκρίνου, ὦ ἀγαθέ· καὶ γὰρ ὁ νόμος κελεύει ἀποκρίνεσθαι. ἔσθʼ ὅστις βούλεται βλάπτεσθαι; ¶ οὐ δῆτα. ¶ φέρε δή, πότερον ἐμὲ εἰσάγεις δεῦρο ὡς διαφθείροντα τοὺς νέους καὶ πονηροτέρους ποιοῦντα ἑκόντα ἢ ἄκοντα; ¶ ἑκόντα ἔγωγε. ¶ τί δῆτα, ὦ Μέλητε; τοσοῦτον σὺ ἐμοῦ σοφώτερος εἶ τηλικούτου ὄντος τηλικόσδε ὤν, ὥστε σὺ μὲν ἔγνωκας ὅτι οἱ μὲν κακοὶ κακόν τι ἐργάζονται ἀεὶ τοὺς μάλιστα πλησίον",
-     "fi": "– Onko siis ketään, joka haluaa mieluummin vahinkoa kuin hyötyä niiltä, joiden seurassa elää? Vastaa, hyvä mies; käskeehän lakikin (νόμος) vastaamaan. Onko ketään, joka haluaa kärsiä vahinkoa? – Ei tietenkään. – No niin, tuotko minut tänne oikeuden eteen sillä perusteella, että turmelen (διαφθείρειν) nuoria ja teen heistä pahempia (πονηρός) vapaaehtoisesti (ἑκών) vai vastoin tahtoani (ἄκων)? – Vapaaehtoisesti, sanon minä. – Mitä ihmettä, Meletos? Oletko sinä tuon ikäisenä niin paljon viisaampi (σοφός) kuin minä tämän ikäisenä, että sinä olet oivaltanut pahojen tekevän aina jotakin pahaa niille, jotka ovat kaikkein lähimpänä",
-     "en": "“Is there anyone, then, who wishes to be harmed by those he associates with rather than benefited? Answer, my good man; for the law (νόμος) too orders you to answer. Is there anyone who wishes to be harmed?” “Certainly not.” “Come then, do you bring me here on the ground that I corrupt (διαφθείρειν) the young and make them more wicked (πονηρός) willingly (ἑκών) or unwillingly (ἄκων)?” “Willingly, I say.” “What then, Meletus? Are you, at your age, so much wiser (σοφός) than I am at mine, that you have recognized that the bad always do some evil to those who are closest"
+     "fi": "– Onko siis ketään, joka haluaa mieluummin vahinkoa kuin hyötyä niiltä, joiden seurassa elää? Vastaa, hyvä mies; käskeehän lakikin (νόμος) vastaamaan. Onko ketään, joka haluaa kärsiä vahinkoa? – Ei toki. – No niin, tuotko minut tänne oikeuden eteen sillä perusteella, että turmelen (διαφθείρειν) nuoria ja teen heistä pahempia (πονηρός) vapaaehtoisesti (ἑκών) vai vastoin tahtoani (ἄκων)? – Vapaaehtoisesti, sanon minä. – Mitä ihmettä, Meletos? Oletko sinä tuon ikäisenä niin paljon viisaampi (σοφός) kuin minä tämän ikäisenä, että sinä olet oivaltanut pahojen tekevän aina jotakin pahaa niille, jotka ovat kaikkein lähimpänä",
+     "en": "“Is there anyone, then, who wishes to be harmed by those he associates with rather than benefited? Answer, my good man; for the law (νόμος) too orders you to answer. Is there anyone who wishes to be harmed?” “No indeed.” “Come then, do you bring me here on the ground that I corrupt (διαφθείρειν) the young and make them more wicked (πονηρός) willingly (ἑκών) or unwillingly (ἄκων)?” “Willingly, I say.” “What then, Meletus? Are you, at your age, so much wiser (σοφός) than I am at mine, that you have recognized that the bad always do some evil to those who are closest"
     },
     {
      "id": "25e",
@@ -830,7 +830,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 5,
+     "versio": 6,
      "tila": "tarkistettu"
     },
     "en": {
@@ -865,7 +865,7 @@
      "id": "32d",
      "viite": "Apol. 32d",
      "alku": "οὐ λόγῳ ἀλλʼ ἔργῳ αὖ ἐνεδειξάμην ὅτι ἐμοὶ θανάτου μὲν μέλει, εἰ μὴ ἀγροικότερον ἦν εἰπεῖν, οὐδʼ ὁτιοῦν, τοῦ δὲ μηδὲν ἄδικον μηδʼ ἀνόσιον ἐργάζεσθαι, τούτου δὲ τὸ πᾶν μέλει. ἐμὲ γὰρ ἐκείνη ἡ ἀρχὴ οὐκ ἐξέπληξεν, οὕτως ἰσχυρὰ οὖσα, ὥστε ἄδικόν τι ἐργάσασθαι, ἀλλʼ ἐπειδὴ ἐκ τῆς θόλου ἐξήλθομεν, οἱ μὲν τέτταρες ᾤχοντο εἰς Σαλαμῖνα καὶ ἤγαγον Λέοντα, ἐγὼ δὲ ᾠχόμην ἀπιὼν οἴκαδε. καὶ ἴσως ἂν διὰ ταῦτα ἀπέθανον, εἰ μὴ ἡ ἀρχὴ διὰ ταχέων κατελύθη. καὶ",
-     "fi": "osoitin taas, en sanoin vaan teoin, että kuolemasta en välitä – ellei se olisi liian moukkamaisesti sanottu – hitustakaan, mutta siitä, etten tee mitään epäoikeudenmukaista (ἄδικος) enkä epähurskasta (ἀνόσιος), siitä minä välitän yli kaiken. Tuo hallitus (ἀρχή), niin voimakas kuin olikin, ei näet säikäyttänyt minua tekemään mitään epäoikeudenmukaista, vaan kun tulimme ulos tholoksesta (θόλος), ne neljä muuta lähtivät Salamiiseen ja toivat Leonin, mutta minä lähdin siitä kotiin. Ja ehkä olisin sen vuoksi saanut surmani, ellei hallitusta olisi pian kukistettu. Ja",
+     "fi": "osoitin taas, en sanoin vaan teoin, että kuolemasta en välitä – ellei se olisi turhan karkeasti sanottu – hitustakaan, mutta siitä, etten tee mitään epäoikeudenmukaista (ἄδικος) enkä epähurskasta (ἀνόσιος), siitä minä välitän yli kaiken. Tuo hallitus (ἀρχή), niin voimakas kuin olikin, ei näet säikäyttänyt minua tekemään mitään epäoikeudenmukaista, vaan kun tulimme ulos tholoksesta (θόλος), ne neljä muuta lähtivät Salamiiseen ja toivat Leonin, mutta minä lähdin siitä kotiin. Ja ehkä olisin sen vuoksi saanut surmani, ellei hallitusta olisi pian kukistettu. Ja",
      "en": "showed once again, not in word but in deed, that for death I care—if it were not rather crude to say so—not in the least, but that for doing nothing unjust (ἄδικος) or impious (ἀνόσιος), for this I care entirely. For that government (ἀρχή), strong as it was, did not frighten me into doing anything unjust, but when we came out of the Tholos (θόλος), the four others went off to Salamis and brought Leon, while I went off home. And perhaps I would have been put to death for this, if the government had not been quickly overthrown. And"
     },
     {

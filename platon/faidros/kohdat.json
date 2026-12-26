@@ -141,7 +141,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
@@ -155,14 +155,14 @@
      "id": "229a",
      "viite": "Phdr. 229a",
      "alku": "ΣΩ. δεῦρʼ ἐκτραπόμενοι κατὰ τὸν Ἰλισὸν ἴωμεν, εἶτα ὅπου ἂν δόξῃ ἐν ἡσυχίᾳ καθιζησόμεθα. ¶ ΦΑΙ. εἰς καιρόν, ὡς ἔοικεν, ἀνυπόδητος ὢν ἔτυχον· σὺ μὲν γὰρ δὴ ἀεί. ῥᾷστον οὖν ἡμῖν κατὰ τὸ ὑδάτιον βρέχουσι τοὺς πόδας ἰέναι, καὶ οὐκ ἀηδές, ἄλλως τε καὶ τήνδε τὴν ὥραν τοῦ ἔτους τε καὶ τῆς ἡμέρας. ¶ ΣΩ. πρόαγε δή, καὶ σκόπει ἅμα ὅπου καθιζησόμεθα. ¶ ΦΑΙ. ὁρᾷς οὖν ἐκείνην τὴν ὑψηλοτάτην πλάτανον; ¶ ΣΩ. τί μήν;",
-     "fi": "Sokrates: Poiketaan tästä ja kuljetaan Ilisosta pitkin; istutaan sitten rauhassa siihen, mihin hyvältä tuntuu.\nFaidros: Satuinpa näköjään sopivasti olemaan avojaloin; sinähän olet aina. Meidän on siis helpointa kulkea puroa pitkin jalat vedessä, eikä se ole hullumpaa, varsinkaan tähän aikaan vuodesta ja päivästä.\nSokrates: Kulje siis edellä ja katso samalla, mihin voisimme istua.\nFaidros: Näetkö tuon plataanin, sen kaikkein korkeimman?\nSokrates: Kuinkas muuten?",
+     "fi": "Sokrates: Poiketaan tästä ja kuljetaan Ilissosta pitkin; istutaan sitten rauhassa siihen, mihin hyvältä tuntuu.\nFaidros: Satuinpa näköjään sopivasti olemaan avojaloin; sinähän olet aina. Meidän on siis helpointa kulkea puroa pitkin jalat vedessä, eikä se ole hullumpaa, varsinkaan tähän aikaan vuodesta ja päivästä.\nSokrates: Kulje siis edellä ja katso samalla, mihin voisimme istua.\nFaidros: Näetkö tuon plataanin, sen kaikkein korkeimman?\nSokrates: Kuinkas muuten?",
      "en": "Socrates: Let us turn off here and go along the Ilissus; then we shall sit down in quiet wherever we think best.\nPhaedrus: It is at the right moment, it seems, that I happen to be barefoot; you, of course, always are. So it is easiest for us to go along the little stream wetting our feet, and not unpleasant either, especially at this season of the year and this time of the day.\nSocrates: Lead on, then, and look out at the same time for a place where we shall sit down.\nPhaedrus: Do you see that plane tree, the tallest one?\nSocrates: Of course."
     },
     {
      "id": "229b",
      "viite": "Phdr. 229b",
      "alku": "ΦΑΙ. ἐκεῖ σκιά τʼ ἐστὶν καὶ πνεῦμα μέτριον, καὶ πόα καθίζεσθαι ἢ ἂν βουλώμεθα κατακλινῆναι. ¶ ΣΩ. προάγοις ἄν. ¶ ΦΑΙ. εἰπέ μοι, ὦ Σώκρατες, οὐκ ἐνθένδε μέντοι ποθὲν ἀπὸ τοῦ Ἰλισοῦ λέγεται ὁ Βορέας τὴν Ὠρείθυιαν ἁρπάσαι; ¶ ΣΩ. λέγεται γάρ. ¶ ΦΑΙ. ἆρʼ οὖν ἐνθένδε; χαρίεντα γοῦν καὶ καθαρὰ καὶ διαφανῆ τὰ ὑδάτια φαίνεται, καὶ ἐπιτήδεια κόραις παίζειν παρʼ αὐτά.",
-     "fi": "Faidros: Siellä on varjoa ja sopiva tuulenhenki, ja ruohoa, jolla istua tai halutessamme loikoilla.\nSokrates: Kulje vain edellä.\nFaidros: Sanohan, Sokrates, eikö Boreaan kerrota ryöstäneen Oreithyian juuri jostakin täältä Ilisoksen varrelta?\nSokrates: Niin kerrotaan.\nFaidros: Täältäkö siis? Vesi ainakin näyttää viehättävältä, puhtaalta ja kirkkaalta, juuri sopivalta tyttöjen leikkiä sen äärellä.",
+     "fi": "Faidros: Siellä on varjoa ja sopiva tuulenhenki, ja ruohoa, jolla istua tai halutessamme loikoilla.\nSokrates: Kulje vain edellä.\nFaidros: Sanohan, Sokrates, eikö Boreaan kerrota ryöstäneen Oreithyian juuri jostakin täältä Ilissoksen varrelta?\nSokrates: Niin kerrotaan.\nFaidros: Täältäkö siis? Vesi ainakin näyttää viehättävältä, puhtaalta ja kirkkaalta, juuri sopivalta tyttöjen leikkiä sen äärellä.",
      "en": "Phaedrus: There is shade there, and a moderate breeze, and grass to sit on or, if we wish, to lie down on.\nSocrates: Lead on, if you will.\nPhaedrus: Tell me, Socrates, is it not from somewhere here, from the Ilissus, that Boreas is said to have carried off Orithyia?\nSocrates: Yes, so it is said.\nPhaedrus: Was it from here, then? The little streams at any rate look lovely and pure and clear, and suitable for girls to play beside."
     },
     {
@@ -517,7 +517,7 @@
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     }
    },
@@ -527,7 +527,7 @@
      "viite": "Phdr. 236a",
      "alku": "τοῦ δὲ τὸ ἄφρον ψέγειν, ἀναγκαῖα γοῦν ὄντα, εἶτʼ ἄλλʼ ἄττα ἕξειν λέγειν; ἀλλʼ οἶμαι τὰ μὲν τοιαῦτα ἐατέα καὶ συγγνωστέα λέγοντι· καὶ τῶν μὲν τοιούτων οὐ τὴν εὕρεσιν ἀλλὰ τὴν διάθεσιν ἐπαινετέον, τῶν δὲ μὴ ἀναγκαίων τε καὶ χαλεπῶν εὑρεῖν πρὸς τῇ διαθέσει καὶ τὴν εὕρεσιν. ¶ ΦΑΙ. συγχωρῶ ὃ λέγεις· μετρίως γάρ μοι δοκεῖς εἰρηκέναι. ποιήσω οὖν καὶ ἐγὼ οὕτως· τὸ μὲν τὸν ἐρῶντα",
      "fi": "ja moittimatta (ψέγειν) jälkimmäisen ymmärtämättömyyttä (ἄφρων) – välttämättömiähän ne joka tapauksessa ovat – ja silti löytää vielä jotakin muuta sanottavaa? Ei, sellainen on mielestäni sallittava puhujalle ja annettava anteeksi. Siinä ei ole kiitettävä keksimistä (εὕρεσις) vaan jäsentelyä (διάθεσις), mutta siinä, mikä ei ole välttämätöntä ja mitä on vaikea keksiä, jäsentelyn lisäksi myös keksimistä.\nFaidros: Myönnän sen, mitä sanot, sillä puheesi on minusta kohtuullista. Teen siis minäkin näin: sen, että rakastava",
-     "en": "and censuring (ψέγειν) the lack of understanding (ἄφρων) of the other, things that are in any case necessary, will then have anything else to say? No, such things, I think, must be allowed and forgiven to the speaker; and with things of that kind it is not the invention (εὕρεσις) but the arrangement (διάθεσις) that is to be praised, while with things that are not necessary and are hard to invent, it is the invention as well as the arrangement.\nPhaedrus: I agree with what you say; for you seem to me to have spoken in a measured way. So I too will do as follows: that the one in love"
+     "en": "and blaming (ψέγειν) the lack of understanding (ἄφρων) of the other, things that are in any case necessary, will then have anything else to say? No, such things, I think, must be allowed and forgiven to the speaker; and with things of that kind it is not the invention (εὕρεσις) but the arrangement (διάθεσις) that is to be praised, while with things that are not necessary and are hard to invent, it is the invention as well as the arrangement.\nPhaedrus: I agree with what you say; for you seem to me to have spoken in a measured way. So I too will do as follows: that the one in love"
     },
     {
      "id": "236b",
@@ -565,7 +565,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
@@ -593,7 +593,7 @@
      "id": "237c",
      "viite": "Phdr. 237c",
      "alku": "βουλεύσεσθαι· εἰδέναι δεῖ περὶ οὗ ἂν ᾖ ἡ βουλή, ἢ παντὸς ἁμαρτάνειν ἀνάγκη. τοὺς δὲ πολλοὺς λέληθεν ὅτι οὐκ ἴσασι τὴν οὐσίαν ἑκάστου. ὡς οὖν εἰδότες οὐ διομολογοῦνται ἐν ἀρχῇ τῆς σκέψεως, προελθόντες δὲ τὸ εἰκὸς ἀποδιδόασιν· οὔτε γὰρ ἑαυτοῖς οὔτε ἀλλήλοις ὁμολογοῦσιν. ἐγὼ οὖν καὶ σὺ μὴ πάθωμεν ὃ ἄλλοις ἐπιτιμῶμεν, ἀλλʼ ἐπειδὴ σοὶ καὶ ἐμοὶ ὁ λόγος πρόκειται πότερα ἐρῶντι ἢ μὴ μᾶλλον εἰς φιλίαν ἰτέον, περὶ ἔρωτος οἷόν τʼ ἔστι καὶ ἣν ἔχει δύναμιν,",
-     "fi": "hyvin: on tiedettävä, mitä harkinta (βουλή) koskee, tai muuten on pakko erehtyä kaikessa. Suuri joukko ei kuitenkaan ole huomannut, ettei se tiedä kunkin asian olemusta (οὐσία). He luulevat tietävänsä eivätkä siksi sovi siitä tutkimuksen alussa, ja edetessään he maksavat siitä todennäköisen (εἰκός) hinnan: he eivät ole yhtä mieltä itsensä eivätkä toistensa kanssa. Älkäämme siis sinä ja minä syyllistykö siihen, mistä moitimme muita. Koska meillä on edessämme kysymys, pitääkö ystävyyteen (φιλία) ryhtyä mieluummin sen kanssa, joka rakastaa, vai sen, joka ei rakasta, niin siitä, millaista rakkaus (ἔρως) on ja mikä voima (δύναμις) sillä on,",
+     "fi": "hyvin: on tiedettävä, mitä harkinta (βουλή) koskee, tai muuten on pakko erehtyä kaikessa. Suuri yleisö ei kuitenkaan ole huomannut, ettei se tiedä kunkin asian olemusta (οὐσία). He luulevat tietävänsä eivätkä siksi sovi siitä tutkimuksen alussa, ja edetessään he maksavat siitä todennäköisen (εἰκός) hinnan: he eivät ole yhtä mieltä itsensä eivätkä toistensa kanssa. Älkäämme siis sinä ja minä syyllistykö siihen, mistä moitimme muita. Koska meillä on edessämme kysymys, pitääkö ystävyyteen (φιλία) ryhtyä mieluummin sen kanssa, joka rakastaa, vai sen, joka ei rakasta, niin siitä, millaista rakkaus (ἔρως) on ja mikä voima (δύναμις) sillä on,",
      "en": "in their deliberating: they must know what the deliberation (βουλή) is about, or else they must necessarily miss everything. But it escapes the many that they do not know the being (οὐσία) of each thing. So, supposing that they know, they do not come to an agreement at the beginning of the inquiry, and as they go on they pay the probable (εἰκός) price; for they agree neither with themselves nor with one another. Let you and me, then, not suffer what we find fault with in others; but since the question before you and me is whether one should rather enter into friendship (φιλία) with one who is in love or with one who is not, let us, concerning love (ἔρως), what kind of thing it is and what power (δύναμις) it has,"
     },
     {
@@ -671,7 +671,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
@@ -685,7 +685,7 @@
      "id": "239a",
      "viite": "Phdr. 239a",
      "alku": "οὔτε δὴ κρείττω οὔτε ἰσούμενον ἑκὼν ἐραστὴς παιδικὰ ἀνέξεται, ἥττω δὲ καὶ ὑποδεέστερον ἀεὶ ἀπεργάζεται· ἥττων δὲ ἀμαθὴς σοφοῦ, δειλὸς ἀνδρείου, ἀδύνατος εἰπεῖν ῥητορικοῦ, βραδὺς ἀγχίνου. τοσούτων κακῶν καὶ ἔτι πλειόνων κατὰ τὴν διάνοιαν ἐραστὴν ἐρωμένῳ ἀνάγκη γιγνομένων τε καὶ φύσει ἐνόντων [τῶν] μὲν ἥδεσθαι, τὰ δὲ παρασκευάζειν, ἢ στέρεσθαι τοῦ παραυτίκα ἡδέος.",
-     "fi": "Rakastaja (ἐραστής) ei siis omasta tahdostaan siedä mielitiettyä (παιδικά), joka on häntä vahvempi tai hänen veroisensa, vaan tekee tästä aina heikomman ja vajavaisemman. Tietämätön on heikompi kuin viisas (σοφός), pelkuri heikompi kuin rohkea, puhumaan kykenemätön heikompi kuin puhetaitoinen (ῥητορικός), hidas heikompi kuin nopeaälyinen. Kun näin monta vikaa ja vielä enemmänkin syntyy rakastetun (ἐρώμενος) mieleen (διάνοια) tai on siinä luonnostaan, rakastajan on pakko iloita toisista ja itse aiheuttaa toisia, tai muuten hän jää vaille hetken nautintoa.",
+     "fi": "Rakastaja (ἐραστής) ei siis omasta tahdostaan siedä mielitiettyä (παιδικά), joka on häntä vahvempi tai hänen veroisensa, vaan tekee tästä aina heikomman ja vajavaisemman. Tietämätön on heikompi kuin viisas (σοφός), raukkamainen heikompi kuin rohkea, puhumaan kykenemätön heikompi kuin puhetaitoinen (ῥητορικός), hidas heikompi kuin nopeaälyinen. Kun näin monta vikaa ja vielä enemmänkin syntyy rakastetun (ἐρώμενος) mieleen (διάνοια) tai on siinä luonnostaan, rakastajan on pakko iloita toisista ja itse aiheuttaa toisia, tai muuten hän jää vaille hetken nautintoa.",
      "en": "So a lover (ἐραστής) will not willingly put up with a boy (παιδικά) who is superior or who is making himself his equal, but always works to make him inferior and more deficient; and the ignorant is inferior to the wise (σοφός), the coward to the courageous, the one unable to speak to the rhetorical (ῥητορικός), the slow to the quick-witted. When so many evils, and still more, are arising in the mind (διάνοια) of the beloved (ἐρώμενος) or are present there by nature, the lover must necessarily take pleasure in these and bring about others, or else be deprived of what is pleasant for the moment."
     },
     {
@@ -729,7 +729,7 @@
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 2,
+     "versio": 3,
      "tila": "tarkistettu"
     }
    },
@@ -746,7 +746,7 @@
      "viite": "Phdr. 240b",
      "alku": "πλείστοις ἐν τῷ παραυτίκα ἡδονήν, οἷον κόλακι, δεινῷ θηρίῳ καὶ βλάβῃ μεγάλῃ, ὅμως ἐπέμειξεν ἡ φύσις ἡδονήν τινα οὐκ ἄμουσον, καί τις ἑταίραν ὡς βλαβερὸν ψέξειεν ἄν, καὶ ἄλλα πολλὰ τῶν τοιουτοτρόπων θρεμμάτων τε καὶ ἐπιτηδευμάτων, οἷς τό γε καθʼ ἡμέραν ἡδίστοισιν εἶναι ὑπάρχει· παιδικοῖς δὲ ἐραστὴς πρὸς τῷ βλαβερῷ καὶ εἰς τὸ συνημερεύειν πάντων",
      "fi": "useimpiin niistä hetken nautintoa (ἡδονή). Esimerkiksi imartelijaan (κόλαξ), joka on hirveä peto (θηρίον) ja suuri vahinko, luonto (φύσις) on kuitenkin sekoittanut jonkinlaista nautintoa, eikä aivan mautonta. Hetairaakin voisi joku moittia (ψέγειν) vahingolliseksi, ja samoin monia muita tuollaisia luontokappaleita ja toimia, jotka voivat ainakin päivän ajan olla mitä miellyttävimpiä. Mutta mielitietylle (παιδικά) rakastaja on paitsi vahingollinen myös päivät pitkät seurana kaikista",
-     "en": "most of them a momentary pleasure (ἡδονή); with the flatterer (κόλαξ), for example, a terrible beast (θηρίον) and a great harm, nature (φύσις) has nevertheless mixed in a certain pleasure that is not without its charm; and someone might censure (ψέγειν) a courtesan as harmful, and many other creatures and practices of that kind, which for the day at least can be very pleasant; but to his boy (παιδικά) a lover, besides being harmful, is also, for spending the day together, of all things"
+     "en": "most of them a momentary pleasure (ἡδονή); with the flatterer (κόλαξ), for example, a terrible beast (θηρίον) and a great harm, nature (φύσις) has nevertheless mixed in a certain pleasure that is not without its charm; and someone might blame (ψέγειν) a courtesan as harmful, and many other creatures and practices of that kind, which for the day at least can be very pleasant; but to his boy (παιδικά) a lover, besides being harmful, is also, for spending the day together, of all things"
     },
     {
      "id": "240c",
@@ -767,7 +767,7 @@
      "viite": "Phdr. 240e",
      "alku": "ἐστὶν ἀκούειν οὐκ ἐπιτερπές, μὴ ὅτι δὴ ἔργῳ ἀνάγκης ἀεὶ προσκειμένης μεταχειρίζεσθαι, φυλακάς τε δὴ καχυποτόπους φυλαττομένῳ διὰ παντὸς καὶ πρὸς ἅπαντας, ἀκαίρους τε ἐπαίνους καὶ ὑπερβάλλοντας ἀκούοντι, ὡς δʼ αὕτως ψόγους νήφοντος μὲν οὐκ ἀνεκτούς, εἰς δὲ μέθην ἰόντος πρὸς τῷ μὴ ἀνεκτῷ ἐπαισχεῖς, παρρησίᾳ κατακορεῖ καὶ ἀναπεπταμένῃ χρωμένου; ¶ καὶ ἐρῶν μὲν βλαβερός τε καὶ ἀηδής, λήξας δὲ τοῦ ἔρωτος εἰς τὸν ἔπειτα χρόνον ἄπιστος, εἰς ὃν πολλὰ καὶ μετὰ πολλῶν ὅρκων τε καὶ δεήσεων ὑπισχνούμενος μόγις",
      "fi": "on epämiellyttävää kuulla, saati että sitä on alituisen pakon (ἀνάγκη) painaessa käsiteltävä todellisuudessa, kun häntä vartioidaan epäluuloisesti kaiken aikaa ja kaikilta, kun hän kuulee väärään aikaan lausuttuja ja liioiteltuja kiitoksia ja samoin moitteita (ψόγος), jotka ovat sietämättömiä jo silloin, kun rakastaja on selvin päin, mutta tämän juovuttua sekä sietämättömiä että häpeällisiä, koska tämä puhuu kyllästymiseen asti ja peittelemättä mitä mieleen tulee (παρρησία)?\nJa rakastaessaan hän on vahingollinen ja epämiellyttävä, mutta rakkauden (ἔρως) lakattua hän on siitä lähtien epäluotettava (ἄπιστος), juuri sinä aikana, jota varten hän lupasi paljon monin valoin ja pyynnöin ja piti siten vaivoin",
-     "en": "are not agreeable to hear of, let alone to have to deal with in deed, with necessity (ἀνάγκη) always pressing; and kept as he is under suspicious guard at all times and against everyone, and hearing praises untimely and excessive, and likewise censures (ψόγος), unbearable when the man is sober, but when he gets drunk not only unbearable but shaming, since he uses a frankness (παρρησία) that is cloying and unrestrained?\nAnd while he is in love he is harmful and unpleasant, but once he has ceased from his love (ἔρως) he is, for the time thereafter, faithless (ἄπιστος), that time for which he made many promises with many oaths and entreaties, and so barely"
+     "en": "are not agreeable to hear of, let alone to have to deal with in deed, with necessity (ἀνάγκη) always pressing; and kept as he is under suspicious guard at all times and against everyone, and hearing praises untimely and excessive, and likewise blame (ψόγος), unbearable when the man is sober, but when he gets drunk not only unbearable but shaming, since he uses a frankness (παρρησία) that is cloying and unrestrained?\nAnd while he is in love he is harmful and unpleasant, but once he has ceased from his love (ἔρως) he is, for the time thereafter, faithless (ἄπιστος), that time for which he made many promises with many oaths and entreaties, and so barely"
     }
    ]
   },
@@ -782,7 +782,7 @@
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 2,
+     "versio": 3,
      "tila": "tarkistettu"
     }
    },
@@ -820,7 +820,7 @@
      "viite": "Phdr. 241e",
      "alku": "ΣΩ. οὐκ ᾔσθου, ὦ μακάριε, ὅτι ἤδη ἔπη φθέγγομαι ἀλλʼ οὐκέτι διθυράμβους, καὶ ταῦτα ψέγων; ἐὰν δʼ ἐπαινεῖν τὸν ἕτερον ἄρξωμαι, τί με οἴει ποιήσειν; ἆρʼ οἶσθʼ ὅτι ὑπὸ τῶν Νυμφῶν, αἷς με σὺ προύβαλες ἐκ προνοίας, σαφῶς ἐνθουσιάσω; λέγω οὖν ἑνὶ λόγῳ ὅτι ὅσα τὸν ἕτερον λελοιδορήκαμεν, τῷ ἑτέρῳ τἀναντία τούτων ἀγαθὰ πρόσεστιν. καὶ τί δεῖ μακροῦ λόγου; περὶ γὰρ ἀμφοῖν ἱκανῶς εἴρηται. καὶ οὕτω δὴ ὁ μῦθος ὅτι πάσχειν προσήκει αὐτῷ, τοῦτο",
      "fi": "Sokrates: Etkö huomannut, hyvä ystävä, että puhun jo eeppisiä säkeitä (ἔπος) enkä enää dityrambeja, ja vielä moittiessani (ψέγειν)? Jos alan kiittää (ἐπαινεῖν) toista, mitä luulet minun silloin tekevän? Tiedätkö, että nymfit, joiden armoille sinä minut tahallasi heitit, saattavat minut selvästi jumalan valtaan (ἐνθουσιάζειν)? Sanon siis yhdellä sanalla, että kaikkea sitä, mistä olemme toista herjanneet (λοιδορεῖν), vastaa toisessa päinvastainen hyvä. Ja mitäpä tässä pitkää puhetta tarvitaan? Kummastakin on sanottu tarpeeksi. Ja niinpä siis: mitä tarun (μῦθος) kuuluu saada osakseen,",
-     "en": "Socrates: Did you not notice, blessed man, that I am already uttering epic verses (ἔπος) and no longer dithyrambs, and that though I am censuring (ψέγειν)? If I begin to praise (ἐπαινεῖν) the other man, what do you think I shall do? Do you know that I shall plainly be possessed by a god (ἐνθουσιάζειν), through the Nymphs, to whom you exposed me on purpose? So I say in one word that, for everything for which we have abused (λοιδορεῖν) the one, the opposite good belongs to the other. And what need is there of a long speech? Enough has been said about both. And so whatever it is fitting for the tale (μῦθος) to undergo, that"
+     "en": "Socrates: Did you not notice, blessed man, that I am already uttering epic verses (ἔπος) and no longer dithyrambs, and that though I am blaming (ψέγειν)? If I begin to praise (ἐπαινεῖν) the other man, what do you think I shall do? Do you know that I shall plainly be possessed by a god (ἐνθουσιάζειν), through the Nymphs, to whom you exposed me on purpose? So I say in one word that, for everything for which we have abused (λοιδορεῖν) the one, the opposite good belongs to the other. And what need is there of a long speech? Enough has been said about both. And so whatever it is fitting for the tale (μῦθος) to undergo, that"
     }
    ]
   },
@@ -883,12 +883,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     }
    },
@@ -897,7 +897,7 @@
      "id": "243a",
      "viite": "Phdr. 243a",
      "alku": "μηδὲ ἀληθὲς σεμνύνεσθαι ὡς τὶ ὄντε, εἰ ἄρα ἀνθρωπίσκους τινὰς ἐξαπατήσαντε εὐδοκιμήσετον ἐν αὐτοῖς. ἐμοὶ μὲν οὖν, ὦ φίλε, καθήρασθαι ἀνάγκη· ἔστιν δὲ τοῖς ἁμαρτάνουσι περὶ μυθολογίαν καθαρμὸς ἀρχαῖος, ὃν Ὅμηρος μὲν οὐκ ᾔσθετο, Στησίχορος δέ. τῶν γὰρ ὀμμάτων στερηθεὶς διὰ τὴν Ἑλένης κακηγορίαν οὐκ ἠγνόησεν ὥσπερ Ὅμηρος, ἀλλʼ ἅτε μουσικὸς ὢν ἔγνω τὴν αἰτίαν, καὶ ποιεῖ εὐθὺς— οὐκ ἔστʼ ἔτυμος λόγος οὗτος, / οὐδʼ ἔβας ἐν νηυσὶν εὐσέλμοις,",
-     "fi": "eivätkä totta, ne mahtailevat (σεμνύνεσθαι) kuin olisivat jotakin, jos vain onnistuvat pettämään joitakin ihmisparkoja ja saavat mainetta heidän keskuudessaan. Minun on siis pakko puhdistautua (καθαίρεσθαι), ystäväni. Niille, jotka rikkovat taruja kertoessaan (μυθολογία), on olemassa ikivanha puhdistusmeno (καθαρμός). Homeros ei sitä huomannut, mutta Stesikhoros huomasi. Kun hän oli menettänyt näkönsä puhuttuaan pahaa Helenestä, hän ei jäänyt Homeroksen tavoin tietämättömäksi, vaan Muusien miehenä (μουσικός) ymmärsi syyn ja runoili heti: ”Tämä puhe (λόγος) ei ole tosi, / etkä sinä noussut hyväpenkkisiin laivoihin,",
+     "fi": "eivätkä totta, ne ylvästelevät (σεμνύνεσθαι) kuin olisivat jotakin, jos vain onnistuvat pettämään joitakin ihmisparkoja ja saavat mainetta heidän keskuudessaan. Minun on siis pakko puhdistautua (καθαίρεσθαι), ystäväni. Niille, jotka rikkovat taruja kertoessaan (μυθολογία), on olemassa ikivanha puhdistusmeno (καθαρμός). Homeros ei sitä huomannut, mutta Stesikhoros huomasi. Kun hän oli menettänyt näkönsä puhuttuaan pahaa Helenestä, hän ei jäänyt Homeroksen tavoin tietämättömäksi, vaan Muusien miehenä (μουσικός) ymmärsi syyn ja runoili heti: ”Tämä puhe (λόγος) ei ole tosi, / etkä sinä noussut hyväpenkkisiin laivoihin,",
      "en": "or true, they put on solemn airs (σεμνύνεσθαι) as though they were something, if perhaps by deceiving some poor little people they are to win repute among them. I, then, my friend, must purify myself (καθαίρεσθαι); and for those who commit an offence in the telling of tales (μυθολογία) there is an ancient purification (καθαρμός), which Homer did not perceive, but Stesichorus did. For when he was deprived of his sight because of his slander of Helen, he did not fail to understand, as Homer did, but, being a man of the Muses (μουσικός), he recognized the cause, and at once he composed: “This story (λόγος) is not true, / nor did you go in the well-benched ships,"
     },
     {
@@ -919,7 +919,7 @@
      "viite": "Phdr. 243d",
      "alku": "ἡμῖν ὁμολογεῖν ἃ ψέγομεν τὸν ἔρωτα; ¶ ΦΑΙ. ἴσως νὴ Δίʼ, ὦ Σώκρατες. ¶ ΣΩ. τοῦτόν γε τοίνυν ἔγωγε αἰσχυνόμενος, καὶ αὐτὸν τὸν ἔρωτα δεδιώς, ἐπιθυμῶ ποτίμῳ λόγῳ οἷον ἁλμυρὰν ἀκοὴν ἀποκλύσασθαι· συμβουλεύω δὲ καὶ Λυσίᾳ ὅτι τάχιστα γράψαι ὡς χρὴ ἐραστῇ μᾶλλον ἢ μὴ ἐρῶντι ἐκ τῶν ὁμοίων χαρίζεσθαι. ¶ ΦΑΙ. ἀλλʼ εὖ ἴσθι ὅτι ἕξει τοῦθʼ οὕτω· σοῦ γὰρ εἰπόντος τὸν τοῦ ἐραστοῦ ἔπαινον, πᾶσα ἀνάγκη Λυσίαν ὑπʼ ἐμοῦ",
      "fi": "että yhtyisi niihin moitteisiin (ψέγειν), joita esitämme rakkaudesta (ἔρως)?\nFaidros: Ehkäpä, Zeuksen kautta, Sokrates.\nSokrates: Koska siis häpeän (αἰσχύνεσθαι) tuota miestä ja pelkään itse Erosta, haluan makean veden kaltaisella puheella (λόγος) huuhtoa pois kuulemani, joka on kuin suolavettä. Neuvon myös Lysiasta kirjoittamaan mahdollisimman pian, että muuten samoissa oloissa on tehtävä mieliksi (χαρίζεσθαι) mieluummin rakastajalle (ἐραστής) kuin sille, joka ei rakasta.\nFaidros: Voit olla varma, että niin käy. Kun sinä olet esittänyt rakastajan ylistyksen, on aivan välttämätöntä, että minä pakotan Lysiaan",
-     "en": "agreeing with us in what we censure (ψέγειν) in love (ἔρως)?\nPhaedrus: Perhaps, by Zeus, Socrates.\nSocrates: Well then, since I feel shame (αἰσχύνεσθαι) before this man, and am afraid of Love himself, I desire, with a speech (λόγος) that is fit to drink, to wash away the brine, as it were, of what I have heard; and I advise Lysias too to write as quickly as possible that, other things being equal, one should gratify (χαρίζεσθαι) a lover (ἐραστής) rather than one who is not in love.\nPhaedrus: You may be sure that it will be so; for once you have spoken the praise of the lover, there is every necessity that Lysias be forced by me"
+     "en": "agreeing with us in what we blame (ψέγειν) in love (ἔρως)?\nPhaedrus: Perhaps, by Zeus, Socrates.\nSocrates: Well then, since I feel shame (αἰσχύνεσθαι) before this man, and am afraid of Love himself, I desire, with a speech (λόγος) that is fit to drink, to wash away the brine, as it were, of what I have heard; and I advise Lysias too to write as quickly as possible that, other things being equal, one should gratify (χαρίζεσθαι) a lover (ἐραστής) rather than one who is not in love.\nPhaedrus: You may be sure that it will be so; for once you have spoken the praise of the lover, there is every necessity that Lysias be forced by me"
     },
     {
      "id": "243e",
@@ -989,12 +989,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-23",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-23",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     }
    },
@@ -1024,8 +1024,8 @@
      "id": "245d",
      "viite": "Phdr. 245d",
      "alku": "ἀρχὴ δὲ ἀγένητον. ἐξ ἀρχῆς γὰρ ἀνάγκη πᾶν τὸ γιγνόμενον γίγνεσθαι, αὐτὴν δὲ μηδʼ ἐξ ἑνός· εἰ γὰρ ἔκ του ἀρχὴ γίγνοιτο, οὐκ ἂν ἔτι ἀρχὴ γίγνοιτο. ἐπειδὴ δὲ ἀγένητόν ἐστιν, καὶ ἀδιάφθορον αὐτὸ ἀνάγκη εἶναι. ἀρχῆς γὰρ δὴ ἀπολομένης οὔτε αὐτή ποτε ἔκ του οὔτε ἄλλο ἐξ ἐκείνης γενήσεται, εἴπερ ἐξ ἀρχῆς δεῖ τὰ πάντα γίγνεσθαι. οὕτω δὴ κινήσεως μὲν ἀρχὴ τὸ αὐτὸ αὑτὸ κινοῦν. τοῦτο δὲ οὔτʼ ἀπόλλυσθαι οὔτε γίγνεσθαι δυνατόν, ἢ πάντα τε οὐρανὸν",
-     "fi": "Alku (ἀρχή) taas on syntymätön. Sillä kaiken syntyvän täytyy syntyä alusta, mutta alun itsensä ei mistään; jos näet alku syntyisi jostakin, ⟦?: se ei enää olisi alku | se ei syntyisi alusta⟧. Ja koska se on syntymätön, sen täytyy olla myös tuhoutumaton. Sillä jos alku tuhoutuu, se ei itse koskaan synny mistään eikä mikään muukaan synny siitä, jos kerran kaiken täytyy syntyä alusta. Näin siis liikkeen alku on se, mikä itse liikuttaa itseään (τὸ αὐτὸ αὑτὸ κινοῦν). Se taas ei voi tuhoutua eikä syntyä; muuten koko taivas",
-     "en": "And an origin (ἀρχή) is ungenerated. For everything that comes to be must come to be from an origin, but the origin itself from nothing at all; for if an origin came to be from something, ⟦?: what came to be would no longer be an origin | it would not be from an origin that it came to be⟧. And since it is ungenerated, it must also be indestructible. For once an origin has been destroyed, neither will it itself ever come to be from anything, nor will anything else come to be from it, if indeed all things must come to be from an origin. Thus, then, the origin of motion is that which itself moves itself (τὸ αὐτὸ αὑτὸ κινοῦν). And this can neither be destroyed nor come to be; otherwise the whole heaven"
+     "fi": "Alku (ἀρχή) taas on syntymätön. Sillä kaiken syntyvän täytyy syntyä alusta, mutta alun itsensä ei mistään; jos näet alku syntyisi jostakin, se ei enää olisi alku. Ja koska se on syntymätön, sen täytyy olla myös tuhoutumaton. Sillä jos alku tuhoutuu, se ei itse koskaan synny mistään eikä mikään muukaan synny siitä, jos kerran kaiken täytyy syntyä alusta. Näin siis liikkeen alku on se, mikä itse liikuttaa itseään (τὸ αὐτὸ αὑτὸ κινοῦν). Se taas ei voi tuhoutua eikä syntyä; muuten koko taivas",
+     "en": "And an origin (ἀρχή) is ungenerated. For everything that comes to be must come to be from an origin, but the origin itself from nothing at all; for if an origin came to be from something, it would no longer be an origin. And since it is ungenerated, it must also be indestructible. For once an origin has been destroyed, neither will it itself ever come to be from anything, nor will anything else come to be from it, if indeed all things must come to be from an origin. Thus, then, the origin of motion is that which itself moves itself (τὸ αὐτὸ αὑτὸ κινοῦν). And this can neither be destroyed nor come to be; otherwise the whole heaven"
     },
     {
      "id": "245e",
@@ -1201,12 +1201,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-23",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-23",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     }
    },
@@ -1222,8 +1222,8 @@
      "id": "249b",
      "viite": "Phdr. 249b",
      "alku": "ἀνθρώπου εἴδει ἐβίωσαν βίου. τῷ δὲ χιλιοστῷ ἀμφότεραι ἀφικνούμεναι ἐπὶ κλήρωσίν τε καὶ αἵρεσιν τοῦ δευτέρου βίου αἱροῦνται ὃν ἂν θέλῃ ἑκάστη· ἔνθα καὶ εἰς θηρίου βίον ἀνθρωπίνη ψυχὴ ἀφικνεῖται, καὶ ἐκ θηρίου ὅς ποτε ἄνθρωπος ἦν πάλιν εἰς ἄνθρωπον. οὐ γὰρ ἥ γε μήποτε ἰδοῦσα τὴν ἀλήθειαν εἰς τόδε ἥξει τὸ σχῆμα. δεῖ γὰρ ἄνθρωπον συνιέναι κατʼ εἶδος λεγόμενον, ἐκ πολλῶν ἰὸν αἰσθήσεων",
-     "fi": "ihmisen muodossa (εἶδος) elivät. Tuhannentena vuonna kummatkin saapuvat arpomaan ja valitsemaan toista elämäänsä, ja kukin valitsee sen, jonka haluaa. Silloin ihmisen sielu (ψυχή) päätyy myös eläimen elämään, ja se, joka on joskus ollut ihminen, palaa eläimestä jälleen ihmiseksi. Sillä ainakaan se sielu, joka ei ole koskaan nähnyt totuutta, ei tule tähän hahmoon (σχῆμα). Ihmisen täytyy näet ymmärtää se, mitä sanotaan muodon mukaan ⟦?: ja mikä kulkee monista aistimuksista | hänen kulkiessaan monista aistimuksista⟧",
-     "en": "lived in human form (εἶδος). In the thousandth year both groups come to a drawing of lots and a choice of their second life, and each chooses whichever life it wishes; there a human soul (ψυχή) passes even into the life of a beast, and one who was once a human being passes from a beast back into a human being. For the soul that has never seen the truth will not come into this shape (σχῆμα). For a human being must understand what is said according to form, ⟦?: which passes from many perceptions | as he passes from many perceptions⟧"
+     "fi": "ihmisen muodossa (εἶδος) elivät. Tuhannentena vuonna kummatkin saapuvat arpomaan ja valitsemaan toista elämäänsä, ja kukin valitsee sen, jonka haluaa. Silloin ihmisen sielu (ψυχή) päätyy myös eläimen elämään, ja se, joka on joskus ollut ihminen, palaa eläimestä jälleen ihmiseksi. Sillä ainakaan se sielu, joka ei ole koskaan nähnyt totuutta, ei tule tähän hahmoon (σχῆμα). Ihmisen täytyy näet ymmärtää se, mitä sanotaan muodon mukaan ja mikä kulkee monista aistihavainnoista",
+     "en": "lived in human form (εἶδος). In the thousandth year both groups come to a drawing of lots and a choice of their second life, and each chooses whichever life it wishes; there a human soul (ψυχή) passes even into the life of a beast, and one who was once a human being passes from a beast back into a human being. For the soul that has never seen the truth will not come into this shape (σχῆμα). For a human being must understand what is said according to form, which passes from many perceptions"
     },
     {
      "id": "249c",
@@ -1236,7 +1236,7 @@
      "id": "249d",
      "viite": "Phdr. 249d",
      "alku": "ἀνθρωπίνων σπουδασμάτων καὶ πρὸς τῷ θείῳ γιγνόμενος, νουθετεῖται μὲν ὑπὸ τῶν πολλῶν ὡς παρακινῶν, ἐνθουσιάζων δὲ λέληθεν τοὺς πολλούς. ¶ ἔστι δὴ οὖν δεῦρο ὁ πᾶς ἥκων λόγος περὶ τῆς τετάρτης μανίας—ἣν ὅταν τὸ τῇδέ τις ὁρῶν κάλλος, τοῦ ἀληθοῦς ἀναμιμνῃσκόμενος, πτερῶταί τε καὶ ἀναπτερούμενος προθυμούμενος ἀναπτέσθαι, ἀδυνατῶν δέ, ὄρνιθος δίκην βλέπων ἄνω, τῶν κάτω δὲ ἀμελῶν, αἰτίαν ἔχει ὡς μανικῶς διακείμενος—ὡς",
-     "fi": "ihmisten pyrinnöistä ja asettuu jumalallisen luo, suuri joukko nuhtelee häntä ja pitää häntä järkkyneenä, mutta sitä, että hän on jumalan vallassa, suuri joukko ei huomaa.\nTähän on siis nyt päätynyt koko puhe neljännestä hulluudesta (μανία) – siitä, jossa ihminen täkäläistä kauneutta (κάλλος) nähdessään palauttaa mieleensä (ἀναμιμνῄσκεσθαι) todellisen kauneuden, saa siivet (πτεροῦσθαι) ja haluaa siipiään kohotellen kiihkeästi lentää ylös mutta ei kykene, vaan katselee linnun tavoin ylös ja lyö laimin (ἀμελεῖν) sen, mikä on alhaalla, niin että häntä syytetään hulluudesta – nimittäin siihen, että",
+     "fi": "ihmisten pyrinnöistä ja asettuu jumalallisen luo, suuri yleisö nuhtelee häntä ja pitää häntä järkkyneenä, mutta sitä, että hän on jumalan vallassa, suuri yleisö ei huomaa.\nTähän on siis nyt päätynyt koko puhe neljännestä hulluudesta (μανία) – siitä, jossa ihminen täkäläistä kauneutta (κάλλος) nähdessään palauttaa mieleensä (ἀναμιμνῄσκεσθαι) todellisen kauneuden, saa siivet (πτεροῦσθαι) ja haluaa siipiään kohotellen kiihkeästi lentää ylös mutta ei kykene, vaan katselee linnun tavoin ylös ja lyö laimin (ἀμελεῖν) sen, mikä on alhaalla, niin että häntä syytetään hulluudesta – nimittäin siihen, että",
      "en": "human concerns and draws close to the divine, he is admonished by the many for being deranged, while the many fail to notice that he is possessed by a god.\nHere, then, is where the whole account of the fourth madness (μανία) has arrived, the madness in which someone, when he sees the beauty (κάλλος) here and recollects (ἀναμιμνῄσκεσθαι) the true beauty, grows wings (πτεροῦσθαι), and with his wings fluttering is eager to fly up but unable to, looking upward like a bird and neglecting (ἀμελεῖν) the things below, and so is charged with being in a mad condition: namely, that"
     },
     {
@@ -1466,7 +1466,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-23",
-     "versio": 5,
+     "versio": 6,
      "tila": "tarkistettu"
     },
     "en": {
@@ -1494,7 +1494,7 @@
      "id": "254c",
      "viite": "Phdr. 254c",
      "alku": "τοὐπίσω ἑλκύσαι τὰς ἡνίας οὕτω σφόδρα, ὥστʼ ἐπὶ τὰ ἰσχία ἄμφω καθίσαι τὼ ἵππω, τὸν μὲν ἑκόντα διὰ τὸ μὴ ἀντιτείνειν, τὸν δὲ ὑβριστὴν μάλʼ ἄκοντα. ἀπελθόντε δὲ ἀπωτέρω, ὁ μὲν ὑπʼ αἰσχύνης τε καὶ θάμβους ἱδρῶτι πᾶσαν ἔβρεξε τὴν ψυχήν, ὁ δὲ λήξας τῆς ὀδύνης, ἣν ὑπὸ τοῦ χαλινοῦ τε ἔσχεν καὶ τοῦ πτώματος, μόγις ἐξαναπνεύσας ἐλοιδόρησεν ὀργῇ, πολλὰ κακίζων τόν τε ἡνίοχον καὶ τὸν ὁμόζυγα ὡς δειλίᾳ τε καὶ ἀνανδρίᾳ λιπόντε τὴν τάξιν καὶ",
-     "fi": "vetää ohjaksia taaksepäin niin rajusti, että molemmat hevoset painuvat takamuksilleen, toinen vapaaehtoisesti, koska se ei pane vastaan, röyhkeä (ὑβριστής) taas kovin vastahakoisesti. Kun ne ovat vetäytyneet kauemmas, toinen kastelee häpeästä ja hämmästyksestä koko sielun (ψυχή) hiellä, toinen taas, kun kuolainten ja kaatumisen aiheuttama kipu on hellittänyt, puhkeaa töin tuskin henkeä saatuaan vihaisena herjaamaan ja haukkuu kovasti ohjastajaa (ἡνίοχος) ja valjakkotoveriaan siitä, että nämä ovat pelkuruuttaan ja miehuuttomuuttaan hylänneet paikkansa rivissä (τάξις) ja",
+     "fi": "vetää ohjaksia taaksepäin niin rajusti, että molemmat hevoset painuvat takamuksilleen, toinen vapaaehtoisesti, koska se ei pane vastaan, röyhkeä (ὑβριστής) taas kovin vastahakoisesti. Kun ne ovat vetäytyneet kauemmas, toinen kastelee häpeästä ja hämmästyksestä koko sielun (ψυχή) hiellä, toinen taas, kun kuolainten ja kaatumisen aiheuttama kipu on hellittänyt, puhkeaa töin tuskin henkeä saatuaan vihaisena herjaamaan ja haukkuu kovasti ohjastajaa (ἡνίοχος) ja valjakkotoveriaan siitä, että nämä ovat raukkamaisuuttaan ja miehuuttomuuttaan hylänneet paikkansa rivissä (τάξις) ja",
      "en": "back so violently that both horses sit down on their haunches, the one willingly, because he does not resist, the wanton one (ὑβριστής) very much against his will. When the two have gone further off, the one drenches the whole soul (ψυχή) with sweat from shame and amazement, while the other, once he has got over the pain that he had from the bit and the fall, has barely recovered his breath when he reviles them in anger, heaping abuse on the charioteer (ἡνίοχος) and his yoke-mate for having, through cowardice and unmanliness, deserted their post (τάξις) and"
     },
     {
@@ -1572,7 +1572,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-23",
-     "versio": 5,
+     "versio": 6,
      "tila": "tarkistettu"
     },
     "en": {
@@ -1600,7 +1600,7 @@
      "id": "256c",
      "viite": "Phdr. 256c",
      "alku": "ἀφιλοσόφῳ, φιλοτίμῳ δὲ χρήσωνται, τάχʼ ἄν που ἐν μέθαις ἤ τινι ἄλλῃ ἀμελείᾳ τὼ ἀκολάστω αὐτοῖν ὑποζυγίω λαβόντε τὰς ψυχὰς ἀφρούρους, συναγαγόντε εἰς ταὐτόν, τὴν ὑπὸ τῶν πολλῶν μακαριστὴν αἵρεσιν εἱλέσθην τε καὶ διεπραξάσθην· καὶ διαπραξαμένω τὸ λοιπὸν ἤδη χρῶνται μὲν αὐτῇ, σπανίᾳ δέ, ἅτε οὐ πάσῃ δεδογμένα τῇ διανοίᾳ πράττοντες. φίλω μὲν οὖν καὶ τούτω, ἧττον δὲ ἐκείνων, ἀλλήλοιν",
-     "fi": "ja filosofiaa vailla olevaa mutta kunniaa rakastavaa (φιλότιμος) elämää, niin ehkäpä joskus juovuksissa tai muuna huolimattomuuden (ἀμέλεια) hetkenä heidän kaksi hillitöntä vetojuhtaansa yllättävät sielut (ψυχή) vartioimattomina, vievät ne yhteen ja tekevät sen valinnan, jota suuri joukko pitää autuaana, ja toteuttavat sen. Ja sen kerran toteutettuaan he turvautuvat siihen vastedeskin, joskin harvoin, koska he tekevät sellaista, mitä koko mieli (διάνοια) ei ole hyväksynyt. Nämäkin kaksi elävät siis toistensa ystävinä, joskin vähemmässä määrin kuin nuo toiset,",
+     "fi": "ja filosofiaa vailla olevaa mutta kunniaa rakastavaa (φιλότιμος) elämää, niin ehkäpä joskus juovuksissa tai muuna huolimattomuuden (ἀμέλεια) hetkenä heidän kaksi hillitöntä vetojuhtaansa yllättävät sielut (ψυχή) vartioimattomina, vievät ne yhteen ja tekevät sen valinnan, jota suuri yleisö pitää autuaana, ja toteuttavat sen. Ja sen kerran toteutettuaan he turvautuvat siihen vastedeskin, joskin harvoin, koska he tekevät sellaista, mitä koko mieli (διάνοια) ei ole hyväksynyt. Nämäkin kaksi elävät siis toistensa ystävinä, joskin vähemmässä määrin kuin nuo toiset,",
      "en": "without philosophy, though honour-loving (φιλότιμος), then perhaps, in drunkenness or in some other moment of negligence (ἀμέλεια), the two undisciplined yoke-animals of the pair catch their souls (ψυχή) off guard, bring them together to the same place, and make the choice that the many deem blessed, and carry it through; and having carried it through, from then on they resort to it, but rarely, since they are doing things not approved by the whole mind (διάνοια). These two also, then, though less than the others, live as friends to each other"
     },
     {
@@ -1614,7 +1614,7 @@
      "id": "256e",
      "viite": "Phdr. 256e",
      "alku": "μετʼ ἀλλήλων πορευομένους, καὶ ὁμοπτέρους ἔρωτος χάριν, ὅταν γένωνται, γενέσθαι. ¶ ταῦτα τοσαῦτα, ὦ παῖ, καὶ θεῖα οὕτω σοι δωρήσεται ἡ παρʼ ἐραστοῦ φιλία· ἡ δὲ ἀπὸ τοῦ μὴ ἐρῶντος οἰκειότης, σωφροσύνῃ θνητῇ κεκραμένη, θνητά τε καὶ φειδωλὰ οἰκονομοῦσα, ἀνελευθερίαν ὑπὸ πλήθους ἐπαινουμένην ὡς ἀρετὴν",
-     "fi": "kulkiessaan yhdessä ja että he saavat rakkautensa (ἔρως) ansiosta samanlaiset siivet, kun he siivet saavat.\nNäin suuria ja näin jumalallisia lahjoja, poika, sinulle antaa rakastajan ystävyys. Sen sijaan läheinen suhde sellaiseen, joka ei rakasta, on laimennettu kuolevaisella kohtuullisuudella (σωφροσύνη) ja jakelee (οἰκονομεῖν) kuolevaista ja niukkaa antia; ja koska se synnyttää vapaalle sopimatonta mielenlaatua (ἀνελευθερία), jota väkijoukko kiittää hyveeksi (ἀρετή),",
+     "fi": "kulkiessaan yhdessä ja että he saavat rakkautensa (ἔρως) ansiosta samanlaiset siivet, kun he siivet saavat.\nNäin suuria ja näin jumalallisia lahjoja, poika, sinulle antaa rakastajan ystävyys. Sen sijaan läheinen suhde sellaiseen, joka ei rakasta, on laimennettu kuolevaisella kohtuullisuudella (σωφροσύνη) ja jakelee (οἰκονομεῖν) kuolevaista ja niukkaa antia; ja koska se synnyttää vapaalle sopimatonta mielenlaatua (ἀνελευθερία), jota kansanjoukko kiittää hyveeksi (ἀρετή),",
      "en": "travelling with one another, and, when they become winged, become alike in plumage thanks to their love (ἔρως).\nThese things, boy, so great and so divine, friendship from a lover will give you; but the intimacy that comes from one who is not in love, diluted with mortal self-control (σωφροσύνη) and dispensing (οἰκονομεῖν) mortal and niggardly things, having begotten in the dear soul an illiberality (ἀνελευθερία) praised by the multitude as virtue (ἀρετή),"
     }
    ]
@@ -1731,7 +1731,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 2,
+     "versio": 3,
      "tila": "tarkistettu"
     },
     "en": {
@@ -1745,7 +1745,7 @@
      "id": "259a",
      "viite": "Phdr. 259a",
      "alku": "ἀλλήλοις διαλεγόμενοι καθορᾶν καὶ ἡμᾶς. εἰ οὖν ἴδοιεν καὶ νὼ καθάπερ τοὺς πολλοὺς ἐν μεσημβρίᾳ μὴ διαλεγομένους ἀλλὰ νυστάζοντας καὶ κηλουμένους ὑφʼ αὑτῶν διʼ ἀργίαν τῆς διανοίας, δικαίως ἂν καταγελῷεν, ἡγούμενοι ἀνδράποδʼ ἄττα σφίσιν ἐλθόντα εἰς τὸ καταγώγιον ὥσπερ προβάτια μεσημβριάζοντα περὶ τὴν κρήνην εὕδειν· ἐὰν δὲ ὁρῶσι διαλεγομένους καὶ παραπλέοντάς σφας ὥσπερ Σειρῆνας",
-     "fi": "keskustelevat keskenään, katselevat sieltä alas meitäkin. Jos ne nyt näkisivät, että me kaksikin olemme keskipäivällä niin kuin suuri joukko (οἱ πολλοί), emme keskustele (διαλέγεσθαι) vaan torkumme niiden lumoamina, koska ajattelumme (διάνοια) on laiskaa, ne nauraisivat meille syystä. Ne luulisivat, että jotkin orjat ovat tulleet niiden levähdyspaikkaan ja nukkuvat niin kuin lampaanpahaiset, jotka viettävät keskipäivää lähteen äärellä. Mutta jos ne näkevät meidän keskustelevan ja purjehtivan ohitseen niin kuin seireenien ohi,",
+     "fi": "keskustelevat keskenään, katselevat sieltä alas meitäkin. Jos ne nyt näkisivät, että me kaksikin olemme keskipäivällä niin kuin useimmat (οἱ πολλοί), emme keskustele (διαλέγεσθαι) vaan torkumme niiden lumoamina, koska ajattelumme (διάνοια) on laiskaa, ne nauraisivat meille syystä. Ne luulisivat, että jotkin orjat ovat tulleet niiden levähdyspaikkaan ja nukkuvat niin kuin lampaanpahaiset, jotka viettävät keskipäivää lähteen äärellä. Mutta jos ne näkevät meidän keskustelevan ja purjehtivan ohitseen niin kuin seireenien ohi,",
      "en": "conversing (διαλέγεσθαι) with one another, are looking down on us too. So if they were to see the two of us as well, like the many (οἱ πολλοί), not conversing at midday but nodding off and being charmed by them through idleness of thought (διάνοια), they would justly laugh at us, supposing that some slaves had come to their resting place and, like little sheep spending the midday around the spring, were asleep. But if they see us conversing and sailing past them as if past Sirens,"
     },
     {
@@ -1784,7 +1784,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     },
     "en": {
@@ -1798,7 +1798,7 @@
      "id": "260a",
      "viite": "Phdr. 260a",
      "alku": "εἶναι ἀνάγκην τῷ μέλλοντι ῥήτορι ἔσεσθαι τὰ τῷ ὄντι δίκαια μανθάνειν ἀλλὰ τὰ δόξαντʼ ἂν πλήθει οἵπερ δικάσουσιν, οὐδὲ τὰ ὄντως ἀγαθὰ ἢ καλὰ ἀλλʼ ὅσα δόξει· ἐκ γὰρ τούτων εἶναι τὸ πείθειν ἀλλʼ οὐκ ἐκ τῆς ἀληθείας. ¶ ΣΩ. οὔτοι ἀπόβλητον ἔπος εἶναι δεῖ, ὦ Φαῖδρε, ὃ ἂν εἴπωσι σοφοί, ἀλλὰ σκοπεῖν μή τι λέγωσι· καὶ δὴ καὶ τὸ νῦν λεχθὲν οὐκ ἀφετέον. ¶ ΦΑΙ. ὀρθῶς λέγεις. ¶ ΣΩ. ὧδε δὴ σκοπῶμεν αὐτό. ¶ ΦΑΙ. πῶς;",
-     "fi": "tulla puhujaksi (ῥήτωρ), ei ole välttämätöntä oppia, mikä todella on oikeudenmukaista (δίκαιος), vaan se, mikä voisi näyttää siltä väkijoukosta (πλῆθος), joka antaa tuomion, eikä sitä, mikä todella on hyvää tai kaunista, vaan se, mikä siltä tulee näyttämään. Siitä näet vakuuttaminen (πείθειν) syntyy eikä totuudesta (ἀλήθεια).\nSokrates: Mitään sanaa, jonka viisaat (σοφός) sanovat, ei tosiaankaan pidä heittää pois, Faidros, vaan on katsottava, onko heidän puheessaan jotakin perää. Eikä varsinkaan tätä, mitä juuri sanottiin, saa jättää sikseen.\nFaidros: Puhut oikein.\nSokrates: Tutkitaan sitä sitten näin.\nFaidros: Miten?",
+     "fi": "tulla puhujaksi (ῥήτωρ), ei ole välttämätöntä oppia, mikä todella on oikeudenmukaista (δίκαιος), vaan se, mikä voisi näyttää siltä kansanjoukosta (πλῆθος), joka antaa tuomion, eikä sitä, mikä todella on hyvää tai kaunista, vaan se, mikä siltä tulee näyttämään. Siitä näet vakuuttaminen (πείθειν) syntyy eikä totuudesta (ἀλήθεια).\nSokrates: Mitään sanaa, jonka viisaat (σοφός) sanovat, ei tosiaankaan pidä heittää pois, Faidros, vaan on katsottava, onko heidän puheessaan jotakin perää. Eikä varsinkaan tätä, mitä juuri sanottiin, saa jättää sikseen.\nFaidros: Puhut oikein.\nSokrates: Tutkitaan sitä sitten näin.\nFaidros: Miten?",
      "en": "necessary for one who is going to be an orator (ῥήτωρ) to learn what is really just (δίκαιος), but what would seem so to the multitude (πλῆθος) who will give judgment, nor what is really good or beautiful, but whatever will seem so; for persuading (πείθειν) comes from these things and not from the truth (ἀλήθεια).\nSocrates: No word that wise (σοφός) men say, Phaedrus, ought to be cast aside; rather, we ought to consider whether there may be something in what they say. And in particular what was said just now must not be dismissed.\nPhaedrus: You speak rightly.\nSocrates: Let us consider it, then, in this way.\nPhaedrus: How?"
     },
     {
@@ -1812,7 +1812,7 @@
      "id": "260c",
      "viite": "Phdr. 260c",
      "alku": "σκεύη καὶ ἄλλα πολλὰ ὠφέλιμον. ¶ ΦΑΙ. παγγέλοιόν γʼ ἂν ἤδη εἴη. ¶ ΣΩ. ἆρʼ οὖν οὐ κρεῖττον γελοῖον καὶ φίλον ἢ δεινόν τε καὶ ἐχθρὸν [εἶναι ἢ φίλον]; ¶ ΦΑΙ. φαίνεται. ¶ ΣΩ. ὅταν οὖν ὁ ῥητορικὸς ἀγνοῶν ἀγαθὸν καὶ κακόν, λαβὼν πόλιν ὡσαύτως ἔχουσαν πείθῃ, μὴ περὶ ὄνου σκιᾶς ὡς ἵππου τὸν ἔπαινον ποιούμενος, ἀλλὰ περὶ κακοῦ ὡς ἀγαθοῦ, δόξας δὲ πλήθους μεμελετηκὼς πείσῃ κακὰ πράττειν ἀντʼ ἀγαθῶν, ποῖόν τινʼ ἂ⟨ν⟩ οἴει μετὰ ταῦτα τὴν ῥητορικὴν",
-     "fi": "varusteita ja hyödyllinen (ὠφέλιμος) monessa muussa.\nFaidros: Silloin se vasta perin naurettavaa olisi.\nSokrates: Eikö sitten naurettava ja ystävä ole parempi kuin pelottava (δεινός) ja vihamies [olla tai ystävä]?\nFaidros: Siltä näyttää.\nSokrates: Kun siis puhetaitoinen (ῥητορικός), joka ei tunne hyvää eikä pahaa, saa käsiinsä kaupungin, joka on samassa tilassa, ja alkaa taivutella sitä – ei niin, että kiittäisi aasin varjoa hevosena, vaan niin, että kiittää pahaa hyvänä – ja kun hän on perehtynyt väkijoukon (πλῆθος) käsityksiin (δόξα) ja saa sen tekemään pahaa hyvän asemesta, millaista satoa luulet puhetaidon (ῥητορική) sen jälkeen",
+     "fi": "varusteita ja hyödyllinen (ὠφέλιμος) monessa muussa.\nFaidros: Silloin se vasta perin naurettavaa olisi.\nSokrates: Eikö sitten naurettava ja ystävä ole parempi kuin pelottava (δεινός) ja vihamies [olla tai ystävä]?\nFaidros: Siltä näyttää.\nSokrates: Kun siis puhetaitoinen (ῥητορικός), joka ei tunne hyvää eikä pahaa, saa käsiinsä kaupungin, joka on samassa tilassa, ja alkaa taivutella sitä – ei niin, että kiittäisi aasin varjoa hevosena, vaan niin, että kiittää pahaa hyvänä – ja kun hän on perehtynyt kansanjoukon (πλῆθος) käsityksiin (δόξα) ja saa sen tekemään pahaa hyvän asemesta, millaista satoa luulet puhetaidon (ῥητορική) sen jälkeen",
      "en": "baggage, and beneficial (ὠφέλιμος) in many other ways.\nPhaedrus: By then it would be utterly ridiculous.\nSocrates: Well then, is it not better to be ridiculous and a friend than formidable (δεινός) and an enemy [to be, or a friend]?\nPhaedrus: So it appears.\nSocrates: So when the rhetorician (ῥητορικός), not knowing good and bad, takes on a city that is in the same condition and tries to persuade it, not by praising an ass’s shadow as though it were a horse, but by praising what is bad as though it were good, and, having studied the opinions (δόξα) of the multitude (πλῆθος), persuades it to do bad things instead of good, of what sort, do you think, is the harvest that rhetoric (ῥητορική) would after that"
     },
     {
@@ -1890,12 +1890,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 2,
+     "versio": 3,
      "tila": "tarkistettu"
     }
    },
@@ -1918,8 +1918,8 @@
      "id": "262c",
      "viite": "Phdr. 262c",
      "alku": "ΣΩ. λόγων ἄρα τέχνην, ὦ ἑταῖρε, ὁ τὴν ἀλήθειαν μὴ εἰδώς, δόξας δὲ τεθηρευκώς, γελοίαν τινά, ὡς ἔοικε, καὶ ἄτεχνον παρέξεται. ¶ ΦΑΙ. κινδυνεύει. ¶ ΣΩ. βούλει οὖν ἐν τῷ Λυσίου λόγῳ ὃν φέρεις, καὶ ἐν οἷς ἡμεῖς εἴπομεν ἰδεῖν τι ὧν φαμεν ἀτέχνων τε καὶ ἐντέχνων εἶναι; ¶ ΦΑΙ. πάντων γέ που μάλιστα, ὡς νῦν γε ψιλῶς πως λέγομεν, οὐκ ἔχοντες ἱκανὰ παραδείγματα. ¶ ΣΩ. καὶ μὴν κατὰ τύχην γέ τινα, ὡς ἔοικεν, ἐρρηθήτην",
-     "fi": "Sokrates: Se, joka ei tiedä totuutta (ἀλήθεια) vaan on metsästänyt käsityksiä (δόξα), tarjoaa siis, toverini, näköjään jonkin naurettavan ja taidottoman (ἄτεχνος) puheiden taidon (τέχνη).\nFaidros: Taitaa olla.\nSokrates: Haluatko sitten katsoa Lysiaan puheesta, joka sinulla on mukanasi, ja niistä, jotka me pidimme, jotakin sellaista, mitä sanomme taidottomaksi ja taidon mukaiseksi (ἔντεχνος)?\nFaidros: Kaikkein mieluimmin, sillä nyt puhumme jotenkin paljaasti, kun meillä ei ole riittäviä esimerkkejä (παράδειγμα).\nSokrates: Ja jonkin sattuman ansiosta, siltä näyttää, pidettiinkin",
-     "en": "Socrates: So the art (τέχνη) of speeches, my comrade, that is offered by one who does not know the truth (ἀλήθεια) but has hunted after opinions (δόξα) will be, it seems, a ridiculous one, and without art (ἄτεχνος).\nPhaedrus: It looks that way.\nSocrates: Do you want, then, in the speech of Lysias that you are carrying, and in those that we spoke, to see something of what we say is without art and with art (ἔντεχνος)?\nPhaedrus: More than anything, since at present we are speaking somewhat barely, not having adequate examples (παράδειγμα).\nSocrates: And indeed by some chance, it seems, the two speeches were spoken"
+     "fi": "Sokrates: Se, joka ei tiedä totuutta (ἀλήθεια) vaan on metsästänyt käsityksiä (δόξα), tarjoaa siis, toverini, näköjään jonkin naurettavan ja taidottoman (ἄτεχνος) puheiden taidon (τέχνη).\nFaidros: Niin taitaa olla.\nSokrates: Haluatko sitten katsoa Lysiaan puheesta, joka sinulla on mukanasi, ja niistä, jotka me pidimme, jotakin sellaista, mitä sanomme taidottomaksi ja taidon mukaiseksi (ἔντεχνος)?\nFaidros: Kaikkein mieluimmin, sillä nyt puhumme jotenkin paljaasti, kun meillä ei ole riittäviä esimerkkejä (παράδειγμα).\nSokrates: Ja jonkin sattuman ansiosta, siltä näyttää, pidettiinkin",
+     "en": "Socrates: So the art (τέχνη) of speeches, my comrade, that is offered by one who does not know the truth (ἀλήθεια) but has hunted after opinions (δόξα) will be, it seems, a ridiculous one, and without art (ἄτεχνος).\nPhaedrus: Very likely.\nSocrates: Do you want, then, in the speech of Lysias that you are carrying, and in those that we spoke, to see something of what we say is without art and with art (ἔντεχνος)?\nPhaedrus: More than anything, since at present we are speaking somewhat barely, not having adequate examples (παράδειγμα).\nSocrates: And indeed by some chance, it seems, the two speeches were spoken"
     },
     {
      "id": "262d",
@@ -1943,7 +1943,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 5,
+     "versio": 6,
      "tila": "tarkistettu"
     },
     "en": {
@@ -1964,7 +1964,7 @@
      "id": "263b",
      "viite": "Phdr. 263b",
      "alku": "ΣΩ. ἐν μὲν ἄρα τοῖς συμφωνοῦμεν, ἐν δὲ τοῖς οὔ. ¶ ΦΑΙ. οὕτω. ¶ ΣΩ. ποτέρωθι οὖν εὐαπατητότεροί ἐσμεν, καὶ ἡ ῥητορικὴ ἐν ποτέροις μεῖζον δύναται; ¶ ΦΑΙ. δῆλον ὅτι ἐν οἷς πλανώμεθα. ¶ ΣΩ. οὐκοῦν τὸν μέλλοντα τέχνην ῥητορικὴν μετιέναι πρῶτον μὲν δεῖ ταῦτα ὁδῷ διῃρῆσθαι, καὶ εἰληφέναι τινὰ χαρακτῆρα ἑκατέρου τοῦ εἴδους, ἐν ᾧ τε ἀνάγκη τὸ πλῆθος πλανᾶσθαι καὶ ἐν ᾧ μή.",
-     "fi": "Sokrates: Joissakin asioissa olemme siis samaa mieltä, joissakin emme.\nFaidros: Niin on.\nSokrates: Kummissa meitä sitten on helpompi pettää, ja kummissa puhetaidolla (ῥητορική) on enemmän voimaa?\nFaidros: Selvästi niissä, joissa harhailemme (πλανᾶσθαι).\nSokrates: Sen, joka aikoo ryhtyä harjoittamaan puhetaitoa, on siis ensin jaettava (διαιρεῖσθαι) nämä järjestelmällisesti ja löydettävä jokin tuntomerkki (χαρακτήρ) kummallekin muodolle (εἶδος), sille, jossa väkijoukko (πλῆθος) väistämättä harhailee, ja sille, jossa se ei harhaile.",
+     "fi": "Sokrates: Joissakin asioissa olemme siis samaa mieltä, joissakin emme.\nFaidros: Niin on.\nSokrates: Kummissa meitä sitten on helpompi pettää, ja kummissa puhetaidolla (ῥητορική) on enemmän voimaa?\nFaidros: Selvästi niissä, joissa harhailemme (πλανᾶσθαι).\nSokrates: Sen, joka aikoo ryhtyä harjoittamaan puhetaitoa, on siis ensin jaettava (διαιρεῖσθαι) nämä järjestelmällisesti ja löydettävä jokin tuntomerkki (χαρακτήρ) kummallekin muodolle (εἶδος), sille, jossa kansanjoukko (πλῆθος) väistämättä harhailee, ja sille, jossa se ei harhaile.",
      "en": "Socrates: So in some things we are in accord, and in others not.\nPhaedrus: Just so.\nSocrates: In which of the two, then, are we more easily deceived, and in which does rhetoric (ῥητορική) have the greater power?\nPhaedrus: Clearly in those where we wander (πλανᾶσθαι).\nSocrates: Then one who is going to pursue the art of rhetoric must first have divided (διαιρεῖσθαι) these methodically, and have grasped some mark (χαρακτήρ) of each of the two forms (εἶδος), both the one in which the multitude (πλῆθος) necessarily wanders and the one in which it does not."
     },
     {
@@ -2054,7 +2054,7 @@
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 2,
+     "versio": 3,
      "tila": "tarkistettu"
     }
    },
@@ -2078,7 +2078,7 @@
      "viite": "Phdr. 265c",
      "alku": "μυθικόν τινα ὕμνον προσεπαίσαμεν μετρίως τε καὶ εὐφήμως τὸν ἐμόν τε καὶ σὸν δεσπότην ἔρωτα, ὦ Φαῖδρε, καλῶν παίδων ἔφορον. ¶ ΦΑΙ. καὶ μάλα ἔμοιγε οὐκ ἀηδῶς ἀκοῦσαι. ¶ ΣΩ. τόδε τοίνυν αὐτόθεν λάβωμεν, ὡς ἀπὸ τοῦ ψέγειν πρὸς τὸ ἐπαινεῖν ἔσχεν ὁ λόγος μεταβῆναι. ¶ ΦΑΙ. πῶς δὴ οὖν αὐτὸ λέγεις; ¶ ΣΩ. ἐμοὶ μὲν φαίνεται τὰ μὲν ἄλλα τῷ ὄντι παιδιᾷ πεπαῖσθαι· τούτων δέ τινων ἐκ τύχης ῥηθέντων δυοῖν εἰδοῖν,",
      "fi": "ja lauloimme leikillämme, maltillisesti ja hartain sanoin, tarunomaisen hymnin (ὕμνος) minun ja sinun herrallesi Erokselle (Ἔρως), Faidros, kauniiden poikien valvojalle.\nFaidros: Ja minusta sitä oli oikein miellyttävä kuulla.\nSokrates: Otetaan siitä sitten tarkasteltavaksi tämä: miten puhe pääsi siirtymään moittimisesta (ψέγειν) kiittämiseen (ἐπαινεῖν).\nFaidros: Mitä sillä siis oikein tarkoitat?\nSokrates: Minusta näyttää, että kaikki muu oli todella pelkkää leikkiä (παιδιά). Mutta joissakin näistä asioista, jotka sattuma toi puheeseen, on kaksi muotoa (εἶδος),",
-     "en": "in play we sang, with due measure and reverence, a kind of mythic hymn (ὕμνος) to Love (Ἔρως), your master and mine, Phaedrus, the overseer of beautiful boys.\nPhaedrus: And to me, at least, it was very far from unpleasant to hear.\nSocrates: Then let us take this point directly from it: how the speech was able to pass over from censuring (ψέγειν) to praising (ἐπαινεῖν).\nPhaedrus: How exactly do you mean that?\nSocrates: To me it appears that the rest really was played as play (παιδιά); but in certain of these things, which were said by chance, there are two forms (εἶδος),"
+     "en": "in play we sang, with due measure and reverence, a kind of mythic hymn (ὕμνος) to Love (Ἔρως), your master and mine, Phaedrus, the overseer of beautiful boys.\nPhaedrus: And to me, at least, it was very far from unpleasant to hear.\nSocrates: Then let us take this point directly from it: how the speech was able to pass over from blaming (ψέγειν) to praising (ἐπαινεῖν).\nPhaedrus: How exactly do you mean that?\nSocrates: To me it appears that the rest really was played as play (παιδιά); but in certain of these things, which were said by chance, there are two forms (εἶδος),"
     },
     {
      "id": "265d",
@@ -2201,7 +2201,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 5,
+     "versio": 6,
      "tila": "tarkistettu"
     },
     "en": {
@@ -2215,7 +2215,7 @@
      "id": "268a",
      "viite": "Phdr. 268a",
      "alku": "ΣΩ. ἐῶμεν δὴ τά γε σμικρά· ταῦτα δὲ ὑπʼ αὐγὰς μᾶλλον ἴδωμεν, τίνα καὶ πότʼ ἔχει τὴν τῆς τέχνης δύναμιν. ¶ ΦΑΙ. καὶ μάλα ἐρρωμένην, ὦ Σώκρατες, ἔν γε δὴ πλήθους συνόδοις. ¶ ΣΩ. ἔχει γάρ. ἀλλʼ, ὦ δαιμόνιε, ἰδὲ καὶ σὺ εἰ ἄρα καὶ σοὶ φαίνεται διεστηκὸς αὐτῶν τὸ ἤτριον ὥσπερ ἐμοί. ¶ ΦΑΙ. δείκνυε μόνον. ¶ ΣΩ. εἰπὲ δή μοι· εἴ τις προσελθὼν τῷ ἑταίρῳ σου Ἐρυξιμάχῳ ἢ τῷ πατρὶ αὐτοῦ Ἀκουμενῷ εἴποι ὅτι ἐγὼ ἐπίσταμαι τοιαῦτʼ ἄττα σώμασι προσφέρειν, ὥστε θερμαίνειν",
-     "fi": "Sokrates: Jätetään siis pienet asiat. Katsotaan mieluummin näitä päivänvalossa: millainen taidon (τέχνη) voima (δύναμις) niissä on ja milloin.\nFaidros: Oikein väkevä, Sokrates, ainakin väkijoukon (πλῆθος) kokouksissa.\nSokrates: Niin on. Mutta katso sinäkin, sinä eriskummallinen mies, näyttääkö niiden loimi (ἤτριον) sinustakin rakoilevan niin kuin minusta.\nFaidros: Näytä vain.\nSokrates: Sano siis minulle: jos joku menisi toverisi Eryksimakhoksen tai tämän isän Akumenoksen luo ja sanoisi: ”Minä osaan antaa ruumiille sellaisia aineita, että saan sen lämpenemään",
+     "fi": "Sokrates: Jätetään siis pienet asiat. Katsotaan mieluummin näitä päivänvalossa: millainen taidon (τέχνη) voima (δύναμις) niissä on ja milloin.\nFaidros: Oikein väkevä, Sokrates, ainakin kansanjoukon (πλῆθος) kokouksissa.\nSokrates: Niin on. Mutta katso sinäkin, sinä eriskummallinen mies, näyttääkö niiden loimi (ἤτριον) sinustakin rakoilevan niin kuin minusta.\nFaidros: Näytä vain.\nSokrates: Sano siis minulle: jos joku menisi toverisi Eryksimakhoksen tai tämän isän Akumenoksen luo ja sanoisi: ”Minä osaan antaa ruumiille sellaisia aineita, että saan sen lämpenemään",
      "en": "Socrates: Let us leave the small things, then, and look rather at these under the light: what power (δύναμις) of art (τέχνη) they have, and when they have it.\nPhaedrus: A very strong one, Socrates, at least in gatherings of the multitude (πλῆθος).\nSocrates: They do have it. But, you extraordinary man, see for yourself too whether their warp (ἤτριον) appears to you to have gaps in it, as it does to me.\nPhaedrus: Just show me.\nSocrates: Tell me, then: if someone came up to your comrade Eryximachus or to his father Acumenus and said, “I know how to apply such things to bodies as to heat"
     },
     {
@@ -2307,12 +2307,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     }
    },
@@ -2322,7 +2322,7 @@
      "viite": "Phdr. 270a",
      "alku": "ἀδολεσχίας καὶ μετεωρολογίας φύσεως πέρι· τὸ γὰρ ὑψηλόνουν τοῦτο καὶ πάντῃ τελεσιουργὸν ἔοικεν ἐντεῦθέν ποθεν εἰσιέναι. ὃ καὶ Περικλῆς πρὸς τῷ εὐφυὴς εἶναι ἐκτήσατο· προσπεσὼν γὰρ οἶμαι τοιούτῳ ὄντι Ἀναξαγόρᾳ, μετεωρολογίας ἐμπλησθεὶς καὶ ἐπὶ φύσιν νοῦ τε καὶ διανοίας ἀφικόμενος, ὧν δὴ πέρι τὸν πολὺν λόγον ἐποιεῖτο Ἀναξαγόρας, ἐντεῦθεν εἵλκυσεν ἐπὶ τὴν τῶν λόγων τέχνην τὸ πρόσφορον αὐτῇ. ¶ ΦΑΙ. πῶς τοῦτο λέγεις;",
      "fi": "luontoa (φύσις) koskevaa lörpöttelyä (ἀδολεσχία) ja puhetta taivaanasioista (μετεωρολογία). Juuri sieltä näyttää jotenkin tulevan tuo mielen korkeus (ὑψηλόνους) ja kyky viedä kaikki päätökseen. Sen Perikleskin hankki luontaisen lahjakkuutensa lisäksi. Hän näet kohtasi luullakseni juuri sellaisen miehen, Anaksagoraan, sai mielensä täyteen puhetta taivaanasioista ja pääsi perille järjen (νοῦς) ja ajattelun (διάνοια) luonnosta, joista Anaksagoras paljon puhui. Sieltä hän ammensi puheiden taitoon sen, mistä sille oli hyötyä.\nFaidros: Mitä tarkoitat tällä?",
-     "en": "chatter (ἀδολεσχία) and sky-talk (μετεωρολογία) about nature (φύσις); for this loftiness of mind (ὑψηλόνους) and this power to bring things to completion in every direction seem to enter from somewhere there. This is what Pericles too acquired, in addition to being naturally gifted. For he fell in, I think, with Anaxagoras, who was a man of this kind, was filled with sky-talk, and arrived at the nature of intellect (νοῦς) and of thought (διάνοια), the very things about which Anaxagoras used to speak at such length; and from there he drew into the art of speeches what was of use to it.\nPhaedrus: What do you mean by that?"
+     "en": "chatter (ἀδολεσχία) and sky-talk (μετεωρολογία) about nature (φύσις); for this loftiness of mind (ὑψηλόνους) and this power to bring things to completion in every direction seem to enter from somewhere there. This is what Pericles too acquired, in addition to being naturally gifted. For he fell in, I think, with Anaxagoras, who was a man of this kind, was filled with sky-talk, and arrived at the nature of intellect (νοῦς) and of thought (διάνοια), the very things about which Anaxagoras used to speak at such length; and from there he drew into the art of speeches what was of use to it.\nPhaedrus: How do you mean that?"
     },
     {
      "id": "270b",
@@ -2342,8 +2342,8 @@
      "id": "270d",
      "viite": "Phdr. 270d",
      "alku": "περὶ ὁτουοῦν φύσεως· πρῶτον μέν, ἁπλοῦν ἢ πολυειδές ἐστιν οὗ πέρι βουλησόμεθα εἶναι αὐτοὶ τεχνικοὶ καὶ ἄλλον δυνατοὶ ποιεῖν, ἔπειτα δέ, ἂν μὲν ἁπλοῦν ᾖ, σκοπεῖν τὴν δύναμιν αὐτοῦ, τίνα πρὸς τί πέφυκεν εἰς τὸ δρᾶν ἔχον ἢ τίνα εἰς τὸ παθεῖν ὑπὸ τοῦ, ἐὰν δὲ πλείω εἴδη ἔχῃ, ταῦτα ἀριθμησάμενον, ὅπερ ἐφʼ ἑνός, τοῦτʼ ἰδεῖν ἐφʼ ἑκάστου, τῷ τί ποιεῖν αὐτὸ πέφυκεν ἢ τῷ τί παθεῖν ὑπὸ τοῦ; ¶ ΦΑΙ. κινδυνεύει, ὦ Σώκρατες. ¶ ΣΩ. ἡ γοῦν ἄνευ τούτων μέθοδος ἐοίκοι ἂν ὥσπερ",
-     "fi": "minkä tahansa asian luonnosta (φύσις)? Ensiksi on katsottava, onko se, missä tahdomme itse olla taitavia (τεχνικός) ja pystyä tekemään muistakin taitavia, yksinkertainen (ἁπλοῦς) vai monimuotoinen (πολυειδής). Jos se on yksinkertainen, on sitten tutkittava sen kykyä (δύναμις): mikä kyky sillä luonnostaan on vaikuttaa ja mihin, tai mikä kyky ottaa vastaan vaikutusta ja mistä. Jos sillä taas on useita muotoja (εἶδος), ne on laskettava ja kustakin nähtävä sama kuin tuosta yhdestä: millä se luonnostaan saa aikaan mitäkin, tai millä se ottaa vastaan mitäkin vaikutusta ja mistä.\nFaidros: Taitaa olla, Sokrates.\nSokrates: Ilman tätä tutkimus olisi ainakin kuin",
-     "en": "about the nature (φύσις) of anything whatever: first, whether that in which we shall want to be skilled (τεχνικός) ourselves, and able to make another so, is simple (ἁπλοῦς) or of many forms (πολυειδής); and then, if it is simple, to consider its power (δύναμις): what power it has by nature for acting, and upon what, or what power for being acted upon, and by what; and if it has several forms (εἶδος), to number these and to see in the case of each just what one saw in the case of the one: with which of them it is its nature to do what, or with which to be acted upon in what way and by what?\nPhaedrus: It looks that way, Socrates.\nSocrates: At any rate, the inquiry without these things would be like"
+     "fi": "minkä tahansa asian luonnosta (φύσις)? Ensiksi on katsottava, onko se, missä tahdomme itse olla taitavia (τεχνικός) ja pystyä tekemään muistakin taitavia, yksinkertainen (ἁπλοῦς) vai monimuotoinen (πολυειδής). Jos se on yksinkertainen, on sitten tutkittava sen kykyä (δύναμις): mikä kyky sillä luonnostaan on vaikuttaa ja mihin, tai mikä kyky ottaa vastaan vaikutusta ja mistä. Jos sillä taas on useita muotoja (εἶδος), ne on laskettava ja kustakin nähtävä sama kuin tuosta yhdestä: millä se luonnostaan saa aikaan mitäkin, tai millä se ottaa vastaan mitäkin vaikutusta ja mistä.\nFaidros: Niin taitaa olla, Sokrates.\nSokrates: Ilman tätä tutkimus olisi ainakin kuin",
+     "en": "about the nature (φύσις) of anything whatever: first, whether that in which we shall want to be skilled (τεχνικός) ourselves, and able to make another so, is simple (ἁπλοῦς) or of many forms (πολυειδής); and then, if it is simple, to consider its power (δύναμις): what power it has by nature for acting, and upon what, or what power for being acted upon, and by what; and if it has several forms (εἶδος), to number these and to see in the case of each just what one saw in the case of the one: with which of them it is its nature to do what, or with which to be acted upon in what way and by what?\nPhaedrus: Very likely, Socrates.\nSocrates: At any rate, the inquiry without these things would be like"
     },
     {
      "id": "270e",
@@ -2466,7 +2466,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
@@ -2487,21 +2487,21 @@
      "id": "273b",
      "viite": "Phdr. 273b",
      "alku": "τὸ εἰκὸς ἢ τὸ τῷ πλήθει δοκοῦν. ¶ ΦΑΙ. τί γὰρ ἄλλο; ¶ ΣΩ. τοῦτο δή, ὡς ἔοικε, σοφὸν εὑρὼν ἅμα καὶ τεχνικὸν ἔγραψεν ὡς ἐάν τις ἀσθενὴς καὶ ἀνδρικὸς ἰσχυρὸν καὶ δειλὸν συγκόψας, ἱμάτιον ἤ τι ἄλλο ἀφελόμενος, εἰς δικαστήριον ἄγηται, δεῖ δὴ τἀληθὲς μηδέτερον λέγειν, ἀλλὰ τὸν μὲν δειλὸν μὴ ὑπὸ μόνου φάναι τοῦ ἀνδρικοῦ συγκεκόφθαι, τὸν δὲ τοῦτο μὲν ἐλέγχειν ὡς μόνω ἤστην, ἐκείνῳ δὲ καταχρήσασθαι",
-     "fi": "todennäköisellä (τὸ εἰκός) mitään muuta kuin sitä, miltä asia väkijoukosta (πλῆθος) näyttää?\nFaidros: Mitä muutakaan?\nSokrates: Tämän nokkelan (σοφός) ja samalla taidon mukaisen (τεχνικός) keksinnön tehtyään hän näköjään kirjoitti näin: jos heikko mutta rohkea mies (ἀνδρικός) hakkaa vahvan mutta pelkurimaisen (δειλός) miehen, vie tältä viitan tai jotakin muuta ja joutuu oikeuteen, kummankaan ei pidä puhua totta. Pelkurin on sanottava, ettei rohkea mies ollut yksin häntä hakatessaan, ja toisen on kumottava tämä ja väitettävä, että he olivat kahden, ja turvauduttava tuohon tuttuun:",
+     "fi": "todennäköisellä (τὸ εἰκός) mitään muuta kuin sitä, miltä asia kansanjoukosta (πλῆθος) näyttää?\nFaidros: Mitä muutakaan?\nSokrates: Tämän nokkelan (σοφός) ja samalla taidon mukaisen (τεχνικός) keksinnön tehtyään hän näköjään kirjoitti näin: jos heikko mutta rohkea mies (ἀνδρικός) hakkaa vahvan mutta raukkamaisen (δειλός) miehen, vie tältä viitan tai jotakin muuta ja joutuu oikeuteen, kummankaan ei pidä puhua totta. Raukkamaisen miehen on sanottava, ettei rohkea mies ollut yksin häntä hakatessaan, ja toisen on kumottava tämä ja väitettävä, että he olivat kahden, ja turvauduttava tuohon tuttuun:",
      "en": "the probable (τὸ εἰκός) than what seems so to the multitude (πλῆθος).\nPhaedrus: What else?\nSocrates: It was on making this discovery, it seems, at once clever (σοφός) and a matter of art (τεχνικός), that he wrote that if a weak but courageous (ἀνδρικός) man has beaten up a strong but cowardly (δειλός) one, and taken his cloak or something else, and is brought to a law court, then neither of them must say what is true. The coward must say that he was not beaten up by the courageous man alone, while the other must refute this, saying that the two of them were alone, and must make full use of that"
     },
     {
      "id": "273c",
      "viite": "Phdr. 273c",
      "alku": "τῷ πῶς δʼ ἂν ἐγὼ τοιόσδε τοιῷδε ἐπεχείρησα; ὁ δʼ οὐκ ἐρεῖ δὴ τὴν ἑαυτοῦ κάκην, ἀλλά τι ἄλλο ψεύδεσθαι ἐπιχειρῶν τάχʼ ἂν ἔλεγχόν πῃ παραδοίη τῷ ἀντιδίκῳ. καὶ περὶ τἆλλα δὴ τοιαῦτʼ ἄττα ἐστὶ τὰ τέχνῃ λεγόμενα. οὐ γάρ, ὦ Φαῖδρε; ¶ ΦΑΙ. τί μήν; ¶ ΣΩ. φεῦ, δεινῶς γʼ ἔοικεν ἀποκεκρυμμένην τέχνην ἀνευρεῖν ὁ Τεισίας ἢ ἄλλος ὅστις δή ποτʼ ὢν τυγχάνει καὶ ὁπόθεν χαίρει ὀνομαζόμενος. ἀτάρ, ὦ ἑταῖρε, τούτῳ ἡμεῖς πότερον λέγωμεν ἢ μὴ—",
-     "fi": "”Miten minä, tällainen mies, olisin käynyt tuollaisen kimppuun?” Toinen taas ei tietenkään tunnusta omaa pelkuruuttaan (κάκη) vaan yrittää keksiä jonkin muun valheen (ψεύδεσθαι) ja antaa näin ehkä vastapuolelleen jotenkin aiheen kumoamiseen (ἔλεγχος). Ja muissakin asioissa taidon avulla (τέχνη) puhuttu on jotakin tällaista. Eikö niin, Faidros?\nFaidros: Kuinkas muuten?\nSokrates: Voi, hurjan hyvin kätketyn taidon Teisias näyttää keksineen, tai joku muu, kuka hän sitten lieneekin ja minkä mukaan häntä mieluiten nimitetäänkin! Mutta, toverini, sanommeko hänelle vai emme –",
+     "fi": "”Miten minä, tällainen mies, olisin käynyt tuollaisen kimppuun?” Toinen taas ei tietenkään tunnusta omaa raukkamaisuuttaan (κάκη) vaan yrittää keksiä jonkin muun valheen (ψεύδεσθαι) ja antaa näin ehkä vastapuolelleen jotenkin aiheen kumoamiseen (ἔλεγχος). Ja muissakin asioissa taidon avulla (τέχνη) puhuttu on jotakin tällaista. Eikö niin, Faidros?\nFaidros: Kuinkas muuten?\nSokrates: Voi, hurjan hyvin kätketyn taidon Teisias näyttää keksineen, tai joku muu, kuka hän sitten lieneekin ja minkä mukaan häntä mieluiten nimitetäänkin! Mutta, toverini, sanommeko hänelle vai emme –",
      "en": "“How could a man like me have attacked a man like him?” And the other will not, of course, speak of his own cowardice (κάκη), but in trying to tell some other lie (ψεύδεσθαι) he will perhaps somehow hand his opponent a refutation (ἔλεγχος). And in all other cases too the things spoken by art (τέχνη) are of some such kind. Is that not so, Phaedrus?\nPhaedrus: Of course.\nSocrates: Ah, it is a formidably well-hidden art that Tisias seems to have discovered, or whoever else it may really have been and from wherever he delights in being named. But, my comrade, are we to say to him, or not—"
     },
     {
      "id": "273d",
      "viite": "Phdr. 273d",
      "alku": "ΦΑΙ. τὸ ποῖον; ¶ ΣΩ. ὅτι, ὦ Τεισία, πάλαι ἡμεῖς, πρὶν καὶ σὲ παρελθεῖν, τυγχάνομεν λέγοντες ὡς ἄρα τοῦτο τὸ εἰκὸς τοῖς πολλοῖς διʼ ὁμοιότητα τοῦ ἀληθοῦς τυγχάνει ἐγγιγνόμενον· τὰς δὲ ὁμοιότητας ἄρτι διήλθομεν ὅτι πανταχοῦ ὁ τὴν ἀλήθειαν εἰδὼς κάλλιστα ἐπίσταται εὑρίσκειν. ὥστʼ εἰ μὲν ἄλλο τι περὶ τέχνης λόγων λέγεις, ἀκούοιμεν ἄν· εἰ δὲ μή, οἷς νυνδὴ διήλθομεν πεισόμεθα, ὡς ἐὰν μή τις τῶν τε ἀκουσομένων",
-     "fi": "Faidros: Minkä?\nSokrates: Tämän: ”Teisias, me olemme sanoneet jo kauan, jo ennen kuin sinä edes astuit esiin, että tämä todennäköinen (τὸ εἰκός) syntyy suuren joukon (οἱ πολλοί) mieliin siksi, että se on toden kaltaista (ὁμοιότης). Ja äsken kävimme läpi, että samankaltaisuudet osaa kaikkialla parhaiten löytää se, joka tietää totuuden (ἀλήθεια). Jos sinulla siis on jotakin muuta sanottavaa puheiden taidosta (τέχνη), kuuntelemme mielellämme. Jos ei, uskomme (πείθεσθαι) sitä, mitä juuri kävimme läpi: ellei joku laske erikseen tulevien kuulijoittensa",
+     "fi": "Faidros: Minkä?\nSokrates: Tämän: ”Teisias, me olemme sanoneet jo kauan, jo ennen kuin sinä edes astuit esiin, että tämä todennäköinen (τὸ εἰκός) syntyy suuren yleisön (οἱ πολλοί) mieliin siksi, että se on toden kaltaista (ὁμοιότης). Ja äsken kävimme läpi, että samankaltaisuudet osaa kaikkialla parhaiten löytää se, joka tietää totuuden (ἀλήθεια). Jos sinulla siis on jotakin muuta sanottavaa puheiden taidosta (τέχνη), kuuntelemme mielellämme. Jos ei, uskomme (πείθεσθαι) sitä, mitä juuri kävimme läpi: ellei joku laske erikseen tulevien kuulijoittensa",
      "en": "Phaedrus: What?\nSocrates: This: “Tisias, for a long time now, since before you even came along, we have been saying that this probable (τὸ εἰκός) of yours in fact arises in the many (οἱ πολλοί) through its likeness (ὁμοιότης) to the true; and we went through a little while ago that, as for likenesses, in every case it is the one who knows the truth (ἀλήθεια) who knows best how to discover them. So if you have something else to say about the art (τέχνη) of speeches, we would listen; but if not, we shall believe (πείθεσθαι) what we went through just now: that unless someone, in the case of those who are going to listen,"
     },
     {
@@ -2524,7 +2524,7 @@
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 2,
+     "versio": 3,
      "tila": "tarkistettu"
     }
    },
@@ -2562,7 +2562,7 @@
      "viite": "Phdr. 274e",
      "alku": "καλῶς δοκοῖ λέγειν, τὸ μὲν ἔψεγεν, τὸ δʼ ἐπῄνει. πολλὰ μὲν δὴ περὶ ἑκάστης τῆς τέχνης ἐπʼ ἀμφότερα Θαμοῦν τῷ Θεὺθ λέγεται ἀποφήνασθαι, ἃ λόγος πολὺς ἂν εἴη διελθεῖν· ἐπειδὴ δὲ ἐπὶ τοῖς γράμμασιν ἦν, τοῦτο δέ, ὦ βασιλεῦ, τὸ μάθημα, ἔφη ὁ Θεύθ, σοφωτέρους Αἰγυπτίους καὶ μνημονικωτέρους παρέξει· μνήμης τε γὰρ καὶ σοφίας φάρμακον ηὑρέθη. ὁ δʼ εἶπεν· ὦ τεχνικώτατε Θεύθ, ἄλλος μὲν τεκεῖν δυνατὸς τὰ τέχνης, ἄλλος δὲ κρῖναι τίνʼ ἔχει μοῖραν βλάβης τε καὶ ὠφελίας τοῖς μέλλουσι χρῆσθαι· καὶ νῦν",
      "fi": "huonosti, moitti (ψέγειν) yhtä ja kiitti toista. Kerrotaan, että Thamus esitti Theuthille kustakin taidosta monta näkemystä puolesta ja vastaan; niiden läpikäyminen vaatisi pitkän puheen. Mutta kun vuoroon tulivat kirjaimet, Theuth sanoi: ”Tämä oppi (μάθημα), kuningas, tekee egyptiläisistä viisaampia ja parempimuistisia. On näet löydetty lääke (φάρμακον) muistiin (μνήμη) ja viisauteen (σοφία).” Mutta Thamus sanoi: ”Taitavin Theuth, yksi pystyy synnyttämään sen, mikä taitoon kuuluu, toinen taas arvioimaan, missä määrin siitä on vahinkoa (βλάβη) ja hyötyä niille, jotka aikovat sitä käyttää. Ja nyt",
-     "en": "well, he censured (ψέγειν) one thing and praised another. Now Thamus is said to have declared to Theuth many things about each art, for and against, which it would take a long account to go through. But when it came to the letters, “This study (μάθημα), king,” said Theuth, “will make the Egyptians wiser and better at remembering; for a drug (φάρμακον) for memory (μνήμη) and wisdom (σοφία) has been found.” But he said: “Most skilful Theuth, one is able to give birth to the things of art, another to judge what share of harm (βλάβη) and of benefit they hold for those who are going to use them. And now"
+     "en": "well, he blamed (ψέγειν) one thing and praised another. Now Thamus is said to have declared to Theuth many things about each art, for and against, which it would take a long account to go through. But when it came to the letters, “This study (μάθημα), king,” said Theuth, “will make the Egyptians wiser and better at remembering; for a drug (φάρμακον) for memory (μνήμη) and wisdom (σοφία) has been found.” But he said: “Most skilful Theuth, one is able to give birth to the things of art, another to judge what share of harm (βλάβη) and of benefit they hold for those who are going to use them. And now"
     }
    ]
   },
@@ -2731,7 +2731,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
@@ -2752,7 +2752,7 @@
      "id": "278b",
      "viite": "Phdr. 278b",
      "alku": "τε καὶ ἀδελφοὶ ἅμα ἐν ἄλλαισιν ἄλλων ψυχαῖς κατʼ ἀξίαν ἐνέφυσαν· τοὺς δὲ ἄλλους χαίρειν ἐῶν—οὗτος δὲ ὁ τοιοῦτος ἀνὴρ κινδυνεύει, ὦ Φαῖδρε, εἶναι οἷον ἐγώ τε καὶ σὺ εὐξαίμεθʼ ἂν σέ τε καὶ ἐμὲ γενέσθαι. ¶ ΦΑΙ. παντάπασι μὲν οὖν ἔγωγε βούλομαί τε καὶ εὔχομαι ἃ λέγεις. ¶ ΣΩ. οὐκοῦν ἤδη πεπαίσθω μετρίως ἡμῖν τὰ περὶ λόγων· καὶ σύ τε ἐλθὼν φράζε Λυσίᾳ ὅτι νὼ καταβάντε ἐς τὸ Νυμφῶν νᾶμά τε καὶ μουσεῖον ἠκούσαμεν λόγων, οἳ ἐπέστελλον",
-     "fi": "ja veljiä, joita on samalla kasvanut ansionsa mukaan toisten ihmisten toisiin sieluihin (ψυχή), ja joka sanoo muille puheille hyvästit – juuri sellainen mies, Faidros, taitaa olla se, jollaiseksi sinä ja minä rukoilisimme sinun ja minun tulevan.\nFaidros: Aivan varmasti minä tahdon ja rukoilen (εὔχεσθαι) sitä, mitä sanot.\nSokrates: Olkoon siis puheista nyt leikitty (παίζειν) tarpeeksi. Ja mene sinä kertomaan Lysiaalle, että me kaksi laskeuduimme nymfien purolle ja Muusien pyhäkköön (μουσεῖον) ja kuulimme puheita (λόγος), jotka käskivät meidän",
+     "fi": "ja veljiä, joita on samalla kasvanut ansionsa mukaan toisten ihmisten toisiin sieluihin (ψυχή), ja joka sanoo muille puheille hyvästit – juuri sellainen mies, Faidros, taitaa olla se, jollaiseksi minä ja sinä rukoilisimme sinun ja minun tulevan.\nFaidros: Aivan varmasti minä tahdon ja rukoilen (εὔχεσθαι) sitä, mitä sanot.\nSokrates: Olkoon siis puheista nyt leikitty (παίζειν) tarpeeksi. Ja mene sinä kertomaan Lysiaalle, että me kaksi laskeuduimme nymfien purolle ja Muusien pyhäkköön (μουσεῖον) ja kuulimme puheita (λόγος), jotka käskivät meidän",
      "en": "and brothers of this one that have at the same time grown up, as they deserve, in other souls (ψυχή), those of other people; and who bids the other speeches farewell—such a man as this, Phaedrus, may well be the kind that you and I would pray that you and I might become.\nPhaedrus: Absolutely; I for my part want what you say, and pray (εὔχεσθαι) for it.\nSocrates: Then let us by now have played (παίζειν) in due measure with the matter of speeches (λόγος). And you, go and tell Lysias that the two of us went down to the stream of the Nymphs and the shrine of the Muses (μουσεῖον) and heard speeches that charged us"
     },
     {

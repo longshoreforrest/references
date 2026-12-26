@@ -17,8 +17,8 @@
   "platon/sokrateen-puolustuspuhe": {
    "kohtia": 125,
    "kohtia_teoksessa": 125,
-   "sisältö_sha256": "b2b10a0de262f591a794e446d2e3339cc7602c778a6e9b1b8a3f2ec9c574eaa8",
-   "pdf_sha256": "b2b10a0de262f591a794e446d2e3339cc7602c778a6e9b1b8a3f2ec9c574eaa8"
+   "sisältö_sha256": "e89e7d9749c35cbc0f4c9c6d6a17be247a2bd25ace5b66cad78b413a95ce7451",
+   "pdf_sha256": "e89e7d9749c35cbc0f4c9c6d6a17be247a2bd25ace5b66cad78b413a95ce7451"
   },
   "platon/euthyfron": {
    "kohtia": 70,
@@ -29,14 +29,14 @@
   "platon/gorgias": {
    "kohtia": 404,
    "kohtia_teoksessa": 404,
-   "sisältö_sha256": "3656d91eebc0970876ecd36d7f2e8065eb097c575edbcdc3fbfc18964ed786aa",
-   "pdf_sha256": "3656d91eebc0970876ecd36d7f2e8065eb097c575edbcdc3fbfc18964ed786aa"
+   "sisältö_sha256": "0e6d3e11ce7cf97fc6d5459cffc7b676c0cd76500bad5cc812cdd73aad216d69",
+   "pdf_sha256": "0e6d3e11ce7cf97fc6d5459cffc7b676c0cd76500bad5cc812cdd73aad216d69"
   },
   "platon/menon": {
    "kohtia": 151,
    "kohtia_teoksessa": 151,
-   "sisältö_sha256": "6a3ea64d0b8d822d9eabc19627ab171bf58fb9dcdb71353092ce32219c5d94b6",
-   "pdf_sha256": "6a3ea64d0b8d822d9eabc19627ab171bf58fb9dcdb71353092ce32219c5d94b6"
+   "sisältö_sha256": "7771d911f59a78cdc2e854cc0c83d2fa8317bccc485c3ee6876075aab8684caf",
+   "pdf_sha256": "7771d911f59a78cdc2e854cc0c83d2fa8317bccc485c3ee6876075aab8684caf"
   },
   "platon/valtio": {
    "kohtia": 1355,
@@ -47,8 +47,8 @@
   "platon/faidros": {
    "kohtia": 261,
    "kohtia_teoksessa": 261,
-   "sisältö_sha256": "aab8515d226885443c71ec11bab3fc059849a36405dae39c643ecaa0ceae6583",
-   "pdf_sha256": "aab8515d226885443c71ec11bab3fc059849a36405dae39c643ecaa0ceae6583"
+   "sisältö_sha256": "49c48ff293cf68e7fda4a1a4b9d5f601a577c3810b173a962e58e835206345a6",
+   "pdf_sha256": "49c48ff293cf68e7fda4a1a4b9d5f601a577c3810b173a962e58e835206345a6"
   },
   "ksenofon/oikonomikos": {
    "kohtia": 397,
@@ -87,10 +87,10 @@
    "pdf_sha256": "70831f055e95eadf316736e8bf6352c1022c7144d617e6d856b811c50455d963"
   },
   "aristoteles/politiikka": {
-   "kohtia": 919,
+   "kohtia": 1094,
    "kohtia_teoksessa": 1399,
-   "sisältö_sha256": "b9ffd6a085d973028686da4f50c7e9651aa65a8b1112cfea97f3540326091025",
-   "pdf_sha256": "b9ffd6a085d973028686da4f50c7e9651aa65a8b1112cfea97f3540326091025"
+   "sisältö_sha256": "2997e763feba5e58b27c8b850c30ad68a46178e7ee3b4115db1f4a9bbbece7b1",
+   "pdf_sha256": "2997e763feba5e58b27c8b850c30ad68a46178e7ee3b4115db1f4a9bbbece7b1"
   },
   "aristoteles/metafysiikka": {
    "kohtia": 16,
