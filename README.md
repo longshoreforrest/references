@@ -17,6 +17,7 @@ Lähteet alkuperäisessä muodossaan ja käännettyinä eri kielille. Luettava v
 | [Euthyphro](platon/euthyfron/) | Plato | 70 | Platonis Opera, ed. John Burnet, Clarendon Press, Oxford, 1905 |
 | [Gorgias](platon/gorgias/) | Plato | 404 | Platonis Opera, ed. John Burnet, Clarendon Press, Oxford, 1903 |
 | [Meno](platon/menon/) | Plato | 151 | Platonis Opera, ed. John Burnet, Clarendon Press, Oxford, 1903 |
+| [Symposium](platon/pidot/) | Plato | 257 | Platonis Opera, ed. John Burnet, Clarendon Press, Oxford, 1910 |
 | [Republic](platon/valtio/) | Plato | 1355 | Platonis Opera, ed. John Burnet, Clarendon Press, Oxford, 1905 |
 | [Phaedrus](platon/faidros/) | Plato | 261 | Platonis Opera, ed. John Burnet, Clarendon Press, Oxford, 1910 |
 | [Oeconomicus (Estate Management)](ksenofon/oikonomikos/) | Xenophon | 397 | Xenophontis opera omnia, ed. Edgar Carew Marchant, Clarendon Press, Oxford, 1921 |

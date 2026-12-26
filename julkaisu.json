@@ -38,6 +38,12 @@
    "sisältö_sha256": "7771d911f59a78cdc2e854cc0c83d2fa8317bccc485c3ee6876075aab8684caf",
    "pdf_sha256": "7771d911f59a78cdc2e854cc0c83d2fa8317bccc485c3ee6876075aab8684caf"
   },
+  "platon/pidot": {
+   "kohtia": 257,
+   "kohtia_teoksessa": 257,
+   "sisältö_sha256": "fc01472f2b2db8e6567827819b27886e41d558199c9ece83561b0f1538d4b444",
+   "pdf_sha256": "fc01472f2b2db8e6567827819b27886e41d558199c9ece83561b0f1538d4b444"
+  },
   "platon/valtio": {
    "kohtia": 1355,
    "kohtia_teoksessa": 1355,
