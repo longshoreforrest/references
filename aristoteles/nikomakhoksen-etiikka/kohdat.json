@@ -4286,7 +4286,7 @@
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     }
    },
@@ -4296,7 +4296,7 @@
      "viite": "EN 1129a3–1129a5",
      "alku": "περὶ δὲ δικαιοσύνης καὶ ἀδικίας σκεπτέον, περὶ ποίας τε τυγχάνουσιν οὖσαι πράξεις, καὶ ποία μεσότης ἐστὶν ἡ δικαιοσύνη, καὶ τὸ δίκαιον τίνων μέσον. ἡ δὲ σκέψις ἡμῖν ἔστω κατὰ τὴν αὐτὴν μέθοδον τοῖς προειρημένοις.",
      "fi": "Oikeudenmukaisuudesta (δικαιοσύνη) ja epäoikeudenmukaisuudesta (ἀδικία) on tarkasteltava, millaisia tekoja (πρᾶξις) ne koskevat, millainen keskiväli (μεσότης) oikeudenmukaisuus on ja minkä asioiden välillä oikeudenmukainen (δίκαιον) on keskikohta (μέσον). Noudattakoon tarkastelumme samaa menetelmää kuin edellä.",
-     "en": "About justice (δικαιοσύνη) and injustice (ἀδικία) we must examine what sort of actions they are in fact concerned with, and what sort of mean (μεσότης) justice is, and between what things the just (δίκαιος) is intermediate (μέσος). Let our examination follow the same line of inquiry (μέθοδος) as what has been said before."
+     "en": "About justice (δικαιοσύνη) and injustice (ἀδικία) we must examine what sort of actions they are in fact concerned with, and what sort of mean (μεσότης) justice is, and between what things the just (δίκαιον) is intermediate (μέσον). Let our examination follow the same line of inquiry (μέθοδος) as what has been said before."
     },
     {
      "id": "1129a10",
@@ -4324,7 +4324,7 @@
      "viite": "EN 1129a25",
      "alku": "εἰ γάρ ἐστιν ἡ εὐεξία πυκνότης σαρκός, ἀνάγκη καὶ τὴν καχεξίαν εἶναι μανότητα σαρκὸς καὶ τὸ εὐεκτικὸν τὸ ποιητικὸν πυκνότητος ἐν σαρκί. ἀκολουθεῖ δʼ ὡς ἐπὶ τὸ πολύ, ἐὰν θάτερον πλεοναχῶς λέγηται, καὶ θάτερον πλεοναχῶς λέγεσθαι, οἷον εἰ τὸ δίκαιον, καὶ τὸ ἄδικον.",
      "fi": "Jos hyvä kunto (εὐεξία) on lihan kiinteyttä, huonon kunnon (καχεξία) täytyy olla lihan velttoutta ja hyvää kuntoa tuottavan (εὐεκτικός) täytyy olla se, mikä saa lihan kiinteäksi. Useimmiten seuraa, että jos toisesta vastakohdasta puhutaan monessa merkityksessä, toisestakin puhutaan monessa merkityksessä: jos esimerkiksi oikeudenmukaisesta (δίκαιον), niin myös epäoikeudenmukaisesta (ἄδικον).",
-     "en": "For if good condition (εὐεξία) is density of flesh, then bad condition (καχεξία) must be looseness of flesh, and what makes for good condition must be what produces density in flesh. And it follows for the most part that if one of a pair is spoken of in several senses (πλεοναχῶς), the other is spoken of in several senses too; for instance, if the just (δίκαιος) is, so is the unjust (ἄδικος)."
+     "en": "For if good condition (εὐεξία) is density of flesh, then bad condition (καχεξία) must be looseness of flesh, and what makes for good condition must be what produces density in flesh. And it follows for the most part that if one of a pair is spoken of in several senses (πλεοναχῶς), the other is spoken of in several senses too; for instance, if the just (δίκαιον) is, so is the unjust (ἄδικον)."
     },
     {
      "id": "1129a30",
@@ -4366,7 +4366,7 @@
      "viite": "EN 1129b20–1129b25",
      "alku": "ὥστε ἕνα μὲν τρόπον δίκαια λέγομεν τὰ ποιητικὰ καὶ φυλακτικὰ εὐδαιμονίας καὶ τῶν μορίων αὐτῆς τῇ πολιτικῇ κοινωνίᾳ. προστάττει δʼ ὁ νόμος καὶ τὰ τοῦ ἀνδρείου ἔργα ποιεῖν, οἷον μὴ λείπειν τὴν τάξιν μηδὲ φεύγειν μηδὲ ῥιπτεῖν τὰ ὅπλα, καὶ τὰ τοῦ σώφρονος, οἷον μὴ μοιχεύειν μηδʼ ὑβρίζειν, καὶ τὰ τοῦ πράου, οἷον μὴ τύπτειν μηδὲ κακηγορεῖν, ὁμοίως δὲ καὶ κατὰ τὰς ἄλλας ἀρετὰς καὶ μοχθηρίας τὰ μὲν κελεύων τὰ δʼ ἀπαγορεύων, ὀρθῶς μὲν ὁ κείμενος ὀρθῶς, χεῖρον δʼ ὁ ἀπεσχεδιασμένος.",
      "fi": "Yhdessä merkityksessä sanomme siis oikeudenmukaiseksi (δίκαιον) sitä, mikä tuottaa ja säilyttää onnellisuutta (εὐδαιμονία) ja sen osia valtiolliselle yhteisölle (κοινωνία). Laki käskee tekemään myös rohkean (ἀνδρεῖος) teot: esimerkiksi paikkaa rintamassa ei saa jättää, ei saa paeta eikä heittää aseitaan pois. Samoin se käskee tekemään kohtuullisen (σώφρων) teot: esimerkiksi aviorikosta ei saa tehdä eikä ketään kohdella röyhkeästi; ja lempeän (πρᾶος) teot: esimerkiksi ketään ei saa lyödä eikä herjata. Vastaavasti se muidenkin hyveiden ja kelvottomuuksien kohdalla käskee yhtä ja kieltää toista, oikein silloin, kun laki on säädetty oikein, huonommin silloin, kun se on kyhätty hätäisesti.",
-     "en": "so that in one sense we call just (δίκαιος) the things that produce and preserve happiness (εὐδαιμονία) and its parts for the political community (κοινωνία). And the law commands us also to do the deeds of the courageous person (ἀνδρεῖος), for instance not to leave one’s post or flee or throw away one’s weapons, and those of the self-controlled person (σώφρων), for instance not to commit adultery or outrage, and those of the gentle person (πρᾶος), for instance not to strike anyone or speak abusively, and likewise in accordance with the other virtues and forms of depravity, commanding some things and forbidding others, rightly if the law has been rightly laid down, worse if it has been hastily improvised."
+     "en": "so that in one sense we call just (δίκαιον) the things that produce and preserve happiness (εὐδαιμονία) and its parts for the political community (κοινωνία). And the law commands us also to do the deeds of the courageous person (ἀνδρεῖος), for instance not to leave one’s post or flee or throw away one’s weapons, and those of the self-controlled person (σώφρων), for instance not to commit adultery or outrage, and those of the gentle person (πρᾶος), for instance not to strike anyone or speak abusively, and likewise in accordance with the other virtues and forms of depravity, commanding some things and forbidding others, rightly if the law has been rightly laid down, worse if it has been hastily improvised."
     },
     {
      "id": "1129b30",
@@ -4394,7 +4394,7 @@
      "viite": "EN 1130a10",
      "alku": "κάκιστος μὲν οὖν ὁ καὶ πρὸς αὑτὸν καὶ πρὸς τοὺς φίλους χρώμενος τῇ μοχθηρίᾳ, ἄριστος δʼ οὐχ ὁ πρὸς αὑτὸν τῇ ἀρετῇ ἀλλὰ πρὸς ἕτερον· τοῦτο γὰρ ἔργον χαλεπόν. αὕτη μὲν οὖν ἡ δικαιοσύνη οὐ μέρος ἀρετῆς ἀλλʼ ὅλη ἀρετή ἐστιν, οὐδʼ ἡ ἐναντία ἀδικία μέρος κακίας ἀλλʼ ὅλη κακία. τί δὲ διαφέρει ἡ ἀρετὴ καὶ ἡ δικαιοσύνη αὕτη, δῆλον ἐκ τῶν εἰρημένων· ἔστι μὲν γὰρ ἡ αὐτή, τὸ δʼ εἶναι οὐ τὸ αὐτό, ἀλλʼ ᾗ μὲν πρὸς ἕτερον, δικαιοσύνη, ᾗ δὲ τοιάδε ἕξις ἁπλῶς, ἀρετή.",
      "fi": "Huonoin on siis se, joka käyttää kelvottomuuttaan (μοχθηρία) sekä itseään että ystäviään kohtaan, paras taas ei ole se, joka käyttää hyvettä (ἀρετή) itseään kohtaan, vaan se, joka käyttää sitä toista kohtaan, sillä se on vaikea tehtävä. Tämä oikeudenmukaisuus (δικαιοσύνη) ei siis ole hyveen osa (μέρος) vaan hyve kokonaisuudessaan, eikä sille vastakkainen epäoikeudenmukaisuus ole paheen (κακία) osa vaan pahe kokonaisuudessaan. Se, miten hyve ja tämä oikeudenmukaisuus eroavat, on selvää sanotusta: ne ovat yksi ja sama, mutta niiden oleminen ei ole sama. Sikäli kuin tila on suhteessa toiseen, se on oikeudenmukaisuus, ja sikäli kuin se on sinänsä tällainen pysyvä tila (ἕξις), se on hyve.",
-     "en": "The worst person, then, is the one who uses his depravity (μοχθηρία) both towards himself and towards his friends, and the best is not the one who uses his virtue (ἀρετή) towards himself but the one who uses it towards another; for this is a difficult task. This justice (δικαιοσύνη), then, is not a part (μέρος) of virtue but the whole of virtue, and the injustice contrary to it is not a part of vice (κακία) but the whole of vice. How virtue and this justice differ is clear from what has been said; for they are the same, but their being is not the same: insofar as it is in relation to another, it is justice; insofar as it is a state (ἕξις) of such a kind without qualification, it is virtue."
+     "en": "The worst person, then, is the one who uses his depravity (μοχθηρία) both towards himself and towards his friends, and the best is not the one who uses his virtue (ἀρετή) towards himself but the one who uses it towards another; for this is a difficult task. This justice (δικαιοσύνη), then, is not a part (μέρος) of virtue but the whole of virtue, and the injustice contrary to it is not a part of vice (κακία) but the whole of vice. How virtue and this justice differ is clear from what has been said; for they are the same, but their being is not the same: in so far as it is in relation to another, it is justice; in so far as it is a state (ἕξις) of such a kind without qualification, it is virtue."
     }
    ]
   },
@@ -4404,12 +4404,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 2,
+     "versio": 3,
      "tila": "tarkistettu"
     }
    },
@@ -4433,7 +4433,7 @@
      "viite": "EN 1130a25",
      "alku": "ἔστιν ἄρʼ ἄλλη τις ἀδικία ὡς μέρος τῆς ὅλης, καὶ ἄδικόν τι ἐν μέρει τοῦ ὅλου ἀδίκου τοῦ παρὰ τὸν νόμον. ἔτι εἰ ὃ μὲν τοῦ κερδαίνειν ἕνεκα μοιχεύει καὶ προσλαμβάνων, ὃ δὲ προστιθεὶς καὶ ζημιούμενος διʼ ἐπιθυμίαν, οὗτος μὲν ἀκόλαστος δόξειεν ἂν εἶναι μᾶλλον ἢ πλεονέκτης, ἐκεῖνος δʼ ἄδικος, ἀκόλαστος δʼ οὔ·",
      "fi": "On siis olemassa jokin toinen epäoikeudenmukaisuus (ἀδικία), joka on kokonaisuuden osa (μέρος), ja jotakin epäoikeudenmukaista (ἄδικον), joka on osa epäoikeudenmukaisen kokonaisuutta eli sitä, mikä on vastoin lakia. Lisäksi jos yksi tekee aviorikoksen saadakseen voittoa ja ottaa siitä maksun, toinen taas tekee sen halunsa (ἐπιθυμία) vuoksi, maksaa siitä itse ja kärsii tappiota, jälkimmäistä pidettäisiin pikemminkin kurittomana (ἀκόλαστος) kuin liikaosuutta tavoittelevana (πλεονέκτης), edellistä taas epäoikeudenmukaisena mutta ei kurittomana.",
-     "en": "There is, then, another injustice (ἀδικία) that is a part (μέρος) of the whole, and something unjust (ἄδικος) that is a part of the whole of the unjust, of what is contrary to the law. Further, if one man commits adultery for the sake of gain and gets something for it, while another does so because of appetite (ἐπιθυμία), paying out and suffering loss, the latter would seem to be licentious (ἀκόλαστος) rather than one who takes more than his share (πλεονέκτης), and the former unjust, but not licentious;"
+     "en": "There is, then, another injustice (ἀδικία) that is a part (μέρος) of the whole, and something unjust (ἄδικον) that is a part of the whole of the unjust, of what is contrary to the law. Further, if one man commits adultery for the sake of gain and gets something for it, while another does so because of appetite (ἐπιθυμία), paying out and suffering loss, the latter would seem to be licentious (ἀκόλαστος) rather than one who takes more than his share (πλεονέκτης), and the former unjust, but not licentious;"
     },
     {
      "id": "1130a30",
@@ -4453,15 +4453,15 @@
      "id": "1130b10",
      "viite": "EN 1130b10",
      "alku": "ὅτι μὲν οὖν εἰσὶν αἱ δικαιοσύναι πλείους, καὶ ὅτι ἔστι τις καὶ ἑτέρα παρὰ τὴν ὅλην ἀρετήν, δῆλον· τίς δὲ καὶ ποία τις, ληπτέον. διώρισται δὴ τὸ ἄδικον τό τε παράνομον καὶ τὸ ἄνισον, τὸ δὲ δίκαιον τό τε νόμιμον καὶ τὸ ἴσον. κατὰ μὲν οὖν τὸ παράνομον ἡ πρότερον εἰρημένη ἀδικία ἐστίν.",
-     "fi": "On siis selvää, että oikeudenmukaisuuksia (δικαιοσύνη) on useita ja että hyveen (ἀρετή) kokonaisuuden rinnalla on vielä jokin toinen; on selvitettävä, mikä ja millainen se on. Epäoikeudenmukainen on eroteltu lainvastaiseen (παράνομος) ja tasapuolisuudesta poikkeavaan (ἄνισος), oikeudenmukainen taas lailliseen (νόμιμος) ja tasapuoliseen (ἴσος). Aiemmin mainittu epäoikeudenmukaisuus vastaa siis lainvastaista.",
-     "en": "That there is more than one justice (δικαιοσύνη), then, and that there is another one besides the whole of virtue (ἀρετή), is clear; what it is and of what sort, we must grasp. Now the unjust has been distinguished into the lawless (παράνομος) and the unfair (ἄνισος), and the just into the lawful (νόμιμος) and the fair (ἴσος). The injustice spoken of earlier, then, corresponds to the lawless."
+     "fi": "On siis selvää, että oikeudenmukaisuuksia (δικαιοσύνη) on useita ja että hyveen (ἀρετή) kokonaisuuden rinnalla on vielä jokin toinen; on selvitettävä, mikä ja millainen se on. Epäoikeudenmukainen on eroteltu lainvastaiseen (παράνομος) ja tasapuolisuudesta poikkeavaan (ἄνισος), oikeudenmukainen taas lailliseen (νόμιμον) ja tasapuoliseen (ἴσος). Aiemmin mainittu epäoikeudenmukaisuus vastaa siis lainvastaista.",
+     "en": "That there is more than one justice (δικαιοσύνη), then, and that there is another one besides the whole of virtue (ἀρετή), is clear; what it is and of what sort, we must grasp. Now the unjust has been distinguished into the lawless (παράνομος) and the unfair (ἄνισος), and the just into the lawful (νόμιμον) and the fair (ἴσος). The injustice spoken of earlier, then, corresponds to the lawless."
     },
     {
      "id": "1130b15",
      "viite": "EN 1130b15",
      "alku": "ἐπεὶ δὲ τὸ ἄνισον καὶ τὸ παράνομον οὐ ταὐτὸν ἀλλʼ ἕτερον ὡς μέρος πρὸς ὅλον (τὸ μὲν γὰρ ἄνισον ἅπαν παράνομον, τὸ δὲ παράνομον οὐχ ἅπαν ἄνισον), καὶ τὸ ἄδικον καὶ ἡ ἀδικία οὐ ταὐτὰ ἀλλʼ ἕτερα ἐκείνων, τὰ μὲν ὡς μέρη τὰ δʼ ὡς ὅλα· μέρος γὰρ αὕτη ἡ ἀδικία τῆς ὅλης ἀδικίας, ὁμοίως δὲ καὶ ἡ δικαιοσύνη τῆς δικαιοσύνης.",
      "fi": "Tasapuolisuudesta poikkeava (ἄνισος) ja lainvastainen (παράνομος) eivät ole sama asia vaan eroavat kuin osa (μέρος) kokonaisuudesta (kaikki tasapuolisuudesta poikkeava on näet lainvastaista, mutta kaikki lainvastainen ei ole tasapuolisuudesta poikkeavaa). Siksi myöskään epäoikeudenmukainen (ἄδικον) ja epäoikeudenmukaisuus (ἀδικία) eivät ole samoja kuin nuo toiset vaan eroavat niistä, edelliset osina, jälkimmäiset kokonaisuuksina: tämä epäoikeudenmukaisuus on osa epäoikeudenmukaisuuden kokonaisuutta, ja samoin tämä oikeudenmukaisuus (δικαιοσύνη) on osa oikeudenmukaisuutta.",
-     "en": "And since the unfair (ἄνισος) and the lawless (παράνομος) are not the same but different, as part to whole (for everything unfair is lawless, but not everything lawless is unfair), the unjust (ἄδικος) and the injustice (ἀδικία) too are not the same as those others but different from them, the ones as parts (μέρος) and the others as wholes; for this injustice is a part of the whole of injustice, and likewise this justice a part of justice."
+     "en": "And since the unfair (ἄνισος) and the lawless (παράνομος) are not the same but different, as part to whole (for everything unfair is lawless, but not everything lawless is unfair), the unjust (ἄδικον) and the injustice (ἀδικία) too are not the same as those others but different from them, the ones as parts (μέρος) and the others as wholes; for this injustice is a part of the whole of injustice, and likewise this justice a part of justice."
     },
     {
      "id": "1130b20",
@@ -4475,21 +4475,21 @@
      "viite": "EN 1130b25",
      "alku": "καὶ τὸ δίκαιον δὲ καὶ τὸ ἄδικον τὸ κατὰ ταύτας φανερὸν ὡς διοριστέον· σχεδὸν γὰρ τὰ πολλὰ τῶν νομίμων τὰ ἀπὸ τῆς ὅλης ἀρετῆς προσταττόμενά ἐστιν· καθʼ ἑκάστην γὰρ ἀρετὴν προστάττει ζῆν καὶ καθʼ ἑκάστην μοχθηρίαν κωλύει ὁ νόμος. τὰ δὲ ποιητικὰ τῆς ὅλης ἀρετῆς ἐστὶ τῶν νομίμων ὅσα νενομοθέτηται περὶ παιδείαν τὴν πρὸς τὸ κοινόν.",
      "fi": "On ilmeistä myös, miten niitä vastaava oikeudenmukainen (δίκαιον) ja epäoikeudenmukainen (ἄδικον) on määriteltävä. Melkeinpä useimmat lain säätämät asiat (νόμιμον) ovat näet niitä, jotka määrätään hyveen (ἀρετή) kokonaisuuden pohjalta: laki määrää elämään kunkin hyveen mukaan ja kieltää elämästä minkään kelvottomuuden (μοχθηρία) mukaan. Hyvettä kokonaisuudessaan tuottavat ne lain säätämät asiat, jotka on säädetty yhteiseen elämään tähtäävästä kasvatuksesta (παιδεία).",
-     "en": "And it is evident how the just (δίκαιος) and the unjust that correspond to these are to be determined; for one might almost say that most lawful things (νόμιμος) are those commanded on the basis of the whole of virtue (ἀρετή); for the law commands us to live in accordance with each virtue and forbids us to live in accordance with each form of depravity (μοχθηρία). And the things that produce the whole of virtue are those lawful things that have been legislated about education (παιδεία) with a view to what is common."
+     "en": "And it is evident how the just (δίκαιον) and the unjust that correspond to these are to be determined; for one might almost say that most lawful things (νόμιμον) are those commanded on the basis of the whole of virtue (ἀρετή); for the law commands us to live in accordance with each virtue and forbids us to live in accordance with each form of depravity (μοχθηρία). And the things that produce the whole of virtue are those lawful things that have been legislated about education (παιδεία) with a view to what is common."
     },
     {
      "id": "1130b30",
      "viite": "EN 1130b30–1131a1",
      "alku": "περὶ δὲ τῆς καθʼ ἕκαστον παιδείας, καθʼ ἣν ἁπλῶς ἀνὴρ ἀγαθός ἐστι, πότερον τῆς πολιτικῆς ἐστὶν ἢ ἑτέρας, ὕστερον διοριστέον· οὐ γὰρ ἴσως ταὐτὸν ἀνδρί τʼ ἀγαθῷ εἶναι καὶ πολίτῃ παντί. τῆς δὲ κατὰ μέρος δικαιοσύνης καὶ τοῦ κατʼ αὐτὴν δικαίου ἓν μέν ἐστιν εἶδος τὸ ἐν ταῖς διανομαῖς τιμῆς ἢ χρημάτων ἢ τῶν ἄλλων ὅσα μεριστὰ τοῖς κοινωνοῦσι τῆς πολιτείας (ἐν τούτοις γὰρ ἔστι καὶ ἄνισον ἔχειν καὶ ἴσον ἕτερον ἑτέρου), ἓν δὲ τὸ ἐν τοῖς συναλλάγμασι διορθωτικόν.",
-     "fi": "Yksilön kasvatuksesta, jonka perusteella joku on sinänsä hyvä mies, on myöhemmin määritettävä, kuuluuko se valtiotaitoon (πολιτική) vai johonkin muuhun, sillä ehkä ei ole joka tapauksessa sama asia olla hyvä mies ja olla hyvä kansalainen. Siitä oikeudenmukaisuudesta, joka on osa, ja sitä vastaavasta oikeudenmukaisesta yksi laji on se, joka koskee kunnian, rahan tai muun sellaisen jakamista (διανομή), mikä voidaan jakaa valtiomuodosta osallisten kesken (näissä näet yhdellä voi olla toiseen verrattuna epätasainen (ἄνισος) tai yhtä suuri (ἴσος) osuus), ja toinen se, joka on oikaiseva (διορθωτικός) kanssakäymisen muodoissa (συνάλλαγμα).",
-     "en": "As for the education of the individual, in virtue of which one is a good man without qualification, whether it belongs to political science (πολιτική) or to another must be determined later; for perhaps it is not in every case the same thing to be a good man and to be a good citizen. Of particular justice, and of the just that corresponds to it, one kind is that found in distributions (διανομή) of honour or money or the other things that can be divided among those who share in the constitution (for in these it is possible for one person to have a share either unequal (ἄνισος) or equal (ἴσος) to another’s), and one is the corrective (διορθωτικός) kind in transactions (συνάλλαγμα)."
+     "fi": "Yksilön kasvatuksesta, jonka perusteella joku on sinänsä hyvä mies, on myöhemmin määritettävä, kuuluuko se valtiotaitoon (πολιτική) vai johonkin muuhun, sillä ehkä ei ole joka tapauksessa sama asia olla hyvä mies ja olla hyvä kansalainen. Siitä oikeudenmukaisuudesta, joka on osa, ja sitä vastaavasta oikeudenmukaisesta yksi laji on se, joka koskee kunnian, rahan tai muun sellaisen jakamista (διανομή), mikä voidaan jakaa valtiomuodosta osallisten kesken (näissä näet yhdellä voi olla toiseen verrattuna epätasainen (ἄνισος) tai yhtä suuri (ἴσος) osuus), ja toinen se, joka on oikaiseva (διορθωτικόν) kanssakäymisen muodoissa (συνάλλαγμα).",
+     "en": "As for the education of the individual, in virtue of which one is a good man without qualification, whether it belongs to political science (πολιτική) or to another must be determined later; for perhaps it is not in every case the same thing to be a good man and to be a good citizen. Of particular justice, and of the just that corresponds to it, one kind is that found in distributions (διανομή) of honour or money or the other things that can be divided among those who share in the constitution (for in these it is possible for one person to have a share either unequal (ἄνισος) or equal (ἴσος) to another’s), and one is the corrective (διορθωτικόν) kind in transactions (συνάλλαγμα)."
     },
     {
      "id": "1131a5",
      "viite": "EN 1131a5",
      "alku": "τούτου δὲ μέρη δύο· τῶν γὰρ συναλλαγμάτων τὰ μὲν ἑκούσιά ἐστι τὰ δʼ ἀκούσια, ἑκούσια μὲν τὰ τοιάδε οἷον πρᾶσις ὠνὴ δανεισμὸς ἐγγύη χρῆσις παρακαταθήκη μίσθωσις (ἑκούσια δὲ λέγεται, ὅτι ἡ ἀρχὴ τῶν συναλλαγμάτων τούτων ἑκούσιος), τῶν δʼ ἀκουσίων τὰ μὲν λαθραῖα, οἷον κλοπὴ μοιχεία φαρμακεία προαγωγεία δουλαπατία δολοφονία ψευδομαρτυρία, τὰ δὲ βίαια, οἷον αἰκία δεσμὸς θάνατος ἁρπαγὴ πήρωσις κακηγορία προπηλακισμός.",
      "fi": "Jälkimmäisessä on kaksi osaa, sillä kanssakäymisen muodoista (συνάλλαγμα) toiset ovat vapaaehtoisia (ἑκούσιος), toiset vastentahtoisia (ἀκούσιος). Vapaaehtoisia ovat esimerkiksi myynti, osto, rahan lainaaminen korkoa vastaan, takaus, käyttölaina, talletus ja vuokraus (niitä sanotaan vapaaehtoisiksi, koska näiden kanssakäymisen muotojen alku (ἀρχή) on vapaaehtoinen). Vastentahtoisista toiset ovat salassa tehtyjä (λαθραῖος), esimerkiksi varkaus, aviorikos, myrkyttäminen, paritus, orjien houkutteleminen, salamurha ja väärä todistus, toiset väkivaltaisia (βίαιος), esimerkiksi pahoinpitely, vangitseminen, surmaaminen, ryöstö, silpominen, herjaaminen ja häpäiseminen.",
-     "en": "Of this there are two parts; for of transactions (συνάλλαγμα) some are voluntary (ἑκούσιος) and others involuntary (ἀκούσιος): voluntary are such things as sale, purchase, lending at interest, giving surety, lending for use, deposit, hiring out (they are called voluntary because the starting point (ἀρχή) of these transactions is voluntary); of the involuntary, some are clandestine (λαθραῖος), such as theft, adultery, poisoning, procuring, enticement of slaves, killing by treachery, false witness, and others violent (βίαιος), such as assault, imprisonment, killing, robbery, maiming, abusive speech, insulting treatment."
+     "en": "Of this there are two parts; for of transactions (συνάλλαγμα) some are voluntary (ἑκούσιος) and others involuntary (ἀκούσιος): voluntary are such things as sale, purchase, lending at interest, giving surety, lending for use, deposit, hiring out (they are called voluntary because the origin (ἀρχή) of these transactions is voluntary); of the involuntary, some are clandestine (λαθραῖος), such as theft, adultery, poisoning, procuring, enticement of slaves, killing by treachery, false witness, and others violent (βίαιος), such as assault, imprisonment, killing, robbery, maiming, abusive speech, insulting treatment."
     }
    ]
   },
@@ -4499,12 +4499,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     }
    },
@@ -4514,21 +4514,21 @@
      "viite": "EN 1131a10",
      "alku": "ἐπεὶ δʼ ὅ τʼ ἄδικος ἄνισος καὶ τὸ ἄδικον ἄνισον, δῆλον ὅτι καὶ μέσον τι ἔστι τοῦ ἀνίσου. τοῦτο δʼ ἐστὶ τὸ ἴσον· ἐν ὁποίᾳ γὰρ πράξει ἔστι τὸ πλέον καὶ τὸ ἔλαττον, ἔστι καὶ τὸ ἴσον.",
      "fi": "Koska epäoikeudenmukainen ihminen (ἄδικος) poikkeaa tasapuolisuudesta (ἄνισος) ja epäoikeudenmukainen asia on epätasainen (ἄνισος), on selvää, että epätasaisellakin on jokin keskikohta (μέσον). Tämä keskikohta on se, mikä on yhtä suuri (ἴσος), sillä missä teossa (πρᾶξις) on enemmän ja vähemmän, siinä on myös yhtä paljon.",
-     "en": "Since the unjust person is unfair (ἄνισος) and the unjust (ἄδικος) is unequal (ἄνισος), it is clear that there is also something intermediate (μέσος) in the case of the unequal. And this is the equal (ἴσος); for in whatever kind of action there is the more and the less, there is also the equal."
+     "en": "Since the unjust person is unfair (ἄνισος) and the unjust (ἄδικον) is unequal (ἄνισος), it is clear that there is also something intermediate (μέσον) in the case of the unequal. And this is the equal (ἴσος); for in whatever kind of action there is the more and the less, there is also the equal."
     },
     {
      "id": "1131a15",
      "viite": "EN 1131a15",
      "alku": "εἰ οὖν τὸ ἄδικον ἄνισον, τὸ δίκαιον ἴσον· ὅπερ καὶ ἄνευ λόγου δοκεῖ πᾶσιν. ἐπεὶ δὲ τὸ ἴσον μέσον, τὸ δίκαιον μέσον τι ἂν εἴη.",
      "fi": "Jos siis epäoikeudenmukainen (ἄδικον) on epätasainen (ἄνισος), oikeudenmukainen (δίκαιον) on yhtä suuri (ἴσος); näin kaikki ajattelevat ilman perustelujakin (λόγος). Ja koska yhtä suuri on keskikohta (μέσον), oikeudenmukainen lienee jonkinlainen keskikohta.",
-     "en": "If, then, the unjust (ἄδικος) is unequal (ἄνισος), the just (δίκαιος) is equal (ἴσος); and this is what everyone thinks even without argument (λόγος). And since the equal is intermediate (μέσος), the just would be something intermediate."
+     "en": "If, then, the unjust (ἄδικον) is unequal (ἄνισος), the just (δίκαιον) is equal (ἴσος); and this is what everyone thinks even without argument (λόγος). And since the equal is intermediate (μέσον), the just would be something intermediate."
     },
     {
      "id": "1131a20",
      "viite": "EN 1131a20",
      "alku": "ἔστι δὲ τὸ ἴσον ἐν ἐλαχίστοις δυσίν. ἀνάγκη τοίνυν τὸ δίκαιον μέσον τε καὶ ἴσον εἶναι καὶ πρός τι καὶ τισίν, καὶ ᾗ μὲν μέσον, τινῶν (ταῦτα δʼ ἐστὶ πλεῖον καὶ ἔλαττον), ᾗ δʼ ἴσον, δυοῖν, ᾗ δὲ δίκαιον, τισίν. ἀνάγκη ἄρα τὸ δίκαιον ἐν ἐλαχίστοις εἶναι τέτταρσιν· οἷς τε γὰρ δίκαιον τυγχάνει ὄν, δύο ἐστί, καὶ ἐν οἷς, τὰ πράγματα, δύο.",
      "fi": "Yhtä suuri (ἴσος) edellyttää vähintään kahta. Oikeudenmukaisen (δίκαιον) täytyy siis olla keskikohta (μέσον) ja yhtä suuri, suhteessa johonkin ja joillekin: keskikohtana se on joidenkin välillä (nämä ovat enemmän ja vähemmän), yhtä suurena se koskee kahta, ja oikeudenmukaisena se on oikeudenmukainen joillekin. Oikeudenmukainen edellyttää siis välttämättä vähintään neljää: niitä, joille se on oikeudenmukaista, on kaksi, ja niitä, joissa se toteutuu, eli asioita, on kaksi.",
-     "en": "Now the equal (ἴσος) involves at least two things. It is necessary, then, that the just (δίκαιος) be both intermediate (μέσος) and equal, and relative to something and for certain people; and insofar as it is intermediate, it is between certain things (and these are more and less), insofar as it is equal, it is of two things, and insofar as it is just, it is for certain people. It is necessary, therefore, that the just involve at least four things; for those for whom it is in fact just are two, and those in which it is found, the things (πρᾶγμα), are two."
+     "en": "Now the equal (ἴσος) involves at least two things. It is necessary, then, that the just (δίκαιον) be both intermediate (μέσον) and equal, and relative to something and for certain people; and in so far as it is intermediate, it is between certain things (and these are more and less), in so far as it is equal, it is of two things, and in so far as it is just, it is for certain people. It is necessary, therefore, that the just involve at least four things; for those for whom it is in fact just are two, and those in which it is found, the things (πρᾶγμα), are two."
     },
     {
      "id": "1131a25",
@@ -4542,42 +4542,42 @@
      "viite": "EN 1131a30",
      "alku": "τὸ γὰρ δίκαιον ἐν ταῖς νομαῖς ὁμολογοῦσι πάντες κατʼ ἀξίαν τινὰ δεῖν εἶναι, τὴν μέντοι ἀξίαν οὐ τὴν αὐτὴν λέγουσι πάντες [ὑπάρχειν], ἀλλʼ οἱ μὲν δημοκρατικοὶ ἐλευθερίαν, οἱ δʼ ὀλιγαρχικοὶ πλοῦτον, οἳ δʼ εὐγένειαν, οἱ δʼ ἀριστοκρατικοὶ ἀρετήν. ἔστιν ἄρα τὸ δίκαιον ἀνάλογόν τι. τὸ γὰρ ἀνάλογον οὐ μόνον ἐστὶ μοναδικοῦ ἀριθμοῦ ἴδιον, ἀλλʼ ὅλως ἀριθμοῦ·",
      "fi": "kaikki ovat yhtä mieltä siitä, että oikeudenmukaisen (δίκαιον) on jaoissa (νομή) oltava jonkin arvon (ἀξία) mukaista, mutta kaikki eivät sano arvon [olevan] samaa, vaan demokratian kannattajat sanovat sitä vapaudeksi, oligarkian kannattajat rikkaudeksi, toiset jalosyntyisyydeksi ja aristokratian kannattajat hyveeksi (ἀρετή). Oikeudenmukainen on siis jotakin verrannollista (ἀνάλογον). Verrannollisuus ei näet ole ominaista vain ykkösistä koostuvalle luvulle vaan luvulle ylipäänsä,",
-     "en": "for everyone agrees that the just (δίκαιος) in allotments (νομή) must be according to some worth (ἀξία), yet they do not all declare the same thing [to be] worth, but supporters of democracy declare it to be freedom (ἐλευθερία), supporters of oligarchy wealth, others good birth, and supporters of aristocracy virtue (ἀρετή). The just, then, is something proportionate (ἀνάλογος). For the proportionate is not peculiar only to number made up of units, but belongs to number in general;"
+     "en": "for everyone agrees that the just (δίκαιον) in allotments (νομή) must be according to some worth (ἀξία), yet they do not all declare the same thing [to be] worth, but supporters of democracy declare it to be freedom (ἐλευθερία), supporters of oligarchy wealth, others good birth, and supporters of aristocracy virtue (ἀρετή). The just, then, is something proportionate (ἀνάλογον). For the proportionate is not peculiar only to number made up of units, but belongs to number in general;"
     },
     {
      "id": "1131b1",
      "viite": "EN 1131b1",
      "alku": "ἡ γὰρ ἀναλογία ἰσότης ἐστὶ λόγων, καὶ ἐν τέτταρσιν ἐλαχίστοις. ἡ μὲν οὖν διῃρημένη ὅτι ἐν τέτταρσι, δῆλον. ἀλλὰ καὶ ἡ συνεχής· τῷ γὰρ ἑνὶ ὡς δυσὶ χρῆται καὶ δὶς λέγει, οἷον ὡς ἡ τοῦ α πρὸς τὴν τοῦ β, οὕτως ἡ τοῦ β πρὸς τὴν τοῦ γ.",
      "fi": "sillä verranto (ἀναλογία) on suhteiden (λόγος) yhtäsuuruutta (ἰσότης) ja edellyttää vähintään neljää jäsentä. On selvää, että erillinen (διῃρημένη) verranto koostuu neljästä. Mutta niin myös jatkuva (συνεχής), sillä se käyttää yhtä jäsentä kuin kahta ja mainitsee sen kahdesti, esimerkiksi: niin kuin jana A on suhteessa janaan B, niin jana B on suhteessa janaan C.",
-     "en": "for proportion (ἀναλογία) is an equality (ἰσότης) of ratios (λόγος), and involves at least four terms. That discrete (διῃρημένος) proportion involves four is clear. But so does continuous (συνεχής) proportion; for it uses the one term as two and states it twice, for instance, as the line A is to the line B, so is the line B to the line C."
+     "en": "for proportion (ἀναλογία) is an equality (ἰσότης) of ratios (λόγος), and involves at least four terms. That discrete (διῃρημένη) proportion involves four is clear. But so does continuous (συνεχής) proportion; for it uses the one term as two and states it twice, for instance, as the line A is to the line B, so is the line B to the line C."
     },
     {
      "id": "1131b5",
      "viite": "EN 1131b5",
      "alku": "δὶς οὖν ἡ τοῦ β εἴρηται· ὥστʼ ἐὰν ἡ τοῦ β τεθῇ δίς, τέτταρα ἔσται τὰ ἀνάλογα. ἔστι δὲ καὶ τὸ δίκαιον ἐν τέτταρσιν ἐλαχίστοις, καὶ ὁ λόγος ὁ αὐτός· διῄρηται γὰρ ὁμοίως οἷς τε καὶ ἅ.",
      "fi": "Jana B on siis mainittu kahdesti, joten jos jana B asetetaan kahdesti, verrannollisia jäseniä (ἀνάλογον) on neljä. Myös oikeudenmukainen (δίκαιον) edellyttää vähintään neljää, ja suhde (λόγος) on sama, sillä jako on samanlainen niiden kesken, joille jaetaan, ja niiden asioiden kesken, joita jaetaan.",
-     "en": "The line B, then, has been stated twice; so that if the line B is set down twice, the proportionate terms (ἀνάλογος) will be four. And the just (δίκαιος) too involves at least four terms, and the ratio (λόγος) is the same; for those for whom and the things are divided in the same way."
+     "en": "The line B, then, has been stated twice; so that if the line B is set down twice, the proportionate terms (ἀνάλογον) will be four. And the just (δίκαιον) too involves at least four terms, and the ratio (λόγος) is the same; for those for whom and the things are divided in the same way."
     },
     {
      "id": "1131b10",
      "viite": "EN 1131b10",
      "alku": "ἔσται ἄρα ὡς ὁ α ὅρος πρὸς τὸν β, οὕτως ὁ γ πρὸς τὸν δ, καὶ ἐναλλὰξ ἄρα, ὡς ὁ α πρὸς τὸν γ, ὁ β πρὸς τὸν δ. ὥστε καὶ τὸ ὅλον πρὸς τὸ ὅλον· ὅπερ ἡ νομὴ συνδυάζει, κἂν οὕτω συντεθῇ, δικαίως συνδυάζει. ἡ ἄρα τοῦ α ὅρου τῷ γ καὶ ἡ τοῦ β τῷ δ σύζευξις τὸ ἐν διανομῇ δίκαιόν ἐστι, καὶ μέσον τὸ δίκαιον τοῦτʼ ἐστί, ⟨τὸ δʼ ἄδικον⟩ τὸ παρὰ τὸ ἀνάλογον·",
-     "fi": "Siis niin kuin termi (ὅρος) A on suhteessa B:hen, niin C on oleva suhteessa D:hen, ja näin ollen myös vuorotellen (ἐναλλάξ): niin kuin A on suhteessa C:hen, niin B D:hen. Samassa suhteessa on siis myös kokonaisuus kokonaisuuteen. Juuri näin jako (νομή) yhdistää ne pareiksi, ja jos ne liitetään yhteen näin, se yhdistää ne oikeudenmukaisesti. Termin A yhdistäminen (σύζευξις) C:hen ja B:n D:hen on siis se, mikä jaossa (διανομή) on oikeudenmukaista (δίκαιον), ja tämä oikeudenmukainen on keskikohta, epäoikeudenmukainen taas se, mikä on vastoin verrannollisuutta,",
-     "en": "As, then, the term (ὅρος) A is to B, so will C be to D, and therefore also alternately (ἐναλλάξ), as A is to C, so is B to D. And so the whole too stands in the same ratio to the whole; and this is the coupling that the allotment (νομή) makes, and if they are put together in this way, it couples them justly. The conjunction (σύζευξις) of the term A with C, then, and that of B with D, is the just in distribution (διανομή), and what is just in this sense is intermediate, and the unjust is what is contrary to the proportionate (ἀνάλογος);"
+     "fi": "Siis niin kuin termi (ὅρος) A on suhteessa B:hen, niin C on oleva suhteessa D:hen, ja näin ollen myös vuorotellen (ἐναλλάξ): niin kuin A on suhteessa C:hen, niin B D:hen. Samassa suhteessa on siis myös kokonaisuus kokonaisuuteen. Juuri näin jako (νομή) yhdistää ne pareiksi, ja jos ne liitetään yhteen näin, se yhdistää ne oikeudenmukaisesti. Termin A yhdistäminen (σύζευξις) C:hen ja B:n D:hen on siis se, mikä jaossa (διανομή) on oikeudenmukaista (δίκαιον), ja tämä oikeudenmukainen on keskikohta, epäoikeudenmukainen taas se, mikä poikkeaa verrannollisesta,",
+     "en": "As, then, the term (ὅρος) A is to B, so will C be to D, and therefore also alternately (ἐναλλάξ), as A is to C, so is B to D. And so the whole too stands in the same ratio to the whole; and this is the coupling that the allotment (νομή) makes, and if they are put together in this way, it couples them justly. The conjunction (σύζευξις) of the term A with C, then, and that of B with D, is the just in distribution (διανομή), and what is just in this sense is intermediate, and the unjust is what is contrary to the proportionate (ἀνάλογον);"
     },
     {
      "id": "1131b15",
      "viite": "EN 1131b15",
      "alku": "τὸ γὰρ ἀνάλογον μέσον, τὸ δὲ δίκαιον ἀνάλογον. καλοῦσι δὲ τὴν τοιαύτην ἀναλογίαν γεωμετρικὴν οἱ μαθηματικοί· ἐν γὰρ τῇ γεωμετρικῇ συμβαίνει καὶ τὸ ὅλον πρὸς τὸ ὅλον ὅπερ ἑκάτερον πρὸς ἑκάτερον. ἔστι δʼ οὐ συνεχὴς αὕτη ἡ ἀναλογία·",
      "fi": "sillä verrannollinen (ἀνάλογον) on keskikohta (μέσον), ja oikeudenmukainen (δίκαιον) on verrannollista. Matemaatikot kutsuvat tällaista verrantoa (ἀναλογία) geometriseksi, sillä geometrisessa verrannossa myös kokonaisuus on suhteessa kokonaisuuteen niin kuin kumpikin jäsen kumpaankin. Tämä verranto ei kuitenkaan ole jatkuva (συνεχής),",
-     "en": "for the proportionate (ἀνάλογος) is intermediate (μέσος), and the just (δίκαιος) is proportionate. The mathematicians call this kind of proportion (ἀναλογία) geometrical (γεωμετρικός); for in geometrical proportion it results that the whole too is to the whole as each of the two is to each. But this proportion is not continuous (συνεχής);"
+     "en": "for the proportionate (ἀνάλογον) is intermediate (μέσον), and the just (δίκαιον) is proportionate. The mathematicians call this kind of proportion (ἀναλογία) geometrical (γεωμετρικός); for in geometrical proportion it results that the whole too is to the whole as each of the two is to each. But this proportion is not continuous (συνεχής);"
     },
     {
      "id": "1131b20",
      "viite": "EN 1131b20",
      "alku": "οὐ γὰρ γίνεται εἷς ἀριθμῷ ὅρος, ᾧ καὶ ὅ. τὸ μὲν οὖν δίκαιον τοῦτο, τὸ ἀνάλογον· τὸ δʼ ἄδικον τὸ παρὰ τὸ ἀνάλογον. γίνεται ἄρα τὸ μὲν πλέον τὸ δʼ ἔλαττον, ὅπερ καὶ ἐπὶ τῶν ἔργων συμβαίνει· ὁ μὲν γὰρ ἀδικῶν πλέον ἔχει, ὁ δʼ ἀδικούμενος ἔλαττον τοῦ ἀγαθοῦ. ἐπὶ δὲ τοῦ κακοῦ ἀνάπαλιν· ἐν ἀγαθοῦ γὰρ λόγῳ γίνεται τὸ ἔλαττον κακὸν πρὸς τὸ μεῖζον κακόν· ἔστι γὰρ τὸ ἔλαττον κακὸν μᾶλλον αἱρετὸν τοῦ μείζονος, τὸ δʼ αἱρετὸν ἀγαθόν, καὶ τὸ μᾶλλον μεῖζον. τὸ μὲν οὖν ἓν εἶδος τοῦ δικαίου τοῦτʼ ἐστίν.",
-     "fi": "sillä se, jolle jaetaan, ja se, mitä jaetaan, eivät ole lukumäärältään yksi termi (ὅρος). Oikeudenmukainen (δίκαιον) on siis tätä, verrannollista (ἀνάλογον), epäoikeudenmukainen taas sitä, mikä on vastoin verrannollisuutta. Toinen osuus tulee siis suuremmaksi, toinen pienemmäksi, kuten itse teoissakin käy: sillä, joka tekee vääryyttä (ἀδικεῖν), on enemmän hyvää, sillä, joka kärsii vääryyttä (ἀδικεῖσθαι), vähemmän. Pahan kohdalla on päinvastoin, sillä pienempi paha luetaan hyväksi suurempaan pahaan verrattuna: pienempi paha on valittavampi (αἱρετός) kuin suurempi, valittava on hyvää, ja valittavampi on suurempi hyvä. Tämä on siis yksi oikeudenmukaisen laji.",
-     "en": "for no term (ὅρος) that is one in number comes to be both the person for whom and the thing. The just (δίκαιος), then, is this, the proportionate (ἀνάλογος); and the unjust is what is contrary to the proportionate. So the one comes to be more and the other less, as indeed happens in deeds; for the one who acts unjustly (ἀδικεῖν) has more of the good, and the one who is treated unjustly (ἀδικεῖσθαι) has less. In the case of the bad it is the reverse; for the lesser evil counts as a good in comparison with the greater evil; for the lesser evil is more choiceworthy (αἱρετός) than the greater, and what is choiceworthy is good, and what is more so is a greater good. This, then, is the one kind of the just."
+     "fi": "sillä se, jolle jaetaan, ja se, mitä jaetaan, eivät ole lukumäärältään yksi termi (ὅρος). Oikeudenmukainen (δίκαιον) on siis tätä, verrannollista (ἀνάλογον), epäoikeudenmukainen taas sitä, mikä poikkeaa verrannollisesta. Toinen osuus tulee siis suuremmaksi, toinen pienemmäksi, kuten itse teoissakin käy: sillä, joka tekee vääryyttä (ἀδικεῖν), on enemmän hyvää, sillä, joka kärsii vääryyttä (ἀδικεῖσθαι), vähemmän. Pahan kohdalla on päinvastoin, sillä pienempi paha luetaan hyväksi suurempaan pahaan verrattuna: pienempi paha on valittavampi (αἱρετός) kuin suurempi, valittava on hyvää, ja valittavampi on suurempi hyvä. Tämä on siis yksi oikeudenmukaisen laji.",
+     "en": "for no term (ὅρος) that is one in number comes to be both the person for whom and the thing. The just (δίκαιον), then, is this, the proportionate (ἀνάλογον); and the unjust is what is contrary to the proportionate. So the one comes to be more and the other less, as indeed happens in deeds; for the one who acts unjustly (ἀδικεῖν) has more of the good, and the one who is treated unjustly (ἀδικεῖσθαι) has less. In the case of the bad it is the reverse; for the lesser evil counts as a good in comparison with the greater evil; for the lesser evil is more choiceworthy (αἱρετός) than the greater, and what is choiceworthy is good, and what is more so is a greater good. This, then, is the one kind of the just."
     }
    ]
   },
@@ -4587,7 +4587,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
@@ -4615,7 +4615,7 @@
      "id": "1132a1",
      "viite": "EN 1132a1",
      "alku": "καὶ τὸ ἄδικον τὸ ἀντικείμενον τῷ δικαίῳ τούτῳ τὸ παρὰ τὸ ἀνάλογόν ἐστιν. τὸ δʼ ἐν τοῖς συναλλάγμασι δίκαιον ἐστὶ μὲν ἴσον τι, καὶ τὸ ἄδικον ἄνισον, ἀλλʼ οὐ κατὰ τὴν ἀναλογίαν ἐκείνην ἀλλὰ κατὰ τὴν ἀριθμητικήν.",
-     "fi": "Tälle oikeudenmukaiselle (δίκαιον) vastakkainen epäoikeudenmukainen (ἄδικον) on puolestaan se, mikä poikkeaa verrannollisesta (ἀνάλογον). Kanssakäymisen muodoissa (συνάλλαγμα) oikeudenmukainen on kyllä jotakin yhtä suurta (ἴσον) ja epäoikeudenmukainen jotakin epätasaista (ἄνισον), mutta ei tuon verrannon vaan aritmeettisen verrannon mukaan.",
+     "fi": "Tälle oikeudenmukaiselle (δίκαιον) vastakkainen epäoikeudenmukainen (ἄδικον) on puolestaan se, mikä poikkeaa verrannollisesta (ἀνάλογον). Kanssakäymisen muodoissa (συνάλλαγμα) oikeudenmukainen on kyllä jotakin yhtä suurta (ἴσος) ja epäoikeudenmukainen jotakin epätasaista (ἄνισος), mutta ei tuon verrannon vaan aritmeettisen verrannon mukaan.",
      "en": "and the unjust that is opposed to this just is what is contrary to the proportionate (ἀνάλογον). The just in transactions (συνάλλαγμα), on the other hand, is indeed something equal (ἴσος), and the unjust something unequal (ἄνισος), yet not in accordance with that proportion but in accordance with the arithmetical one."
     },
     {
@@ -4629,21 +4629,21 @@
      "id": "1132a10",
      "viite": "EN 1132a10",
      "alku": "ὥστε τὸ ἄδικον τοῦτο ἄνισον ὂν ἰσάζειν πειρᾶται ὁ δικαστής· καὶ γὰρ ὅταν ὃ μὲν πληγῇ ὃ δὲ πατάξῃ, ἢ καὶ κτείνῃ ὃ δʼ ἀποθάνῃ, διῄρηται τὸ πάθος καὶ ἡ πρᾶξις εἰς ἄνισα· ἀλλὰ πειρᾶται τῇ ζημίᾳ ἰσάζειν, ἀφαιρῶν τοῦ κέρδους.",
-     "fi": "Tuomari yrittää siis tasata tämän epäoikeudenmukaisen (ἄδικον), koska se on epätasaista (ἄνισον). Silloinkin näet, kun toinen on saanut iskun ja toinen lyönyt, tai kun toinen on tappanut ja toinen kuollut, kärsitty (πάθος) ja tehty (πρᾶξις) on jaettu epätasaisiin osiin; tuomari taas yrittää tasata ne tappiolla (ζημία): hän ottaa pois voitosta (κέρδος).",
+     "fi": "Tuomari yrittää siis tasata tämän epäoikeudenmukaisen (ἄδικον), koska se on epätasaista (ἄνισος). Silloinkin näet, kun toinen on saanut iskun ja toinen lyönyt, tai kun toinen on tappanut ja toinen kuollut, kärsitty (πάθος) ja tehty (πρᾶξις) on jaettu epätasaisiin osiin; tuomari taas yrittää tasata ne tappiolla (ζημία): hän ottaa pois voitosta (κέρδος).",
      "en": "So this unjust, being unequal (ἄνισος), is what the judge (δικαστής) tries to equalize. For also when one person is struck and the other strikes, or one kills and the other dies, what was suffered (πάθος) and the action (πρᾶξις) are divided into unequal parts; but he tries to equalize them by means of the loss (ζημία), taking away from the gain (κέρδος)."
     },
     {
      "id": "1132a15",
      "viite": "EN 1132a15",
      "alku": "λέγεται γὰρ ὡς ἁπλῶς εἰπεῖν ἐπὶ τοῖς τοιούτοις, κἂν εἰ μή τισιν οἰκεῖον ὄνομα εἴη, τὸ κέρδος, οἷον τῷ πατάξαντι, καὶ ἡ ζημία τῷ παθόντι· ἀλλʼ ὅταν γε μετρηθῇ τὸ πάθος, καλεῖται τὸ μὲν ζημία τὸ δὲ κέρδος. ὥστε τοῦ μὲν πλείονος καὶ ἐλάττονος τὸ ἴσον μέσον, τὸ δὲ κέρδος καὶ ἡ ζημία τὸ μὲν πλέον τὸ δʼ ἔλαττον ἐναντίως, τὸ μὲν τοῦ ἀγαθοῦ πλέον τοῦ κακοῦ δʼ ἔλαττον κέρδος, τὸ δʼ ἐναντίον ζημία·",
-     "fi": "Tällaisissa tapauksissa puhutaan näet, yksinkertaisesti sanoen, voitosta (κέρδος), esimerkiksi lyöjän kohdalla, ja tappiosta (ζημία) kärsineen kohdalla, vaikka nimitys ei joihinkin varsinaisesti sopisikaan; mutta ainakin silloin, kun kärsitty (πάθος) on mitattu, toista kutsutaan tappioksi ja toista voitoksi. Yhtä suuri (ἴσον) on siis suuremman ja pienemmän keskikohta (μέσον), voitto ja tappio taas ovat suurempi ja pienempi vastakkaisilla tavoilla: enemmän hyvää ja vähemmän pahaa on voittoa, päinvastainen tappiota.",
+     "fi": "Tällaisissa tapauksissa puhutaan näet, yksinkertaisesti sanoen, voitosta (κέρδος), esimerkiksi lyöjän kohdalla, ja tappiosta (ζημία) kärsineen kohdalla, vaikka nimitys ei joihinkin varsinaisesti sopisikaan; mutta ainakin silloin, kun kärsitty (πάθος) on mitattu, toista kutsutaan tappioksi ja toista voitoksi. Yhtä suuri (ἴσος) on siis suuremman ja pienemmän keskikohta (μέσον), voitto ja tappio taas ovat suurempi ja pienempi vastakkaisilla tavoilla: enemmän hyvää ja vähemmän pahaa on voittoa, päinvastainen tappiota.",
      "en": "For in such cases, to put it simply, we speak of “gain” (κέρδος), for instance for the one who struck, and of “loss” (ζημία) for the one who suffered, even if for some it would not be the proper name; but at any rate when what was suffered (πάθος) has been measured, the one is called loss and the other gain. So the equal (ἴσος) is a middle between the more and the less, whereas gain and loss are more and less in contrary ways: more of the good and less of the bad is gain, and the contrary is loss."
     },
     {
      "id": "1132a20",
      "viite": "EN 1132a20",
      "alku": "ὧν ἦν μέσον τὸ ἴσον, ὃ λέγομεν εἶναι δίκαιον· ὥστε τὸ ἐπανορθωτικὸν δίκαιον ἂν εἴη τὸ μέσον ζημίας καὶ κέρδους. διὸ καὶ ὅταν ἀμφισβητῶσιν, ἐπὶ τὸν δικαστὴν καταφεύγουσιν·",
-     "fi": "Näiden keskikohta (μέσον) oli, kuten todettiin, yhtä suuri (ἴσον), jota sanomme oikeudenmukaiseksi (δίκαιον). Korjaava (ἐπανορθωτικόν) oikeudenmukainen olisi siis tappion (ζημία) ja voiton (κέρδος) keskikohta. Siksi ihmiset riitaantuessaan turvautuvatkin tuomariin.",
+     "fi": "Näiden keskikohta (μέσον) oli, kuten todettiin, yhtä suuri (ἴσος), jota sanomme oikeudenmukaiseksi (δίκαιον). Korjaava (ἐπανορθωτικόν) oikeudenmukainen olisi siis tappion (ζημία) ja voiton (κέρδος) keskikohta. Siksi ihmiset riitaantuessaan turvautuvatkin tuomariin.",
      "en": "The middle between these was, as we saw, the equal (ἴσος), which we say is just; so the just that is rectifying (ἐπανορθωτικόν) would be the middle between loss (ζημία) and gain (κέρδος). That is also why, whenever people are in dispute, they take refuge with the judge (δικαστής);"
     },
     {
@@ -4657,7 +4657,7 @@
      "id": "1132a30",
      "viite": "EN 1132a30",
      "alku": "ὅταν δὲ δίχα διαιρεθῇ τὸ ὅλον, τότε φασὶν ἔχειν τὸ αὑτοῦ ὅταν λάβωσι τὸ ἴσον. τὸ δʼ ἴσον μέσον ἐστὶ τῆς μείζονος καὶ ἐλάττονος κατὰ τὴν ἀριθμητικὴν ἀναλογίαν.",
-     "fi": "Kun kokonaisuus on jaettu kahtia (δίχα), ihmiset sanovat, että heillä on omansa, silloin kun he ovat saaneet yhtä suuren (ἴσον) osan. Yhtä suuri taas on suuremman ja pienemmän keskikohta (μέσον) aritmeettisen verrannon (ἀναλογία) mukaan.",
+     "fi": "Kun kokonaisuus on jaettu kahtia (δίχα), ihmiset sanovat, että heillä on omansa, silloin kun he ovat saaneet yhtä suuren (ἴσος) osan. Yhtä suuri taas on suuremman ja pienemmän keskikohta (μέσον) aritmeettisen verrannon (ἀναλογία) mukaan.",
      "en": "And when the whole has been divided in two (δίχα), then people say that they have what is their own, when they have received the equal (ἴσος). The equal is a middle between the greater and the lesser in accordance with the arithmetical proportion (ἀναλογία)."
     },
     {
@@ -4692,7 +4692,7 @@
      "id": "1132b20",
      "viite": "EN 1132b20",
      "alku": "ὅταν δὲ μήτε πλέον μήτʼ ἔλαττον ἀλλʼ αὐτὰ ⟨τὰ⟩ διʼ αὐτῶν γένηται, τὰ αὑτῶν φασὶν ἔχειν καὶ οὔτε ζημιοῦσθαι οὔτε κερδαίνειν. ὥστε κέρδους τινὸς καὶ ζημίας μέσον τὸ δίκαιόν ἐστι τῶν παρὰ τὸ ἑκούσιον, τὸ ἴσον ἔχειν καὶ πρότερον καὶ ὕστερον.",
-     "fi": "Mutta kun tuloksena ei ole enempää eikä vähempää vaan täsmälleen se, mikä on tullut osapuolilta itseltään, ihmiset sanovat, että heillä on omansa ja etteivät he kärsi tappiota eivätkä saa voittoa. Oikeudenmukainen (δίκαιον) on siis eräänlaisen voiton (κέρδος) ja tappion (ζημία) keskikohta (μέσον) siinä, mikä tapahtuu vastoin vapaaehtoisuutta (ἑκούσιος): se, että kullakin on yhtä paljon (ἴσον) sekä aiemmin että myöhemmin.",
+     "fi": "Mutta kun tuloksena ei ole enempää eikä vähempää vaan täsmälleen se, mikä on tullut osapuolilta itseltään, ihmiset sanovat, että heillä on omansa ja etteivät he kärsi tappiota eivätkä saa voittoa. Oikeudenmukainen (δίκαιον) on siis eräänlaisen voiton (κέρδος) ja tappion (ζημία) keskikohta (μέσον) siinä, mikä tapahtuu vastoin vapaaehtoisuutta (ἑκούσιος): se, että kullakin on yhtä paljon (ἴσος) sekä aiemmin että myöhemmin.",
      "en": "But when the result is neither more nor less, but just the things that came from the parties themselves, people say that they have what is their own and neither lose (ζημιοῦσθαι) nor gain (κερδαίνειν). So the just is a middle between a kind of gain and a kind of loss in matters contrary to the voluntary (ἑκούσιος): having the equal (ἴσος) both before and after."
     }
    ]
@@ -4703,12 +4703,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     }
    },
@@ -4752,7 +4752,7 @@
      "id": "1133a15",
      "viite": "EN 1133a15",
      "alku": "ἐὰν οὖν πρῶτον ᾖ τὸ κατὰ τὴν ἀναλογίαν ἴσον, εἶτα τὸ ἀντιπεπονθὸς γένηται, ἔσται τὸ λεγόμενον. εἰ δὲ μή, οὐκ ἴσον, οὐδὲ συμμένει· οὐθὲν γὰρ κωλύει κρεῖττον εἶναι τὸ θατέρου ἔργον ἢ τὸ θατέρου· δεῖ οὖν ταῦτα ἰσασθῆναι. ἔστι δὲ τοῦτο καὶ ἐπὶ τῶν ἄλλων τεχνῶν· ἀνῃροῦντο γὰρ ἄν, εἰ μὴ ⟨ὃ⟩ ἐποίει τὸ ποιοῦν καὶ ὅσον καὶ οἷον, καὶ τὸ πάσχον ἔπασχε τοῦτο καὶ τοσοῦτον καὶ τοιοῦτον.",
-     "fi": "Jos ensin vallitsee verrannon (ἀναλογία) mukainen yhtäsuuruus (ἴσον) ja sitten toteutuu vastavuoroisuus (ἀντιπεπονθός), tuloksena on se, mistä on puhe. Muussa tapauksessa ei ole yhtäsuuruutta eikä yhteys pysy koossa. Mikään ei näet estä toisen tuotosta (ἔργον) olemasta parempi kuin toisen; ne on siis saatettava yhtä suuriksi. Näin on muissakin taidoissa (τέχνη): ne näet häviäisivät, ellei vaikutuksen kohde ottaisi vastaan juuri sitä, mitä vaikuttava osapuoli tekee, juuri sen verran ja juuri sellaisena kuin tämä sen tekee.",
+     "fi": "Jos ensin vallitsee verrannon (ἀναλογία) mukainen yhtäsuuruus (ἴσος) ja sitten toteutuu vastavuoroisuus (ἀντιπεπονθός), tuloksena on se, mistä on puhe. Muussa tapauksessa ei ole yhtäsuuruutta eikä yhteys pysy koossa. Mikään ei näet estä toisen tuotosta (ἔργον) olemasta parempi kuin toisen; ne on siis saatettava yhtä suuriksi. Näin on muissakin taidoissa (τέχνη): ne näet häviäisivät, ellei vaikutuksen kohde ottaisi vastaan juuri sitä, mitä vaikuttava osapuoli tekee, juuri sen verran ja juuri sellaisena kuin tämä sen tekee.",
      "en": "If, then, there is first what is equal (ἴσος) in proportion (ἀναλογία), and then reciprocity (ἀντιπεπονθός) comes about, the result will be what we are speaking of. If not, it is not equal, nor does it hold together; for nothing prevents the product (ἔργον) of the one from being superior to that of the other; so these must be equalized. This holds for the other arts (τέχνη) as well; for they would be done away with, if the passive part did not undergo the very thing that the active part produces, in the same quantity and of the same quality."
     },
     {
@@ -4760,13 +4760,13 @@
      "viite": "EN 1133a20",
      "alku": "οὐ γὰρ ἐκ δύο ἰατρῶν γίνεται κοινωνία, ἀλλʼ ἐξ ἰατροῦ καὶ γεωργοῦ, καὶ ὅλως ἑτέρων καὶ οὐκ ἴσων· ἀλλὰ τούτους δεῖ ἰσασθῆναι. διὸ πάντα συμβλητὰ δεῖ πως εἶναι, ὧν ἐστὶν ἀλλαγή. ἐφʼ ὃ τὸ νόμισμʼ ἐλήλυθε, καὶ γίνεταί πως μέσον·",
      "fi": "Yhteisö (κοινωνία) ei näet synny kahdesta lääkäristä vaan lääkäristä ja maanviljelijästä, ja yleensä erilaisista ihmisistä, jotka eivät ole yhdenvertaisia (ἴσος); heidät on kuitenkin saatettava yhdenvertaisiksi. Siksi kaiken, mitä vaihdetaan (ἀλλαγή), on oltava jollakin tavoin vertailtavissa (συμβλητός). Tätä varten on tullut raha (νόμισμα), ja siitä tulee tavallaan keskikohta (μέσον):",
-     "en": "For it is not out of two doctors that a community (κοινωνία) arises, but out of a doctor and a farmer, and in general out of people who are different and not equal (ἴσος); but these must be equalized. That is why all things of which there is exchange (ἀλλαγή) must be in some way comparable (συμβλητός). It is for this that currency (νόμισμα) has come in, and it becomes in a way a middle (μέσον);"
+     "en": "For it is not out of two physicians that a community (κοινωνία) arises, but out of a physician and a farmer, and in general out of people who are different and not equal (ἴσος); but these must be equalized. That is why all things of which there is exchange (ἀλλαγή) must be in some way comparable (συμβλητός). It is for this that currency (νόμισμα) has come in, and it becomes in a way a middle (μέσον);"
     },
     {
      "id": "1133a25",
      "viite": "EN 1133a25",
      "alku": "πάντα γὰρ μετρεῖ, ὥστε καὶ τὴν ὑπεροχὴν καὶ τὴν ἔλλειψιν, πόσα ἄττα δὴ ὑποδήματʼ ἴσον οἰκίᾳ ἢ τροφῇ. δεῖ τοίνυν ὅπερ οἰκοδόμος πρὸς σκυτοτόμον, τοσαδὶ ὑποδήματα πρὸς οἰκίαν ἢ τροφήν. εἰ γὰρ μὴ τοῦτο, οὐκ ἔσται ἀλλαγὴ οὐδὲ κοινωνία. τοῦτο δʼ, εἰ μὴ ἴσα εἴη πως, οὐκ ἔσται.",
-     "fi": "se näet mittaa kaiken, siis myös enemmyyden (ὑπεροχή) ja vajauksen (ἔλλειψις): sen, kuinka monta kenkää on yhtä paljon (ἴσον) kuin talo tai ruoka. Niin kuin rakentaja on suhteessa suutariin, niin on siis tietyn kenkämäärän oltava suhteessa taloon tai ruokaan. Ellei näin ole, ei ole vaihtoa (ἀλλαγή) eikä yhteisöä (κοινωνία). Näin taas ei voi olla, elleivät ne ole jollakin tavoin yhtä suuria.",
+     "fi": "se näet mittaa kaiken, siis myös enemmyyden (ὑπεροχή) ja vajauksen (ἔλλειψις): sen, kuinka monta kenkää on yhtä paljon (ἴσος) kuin talo tai ruoka. Niin kuin rakentaja on suhteessa suutariin, niin on siis tietyn kenkämäärän oltava suhteessa taloon tai ruokaan. Ellei näin ole, ei ole vaihtoa (ἀλλαγή) eikä yhteisöä (κοινωνία). Näin taas ei voi olla, elleivät ne ole jollakin tavoin yhtä suuria.",
      "en": "for it measures all things, and so also the surplus (ὑπεροχή) and the deficiency (ἔλλειψις): how many shoes, say, are equal (ἴσος) to a house or to food. So as builder is to shoemaker, just so many shoes must be to a house or to food. For if this is not so, there will be no exchange (ἀλλαγή) and no community (κοινωνία). And this will not be so, unless the things are in some way equal."
     },
     {
@@ -4801,7 +4801,7 @@
      "id": "1133b15",
      "viite": "EN 1133b15",
      "alku": "ὑπὲρ δὲ τῆς μελλούσης ἀλλαγῆς, εἰ νῦν μηδὲν δεῖται, ὅτι ἔσται ἂν δεηθῇ, τὸ νόμισμα οἷον ἐγγυητής ἐσθʼ ἡμῖν· δεῖ γὰρ τοῦτο φέροντι εἶναι λαβεῖν. πάσχει μὲν οὖν καὶ τοῦτο τὸ αὐτό· οὐ γὰρ ἀεὶ ἴσον δύναται· ὅμως δὲ βούλεται μένειν μᾶλλον. διὸ δεῖ πάντα τετιμῆσθαι·",
-     "fi": "Jos nyt ei tarvita mitään, raha (νόμισμα) on meille tulevaa vaihtoa (ἀλλαγή) varten ikään kuin takaaja (ἐγγυητής) siitä, että vaihto toteutuu, jos tarve tulee, sillä sen, joka tuo rahaa, on voitava saada vastinetta. Rahallekin tosin käy samoin: sen arvo ei ole aina yhtä suuri (ἴσον). Silti se pyrkii pysymään vakaampana. Siksi kaikella on oltava määrätty hinta,",
+     "fi": "Jos nyt ei tarvita mitään, raha (νόμισμα) on meille tulevaa vaihtoa (ἀλλαγή) varten ikään kuin takaaja (ἐγγυητής) siitä, että vaihto toteutuu, jos tarve tulee, sillä sen, joka tuo rahaa, on voitava saada vastinetta. Rahallekin tosin käy samoin: sen arvo ei ole aina yhtä suuri (ἴσος). Silti se pyrkii pysymään vakaampana. Siksi kaikella on oltava määrätty hinta,",
      "en": "And for the sake of future exchange (ἀλλαγή), if one needs nothing now, currency (νόμισμα) is for us, as it were, a guarantor (ἐγγυητής) that it will take place if a need arises; for one who brings this must be able to receive. Now this too undergoes the same thing, for it does not always have equal power; but still, it tends more to stay as it is. That is why all things must have a price set on them;"
     },
     {
@@ -4815,21 +4815,21 @@
      "id": "1133b25",
      "viite": "EN 1133b25",
      "alku": "ἓν δή τι δεῖ εἶναι, τοῦτο δʼ ἐξ ὑποθέσεως· διὸ νόμισμα καλεῖται· τοῦτο γὰρ πάντα ποιεῖ σύμμετρα· μετρεῖται γὰρ πάντα νομίσματι. οἰκία α, μναῖ δέκα β, κλίνη γ. τὸ α τοῦ β ἥμισυ, εἰ πέντε μνῶν ἀξία ἡ οἰκία, ἢ ἴσον· ἡ δὲ κλίνη δέκατον μέρος, τὸ γ τοῦ β·",
-     "fi": "On siis oltava jokin yksi asia, ja se perustuu olettamukseen (ὑπόθεσις); siksi sitä kutsutaan rahaksi (νόμισμα). Se näet tekee kaikesta yhteismitallista (σύμμετρος), sillä kaikki mitataan rahalla. Olkoon A talo, B kymmenen minaa ja C vuode. A on puolet B:stä, jos talo on viiden minan arvoinen tai yhtä suuri (ἴσον) kuin ne; vuode, C, taas on kymmenesosa B:stä.",
+     "fi": "On siis oltava jokin yksi asia, ja se perustuu olettamukseen (ὑπόθεσις); siksi sitä kutsutaan rahaksi (νόμισμα). Se näet tekee kaikesta yhteismitallista (σύμμετρος), sillä kaikki mitataan rahalla. Olkoon A talo, B kymmenen minaa ja C vuode. A on puolet B:stä, jos talo on viiden minan arvoinen tai yhtä suuri (ἴσος) kuin ne; vuode, C, taas on kymmenesosa B:stä.",
      "en": "There must, then, be some one thing, and this by hypothesis (ὑπόθεσις); that is why it is called currency (νόμισμα), for this makes all things commensurable (σύμμετρος), since all things are measured by currency. Let A be a house, B ten minas, C a bed. A is half of B, if the house is worth (ἄξιος) five minas, or equal to them; and the bed, C, is a tenth part of B."
     },
     {
      "id": "1133b30",
      "viite": "EN 1133b30",
      "alku": "δῆλον τοίνυν πόσαι κλῖναι ἴσον οἰκίᾳ, ὅτι πέντε. ὅτι δʼ οὕτως ἡ ἀλλαγὴ ἦν πρὶν τὸ νόμισμα εἶναι, δῆλον· διαφέρει γὰρ οὐδὲν ἢ κλῖναι πέντε ἀντὶ οἰκίας, ἢ ὅσου αἱ πέντε κλῖναι. ¶ τί μὲν οὖν τὸ ἄδικον καὶ τί τὸ δίκαιόν ἐστιν, εἴρηται. διωρισμένων δὲ τούτων δῆλον ὅτι ἡ δικαιοπραγία μέσον ἐστὶ τοῦ ἀδικεῖν καὶ ἀδικεῖσθαι·",
-     "fi": "On siis selvää, kuinka monta vuodetta on yhtä paljon (ἴσον) kuin talo: viisi. Selvää on myös, että vaihto (ἀλλαγή) tapahtui näin ennen kuin rahaa oli, sillä ei ole mitään eroa, annetaanko talosta viisi vuodetta vai se, minkä arvoisia viisi vuodetta ovat. On siis sanottu, mitä epäoikeudenmukainen (ἄδικον) ja oikeudenmukainen (δίκαιον) ovat. Kun nämä on määritetty, on selvää, että oikeudenmukaisesti toimiminen (δικαιοπραγία) on vääryyden tekemisen (ἀδικεῖν) ja vääryyden kärsimisen keskikohta:",
+     "fi": "On siis selvää, kuinka monta vuodetta on yhtä paljon (ἴσος) kuin talo: viisi. Selvää on myös, että vaihto (ἀλλαγή) tapahtui näin ennen kuin rahaa oli, sillä ei ole mitään eroa, annetaanko talosta viisi vuodetta vai se, minkä arvoisia viisi vuodetta ovat. On siis sanottu, mitä epäoikeudenmukainen (ἄδικον) ja oikeudenmukainen (δίκαιον) ovat. Kun nämä on määritetty, on selvää, että oikeudenmukaisesti toimiminen (δικαιοπραγία) on vääryyden tekemisen (ἀδικεῖν) ja vääryyden kärsimisen keskikohta:",
      "en": "It is clear, then, how many beds are equal (ἴσος) to a house: five. And that exchange (ἀλλαγή) took place in this way before there was currency (νόμισμα) is clear; for it makes no difference whether it is five beds for a house, or as much as the five beds are worth. What the unjust is and what the just is, then, has been said. Now that these have been determined, it is clear that acting justly (δικαιοπραγία) is intermediate between acting unjustly (ἀδικεῖν) and being treated unjustly (ἀδικεῖσθαι);"
     },
     {
      "id": "1134a1",
      "viite": "EN 1134a1–1134a5",
      "alku": "τὸ μὲν γὰρ πλέον ἔχειν τὸ δʼ ἔλαττόν ἐστιν. ἡ δὲ δικαιοσύνη μεσότης τίς ἐστιν, οὐ τὸν αὐτὸν δὲ τρόπον ταῖς ἄλλαις ἀρεταῖς, ἀλλʼ ὅτι μέσου ἐστίν· ἡ δʼ ἀδικία τῶν ἄκρων. καὶ ἡ μὲν δικαιοσύνη ἐστὶ καθʼ ἣν ὁ δίκαιος λέγεται πρακτικὸς κατὰ προαίρεσιν τοῦ δικαίου, καὶ διανεμητικὸς καὶ αὑτῷ πρὸς ἄλλον καὶ ἑτέρῳ πρὸς ἕτερον οὐχ οὕτως ὥστε τοῦ μὲν αἱρετοῦ πλέον αὑτῷ ἔλαττον δὲ τῷ πλησίον, τοῦ βλαβεροῦ δʼ ἀνάπαλιν, ἀλλὰ τοῦ ἴσου τοῦ κατʼ ἀναλογίαν, ὁμοίως δὲ καὶ ἄλλῳ πρὸς ἄλλον.",
-     "fi": "edellinen on enemmän saamista, jälkimmäinen vähemmän saamista. Oikeudenmukaisuus (δικαιοσύνη) on eräänlainen keskiväli (μεσότης), mutta ei samalla tavoin kuin muut hyveet, vaan siksi, että se tähtää keskikohtaan (μέσον); epäoikeudenmukaisuus taas tähtää ääripäihin (ἄκρον). Oikeudenmukaisuus on se, jonka nojalla oikeudenmukaisen ihmisen sanotaan kykenevän tekemään valintansa (προαίρεσις) mukaan sitä, mikä on oikeudenmukaista, ja jakamaan sekä itsensä ja toisen että kahden muun välillä: ei niin, että hän antaisi valitsemisen arvoista itselleen enemmän ja lähimmäiselleen vähemmän ja haitallista päinvastoin, vaan niin, että hän antaa verrannon mukaan yhtä suuren (ἴσον) osan, ja samoin silloin, kun hän jakaa kahden muun välillä.",
+     "fi": "edellinen on enemmän saamista, jälkimmäinen vähemmän saamista. Oikeudenmukaisuus (δικαιοσύνη) on eräänlainen keskiväli (μεσότης), mutta ei samalla tavoin kuin muut hyveet, vaan siksi, että se tähtää keskikohtaan (μέσον); epäoikeudenmukaisuus taas tähtää ääripäihin (ἄκρον). Oikeudenmukaisuus on se, jonka nojalla oikeudenmukaisen ihmisen sanotaan kykenevän tekemään valintansa (προαίρεσις) mukaan sitä, mikä on oikeudenmukaista, ja jakamaan sekä itsensä ja toisen että kahden muun välillä: ei niin, että hän antaisi valittavaa itselleen enemmän ja lähimmäiselleen vähemmän ja haitallista päinvastoin, vaan niin, että hän antaa verrannon mukaan yhtä suuren (ἴσος) osan, ja samoin silloin, kun hän jakaa kahden muun välillä.",
      "en": "for the one is to have more, the other to have less. Justice (δικαιοσύνη) is a kind of mean (μεσότης), though not in the same way as the other virtues, but because it aims at the intermediate (μέσον), while injustice aims at the extremes (ἄκρον). And justice is that in accordance with which the just person is said to be capable of doing what is just in accordance with choice (προαίρεσις), and of distributing, both to himself in relation to another and to one person in relation to another, not in such a way as to give more of what is choiceworthy to himself and less to his neighbour, and of what is harmful the reverse, but so as to give what is equal (ἴσος) in proportion, and likewise also to another in relation to another."
     },
     {
@@ -4854,12 +4854,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     }
    },
@@ -4876,7 +4876,7 @@
      "viite": "EN 1134a25",
      "alku": "ἀδικεῖ μὲν οὖν, ἄδικος δʼ οὐκ ἔστιν, οἷον οὐ κλέπτης, ἔκλεψε δέ, οὐδὲ μοιχός, ἐμοίχευσε δέ· ὁμοίως δὲ καὶ ἐπὶ τῶν ἄλλων. πῶς μὲν οὖν ἔχει τὸ ἀντιπεπονθὸς πρὸς τὸ δίκαιον, εἴρηται πρότερον· δεῖ δὲ μὴ λανθάνειν ὅτι τὸ ζητούμενόν ἐστι καὶ τὸ ἁπλῶς δίκαιον καὶ τὸ πολιτικὸν δίκαιον.",
      "fi": "Hän tekee kyllä vääryyttä (ἀδικεῖν) mutta ei ole epäoikeudenmukainen (ἄδικος): hän ei esimerkiksi ole varas, vaikka varasti, eikä avionrikkoja, vaikka teki aviorikoksen, ja samoin muissa tapauksissa. Aiemmin on sanottu, missä suhteessa vastavuoroisuus (ἀντιπεπονθός) on oikeudenmukaiseen. Ei kuitenkaan saa jäädä huomaamatta, että etsimämme on sekä sinänsä (ἁπλῶς) oikeudenmukainen että valtiollinen (πολιτικόν) oikeudenmukainen.",
-     "en": "He acts unjustly (ἀδικεῖν), then, but is not unjust (ἄδικος): for instance, he is not a thief, yet he stole, nor an adulterer, yet he committed adultery; and likewise in the other cases. Now how reciprocity (ἀντιπεπονθός) stands to the just has been said before; but we must not overlook that what we are seeking is both the just without qualification (ἁπλῶς) and the politically just (πολιτικός)."
+     "en": "He acts unjustly (ἀδικεῖν), then, but is not unjust (ἄδικος): for instance, he is not a thief, yet he stole, nor an adulterer, yet he committed adultery; and likewise in the other cases. Now how reciprocity (ἀντιπεπονθός) stands to the just has been said before; but we must not overlook that what we are seeking is both the just without qualification (ἁπλῶς) and the politically just (πολιτικόν)."
     },
     {
      "id": "1134a30",
@@ -4896,8 +4896,8 @@
      "id": "1134b5",
      "viite": "EN 1134b5",
      "alku": "ἔστι δʼ ὁ ἄρχων φύλαξ τοῦ δικαίου, εἰ δὲ τοῦ δικαίου, καὶ τοῦ ἴσου. ἐπεὶ δʼ οὐθὲν αὐτῷ πλέον εἶναι δοκεῖ, εἴπερ δίκαιος (οὐ γὰρ νέμει πλέον τοῦ ἁπλῶς ἀγαθοῦ αὑτῷ, εἰ μὴ πρὸς αὐτὸν ἀνάλογόν ἐστιν· διὸ ἑτέρῳ πονεῖ·",
-     "fi": "Hallitsija on oikeudenmukaisen (δίκαιον) vartija, ja jos oikeudenmukaisen, niin myös tasapuolisen (ἴσον). Koska hänellä ei katsota olevan mitään enempää kuin muilla, jos hän kerran on oikeudenmukainen (hän ei näet jaa itselleen enempää sitä, mikä on sinänsä (ἁπλῶς) hyvää, ellei se ole verrannollista (ἀνάλογον) häneen nähden; siksi hän näkee vaivaa toisen vuoksi,",
-     "en": "The ruler (ἄρχων) is a guardian (φύλαξ) of the just, and if of the just, also of the equal (ἴσος). And since he is thought to have nothing more, if he is just (for he does not assign to himself more of what is good without qualification, unless it is proportionate to him; that is why he toils for another,"
+     "fi": "Hallitsija on oikeudenmukaisen (δίκαιον) vartija, ja jos oikeudenmukaisen, niin myös tasapuolisen (ἴσος). Koska hänellä ei katsota olevan mitään enempää kuin muilla, jos hän kerran on oikeudenmukainen (hän ei näet jaa itselleen enempää sitä, mikä on sinänsä (ἁπλῶς) hyvää, ellei se ole verrannollista (ἀνάλογον) häneen nähden; siksi hän näkee vaivaa toisen vuoksi,",
+     "en": "The ruler (ἄρχων) is a guardian (φύλαξ) of the just, and if of the just, also of the fair (ἴσος). And since he is thought to have nothing more, if he is just (for he does not assign to himself more of what is good without qualification, unless it is proportionate to him; that is why he toils for another,"
     },
     {
      "id": "1134b10",
@@ -4911,7 +4911,7 @@
      "viite": "EN 1134b15",
      "alku": "διὸ οὐκ ἔστιν ἀδικία πρὸς αὑτόν· οὐδʼ ἄρα ἄδικον οὐδὲ δίκαιον τὸ πολιτικόν· κατὰ νόμον γὰρ ἦν, καὶ ἐν οἷς ἐπεφύκει εἶναι νόμος, οὗτοι δʼ ἦσαν οἷς ὑπάρχει ἰσότης τοῦ ἄρχειν καὶ ἄρχεσθαι. διὸ μᾶλλον πρὸς γυναῖκά ἐστι δίκαιον ἢ πρὸς τέκνα καὶ κτήματα· τοῦτο γάρ ἐστι τὸ οἰκονομικὸν δίκαιον· ἕτερον δὲ καὶ τοῦτο τοῦ πολιτικοῦ.",
      "fi": "siksi itseä kohtaan ei ole epäoikeudenmukaisuutta (ἀδικία) eikä siis myöskään valtiollista (πολιτικόν) epäoikeudenmukaista tai oikeudenmukaista, sillä se oli, kuten todettiin, lain (νόμος) mukaista ja kuului niille, joilla luonnostaan on laki, ja nämä olivat ne, joilla on yhdenvertaisuus (ἰσότης) hallitsemisessa ja hallittavana olemisessa. Siksi oikeudenmukaista on pikemminkin suhteessa vaimoon kuin suhteessa lapsiin ja omaisuuteen: se on kotitalouden (οἰκονομικόν) oikeudenmukainen, mutta sekin on eri asia kuin valtiollinen.",
-     "en": "That is why there is no injustice (ἀδικία) towards oneself, nor, then, anything politically (πολιτικός) unjust or just; for this was, as we saw, in accordance with law (νόμος), and among those for whom it is natural that there be law, and these were people who have equality (ἰσότης) in ruling and being ruled. That is why there is something just in relation to a wife more than in relation to children and possessions; for this is the just of the household (οἰκονομικόν); but this too is different from the politically just."
+     "en": "That is why there is no injustice (ἀδικία) towards oneself, nor, then, anything politically (πολιτικόν) unjust or just; for this was, as we saw, in accordance with law (νόμος), and among those for whom it is natural that there be law, and these were people who have equality (ἰσότης) in ruling and being ruled. That is why there is something just in relation to a wife more than in relation to children and possessions; for this is the just of the household (οἰκονομικόν); but this too is different from the politically just."
     }
    ]
   },
@@ -4926,7 +4926,7 @@
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 2,
+     "versio": 3,
      "tila": "tarkistettu"
     }
    },
@@ -4936,7 +4936,7 @@
      "viite": "EN 1134b20",
      "alku": "τοῦ δὲ πολιτικοῦ δικαίου τὸ μὲν φυσικόν ἐστι τὸ δὲ νομικόν, φυσικὸν μὲν τὸ πανταχοῦ τὴν αὐτὴν ἔχον δύναμιν, καὶ οὐ τῷ δοκεῖν ἢ μή, νομικὸν δὲ ὃ ἐξ ἀρχῆς μὲν οὐδὲν διαφέρει οὕτως ἢ ἄλλως, ὅταν δὲ θῶνται, διαφέρει, οἷον τὸ μνᾶς λυτροῦσθαι, ἢ τὸ αἶγα θύειν ἀλλὰ μὴ δύο πρόβατα, ἔτι ὅσα ἐπὶ τῶν καθʼ ἕκαστα νομοθετοῦσιν, οἷον τὸ θύειν Βρασίδᾳ, καὶ τὰ ψηφισματώδη.",
      "fi": "Valtiollisesta (πολιτικόν) oikeudenmukaisesta toinen osa on luonnollista (φυσικόν), toinen lakiin perustuvaa (νομικόν). Luonnollista on se, millä on kaikkialla sama voima (δύναμις) ja mikä ei riipu siitä, katsotaanko niin vai ei. Lakiin perustuvaa on se, minkä kohdalla ei alun perin ole merkitystä, onko asia näin vai toisin, mutta kun siitä on säädetty, sillä on merkitystä, esimerkiksi että lunnaat ovat yhden minan tai että uhrataan vuohi eikä kahta lammasta, ja lisäksi kaikki, mitä säädetään yksittäisistä tapauksista, esimerkiksi uhraaminen Brasidaalle, sekä päätösten (ψηφισματώδης) luonteiset määräykset.",
-     "en": "Of the politically just (πολιτικός), one part is natural (φυσικός), the other legal (νομικός). Natural is that which has the same power (δύναμις) everywhere, and not by its seeming so or not; legal is that which at the beginning makes no difference whether it is this way or another, but when people have laid it down, does make a difference, for instance that a ransom be one mina, or that a goat be sacrificed and not two sheep; further, all that people legislate for particular cases, for instance the sacrifice to Brasidas, and what has the character of a decree (ψηφισματώδης)."
+     "en": "Of the politically just (πολιτικόν), one part is natural (φυσικόν), the other legal (νομικόν). Natural is that which has the same power (δύναμις) everywhere, and not by its seeming so or not; legal is that which at the beginning makes no difference whether it is this way or another, but when people have laid it down, does make a difference, for instance that a ransom be one mina, or that a goat be sacrificed and not two sheep; further, all that people legislate for particular cases, for instance the sacrifice to Brasidas, and what has the character of a decree (ψηφισματώδης)."
     },
     {
      "id": "1134b25",
@@ -4957,7 +4957,7 @@
      "viite": "EN 1134b35",
      "alku": "ποῖον δὲ φύσει τῶν ἐνδεχομένων καὶ ἄλλως ἔχειν, καὶ ποῖον οὒ ἀλλὰ νομικὸν καὶ συνθήκῃ, εἴπερ ἄμφω κινητὰ ὁμοίως, δῆλον. καὶ ἐπὶ τῶν ἄλλων ὁ αὐτὸς ἁρμόσει διορισμός· φύσει γὰρ ἡ δεξιὰ κρείττων, καίτοι ἐνδέχεται πάντας ἀμφιδεξίους γενέσθαι.",
      "fi": "On selvää, millaiset niistä asioista, jotka voivat olla toisinkin, ovat luonnostaan (φύσις) ja millaiset eivät ole vaan perustuvat lakiin (νομικόν) ja sopimukseen (συνθήκη), jos kerran molemmat ovat samalla tavoin muuttuvia (κινητός). Sama erottelu sopii muihinkin tapauksiin: oikea käsi on luonnostaan vahvempi, vaikka on mahdollista, että kaikista tulee molempikätisiä.",
-     "en": "It is clear what sort of thing, among those that can also be otherwise, is by nature (φύσις), and what sort is not, but is legal (νομικός) and by agreement (συνθήκη), if indeed both alike are changeable (κινητός). The same distinction will also fit the other cases: for by nature the right hand is stronger, and yet it is possible for everyone to become ambidextrous."
+     "en": "It is clear what sort of thing, among those that can also be otherwise, is by nature (φύσις), and what sort is not, but is legal (νομικόν) and by agreement (συνθήκη), if indeed both alike are changeable (κινητός). The same distinction will also fit the other cases: for by nature the right hand is stronger, and yet it is possible for everyone to become ambidextrous."
     },
     {
      "id": "1135a1",
@@ -4971,7 +4971,7 @@
      "viite": "EN 1135a5",
      "alku": "ὁμοίως δὲ καὶ τὰ μὴ φυσικὰ ἀλλʼ ἀνθρώπινα δίκαια οὐ ταὐτὰ πανταχοῦ, ἐπεὶ οὐδʼ αἱ πολιτεῖαι, ἀλλὰ μία μόνον πανταχοῦ κατὰ φύσιν ἡ ἀρίστη. τῶν δὲ δικαίων καὶ νομίμων ἕκαστον ὡς τὰ καθόλου πρὸς τὰ καθʼ ἕκαστα ἔχει·",
      "fi": "Samoin se oikeudenmukainen (δίκαιον), mikä ei ole luonnollista (φυσικόν) vaan inhimillistä, ei ole kaikkialla samaa, koska valtiomuodotkaan (πολιτεία) eivät ole samoja, vaan ainoastaan yksi on kaikkialla luonnon mukaan paras. Jokainen oikeudenmukainen ja laillinen (νόμιμον) asia on samassa asemassa kuin yleinen (καθόλου) suhteessa yksittäisiin:",
-     "en": "Likewise, the just things that are not natural (φυσικός) but human are not the same everywhere, since constitutions (πολιτεία) are not either, but one only is everywhere the best in accordance with nature (φύσις). Each of the just and lawful things (νόμιμος) stands as universals (καθόλου) stand to particulars (καθ’ ἕκαστα);"
+     "en": "Likewise, the just things that are not natural (φυσικόν) but human are not the same everywhere, since constitutions (πολιτεία) are not either, but one only is everywhere the best in accordance with nature (φύσις). Each of the just and lawful things (νόμιμον) stands as universals (καθόλου) stand to particulars (τὰ καθ᾽ ἕκαστα);"
     },
     {
      "id": "1135a10",
@@ -4995,7 +4995,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
@@ -5016,7 +5016,7 @@
      "id": "1135a25",
      "viite": "EN 1135a25",
      "alku": "ὅταν γὰρ ἑκούσιον ᾖ, ψέγεται, ἅμα δὲ καὶ ἀδίκημα τότʼ ἐστίν· ὥστʼ ἔσται τι ἄδικον μὲν ἀδίκημα δʼ οὔπω, ἂν μὴ τὸ ἑκούσιον προσῇ. λέγω δʼ ἑκούσιον μέν, ὥσπερ καὶ πρότερον εἴρηται, ὃ ἄν τις τῶν ἐφʼ αὑτῷ ὄντων εἰδὼς καὶ μὴ ἀγνοῶν πράττῃ μήτε ὃν μήτε ᾧ μήτε οὗ ⟨ἕνεκα⟩, οἷον τίνα τύπτει καὶ τίνι καὶ τίνος ἕνεκα, κἀκείνων ἕκαστον μὴ κατὰ συμβεβηκὸς μηδὲ βίᾳ (ὥσπερ εἴ τις λαβὼν τὴν χεῖρα αὐτοῦ τύπτοι ἕτερον, οὐχ ἑκών·",
-     "fi": "kun se näet on vapaaehtoinen (ἑκούσιος), sitä moititaan, ja samalla se on silloin myös vääryys (ἀδίκημα). Jokin voi siis olla epäoikeudenmukaista (ἄδικος) olematta vielä vääryys, jos siitä puuttuu vapaaehtoisuus. Vapaaehtoisella tarkoitan, kuten aiemminkin on sanottu, sitä, minkä ihminen tekee niistä asioista, jotka ovat hänen omassa vallassaan, kun hän toimii tietäen eikä ole tietämätön (ἀγνοεῖν) siitä, kehen teko kohdistuu, millä se tehdään ja minkä vuoksi, esimerkiksi ketä hän lyö, millä ja minkä vuoksi, niin ettei mikään näistä toteudu satunnaisessa mielessä (κατὰ συμβεβηκός) eikä pakosta (βία) (jos esimerkiksi joku tarttuisi hänen käteensä ja löisi sillä toista, hän ei toimisi vapaaehtoisesti,",
+     "fi": "kun se näet on vapaaehtoinen (ἑκούσιος), sitä moititaan, ja samalla se on silloin myös vääryys (ἀδίκημα). Jokin voi siis olla epäoikeudenmukaista (ἄδικον) olematta vielä vääryys, jos siitä puuttuu vapaaehtoisuus. Vapaaehtoisella tarkoitan, kuten aiemminkin on sanottu, sitä, minkä ihminen tekee niistä asioista, jotka ovat hänen omassa vallassaan, kun hän toimii tietäen eikä ole tietämätön (ἀγνοεῖν) siitä, kehen teko kohdistuu, millä se tehdään ja minkä vuoksi, esimerkiksi ketä hän lyö, millä ja minkä vuoksi, niin ettei mikään näistä toteudu satunnaisessa mielessä (κατὰ συμβεβηκός) eikä pakosta (βία) (jos esimerkiksi joku tarttuisi hänen käteensä ja löisi sillä toista, hän ei toimisi vapaaehtoisesti,",
      "en": "for when it is voluntary (ἑκούσιος), it is blamed, and at the same time it is then also an unjust act (ἀδίκημα); so that there will be something that is unjust (ἄδικον) but not yet an unjust act, if the voluntary is not also present. By voluntary I mean, as has also been said before, whatever a person does, among the things that are up to him, knowingly and not in ignorance (ἀγνοεῖν) of whom, or with what, or for the sake of what he does it, for instance whom he is striking, and with what, and for the sake of what, and each of these not incidentally (κατὰ συμβεβηκός) nor by force (βία) (as if someone were to take his hand and strike another with it: he himself would not be acting voluntarily;"
     },
     {
@@ -5037,7 +5037,7 @@
      "id": "1135b5",
      "viite": "EN 1135b5",
      "alku": "ἔστι δʼ ὁμοίως ἐπὶ τῶν ἀδίκων καὶ τῶν δικαίων καὶ τὸ κατὰ συμβεβηκός· καὶ γὰρ ἂν τὴν παρακαταθήκην ἀποδοίη τις ἄκων καὶ διὰ φόβον, ὃν οὔτε δίκαια πράττειν οὔτε δικαιοπραγεῖν φατέον ἀλλʼ ἢ κατὰ συμβεβηκός.",
-     "fi": "Samoin epäoikeudenmukaisissa ja oikeudenmukaisissa (δίκαιος) asioissa on myös sitä, mikä on sellaista satunnaisessa mielessä (κατὰ συμβεβηκός). Joku voi näet palauttaa talletuksen vastentahtoisesti (ἄκων) ja pelosta, eikä hänestä pidä sanoa, että hän tekee sitä, mikä on oikeudenmukaista, eikä että hän toimii oikeudenmukaisesti (δικαιοπραγεῖν), muuten kuin satunnaisessa mielessä.",
+     "fi": "Samoin epäoikeudenmukaisissa ja oikeudenmukaisissa (δίκαιον) asioissa on myös sitä, mikä on sellaista satunnaisessa mielessä (κατὰ συμβεβηκός). Joku voi näet palauttaa talletuksen vastentahtoisesti (ἄκων) ja pelosta, eikä hänestä pidä sanoa, että hän tekee sitä, mikä on oikeudenmukaista, eikä että hän toimii oikeudenmukaisesti (δικαιοπραγεῖν), muuten kuin satunnaisessa mielessä.",
      "en": "With unjust things and just things alike there is also the incidental (κατὰ συμβεβηκός); for someone might return a deposit (παρακαταθήκη) involuntarily (ἄκων) and through fear, and of him it must not be said either that he does just things or that he acts justly (δικαιοπραγεῖν), except incidentally."
     },
     {
@@ -5072,21 +5072,21 @@
      "id": "1135b30",
      "viite": "EN 1135b30",
      "alku": "διὸ καλῶς τὰ ἐκ θυμοῦ οὐκ ἐκ προνοίας κρίνεται· οὐ γὰρ ἄρχει ὁ θυμῷ ποιῶν, ἀλλʼ ὁ ὀργίσας. ἔτι δὲ οὐδὲ περὶ τοῦ γενέσθαι ἢ μὴ ἀμφισβητεῖται, ἀλλὰ περὶ τοῦ δικαίου· ἐπὶ φαινομένῃ γὰρ ἀδικίᾳ ἡ ὀργή ἐστιν. οὐ γὰρ ὥσπερ ἐν τοῖς συναλλάγμασι περὶ τοῦ γενέσθαι ἀμφισβητοῦσιν, ὧν ἀνάγκη τὸν ἕτερον εἶναι μοχθηρόν, ἂν μὴ διὰ λήθην αὐτὸ δρῶσιν·",
-     "fi": "Siksi on oikein, ettei kiivaudesta (θυμός) tehtyjä tekoja arvioida ennalta suunnitelluiksi (πρόνοια): alkuunpanija ei ole se, joka toimii kiivaudesta, vaan se, joka on hänet vihastuttanut. Lisäksi kiista ei koske edes sitä, onko jotakin tapahtunut vai ei, vaan sitä, mikä on oikeudenmukaista (δίκαιος), sillä viha (ὀργή) syntyy siitä, mikä näyttää epäoikeudenmukaisuudelta (ἀδικία). Eihän tässä kiistellä siitä, onko jotakin tapahtunut, niin kuin kanssakäymisessä (συνάλλαγμα), jossa toisen osapuolen on välttämättä oltava kelvoton, elleivät he toimi niin unohduksen vuoksi,",
+     "fi": "Siksi on oikein, ettei kiivaudesta (θυμός) tehtyjä tekoja arvioida ennalta suunnitelluiksi (πρόνοια): alkuunpanija ei ole se, joka toimii kiivaudesta, vaan se, joka on hänet vihastuttanut. Lisäksi kiista ei koske edes sitä, onko jotakin tapahtunut vai ei, vaan sitä, mikä on oikeudenmukaista (δίκαιον), sillä viha (ὀργή) syntyy siitä, mikä näyttää epäoikeudenmukaisuudelta (ἀδικία). Eihän tässä kiistellä siitä, onko jotakin tapahtunut, niin kuin kanssakäymisessä (συνάλλαγμα), jossa toisen osapuolen on välttämättä oltava kelvoton, elleivät he toimi niin unohduksen vuoksi,",
      "en": "That is why acts that come from spirit (θυμός) are rightly judged not to come from forethought (πρόνοια); for it is not the one who acts in spirit that begins it, but the one who made him angry. Further, the dispute is not even about whether it happened or not, but about the just (δίκαιον); for anger (ὀργή) is at apparent injustice (ἀδικία). For they are not disputing about whether it happened, as people do in transactions (συνάλλαγμα), where one of the two must be depraved, unless they do it through forgetfulness;"
     },
     {
      "id": "1136a1",
      "viite": "EN 1136a1",
      "alku": "ἀλλʼ ὁμολογοῦντες περὶ τοῦ πράγματος, περὶ δὲ τοῦ ποτέρως δίκαιον ἀμφισβητοῦσιν (ὁ δʼ ἐπιβουλεύσας οὐκ ἀγνοεῖ), ὥστε ὃ μὲν οἴεται ἀδικεῖσθαι, ὃ δʼ οὔ. ἐὰν δʼ ἐκ προαιρέσεως βλάψῃ, ἀδικεῖ·",
-     "fi": "vaan asiasta ollaan yhtä mieltä mutta kiistellään siitä, kummalla tavalla se on oikeudenmukaista (δίκαιος) (se taas, joka on juoninut toista vastaan, ei ole tietämätön), joten toinen katsoo kärsivänsä vääryyttä (ἀδικεῖσθαι), toinen ei. Mutta jos joku aiheuttaa vahinkoa omasta valinnastaan (προαίρεσις), hän tekee vääryyttä (ἀδικεῖν),",
+     "fi": "vaan asiasta ollaan yhtä mieltä mutta kiistellään siitä, kummalla tavalla se on oikeudenmukaista (δίκαιον) (se taas, joka on juoninut toista vastaan, ei ole tietämätön), joten toinen katsoo kärsivänsä vääryyttä (ἀδικεῖσθαι), toinen ei. Mutta jos joku aiheuttaa vahinkoa omasta valinnastaan (προαίρεσις), hän tekee vääryyttä (ἀδικεῖν),",
      "en": "rather, agreeing about the matter, they dispute in which of the two ways it is just (δίκαιον) (whereas the one who has plotted is not ignorant of it), so that the one thinks he is being treated unjustly (ἀδικεῖσθαι) and the other does not. But if a person does harm from choice (προαίρεσις), he acts unjustly (ἀδικεῖν);"
     },
     {
      "id": "1136a5",
      "viite": "EN 1136a5",
      "alku": "καὶ κατὰ ταῦτʼ ἤδη τὰ ἀδικήματα ὁ ἀδικῶν ἄδικος, ὅταν παρὰ τὸ ἀνάλογον ᾖ ἢ παρὰ τὸ ἴσον. ὁμοίως δὲ καὶ δίκαιος, ὅταν προελόμενος δικαιοπραγῇ· δικαιοπραγεῖ δέ, ἂν μόνον ἑκὼν πράττῃ. τῶν δʼ ἀκουσίων τὰ μέν ἐστι συγγνωμονικὰ τὰ δʼ οὐ συγγνωμονικά. ὅσα μὲν γὰρ μὴ μόνον ἀγνοοῦντες ἀλλὰ καὶ διʼ ἄγνοιαν ἁμαρτάνουσι, συγγνωμονικά, ὅσα δὲ μὴ διʼ ἄγνοιαν, ἀλλʼ ἀγνοοῦντες μὲν διὰ πάθος δὲ μήτε φυσικὸν μήτʼ ἀνθρώπινον, οὐ συγγνωμονικά.",
-     "fi": "ja tällaisten vääryyksien (ἀδίκημα) perusteella vääryyden tekijä on jo epäoikeudenmukainen, kun teko poikkeaa siitä, mikä on verrannollista (ἀνάλογος) tai yhtä suurta (ἴσος). Samoin ihminen on myös oikeudenmukainen, kun hän toimii oikeudenmukaisesti (δικαιοπραγεῖν) valiten; oikeudenmukaisesti hän toimii, kunhan vain toimii vapaaehtoisesti. Vastentahtoisista teoista toiset ovat anteeksiannettavia (συγγνωμονικός), toiset eivät. Kun ihmiset näet erehtyvät paitsi tietämättään myös tietämättömyyden (ἄγνοια) vuoksi, teot ovat anteeksiannettavia. Kun he taas erehtyvät tietämättään, mutta eivät tietämättömyyden vuoksi vaan sellaisen tunteen vuoksi, joka ei ole luonnollinen eikä inhimillinen, teot eivät ole anteeksiannettavia.",
+     "fi": "ja tällaisten vääryyksien (ἀδίκημα) perusteella vääryyden tekijä on jo epäoikeudenmukainen, kun teko poikkeaa siitä, mikä on verrannollista (ἀνάλογον) tai yhtä suurta (ἴσος). Samoin ihminen on myös oikeudenmukainen, kun hän toimii oikeudenmukaisesti (δικαιοπραγεῖν) valiten; oikeudenmukaisesti hän toimii, kunhan vain toimii vapaaehtoisesti. Vastentahtoisista teoista toiset ovat anteeksiannettavia (συγγνωμονικός), toiset eivät. Kun ihmiset näet erehtyvät paitsi tietämättään myös tietämättömyyden (ἄγνοια) vuoksi, teot ovat anteeksiannettavia. Kun he taas erehtyvät tietämättään, mutta eivät tietämättömyyden vuoksi vaan sellaisen tunteen vuoksi, joka ei ole luonnollinen eikä inhimillinen, teot eivät ole anteeksiannettavia.",
      "en": "and it is by these unjust acts that one who acts unjustly is already unjust (ἄδικος), when the act is contrary to the proportionate (ἀνάλογον) or contrary to the equal (ἴσος). Likewise a person is also just when he acts justly having chosen to; but he acts justly if only he acts voluntarily. Of involuntary things, some are pardonable (συγγνωμονικός), others not pardonable. For where people go wrong not only in ignorance (ἀγνοεῖν) but also through ignorance (ἄγνοια), their acts are pardonable; but where they go wrong not through ignorance, but in ignorance because of a passion that is neither natural nor human, their acts are not pardonable."
     }
    ]
@@ -5097,12 +5097,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 2,
+     "versio": 3,
      "tila": "tarkistettu"
     }
    },
@@ -5125,14 +5125,14 @@
      "id": "1136a20",
      "viite": "EN 1136a20",
      "alku": "καὶ ἆρα πᾶν οὕτως ἢ ἐκείνως, [ὥσπερ καὶ τὸ ἀδικεῖν πᾶν ἑκούσιον,] ἢ τὸ μὲν ἑκούσιον τὸ δʼ ἀκούσιον; ὁμοίως δὲ καὶ ἐπὶ τοῦ δικαιοῦσθαι· τὸ γὰρ δικαιοπραγεῖν πᾶν ἑκούσιον· ὥστʼ εὔλογον ἀντικεῖσθαι ὁμοίως καθʼ ἑκάτερον, τό τʼ ἀδικεῖσθαι καὶ δικαιοῦσθαι ἢ ἑκούσιον ἢ ἀκούσιον εἶναι.",
-     "fi": "Ja onko se aina joko näin tai noin, [niin kuin vääryyden tekeminen (ἀδικεῖν) puolestaan on kokonaan vapaaehtoista (ἑκούσιος),] vai onko se toisinaan vapaaehtoista, toisinaan vastentahtoista (ἀκούσιος)? Sama koskee sitä, että saa osakseen oikeudenmukaisuutta (δικαιοῦσθαι). Oikeudenmukaisesti toimiminen (δικαιοπραγεῖν) on näet aina vapaaehtoista, joten on perusteltua, että vastakohtaisuus on kummassakin parissa samanlainen: että vääryyden kärsiminen (ἀδικεῖσθαι) ja oikeudenmukaisuuden saaminen osakseen ovat joko vapaaehtoisia tai vastentahtoisia.",
+     "fi": "Ja onko se aina joko näin tai noin, [niin kuin vääryyden tekeminen (ἀδικεῖν) puolestaan on kokonaan vapaaehtoista (ἑκούσιος),] vai onko se toisinaan vapaaehtoista, toisinaan vastentahtoista (ἀκούσιος)? Sama koskee sitä, että saa osakseen oikeudenmukaisuutta (δικαιοῦσθαι). Oikeudenmukaisesti toimiminen (δικαιοπραγεῖν) on näet aina vapaaehtoista, joten on järkeenkäypää, että vastakohtaisuus on kummassakin parissa samanlainen: että vääryyden kärsiminen (ἀδικεῖσθαι) ja oikeudenmukaisuuden saaminen osakseen ovat joko vapaaehtoisia tai vastentahtoisia.",
      "en": "And is it all this way or all that way, [just as acting unjustly is all voluntary,] or is some of it voluntary (ἑκούσιος) and some involuntary (ἀκούσιος)? Likewise with being treated justly (δικαιοῦσθαι); for acting justly (δικαιοπραγεῖν) is all voluntary, so that it is reasonable that there should be a like opposition in each of the two cases, and that being treated unjustly (ἀδικεῖσθαι) and being treated justly should be either voluntary or involuntary."
     },
     {
      "id": "1136a25",
      "viite": "EN 1136a25",
      "alku": "ἄτοπον δʼ ἂν δόξειε καὶ ἐπὶ τοῦ δικαιοῦσθαι, εἰ πᾶν ἑκούσιον· ἔνιοι γὰρ δικαιοῦνται οὐχ ἑκόντες. ἔπειτα καὶ τόδε διαπορήσειεν ἄν τις, πότερον ὁ τὸ ἄδικον πεπονθὼς ἀδικεῖται πᾶς, ἢ ὥσπερ καὶ ἐπὶ τοῦ πράττειν, καὶ ἐπὶ τοῦ πάσχειν ἐστίν·",
-     "fi": "Mutta oudolta näyttäisi myös se, jos oikeudenmukaisuuden saaminen osakseen (δικαιοῦσθαι) olisi aina vapaaehtoista (ἑκούσιος), sillä jotkut saavat osakseen oikeudenmukaisuutta muuten kuin vapaaehtoisesti. Lisäksi voisi esittää tämänkin vaikeuden (διαπορεῖν): kärsiikö vääryyttä (ἀδικεῖσθαι) jokainen, joka on kokenut jotakin epäoikeudenmukaista (ἄδικος), vai onko kokemisen laita sama kuin tekemisen?",
+     "fi": "Mutta oudolta näyttäisi myös se, jos oikeudenmukaisuuden saaminen osakseen (δικαιοῦσθαι) olisi aina vapaaehtoista (ἑκούσιος), sillä jotkut saavat osakseen oikeudenmukaisuutta muuten kuin vapaaehtoisesti. Lisäksi voisi esittää tämänkin vaikeuden (διαπορεῖν): kärsiikö vääryyttä (ἀδικεῖσθαι) jokainen, joka on kokenut jotakin epäoikeudenmukaista (ἄδικον), vai onko kokemisen laita sama kuin tekemisen?",
      "en": "But it would seem absurd, in the case of being treated justly (δικαιοῦσθαι) too, if it were all voluntary; for some are treated justly not voluntarily. Next, one might raise this difficulty as well: whether everyone who has suffered (πάσχειν) what is unjust (ἄδικον) is treated unjustly (ἀδικεῖσθαι), or whether it is with suffering as it is with doing;"
     },
     {
@@ -5195,8 +5195,8 @@
      "id": "1137a1",
      "viite": "EN 1137a1",
      "alku": "ἔτι εἰ μὲν ἀγνοῶν ἔκρινεν, οὐκ ἀδικεῖ κατὰ τὸ νομικὸν δίκαιον οὐδʼ ἄδικος ἡ κρίσις ἐστίν, ἔστι δʼ ὡς ἄδικος· ἕτερον γὰρ τὸ νομικὸν δίκαιον καὶ τὸ πρῶτον· εἰ δὲ γινώσκων ἔκρινεν ἀδίκως, πλεονεκτεῖ καὶ αὐτὸς ἢ χάριτος ἢ τιμωρίας.",
-     "fi": "Lisäksi jos joku on ratkaissut asian tietämättään (ἀγνοεῖν), hän ei tee vääryyttä lakiin perustuvan (νομικός) oikeudenmukaisen mukaan, eikä ratkaisu ole epäoikeudenmukainen, mutta tavallaan se on epäoikeudenmukainen, sillä lakiin perustuva oikeudenmukainen on eri asia kuin ensisijainen (πρῶτος). Mutta jos hän on ratkaissut asian epäoikeudenmukaisesti ja tietäen, hänkin saa liikaosuuden (πλεονεκτεῖν) joko kiitollisuudesta (χάρις) tai kostosta (τιμωρία).",
-     "en": "Further, if he gave judgment in ignorance (ἀγνοεῖν), he does not act unjustly in terms of the legally just (νομικός), nor is his judgment unjust, though it is in a way unjust; for the legally just and the primary (πρῶτος) are different. But if he gave an unjust judgment knowingly, he too is taking more than his share (πλεονεκτεῖν), either of gratitude (χάρις) or of revenge (τιμωρία)."
+     "fi": "Lisäksi jos joku on ratkaissut asian tietämättään (ἀγνοεῖν), hän ei tee vääryyttä lakiin perustuvan (νομικόν) oikeudenmukaisen mukaan, eikä ratkaisu ole epäoikeudenmukainen, mutta tavallaan se on epäoikeudenmukainen, sillä lakiin perustuva oikeudenmukainen on eri asia kuin ensisijainen (πρῶτος). Mutta jos hän on ratkaissut asian epäoikeudenmukaisesti ja tietäen, hänkin saa liikaosuuden (πλεονεκτεῖν) joko kiitollisuudesta (χάρις) tai kostosta (τιμωρία).",
+     "en": "Further, if he gave judgment in ignorance (ἀγνοεῖν), he does not act unjustly in terms of the legally just (νομικόν), nor is his judgment unjust, though it is in a way unjust; for the legally just and the primary (πρῶτος) are different. But if he gave an unjust judgment knowingly, he too is taking more than his share (πλεονεκτεῖν), either of gratitude (χάρις) or of revenge (τιμωρία)."
     },
     {
      "id": "1137a5",
@@ -5216,7 +5216,7 @@
      "id": "1137a15",
      "viite": "EN 1137a15",
      "alku": "ἀλλὰ πῶς πραττόμενα καὶ πῶς νεμόμενα δίκαια, τοῦτο δὴ πλέον ἔργον ἢ τὰ ὑγιεινὰ εἰδέναι· ἐπεὶ κἀκεῖ μέλι καὶ οἶνον καὶ ἐλλέβορον καὶ καῦσιν καὶ τομὴν εἰδέναι ῥᾴδιον, ἀλλὰ πῶς δεῖ νεῖμαι πρὸς ὑγίειαν καὶ τίνι καὶ πότε, τοσοῦτον ἔργον ὅσον ἰατρὸν εἶναι.",
-     "fi": "Mutta sen tietäminen, miten ne on tehtävä ja miten jaettava (νέμειν), jotta ne olisivat oikeudenmukaisia (δίκαιος), on suurempi työ (ἔργον) kuin sen tietäminen, mikä on terveellistä. Siinäkin on näet helppoa tuntea hunaja, viini, pärskäjuuri, polttaminen ja leikkaaminen, mutta se, miten, kenelle ja milloin niitä on annettava terveyden saavuttamiseksi, on yhtä suuri työ kuin lääkärinä oleminen.",
+     "fi": "Mutta sen tietäminen, miten ne on tehtävä ja miten jaettava (νέμειν), jotta ne olisivat oikeudenmukaisia (δίκαιον), on suurempi työ (ἔργον) kuin sen tietäminen, mikä on terveellistä. Siinäkin on näet helppoa tuntea hunaja, viini, pärskäjuuri, polttaminen ja leikkaaminen, mutta se, miten, kenelle ja milloin niitä on annettava terveyden saavuttamiseksi, on yhtä suuri työ kuin lääkärinä oleminen.",
      "en": "but how they must be done and how assigned (νέμειν) in order to be just, this indeed is a greater task (ἔργον) than knowing what is healthy; for there too it is easy to know honey and wine and hellebore and cautery and cutting, but how one ought to assign them with a view to health, and to whom, and when, is as great a task as being a physician."
     },
     {
@@ -5237,7 +5237,7 @@
      "id": "1137a30",
      "viite": "EN 1137a30",
      "alku": "ἔστι δὲ τὰ δίκαια ἐν τούτοις οἷς μέτεστι τῶν ἁπλῶς ἀγαθῶν, ἔχουσι δʼ ὑπερβολὴν ἐν τούτοις καὶ ἔλλειψιν· τοῖς μὲν γὰρ οὐκ ἔστιν ὑπερβολὴ αὐτῶν, οἷον ἴσως τοῖς θεοῖς, τοῖς δʼ οὐδὲν μόριον ὠφέλιμον, τοῖς ἀνιάτως κακοῖς, ἀλλὰ πάντα βλάπτει, τοῖς δὲ μέχρι τοῦ· διὰ τοῦτʼ ἀνθρώπινόν ἐστιν.",
-     "fi": "Oikeudenmukaisia (δίκαιος) asioita on niiden kesken, jotka ovat osallisia sinänsä (ἁπλῶς) hyvistä asioista ja joilla niitä voi olla liikaa (ὑπερβολή) tai liian vähän (ἔλλειψις). Joillakin näet ei voi olla niitä liikaa, kuten ehkä jumalilla; joillekin taas, parantumattomasti pahoille, niistä ei ole hyödyksi pieninkään osa, vaan kaikki vahingoittaa; joillekin ne ovat hyödyksi tiettyyn rajaan asti. Siksi se, mikä on oikeudenmukaista, on jotakin inhimillistä (ἀνθρώπινος).",
+     "fi": "Oikeudenmukaisia (δίκαιον) asioita on niiden kesken, jotka ovat osallisia sinänsä (ἁπλῶς) hyvistä asioista ja joilla niitä voi olla liikaa (ὑπερβολή) tai liian vähän (ἔλλειψις). Joillakin näet ei voi olla niitä liikaa, kuten ehkä jumalilla; joillekin taas, parantumattomasti pahoille, niistä ei ole hyödyksi pieninkään osa, vaan kaikki vahingoittaa; joillekin ne ovat hyödyksi tiettyyn rajaan asti. Siksi se, mikä on oikeudenmukaista, on jotakin inhimillistä (ἀνθρώπινος).",
      "en": "Just things (δίκαιον) exist among those who have a share in the things good without qualification (ἁπλῶς), and who have excess (ὑπερβολή) and deficiency (ἔλλειψις) in these; for to some there is no excess of them, as perhaps to the gods, while to others, the incurably bad (κακός), no part of them is beneficial, but all of them do harm, and to others they are beneficial up to a point; for this reason the just is something human (ἀνθρώπινος)."
     }
    ]
@@ -5248,12 +5248,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 2,
+     "versio": 3,
      "tila": "tarkistettu"
     }
    },
@@ -5262,35 +5262,35 @@
      "id": "1137a35",
      "viite": "EN 1137a35–1137b1",
      "alku": "περὶ δὲ ἐπιεικείας καὶ τοῦ ἐπιεικοῦς, πῶς ἔχει ἡ μὲν ἐπιείκεια πρὸς δικαιοσύνην τὸ δʼ ἐπιεικὲς πρὸς τὸ δίκαιον, ἐχόμενόν ἐστιν εἰπεῖν. οὔτε γὰρ ὡς ταὐτὸν ἁπλῶς οὔθʼ ὡς ἕτερον τῷ γένει φαίνεται σκοπουμένοις· καὶ ὁτὲ μὲν τὸ ἐπιεικὲς ἐπαινοῦμεν καὶ ἄνδρα τὸν τοιοῦτον, ὥστε καὶ ἐπὶ τὰ ἄλλα ἐπαινοῦντες μεταφέρομεν ἀντὶ τοῦ ἀγαθοῦ, τὸ ἐπιεικέστερον ὅτι βέλτιον δηλοῦντες·",
-     "fi": "Seuraavaksi on puhuttava kohtuudesta (ἐπιείκεια) ja siitä, mikä on kohtuuden mukaista (ἐπιεικής): missä suhteessa kohtuus on oikeudenmukaisuuteen (δικαιοσύνη) ja kohtuuden mukainen oikeudenmukaiseen (δίκαιος). Kun asiaa näet tutkitaan, ne eivät näytä olevan sinänsä (ἁπλῶς) sama asia eivätkä suvultaan (γένος) eri. Välillä kiitämme sitä, mikä on kohtuuden mukaista, ja sellaista miestä, niin että muutakin kiittäessämme käytämme tätä sanaa siirretysti sanan ”hyvä” sijasta ja osoitamme, että kohtuuden mukaisempi on parempi;",
+     "fi": "Seuraavaksi on puhuttava kohtuudesta (ἐπιείκεια) ja siitä, mikä on kohtuuden mukaista (ἐπιεικής): missä suhteessa kohtuus on oikeudenmukaisuuteen (δικαιοσύνη) ja kohtuuden mukainen oikeudenmukaiseen (δίκαιον). Kun asiaa näet tutkitaan, ne eivät näytä olevan sinänsä (ἁπλῶς) sama asia eivätkä suvultaan (γένος) eri. Välillä kiitämme sitä, mikä on kohtuuden mukaista, ja sellaista miestä, niin että muutakin kiittäessämme käytämme tätä sanaa siirretysti sanan ”hyvä” sijasta ja osoitamme, että kohtuuden mukaisempi on parempi;",
      "en": "About equity (ἐπιείκεια) and the equitable (ἐπιεικής), how equity stands to justice (δικαιοσύνη) and the equitable to the just (δίκαιον), is the next thing to speak of. For on examination they appear neither as the same without qualification (ἁπλῶς) nor as different in genus (γένος). And sometimes we praise the equitable and the man who is of that kind, so that even in praising other things we transfer the word in place of “good”, making it clear that what is more equitable is better;"
     },
     {
      "id": "1137b5",
      "viite": "EN 1137b5",
      "alku": "ὁτὲ δὲ τῷ λόγῳ ἀκολουθοῦσι φαίνεται ἄτοπον εἰ τὸ ἐπιεικὲς παρὰ τὸ δίκαιόν τι ὂν ἐπαινετόν ἐστιν· ἢ γὰρ τὸ δίκαιον οὐ σπουδαῖον, ἢ τὸ ἐπιεικὲς οὐ δίκαιον, εἰ ἄλλο·",
-     "fi": "välillä taas, kun seuraamme päättelyä (λόγος), näyttää oudolta, että kohtuuden mukainen (ἐπιεικής) on kiitettävää (ἐπαινετός), jos se on jotakin oikeudenmukaisesta (δίκαιος) poikkeavaa. Joko oikeudenmukainen ei näet ole kunnollista (σπουδαῖος) tai kohtuuden mukainen ei ole oikeudenmukaista, jos se on jotakin muuta,",
+     "fi": "välillä taas, kun seuraamme päättelyä (λόγος), näyttää oudolta, että kohtuuden mukainen (ἐπιεικής) on kiitettävää (ἐπαινετός), jos se on jotakin oikeudenmukaisesta (δίκαιον) poikkeavaa. Joko oikeudenmukainen ei näet ole kunnollista (σπουδαῖος) tai kohtuuden mukainen ei ole oikeudenmukaista, jos se on jotakin muuta,",
      "en": "but at other times, when we follow the argument (λόγος), it appears absurd that the equitable (ἐπιεικής), being something beside the just (δίκαιον), is praiseworthy (ἐπαινετός); for either the just is not good (σπουδαῖος), or the equitable is not just, if it is something other;"
     },
     {
      "id": "1137b10",
      "viite": "EN 1137b10",
      "alku": "ἢ εἰ ἄμφω σπουδαῖα, ταὐτόν ἐστιν. ἡ μὲν οὖν ἀπορία σχεδὸν συμβαίνει διὰ ταῦτα περὶ τὸ ἐπιεικές, ἔχει δʼ ἅπαντα τρόπον τινὰ ὀρθῶς καὶ οὐδὲν ὑπεναντίον ἑαυτοῖς· τό τε γὰρ ἐπιεικὲς δικαίου τινὸς ὂν βέλτιόν ἐστι δίκαιον, καὶ οὐχ ὡς ἄλλο τι γένος ὂν βέλτιόν ἐστι τοῦ δικαίου. ταὐτὸν ἄρα δίκαιον καὶ ἐπιεικές, καὶ ἀμφοῖν σπουδαίοιν ὄντοιν κρεῖττον τὸ ἐπιεικές.",
-     "fi": "tai jos kumpikin on kunnollista (σπουδαῖος), ne ovat sama asia. Kohtuuden mukaista (ἐπιεικής) koskeva vaikeus (ἀπορία) syntyy siis jokseenkin näistä syistä, mutta kaikki tämä on tavallaan oikein, eikä siinä ole mitään keskenään ristiriitaista. Kohtuuden mukainen on näet parempaa kuin tietty oikeudenmukainen (δίκαιος) ja silti itse oikeudenmukaista, eikä se ole oikeudenmukaista parempaa siten, että olisi jotakin toista sukua (γένος). Oikeudenmukainen ja kohtuuden mukainen ovat siis sama asia, ja vaikka kumpikin on kunnollista, kohtuuden mukainen on parempaa.",
+     "fi": "tai jos kumpikin on kunnollista (σπουδαῖος), ne ovat sama asia. Kohtuuden mukaista (ἐπιεικής) koskeva vaikeus (ἀπορία) syntyy siis jokseenkin näistä syistä, mutta kaikki tämä on tavallaan oikein, eikä siinä ole mitään keskenään ristiriitaista. Kohtuuden mukainen on näet parempaa kuin tietty oikeudenmukainen (δίκαιον) ja silti itse oikeudenmukaista, eikä se ole oikeudenmukaista parempaa siten, että olisi jotakin toista sukua (γένος). Oikeudenmukainen ja kohtuuden mukainen ovat siis sama asia, ja vaikka kumpikin on kunnollista, kohtuuden mukainen on parempaa.",
      "en": "or, if both are good (σπουδαῖος), they are the same. The difficulty (ἀπορία) about the equitable, then, arises more or less for these reasons, but all of them are in a way correct and in no way contrary to one another; for the equitable (ἐπιεικής), while better than a certain kind of just, is just, and it is not as being some other genus (γένος) that it is better than the just. The just (δίκαιον) and the equitable are therefore the same, and while both are good, the equitable is superior."
     },
     {
      "id": "1137b15",
      "viite": "EN 1137b15",
      "alku": "ποιεῖ δὲ τὴν ἀπορίαν ὅτι τὸ ἐπιεικὲς δίκαιον μέν ἐστιν, οὐ τὸ κατὰ νόμον δέ, ἀλλʼ ἐπανόρθωμα νομίμου δικαίου. αἴτιον δʼ ὅτι ὁ μὲν νόμος καθόλου πᾶς, περὶ ἐνίων δʼ οὐχ οἷόν τε ὀρθῶς εἰπεῖν καθόλου. ἐν οἷς οὖν ἀνάγκη μὲν εἰπεῖν καθόλου, μὴ οἷόν τε δὲ ὀρθῶς, τὸ ὡς ἐπὶ τὸ πλέον λαμβάνει ὁ νόμος, οὐκ ἀγνοῶν τὸ ἁμαρτανόμενον.",
-     "fi": "Vaikeuden aiheuttaa se, että kohtuuden mukainen (ἐπιεικής) on kyllä oikeudenmukaista, mutta ei lain (νόμος) mukaan, vaan se on laillisen (νόμιμος) oikeudenmukaisen korjaus (ἐπανόρθωμα). Syynä on se, että laki on aina yleinen (καθόλου), mutta joistakin asioista ei ole mahdollista puhua yleisesti ja samalla oikein. Silloin siis, kun on välttämätöntä puhua yleisesti mutta sitä ei voi tehdä oikein, laki ottaa sen, mikä pätee useimmiten, eikä ole tietämätön siitä, mikä menee vikaan (ἁμαρτάνειν).",
-     "en": "What produces the difficulty is that the equitable (ἐπιεικής) is just, yet not what is just according to law (νόμος), but a rectification (ἐπανόρθωμα) of the lawfully just (νόμιμος). The cause is that all law is universal (καθόλου), but about some things it is not possible to speak correctly in universal terms. In matters, then, where it is necessary to speak universally but not possible to do so correctly, the law takes what holds for the most part, not being ignorant of what goes wrong (ἁμαρτάνειν)."
+     "fi": "Vaikeuden aiheuttaa se, että kohtuuden mukainen (ἐπιεικής) on kyllä oikeudenmukaista, mutta ei lain (νόμος) mukaan, vaan se on laillisen (νόμιμον) oikeudenmukaisen korjaus (ἐπανόρθωμα). Syynä on se, että laki on aina yleinen (καθόλου), mutta joistakin asioista ei ole mahdollista puhua yleisesti ja samalla oikein. Silloin siis, kun on välttämätöntä puhua yleisesti mutta sitä ei voi tehdä oikein, laki ottaa sen, mikä pätee useimmiten, eikä ole tietämätön siitä, mikä menee vikaan (ἁμαρτάνειν).",
+     "en": "What produces the difficulty is that the equitable (ἐπιεικής) is just, yet not what is just according to law (νόμος), but a rectification (ἐπανόρθωμα) of the lawfully just (νόμιμον). The cause is that all law is universal (καθόλου), but about some things it is not possible to speak correctly in universal terms. In matters, then, where it is necessary to speak universally but not possible to do so correctly, the law takes what holds for the most part, not being ignorant of what goes wrong (ἁμαρτάνειν)."
     },
     {
      "id": "1137b20",
      "viite": "EN 1137b20",
      "alku": "καὶ ἔστιν οὐδὲν ἧττον ὀρθός· τὸ γὰρ ἁμάρτημα οὐκ ἐν τῷ νόμῳ οὐδʼ ἐν τῷ νομοθέτῃ ἀλλʼ ἐν τῇ φύσει τοῦ πράγματός ἐστιν· εὐθὺς γὰρ τοιαύτη ἡ τῶν πρακτῶν ὕλη ἐστίν. ὅταν οὖν λέγῃ μὲν ὁ νόμος καθόλου, συμβῇ δʼ ἐπὶ τούτου παρὰ τὸ καθόλου, τότε ὀρθῶς ἔχει, ᾗ παραλείπει ὁ νομοθέτης καὶ ἥμαρτεν ἁπλῶς εἰπών, ἐπανορθοῦν τὸ ἐλλειφθέν, ὃ κἂν ὁ νομοθέτης αὐτὸς ἂν εἶπεν ἐκεῖ παρών, καὶ εἰ ᾔδει, ἐνομοθέτησεν.",
-     "fi": "Eikä se ole silti yhtään vähemmän oikea, sillä virhe (ἁμάρτημα) ei ole laissa eikä lainsäätäjässä vaan asian luonnossa: tehtävissä olevien asioiden (πρακτός) aines (ὕλη) on näet jo alun alkaen tällainen. Kun siis laki puhuu yleisesti (καθόλου) mutta jossakin tapauksessa sattuu jotakin, mikä poikkeaa yleisestä, silloin, siltä osin kuin lainsäätäjä jättää jotakin pois ja on erehtynyt puhuessaan ehdottomasti (ἁπλῶς), on oikein korjata (ἐπανορθοῦν) puute sillä, minkä lainsäätäjä itsekin olisi sanonut, jos olisi ollut paikalla, ja minkä hän olisi säätänyt, jos olisi tiennyt.",
+     "fi": "Eikä se ole silti yhtään vähemmän oikea, sillä virhe (ἁμάρτημα) ei ole laissa eikä lainsäätäjässä vaan asian luonnossa: tehtävissä olevien asioiden (πρακτόν) aines (ὕλη) on näet jo alun alkaen tällainen. Kun siis laki puhuu yleisesti (καθόλου) mutta jossakin tapauksessa sattuu jotakin, mikä poikkeaa yleisestä, silloin, siltä osin kuin lainsäätäjä jättää jotakin pois ja on erehtynyt puhuessaan ehdottomasti (ἁπλῶς), on oikein korjata (ἐπανορθοῦν) puute sillä, minkä lainsäätäjä itsekin olisi sanonut, jos olisi ollut paikalla, ja minkä hän olisi säätänyt, jos olisi tiennyt.",
      "en": "And it is no less correct; for the mistake (ἁμάρτημα) is not in the law or in the lawgiver but in the nature (φύσις) of the thing; for the matter (ὕλη) of what is achievable by action is of this kind from the outset. So when the law speaks universally (καθόλου), but in a given case something happens contrary to the universal, then it is correct, where the lawgiver leaves something out and has gone wrong by speaking without qualification (ἁπλῶς), to rectify (ἐπανορθοῦν) the deficiency, by what the lawgiver himself would have said if he had been present there, and would have put into law if he had known."
     },
     {
@@ -5311,7 +5311,7 @@
      "id": "1137b35",
      "viite": "EN 1137b35",
      "alku": "πρὸς γὰρ τὸ σχῆμα τοῦ λίθου μετακινεῖται καὶ οὐ μένει ὁ κανών, καὶ τὸ ψήφισμα πρὸς τὰ πράγματα. τί μὲν οὖν ἐστὶ τὸ ἐπιεικές, καὶ ὅτι δίκαιον καὶ τινὸς βέλτιον δικαίου, δῆλον. φανερὸν δʼ ἐκ τούτου καὶ ὁ ἐπιεικὴς τίς ἐστιν·",
-     "fi": "mittapuu (κανών) mukautuu kiven muotoon eikä pysy samana, ja samoin päätös (ψήφισμα) mukautuu asioihin. On siis selvää, mitä kohtuuden mukainen (ἐπιεικής) on ja että se on oikeudenmukaista (δίκαιος) ja parempaa kuin tietty oikeudenmukainen. Tästä käy ilmi myös, kuka on kohtuutta noudattava ihminen:",
+     "fi": "mittapuu (κανών) mukautuu kiven muotoon eikä pysy samana, ja samoin päätös (ψήφισμα) mukautuu asioihin. On siis selvää, mitä kohtuuden mukainen (ἐπιεικής) on ja että se on oikeudenmukaista (δίκαιον) ja parempaa kuin tietty oikeudenmukainen. Tästä käy ilmi myös, kuka on kohtuutta noudattava ihminen:",
      "en": "for the rule (κανών) shifts to fit the shape of the stone and does not stay fixed, and so does the decree (ψήφισμα) to fit the circumstances. What the equitable (ἐπιεικής) is, then, and that it is just and better than a certain kind of just, is clear. And from this it is also evident who the equitable person is;"
     },
     {
@@ -5329,12 +5329,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 2,
+     "versio": 3,
      "tila": "tarkistettu"
     }
    },
@@ -5343,7 +5343,7 @@
      "id": "1138a5",
      "viite": "EN 1138a5",
      "alku": "πότερον δʼ ἐνδέχεται ἑαυτὸν ἀδικεῖν ἢ οὔ, φανερὸν ἐκ τῶν εἰρημένων. τὰ μὲν γάρ ἐστι τῶν δικαίων τὰ κατὰ πᾶσαν ἀρετὴν ὑπὸ τοῦ νόμου τεταγμένα, οἷον οὐ κελεύει ἀποκτιννύναι ἑαυτὸν ὁ νόμος, ἃ δὲ μὴ κελεύει, ἀπαγορεύει.",
-     "fi": "Voiko ihminen tehdä vääryyttä (ἀδικεῖν) itselleen vai ei, käy ilmi sanotusta. Osa oikeudenmukaisista (δίκαιος) asioista on näet niitä, jotka laki (νόμος) on säätänyt jokaisen hyveen (ἀρετή) mukaan; laki ei esimerkiksi käske ihmistä tappamaan itseään, ja mitä se ei käske, sen se kieltää.",
+     "fi": "Voiko ihminen tehdä vääryyttä (ἀδικεῖν) itselleen vai ei, käy ilmi sanotusta. Osa oikeudenmukaisista (δίκαιον) asioista on näet niitä, jotka laki (νόμος) on säätänyt jokaisen hyveen (ἀρετή) mukaan; laki ei esimerkiksi käske ihmistä tappamaan itseään, ja mitä se ei käske, sen se kieltää.",
      "en": "Whether it is possible to act unjustly (ἀδικεῖν) towards oneself or not is evident from what has been said. For one class of just things (δίκαιον) is those prescribed by the law (νόμος) in accordance with every virtue (ἀρετή); for instance, the law does not command a person to kill himself, and what it does not command, it forbids."
     },
     {
@@ -5364,7 +5364,7 @@
      "id": "1138a20",
      "viite": "EN 1138a20",
      "alku": "ἔστι γάρ πως ὁ ἄδικος οὕτω πονηρὸς ὥσπερ ὁ δειλός, οὐχ ὡς ὅλην ἔχων τὴν πονηρίαν, ὥστʼ οὐδὲ κατὰ ταύτην ἀδικεῖ)· ἅμα γὰρ ἂν τῷ αὐτῷ εἴη ἀφῃρῆσθαι καὶ προσκεῖσθαι τὸ αὐτό· τοῦτο δὲ ἀδύνατον, ἀλλʼ ἀεὶ ἐν πλείοσιν ἀνάγκη εἶναι τὸ δίκαιον καὶ τὸ ἄδικον.",
-     "fi": "epäoikeudenmukainen (ἄδικος) on tavallaan paha (πονηρός) samoin kuin pelkuri (δειλός), ei niin, että hänessä olisi koko pahuus (πονηρία), joten hän ei tee vääryyttä itselleen senkään mukaan). Muutenhan sama asia voitaisiin yhtä aikaa ottaa pois samalta ihmiseltä ja lisätä hänelle. Se taas on mahdotonta: oikeudenmukaisen (δίκαιος) ja epäoikeudenmukaisen täytyy aina koskea useampaa kuin yhtä.",
+     "fi": "epäoikeudenmukainen (ἄδικος) on tavallaan paha (πονηρός) samoin kuin pelkuri (δειλός), ei niin, että hänessä olisi koko pahuus (πονηρία), joten hän ei tee vääryyttä itselleen senkään mukaan). Muutenhan sama asia voitaisiin yhtä aikaa ottaa pois samalta ihmiseltä ja lisätä hänelle. Se taas on mahdotonta: oikeudenmukaisen (δίκαιον) ja epäoikeudenmukaisen täytyy aina koskea useampaa kuin yhtä.",
      "en": "for the unjust person (ἄδικος) is in a way wicked (πονηρός) just as the coward (δειλός) is, not as having the whole of wickedness, so that he does not act unjustly in accordance with this either); for then it would be possible for the same thing to have been taken from the same person and added to him at the same time. But this is impossible; the just (δίκαιον) and the unjust must always be found among more than one."
     },
     {
@@ -5378,7 +5378,7 @@
      "id": "1138a30",
      "viite": "EN 1138a30",
      "alku": "ὅλως δὲ λύεται τὸ αὑτὸν ἀδικεῖν καὶ κατὰ τὸν διορισμὸν τὸν περὶ τοῦ ἑκουσίως ἀδικεῖσθαι. φανερὸν δὲ καὶ ὅτι ἄμφω μὲν φαῦλα, καὶ τὸ ἀδικεῖσθαι καὶ τὸ ἀδικεῖν (τὸ μὲν γὰρ ἔλαττον τὸ δὲ πλέον ἔχειν ἐστὶ τοῦ μέσου καὶ ὥσπερ ὑγιεινὸν μὲν ἐν ἰατρικῇ, εὐεκτικὸν δὲ ἐν γυμναστικῇ)·",
-     "fi": "Ylipäätään kysymys siitä, voiko tehdä vääryyttä (ἀδικεῖν) itselleen, ratkeaa myös sen määritelmän (διορισμός) mukaan, joka koski vääryyden kärsimistä (ἀδικεῖσθαι) vapaaehtoisesti (ἑκουσίως). On myös ilmeistä, että kumpikin on kehnoa (φαῦλος), sekä vääryyden kärsiminen että vääryyden tekeminen – edellisessä saa vähemmän, jälkimmäisessä enemmän kuin keskikohta (μέσος) on, ja se vastaa terveellistä lääkintätaidossa ja hyvää kuntoa tuottavaa voimistelussa –",
+     "fi": "Ylipäätään kysymys siitä, voiko tehdä vääryyttä (ἀδικεῖν) itselleen, ratkeaa myös sen määritelmän (διορισμός) mukaan, joka koski vääryyden kärsimistä (ἀδικεῖσθαι) vapaaehtoisesti (ἑκουσίως). On myös ilmeistä, että kumpikin on kehnoa (φαῦλος), sekä vääryyden kärsiminen että vääryyden tekeminen – edellisessä saa vähemmän, jälkimmäisessä enemmän kuin keskikohta (μέσον) on, ja se vastaa terveellistä lääkintätaidossa ja hyvää kuntoa tuottavaa voimistelussa –",
      "en": "In general, the question of acting unjustly (ἀδικεῖν) towards oneself is resolved also by the definition (διορισμός) concerning being treated unjustly (ἀδικεῖσθαι) voluntarily. It is evident too that both are base (φαῦλος), being treated unjustly and acting unjustly (for the one is having less, the other having more, than the intermediate (μέσον), which is like the healthy in medicine and what makes for good condition (εὐεκτικός) in gymnastics);"
     },
     {
@@ -5393,14 +5393,14 @@
      "viite": "EN 1138b1",
      "alku": "καθʼ αὑτὸ μὲν οὖν τὸ ἀδικεῖσθαι ἧττον φαῦλον, κατὰ συμβεβηκὸς δʼ οὐδὲν κωλύει μεῖζον εἶναι κακόν. ἀλλʼ οὐδὲν μέλει τῇ τέχνῃ, ἀλλὰ πλευρῖτιν λέγει μείζω νόσον προσπταίσματος·",
      "fi": "Itsessään (καθ᾽ αὑτό) vääryyden kärsiminen (ἀδικεῖσθαι) on siis vähemmän kehnoa (φαῦλος), mutta mikään ei estä sitä olemasta satunnaisessa mielessä (κατὰ συμβεβηκός) suurempi paha. Siitä taito (τέχνη) ei kuitenkaan välitä, vaan se sanoo keuhkopussintulehdusta vakavammaksi sairaudeksi kuin kompastumista,",
-     "en": "In itself (καθ’ αὑτό), then, being treated unjustly (ἀδικεῖσθαι) is less base (φαῦλος), but incidentally (κατὰ συμβεβηκός) nothing prevents it from being a greater evil. But this is no concern of art (τέχνη); rather, it says that pleurisy is a greater disease than a stumble;"
+     "en": "In itself (καθ᾽ αὑτό), then, being treated unjustly (ἀδικεῖσθαι) is less base (φαῦλος), but incidentally (κατὰ συμβεβηκός) nothing prevents it from being a greater evil. But this is no concern of art (τέχνη); rather, it says that pleurisy is a greater disease than a stumble;"
     },
     {
      "id": "1138b5",
      "viite": "EN 1138b5",
      "alku": "καίτοι γένοιτʼ ἄν ποτε θάτερον κατὰ συμβεβηκός, εἰ προσπταίσαντα διὰ τὸ πεσεῖν συμβαίη ὑπὸ τῶν πολεμίων ληφθῆναι ἢ ἀποθανεῖν. κατὰ μεταφορὰν δὲ καὶ ὁμοιότητα ἔστιν οὐκ αὐτῷ πρὸς αὑτὸν δίκαιον ἀλλὰ τῶν αὐτοῦ τισίν, οὐ πᾶν δὲ δίκαιον ἀλλὰ τὸ δεσποτικὸν ἢ τὸ οἰκονομικόν.",
-     "fi": "vaikka joskus voisi satunnaisessa mielessä (κατὰ συμβεβηκός) käydä toisin päin, jos kompastunut sattuisi kaatumisensa vuoksi joutumaan vihollisten vangiksi tai näiden surmaamaksi. Vertauskuvallisesti (μεταφορά) ja yhtäläisyyden (ὁμοιότης) perusteella on olemassa jotakin oikeudenmukaista (δίκαιος), ei ihmisellä itseään kohtaan vaan joidenkin hänen osiensa kesken; ei kuitenkaan mitä tahansa oikeudenmukaista, vaan isännän (δεσποτικόν) tai kotitalouden (οἰκονομικόν) oikeudenmukaista.",
-     "en": "and yet the other might at some time prove greater incidentally (κατὰ συμβεβηκός), if one who stumbled should happen, because of the fall, to be captured by the enemy or killed. By metaphor (μεταφορά) and likeness (ὁμοιότης) there is something just (δίκαιον), not for a person towards himself, but among certain of the things that belong to him, and not every kind of just, but that of a master (δεσποτικόν) or that of a household (οἰκονομικόν)."
+     "fi": "vaikka joskus voisi satunnaisessa mielessä (κατὰ συμβεβηκός) käydä toisin päin, jos kompastunut sattuisi kaatumisensa vuoksi joutumaan vihollisten vangiksi tai näiden surmaamaksi. Vertauskuvallisesti (μεταφορά) ja yhtäläisyyden (ὁμοιότης) perusteella on olemassa jotakin oikeudenmukaista (δίκαιον), ei ihmisellä itseään kohtaan vaan joidenkin hänen osiensa kesken; ei kuitenkaan mitä tahansa oikeudenmukaista, vaan isännän (δεσποτικόν) tai kotitalouden (οἰκονομικόν) oikeudenmukaista.",
+     "en": "and yet the other might at some time prove greater incidentally (κατὰ συμβεβηκός), if one who stumbled should happen, because of the fall, to be captured by the enemy or killed. By metaphor (μεταφορά) and likeness (ὁμοιότης) there is something just (δίκαιον), not for a person towards himself, but among certain of the things that belong to him, and not every kind of just, but that of a master (δεσποτικόν) or that of the household (οἰκονομικόν)."
     },
     {
      "id": "1138b10",
@@ -9864,7 +9864,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
@@ -9885,7 +9885,7 @@
      "id": "1172a25",
      "viite": "EN 1172a25",
      "alku": "διατείνει γὰρ ταῦτα διὰ παντὸς τοῦ βίου, ῥοπὴν ἔχοντα καὶ δύναμιν πρὸς ἀρετήν τε καὶ τὸν εὐδαίμονα βίον· τὰ μὲν γὰρ ἡδέα προαιροῦνται, τὰ δὲ λυπηρὰ φεύγουσιν·",
-     "fi": "Nämä ulottuvat näet läpi koko elämän, ja niillä on painoa ja voimaa (δύναμις) sekä hyveen (ἀρετή) että onnellisen (εὐδαίμων) elämän kannalta, sillä miellyttävät asiat valitaan (προαιρεῖσθαι) ja tuskallisia kartetaan;",
+     "fi": "Nämä ulottuvat näet läpi koko elämän, ja niillä on painoa ja voimaa (δύναμις) sekä hyveen (ἀρετή) että onnellisen (εὐδαίμων) elämän kannalta, sillä miellyttävät asiat valitaan (προαιρεῖσθαι) ja tuskallisia vältetään;",
      "en": "For these extend through the whole of life, having weight and power (δύναμις) in relation both to virtue (ἀρετή) and to the happy (εὐδαίμων) life; for people choose (προαιρεῖσθαι) the pleasant things and avoid the painful ones."
     },
     {
@@ -9899,7 +9899,7 @@
      "id": "1172a35",
      "viite": "EN 1172a35",
      "alku": "ῥέπειν γὰρ τοὺς πολλοὺς πρὸς αὐτὴν καὶ δουλεύειν ταῖς ἡδοναῖς, διὸ δεῖν εἰς τοὐναντίον ἄγειν· ἐλθεῖν γὰρ ἂν οὕτως ἐπὶ τὸ μέσον. μή ποτε δὲ οὐ καλῶς τοῦτο λέγεται. οἱ γὰρ περὶ τῶν ἐν τοῖς πάθεσι καὶ ταῖς πράξεσι λόγοι ἧττόν εἰσι πιστοὶ τῶν ἔργων·",
-     "fi": "suuri joukko näet kallistuu heidän mukaansa siihen ja on nautintojensa (ἡδονή) orja, ja siksi ihmisiä on vietävä vastakkaiseen suuntaan: niin he päätyisivät keskikohtaan (τὸ μέσον). Mutta kenties tätä ei sanota oikein. Kun kyse on tunteista (πάθος) ja teoista (πρᾶξις), puheet (λόγος) ovat näet vähemmän uskottavia kuin teot (ἔργον);",
+     "fi": "suuri joukko näet kallistuu heidän mukaansa siihen ja on nautintojensa (ἡδονή) orja, ja siksi ihmisiä on vietävä vastakkaiseen suuntaan: niin he päätyisivät keskikohtaan (μέσον). Mutta kenties tätä ei sanota oikein. Kun kyse on tunteista (πάθος) ja teoista (πρᾶξις), puheet (λόγος) ovat näet vähemmän uskottavia kuin teot (ἔργον);",
      "en": "for the many, they think, incline towards it and are slaves to their pleasures (ἡδονή), and so one must lead them in the opposite direction, since in this way they would arrive at the intermediate (μέσον). But it may be that this is not well said. For arguments (λόγος) about matters that lie in the passions (πάθος) and actions are less credible than deeds (ἔργον);"
     },
     {
@@ -9924,7 +9924,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
@@ -9952,7 +9952,7 @@
      "id": "1172b20",
      "viite": "EN 1172b20",
      "alku": "ἐπιστεύοντο δʼ οἱ λόγοι διὰ τὴν τοῦ ἤθους ἀρετὴν μᾶλλον ἢ διʼ αὑτούς· διαφερόντως γὰρ ἐδόκει σώφρων εἶναι· οὐ δὴ ὡς φίλος τῆς ἡδονῆς ἐδόκει ταῦτα λέγειν, ἀλλʼ οὕτως ἔχειν κατʼ ἀλήθειαν. οὐχ ἧττον δʼ ᾤετʼ εἶναι φανερὸν ἐκ τοῦ ἐναντίου· τὴν γὰρ λύπην καθʼ αὑτὸ πᾶσι φευκτὸν εἶναι, ὁμοίως δὴ τοὐναντίον αἱρετόν·",
-     "fi": "Näihin perusteluihin (λόγος) uskottiin pikemmin hänen luonteensa hyveen (ἀρετή) kuin niiden itsensä vuoksi, sillä häntä pidettiin poikkeuksellisen kohtuullisena (σώφρων). Siksi hänen ei katsottu sanovan tätä nautinnon ystävänä, vaan asian katsottiin todella olevan niin. Hänestä sama oli yhtä ilmeistä vastakohdan perusteella: tuska (λύπη) on itsessään kaikille kartettava (φευκτός), joten sen vastakohta on samalla tavoin valittava (αἱρετός);",
+     "fi": "Näihin perusteluihin (λόγος) uskottiin pikemmin hänen luonteensa hyveen (ἀρετή) kuin niiden itsensä vuoksi, sillä häntä pidettiin poikkeuksellisen kohtuullisena (σώφρων). Siksi hänen ei katsottu sanovan tätä nautinnon ystävänä, vaan asian katsottiin todella olevan niin. Hänestä sama oli yhtä ilmeistä vastakohdan perusteella: tuska (λύπη) on itsessään kaikille vältettävä (φευκτός), joten sen vastakohta on samalla tavoin valittava (αἱρετός);",
      "en": "His arguments were believed because of the virtue (ἀρετή) of his character (ἦθος) rather than on their own account; for he was thought to be exceptionally self-controlled (σώφρων), and so it was thought that he did not say these things as a friend of pleasure, but that this is how it is in truth. He thought it no less evident from the contrary: pain (λύπη) is in itself something to be avoided (φευκτός) by all, and so in the same way its contrary is choiceworthy (αἱρετός);"
     },
     {
@@ -9994,7 +9994,7 @@
      "id": "1173a10",
      "viite": "EN 1173a10",
      "alku": "οὐκ ἔοικε δὲ οὐδὲ περὶ τοῦ ἐναντίου καλῶς λέγεσθαι. οὐ γάρ φασιν, εἰ ἡ λύπη κακόν ἐστι, τὴν ἡδονὴν ἀγαθὸν εἶναι· ἀντικεῖσθαι γὰρ καὶ κακὸν κακῷ καὶ ἄμφω τῷ μηδετέρῳ—λέγοντες ταῦτα οὐ κακῶς, οὐ μὴν ἐπί γε τῶν εἰρημένων ἀληθεύοντες. ἀμφοῖν γὰρ ὄντοιν ⟨τῶν⟩ κακῶν καὶ φευκτὰ ἔδει ἄμφω εἶναι, τῶν μηδετέρων δὲ μηδέτερον ἢ ὁμοίως· νῦν δὲ φαίνονται τὴν μὲν φεύγοντες ὡς κακόν, τὴν δʼ αἱρούμενοι ὡς ἀγαθόν· οὕτω δὴ καὶ ἀντίκειται.",
-     "fi": "Myöskään se, mitä vastakohdasta sanotaan, ei näytä olevan oikein sanottu. He näet sanovat, ettei siitä, että tuska (λύπη) on paha (κακός), seuraa, että nautinto (ἡδονή) on hyvä: heidän mukaansa myös paha on pahan vastakohta, ja molemmat ovat sen vastakohtia, mikä ei ole kumpaakaan. Tässä he eivät puhu huonosti, mutta puheena olevien asioiden osalta he eivät osu totuuteen. Jos näet molemmat kuuluisivat pahoihin asioihin, molempien pitäisi olla myös kartettavia (φευκτός), ja jos ne kuuluisivat niihin, jotka eivät ole kumpaakaan, ei kummankaan pitäisi olla, tai molempien yhtä lailla. Nyt ihmisten kuitenkin nähdään karttavan toista pahana ja valitsevan (αἱρεῖσθαι) toisen hyvänä; tällä tavoin ne siis ovat myös toistensa vastakohtia.",
+     "fi": "Myöskään se, mitä vastakohdasta sanotaan, ei näytä olevan oikein sanottu. He näet sanovat, ettei siitä, että tuska (λύπη) on paha (κακός), seuraa, että nautinto (ἡδονή) on hyvä: heidän mukaansa myös paha on pahan vastakohta, ja molemmat ovat sen vastakohtia, mikä ei ole kumpaakaan. Tässä he eivät puhu huonosti, mutta puheena olevien asioiden osalta he eivät osu totuuteen. Jos näet molemmat kuuluisivat pahoihin asioihin, molempien pitäisi olla myös vältettäviä (φευκτός), ja jos ne kuuluisivat niihin, jotka eivät ole kumpaakaan, ei kummankaan pitäisi olla, tai molempien yhtä lailla. Nyt ihmisten kuitenkin nähdään välttävän toista pahana ja valitsevan (αἱρεῖσθαι) toisen hyvänä; tällä tavoin ne siis ovat myös toistensa vastakohtia.",
      "en": "Nor does what is said about the contrary seem to be well said. For they deny that, if pain (λύπη) is bad (κακός), pleasure (ἡδονή) is good (ἀγαθός); for bad, they say, is opposed also to bad, and both are opposed to what is neither—and in this they do not speak badly, but they do not hit on the truth in the case of the things in question. For if both were among bad things, both ought also to be things to be avoided (φευκτός), and if both were among things that are neither, neither ought to be, or both alike; but as it is, people evidently avoid the one as bad and choose (αἱρεῖσθαι) the other as good; and it is in this way, then, that they are opposed."
     }
    ]
@@ -10005,12 +10005,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 2,
+     "versio": 3,
      "tila": "tarkistettu"
     }
    },
@@ -10027,14 +10027,14 @@
      "viite": "EN 1173a20",
      "alku": "λέγουσι δὲ τὸ μὲν ἀγαθὸν ὡρίσθαι, τὴν δʼ ἡδονὴν ἀόριστον εἶναι, ὅτι δέχεται τὸ μᾶλλον καὶ [τὸ] ἧττον. εἰ μὲν οὖν ἐκ τοῦ ἥδεσθαι τοῦτο κρίνουσι, καὶ περὶ τὴν δικαιοσύνην καὶ τὰς ἄλλας ἀρετάς, καθʼ ἃς ἐναργῶς φασὶ μᾶλλον καὶ ἧττον τοὺς ποιοὺς ὑπάρχειν καὶ ⟨πράττειν⟩ κατὰ τὰς ἀρετάς, ἔσται ταὐτά·",
      "fi": "He sanovat, että hyvä (ἀγαθόν) on määrätty (ὡρίσθαι), nautinto (ἡδονή) taas määräämätön (ἀόριστος), koska se sallii enemmän ja vähemmän. Jos he päättelevät tämän nautinnon tuntemisesta (ἥδεσθαι), sama pätee myös oikeudenmukaisuuteen (δικαιοσύνη) ja muihin hyveisiin, joiden kohdalla he selvästi sanovat, että ihmiset ovat tietynlaisia ja toimivat hyveiden mukaan enemmän ja vähemmän;",
-     "en": "They say that the good (ἀγαθόν) is determinate, whereas pleasure (ἡδονή) is indeterminate (ἀόριστος), because it admits of the more and less. Now if they judge this from the feeling of pleasure, the same will hold of justice (δικαιοσύνη) and the other virtues (ἀρετή), in respect of which they plainly say that people of a given quality are so more and less, and act more and less in accordance with the virtues;"
+     "en": "They say that the good (ἀγαθόν) is determinate (ὡρίσθαι), whereas pleasure (ἡδονή) is indeterminate (ἀόριστος), because it admits of the more and [the] less. Now if they judge this from the feeling of pleasure, the same will hold of justice (δικαιοσύνη) and the other virtues (ἀρετή), in respect of which they plainly say that people of a given quality are so more and less, and act more and less in accordance with the virtues;"
     },
     {
      "id": "1173a25",
      "viite": "EN 1173a25",
      "alku": "δίκαιοι γάρ εἰσι μᾶλλον καὶ ἀνδρεῖοι, ἔστι δὲ καὶ δικαιοπραγεῖν καὶ σωφρονεῖν μᾶλλον καὶ ἧττον. εἰ δὲ ταῖς ἡδοναῖς, μή ποτʼ οὐ λέγουσι τὸ αἴτιον, ἂν ὦσιν αἳ μὲν ἀμιγεῖς αἳ δὲ μικταί. καὶ τί κωλύει, καθάπερ ὑγίεια ὡρισμένη οὖσα δέχεται τὸ μᾶλλον καὶ [τὸ] ἧττον, οὕτω καὶ τὴν ἡδονήν;",
      "fi": "toiset ovat näet oikeudenmukaisempia ja rohkeampia kuin toiset, ja on myös mahdollista toimia oikeudenmukaisesti (δικαιοπραγεῖν) ja olla kohtuullinen (σωφρονεῖν) enemmän ja vähemmän. Jos he taas päättelevät sen nautinnoista (ἡδονή), he eivät kenties mainitse syytä, jos toiset nautinnot ovat sekoittumattomia ja toiset sekoittuneita. Ja mikä estää nautintoa olemasta samanlainen kuin terveys (ὑγίεια), joka on määrätty (ὡρισμένος) ja sallii silti enemmän ja vähemmän?",
-     "en": "for people are just (δίκαιος) and courageous (ἀνδρεῖος) to a greater degree, and it is possible also to act justly and to be self-controlled (σωφρονεῖν) more and less. But if they judge it by the pleasures (ἡδονή), it may be that they are not stating the cause, if some pleasures are unmixed and others mixed. And what prevents it from being the case that, just as health, though determinate, admits of the more and less, so too does pleasure?"
+     "en": "for people are just (δίκαιος) and courageous (ἀνδρεῖος) to a greater degree, and it is possible also to act justly and to be self-controlled (σωφρονεῖν) more and less. But if they judge it by the pleasures (ἡδονή), it may be that they are not stating the cause, if some pleasures are unmixed and others mixed. And what prevents it from being the case that, just as health, though determinate (ὡρισμένος), admits of the more and [the] less, so too does pleasure?"
     },
     {
      "id": "1173a30",
@@ -10082,8 +10082,8 @@
      "id": "1173b25",
      "viite": "EN 1173b25",
      "alku": "πρὸς δὲ τοὺς προφέροντας τὰς ἐπονειδίστους τῶν ἡδονῶν λέγοι τις ἂν ὅτι οὐκ ἔστι ταῦθʼ ἡδέα (οὐ γὰρ εἰ τοῖς κακῶς διακειμένοις ἡδέα ἐστίν, οἰητέον αὐτὰ καὶ ἡδέα εἶναι πλὴν τούτοις, καθάπερ οὐδὲ τὰ τοῖς κάμνουσιν ὑγιεινὰ ἢ γλυκέα ἢ πικρά, οὐδʼ αὖ λευκὰ τὰ φαινόμενα τοῖς ὀφθαλμιῶσιν)·",
-     "fi": "Niille taas, jotka vetoavat häpeää tuottaviin nautintoihin, voisi vastata, etteivät ne ole miellyttäviä (ἡδύς) (jos näet jokin on miellyttävää huonossa tilassa oleville, sitä ei pidä luulla miellyttäväksi muille kuin heille, niin kuin ei pidä luulla terveelliseksi, makeaksi tai karvaaksi sitä, mikä on sellaista sairaille, eikä valkoiseksi sitä, mikä näyttää valkoiselta silmätautisista);",
-     "en": "In reply to those who bring forward the disgraceful pleasures (ἡδονή), one might say that these things are not pleasant (ἡδύς) (for if they are pleasant to people in a bad condition, we must not think that they are also pleasant, except to these people, just as we must not think that the things healthy or sweet or bitter to the sick are so, or again that the things that appear white to people with diseased eyes are white);"
+     "fi": "Niille taas, jotka vetoavat paheksuttaviin (ἐπονείδιστος) nautintoihin, voisi vastata, etteivät ne ole miellyttäviä (ἡδύς) (jos näet jokin on miellyttävää huonossa tilassa oleville, sitä ei pidä luulla miellyttäväksi muille kuin heille, niin kuin ei pidä luulla terveelliseksi, makeaksi tai karvaaksi sitä, mikä on sellaista sairaille, eikä valkoiseksi sitä, mikä näyttää valkoiselta silmätautisista);",
+     "en": "In reply to those who bring forward the pleasures (ἡδονή) that are open to reproach (ἐπονείδιστος), one might say that these things are not pleasant (ἡδύς) (for if they are pleasant to people in a bad condition, we must not think that they are also pleasant, except to these people, just as we must not think that the things healthy or sweet or bitter to the sick are so, or again that the things that appear white to people with diseased eyes are white);"
     },
     {
      "id": "1173b30",
@@ -10121,12 +10121,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     }
    },
@@ -10185,13 +10185,13 @@
      "viite": "EN 1174b15",
      "alku": "οὐ γὰρ πάντων ταῦτα λέγεται, ἀλλὰ τῶν μεριστῶν καὶ μὴ ὅλων· οὐδὲ γὰρ ὁράσεώς ἐστι γένεσις οὐδὲ στιγμῆς οὐδὲ μονάδος, οὐδὲ τούτων οὐθὲν κίνησις οὐδὲ γένεσις· οὐδὲ δὴ ἡδονῆς· ὅλον γάρ τι. αἰσθήσεως δὲ πάσης πρὸς τὸ αἰσθητὸν ἐνεργούσης, τελείως δὲ τῆς εὖ διακειμένης πρὸς τὸ κάλλιστον τῶν ὑπὸ τὴν αἴσθησιν (τοιοῦτον γὰρ μάλιστʼ εἶναι δοκεῖ ἡ τελεία ἐνέργεια·",
      "fi": "Näitä ei näet sanota kaikesta, vaan siitä, mikä on osiin jaettavaa eikä kokonaista. Ei näkemiselläkään ole syntymistä (γένεσις) eikä pisteellä eikä yksiköllä, eikä mikään näistä ole liikettä (κίνησις) eikä syntymistä. Syntymistä ei siis ole nautinnollakaan, sillä se on jokin kokonaisuus. Koska jokainen aisti (αἴσθησις) on toiminnassa (ἐνεργεῖν) suhteessa aistittavaan (αἰσθητός), ja täydellisesti silloin, kun hyvässä tilassa oleva aisti toimii suhteessa kauneimpaan aistin piiriin kuuluvista kohteista (tällaista näet täydellisen (τέλειος) toiminnan katsotaan ennen muuta olevan;",
-     "en": "For these are not said of all things, but of those that are divisible into parts and are not wholes (ὅλος); for there is no coming-to-be (γένεσις) of seeing, nor of a point, nor of a unit, nor is any of these a movement (κίνησις) or a coming-to-be; nor, then, is there any of pleasure (ἡδονή); for it is a whole. Now since every sense (αἴσθησις) is active (ἐνεργεῖν) in relation to the object of sense (αἰσθητός), and a sense in good condition is completely so in relation to the most beautiful of the objects that fall under it (for complete activity seems to be above all something of this kind;"
+     "en": "For these are not said of all things, but of those that are divisible into parts and are not wholes; for there is no coming-to-be (γένεσις) of seeing, nor of a point, nor of a unit, nor is any of these a movement (κίνησις) or a coming-to-be; nor, then, is there any of pleasure (ἡδονή); for it is a whole. Now since every sense (αἴσθησις) is active (ἐνεργεῖν) in relation to the object of sense (αἰσθητός), and a sense in good condition is completely so in relation to the most beautiful of the objects that fall under it (for complete activity seems to be above all something of this kind;"
     },
     {
      "id": "1174b20",
      "viite": "EN 1174b20",
      "alku": "αὐτὴν δὲ λέγειν ἐνεργεῖν, ἢ ἐν ᾧ ἐστί, μηθὲν διαφερέτω), καθʼ ἑκάστην δὴ βελτίστη ἐστὶν ἡ ἐνέργεια τοῦ ἄριστα διακειμένου πρὸς τὸ κράτιστον τῶν ὑπʼ αὐτήν. αὕτη δʼ ἂν τελειοτάτη εἴη καὶ ἡδίστη.",
-     "fi": "olkoon yhdentekevää, sanotaanko aistin itsensä olevan toiminnassa (ἐνεργεῖν) vai sen, missä aisti on), niin kunkin aistin kohdalla paras toiminta (ἐνέργεια) on siis parhaassa tilassa olevan toiminta suhteessa parhaaseen sen piiriin kuuluvista kohteista. Tämä olisi täydellisin (τέλειος) ja nautinnollisin (ἡδύς).",
+     "fi": "olkoon yhdentekevää, sanotaanko aistin itsensä olevan toiminnassa (ἐνεργεῖν) vai sen, missä aisti on), niin kunkin aistin kohdalla paras toiminta (ἐνέργεια) on siis parhaassa tilassa olevan toiminta suhteessa parhaaseen (κράτιστος) sen piiriin kuuluvista kohteista. Tämä olisi täydellisin (τέλειος) ja nautinnollisin (ἡδύς).",
      "en": "and whether we say that the sense itself is active (ἐνεργεῖν) or that in which it resides, let it make no difference), in the case of each sense, then, the best activity (ἐνέργεια) is that of what is in the best condition in relation to the best (κράτιστος) of the objects that fall under it. And this activity would be most complete (τέλειος) and most pleasant (ἡδύς)."
     },
     {
@@ -10251,7 +10251,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
@@ -10321,7 +10321,7 @@
      "id": "1175b25",
      "viite": "EN 1175b25",
      "alku": "συμβαίνει δὴ περὶ τῆς ἐνεργείας τοὐναντίον ἀπὸ τῶν οἰκείων ἡδονῶν τε καὶ λυπῶν· οἰκεῖαι δʼ εἰσὶν αἱ ἐπὶ τῇ ἐνεργείᾳ καθʼ αὑτὴν γινόμεναι. αἱ δʼ ἀλλότριαι ἡδοναὶ εἴρηται ὅτι παραπλήσιόν τι τῇ λύπῃ ποιοῦσιν· φθείρουσι γάρ, πλὴν οὐχ ὁμοίως. διαφερουσῶν δὲ τῶν ἐνεργειῶν ἐπιεικείᾳ καὶ φαυλότητι, καὶ τῶν μὲν αἱρετῶν οὐσῶν τῶν δὲ φευκτῶν τῶν δʼ οὐδετέρων, ὁμοίως ἔχουσι καὶ αἱ ἡδοναί·",
-     "fi": "Toiminnalle (ἐνέργεια) käy siis sen omien (οἰκεῖος) nautintojen vaikutuksesta päinvastoin kuin sen omien tuskien vaikutuksesta; omia ovat ne, jotka syntyvät toiminnasta itsessään. Vieraista (ἀλλότριος) nautinnoista on sanottu, että ne saavat aikaan jotakin hyvin samanlaista kuin tuska: ne turmelevat toimintaa, vaikkakaan eivät samalla tavoin. Koska toiminnat eroavat toisistaan kelpoudeltaan (ἐπιείκεια) ja kehnoudeltaan (φαυλότης) ja toiset niistä ovat valittavia (αἱρετός), toiset kartettavia ja toiset eivät kumpaakaan, samoin on nautintojenkin laita,",
+     "fi": "Toiminnalle (ἐνέργεια) käy siis sen omien (οἰκεῖος) nautintojen vaikutuksesta päinvastoin kuin sen omien tuskien vaikutuksesta; omia ovat ne, jotka syntyvät toiminnasta itsessään. Vieraista (ἀλλότριος) nautinnoista on sanottu, että ne saavat aikaan jotakin hyvin samanlaista kuin tuska: ne turmelevat toimintaa, vaikkakaan eivät samalla tavoin. Koska toiminnat eroavat toisistaan kelpoudeltaan (ἐπιείκεια) ja kehnoudeltaan (φαυλότης) ja toiset niistä ovat valittavia (αἱρετός), toiset vältettäviä ja toiset eivät kumpaakaan, samoin on nautintojenkin laita,",
      "en": "So the proper (οἰκεῖος) pleasures and pains have opposite effects on an activity (ἐνέργεια); and proper are those that arise from the activity in itself. Alien (ἀλλότριος) pleasures, as has been said, do something closely resembling what pain does: they destroy the activity, only not in the same way. And since activities differ in decency (ἐπιείκεια) and baseness (φαυλότης), and some are choiceworthy (αἱρετός), others to be avoided, and others neither, the same holds of the pleasures too;"
     },
     {
@@ -10393,7 +10393,7 @@
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 2,
+     "versio": 3,
      "tila": "tarkistettu"
     }
    },
@@ -10452,7 +10452,7 @@
      "viite": "EN 1176b35",
      "alku": "ἅπαντα γὰρ ὡς εἰπεῖν ἑτέρου ἕνεκα αἱρούμεθα πλὴν τῆς εὐδαιμονίας· τέλος γὰρ αὕτη. σπουδάζειν δὲ καὶ πονεῖν παιδιᾶς χάριν ἠλίθιον φαίνεται καὶ λίαν παιδικόν. παίζειν δʼ ὅπως σπουδάζῃ, κατʼ Ἀνάχαρσιν, ὀρθῶς ἔχειν δοκεῖ· ἀναπαύσει γὰρ ἔοικεν ἡ παιδιά, ἀδυνατοῦντες δὲ συνεχῶς πονεῖν ἀναπαύσεως δέονται.",
      "fi": "Valitsemme näet niin sanoakseni kaiken jonkin muun vuoksi, paitsi onnellisuuden (εὐδαιμονία), sillä se on päämäärä (τέλος). Vakava ponnistelu (σπουδάζειν) ja vaivannäkö huvin (παιδιά) vuoksi näyttävät typeriltä ja kovin lapsellisilta. Sen sijaan näyttää olevan oikein leikkiä (παίζειν), jotta voisi ponnistella vakavasti, niin kuin Anakharsis sanoo; huvi näet muistuttaa lepoa (ἀνάπαυσις), ja lepoa ihmiset tarvitsevat, koska he eivät pysty näkemään vaivaa jatkuvasti.",
-     "en": "For we choose practically everything for the sake of something else, except happiness (εὐδαιμονία); for this is the end (τέλος). To be serious (σπουδάζειν) and to toil for the sake of amusement (παιδιά) appears foolish and excessively childish. But to play (παίζειν) in order to be serious, as Anacharsis has it, is thought to be right; for amusement is like relaxation (ἀνάπαυσις), and because people are unable to toil continuously they need relaxation."
+     "en": "For we choose everything, so to speak, for the sake of something else, except happiness (εὐδαιμονία); for this is the end (τέλος). To be serious (σπουδάζειν) and to toil for the sake of amusement (παιδιά) appears foolish and excessively childish. But to play (παίζειν) in order to be serious, as Anacharsis has it, is thought to be right; for amusement is like relaxation (ἀνάπαυσις), and because people are unable to toil continuously they need relaxation."
     },
     {
      "id": "1177a1",
@@ -10483,12 +10483,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     }
    },
@@ -10518,8 +10518,8 @@
      "id": "1177a30",
      "viite": "EN 1177a30",
      "alku": "δοκεῖ γοῦν ἡ φιλοσοφία θαυμαστὰς ἡδονὰς ἔχειν καθαρειότητι καὶ τῷ βεβαίῳ, εὔλογον δὲ τοῖς εἰδόσι τῶν ζητούντων ἡδίω τὴν διαγωγὴν εἶναι. ἥ τε λεγομένη αὐτάρκεια περὶ τὴν θεωρητικὴν μάλιστʼ ἂν εἴη· τῶν μὲν γὰρ πρὸς τὸ ζῆν ἀναγκαίων καὶ σοφὸς καὶ δίκαιος καὶ οἱ λοιποὶ δέονται, τοῖς δὲ τοιούτοις ἱκανῶς κεχορηγημένων ὁ μὲν δίκαιος δεῖται πρὸς οὓς δικαιοπραγήσει καὶ μεθʼ ὧν, ὁμοίως δὲ καὶ ὁ σώφρων καὶ ὁ ἀνδρεῖος καὶ τῶν ἄλλων ἕκαστος, ὁ δὲ σοφὸς καὶ καθʼ αὑτὸν ὢν δύναται θεωρεῖν, καὶ ὅσῳ ἂν σοφώτερος ᾖ, μᾶλλον·",
-     "fi": "ainakin filosofiassa (φιλοσοφία) katsotaan olevan nautintoja (ἡδονή), jotka ovat puhtaudeltaan (καθαρειότης) ja pysyvyydeltään ihmeellisiä, ja on järkeenkäypää, että ne, jotka tietävät, viettävät aikansa nautinnollisemmin kuin ne, jotka etsivät. Myös se, mitä sanotaan itseriittoisuudeksi (αὐτάρκεια), kuuluisi ennen muuta tarkastelevaan (θεωρητικός) toimintaan. Elämiselle välttämättömiä asioita tarvitsevat näet niin viisas (σοφός) kuin oikeudenmukainenkin ja kaikki muut; mutta kun heillä on tällaista riittävästi, oikeudenmukainen tarvitsee vielä ihmisiä, joita kohtaan ja joiden kanssa hän toimii oikeudenmukaisesti, ja samoin kohtuullinen, rohkea ja jokainen muu, kun taas viisas pystyy tarkastelemaan yksinkin ollessaan, ja sitä enemmän, mitä viisaampi hän on.",
-     "en": "at any rate, philosophy (φιλοσοφία) is thought to have pleasures wonderful in their purity (καθαρειότης) and stability, and it is reasonable that those who know should pass their time more pleasantly than those who are seeking. And what is called self-sufficiency (αὐτάρκεια) would belong most of all to the contemplative (θεωρητικός) activity. For the wise person (σοφός), the just person and the rest all need the things necessary for living; but once they are adequately supplied with such things, the just person needs people towards whom and with whom he will act justly, and likewise the self-controlled person (σώφρων), the courageous person and each of the others, whereas the wise person is able to contemplate even when he is by himself, and the more so the wiser he is;"
+     "fi": "ainakin filosofiassa (φιλοσοφία) katsotaan olevan nautintoja (ἡδονή), jotka ovat puhtaudeltaan (καθαρειότης) ja pysyvyydeltään ihmeellisiä, ja on järkeenkäypää, että ne, jotka tietävät, viettävät aikansa nautinnollisemmin kuin ne, jotka etsivät. Myös se, mitä sanotaan itseriittoisuudeksi (αὐτάρκεια), kuuluisi ennen muuta tarkastelevaan (θεωρητικός) toimintaan. Elämiselle välttämättömiä asioita tarvitsevat näet niin viisas (σοφός) kuin oikeudenmukainenkin ja kaikki muut; mutta kun heidät on riittävästi varustettu tällaisella, oikeudenmukainen tarvitsee vielä ihmisiä, joita kohtaan ja joiden kanssa hän toimii oikeudenmukaisesti, ja samoin kohtuullinen, rohkea ja jokainen muu, kun taas viisas pystyy tarkastelemaan yksinkin ollessaan, ja sitä enemmän, mitä viisaampi hän on.",
+     "en": "at any rate, philosophy (φιλοσοφία) is thought to have pleasures wonderful in their purity (καθαρειότης) and stability, and it is reasonable that those who know should pass their time more pleasantly than those who are seeking. And what is called self-sufficiency (αὐτάρκεια) would belong most of all to the contemplative (θεωρητικός) activity. For the wise person (σοφός), the just person and the rest all need the things necessary for living; but once they are adequately furnished with such things, the just person needs people towards whom and with whom he will act justly, and likewise the self-controlled person (σώφρων), the courageous person and each of the others, whereas the wise person is able to contemplate even when he is by himself, and the more so the wiser he is;"
     },
     {
      "id": "1177b1",
@@ -10585,12 +10585,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     }
    },
@@ -10669,8 +10669,8 @@
      "id": "1178b25",
      "viite": "EN 1178b25",
      "alku": "τῷ δὴ ζῶντι τοῦ πράττειν ἀφαιρουμένου, ἔτι δὲ μᾶλλον τοῦ ποιεῖν, τί λείπεται πλὴν θεωρία; ὥστε ἡ τοῦ θεοῦ ἐνέργεια, μακαριότητι διαφέρουσα, θεωρητικὴ ἂν εἴη· καὶ τῶν ἀνθρωπίνων δὴ ἡ ταύτῃ συγγενεστάτη εὐδαιμονικωτάτη. σημεῖον δὲ καὶ τὸ μὴ μετέχειν τὰ λοιπὰ ζῷα εὐδαιμονίας, τῆς τοιαύτης ἐνεργείας ἐστερημένα τελείως.",
-     "fi": "Kun siis elävältä otetaan pois toimiminen (πράττειν) ja sitäkin suuremmalla syyllä tuottaminen (ποιεῖν), mitä muuta jää jäljelle kuin tarkastelu (θεωρία)? Niinpä jumalan toiminta (ἐνέργεια), joka on autuudessaan (μακαριότης) kaiken muun edellä, olisi tarkastelevaa. Siksi myös inhimillisistä toiminnoista se, joka on tälle läheisintä sukua, tekee eniten onnelliseksi (εὐδαιμονικός). Merkki tästä on sekin, ettei muilla eläimillä ole osuutta onnellisuuteen, koska ne ovat täysin vailla tällaista toimintaa.",
-     "en": "Now if acting (πράττειν) is taken away from one who is alive, and, still more, producing (ποιεῖν), what is left except contemplation (θεωρία)? So the activity (ἐνέργεια) of god, which is surpassing in blessedness (μακαριότης), would be contemplative; and of human activities, then, the one most akin to this is the one most conducive to happiness (εὐδαιμονικός). A sign of this is also that the other animals have no share in happiness, being completely deprived of such an activity."
+     "fi": "Kun siis elävältä otetaan pois toimiminen (πράττειν) ja sitäkin suuremmalla syyllä tuottaminen (ποιεῖν), mitä muuta jää jäljelle kuin tarkastelu (θεωρία)? Niinpä jumalan toiminta (ἐνέργεια), joka on autuudessaan (μακαριότης) kaiken muun edellä, olisi tarkastelevaa. Siksi myös inhimillisistä toiminnoista se, joka on tälle läheisintä sukua, kuuluu eniten onnellisuuteen (εὐδαιμονικός). Merkki tästä on sekin, ettei muilla eläimillä ole osuutta onnellisuuteen, koska ne ovat täysin vailla tällaista toimintaa.",
+     "en": "Now if acting (πράττειν) is taken away from one who is alive, and, still more, producing (ποιεῖν), what is left except contemplation (θεωρία)? So the activity (ἐνέργεια) of god, which is surpassing in blessedness (μακαριότης), would be contemplative; and of human activities, then, the one most akin to this is the one that has most of the character of happiness (εὐδαιμονικός). A sign of this is also that the other animals have no share in happiness, being completely deprived of such an activity."
     },
     {
      "id": "1178b30",
@@ -10736,12 +10736,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     }
    },
@@ -10771,8 +10771,8 @@
      "id": "1179b15",
      "viite": "EN 1179b15",
      "alku": "οὐ γὰρ πεφύκασιν αἰδοῖ πειθαρχεῖν ἀλλὰ φόβῳ, οὐδʼ ἀπέχεσθαι τῶν φαύλων διὰ τὸ αἰσχρὸν ἀλλὰ διὰ τὰς τιμωρίας· πάθει γὰρ ζῶντες τὰς οἰκείας ἡδονὰς διώκουσι καὶ διʼ ὧν αὗται ἔσονται, φεύγουσι δὲ τὰς ἀντικειμένας λύπας, τοῦ δὲ καλοῦ καὶ ὡς ἀληθῶς ἡδέος οὐδʼ ἔννοιαν ἔχουσιν, ἄγευστοι ὄντες.",
-     "fi": "se ei näet luonnostaan tottele häveliäisyyttä (αἰδώς) vaan pelkoa, eikä se pidättäydy kehnoista teoista siksi, että ne ovat häpeällisiä (αἰσχρός), vaan rangaistusten (τιμωρία) vuoksi. Koska se elää tunteen (πάθος) varassa, se tavoittelee omia (οἰκεῖος) nautintojaan ja sitä, mistä niitä saa, ja karttaa niille vastakkaisia tuskia, mutta kauniista (καλός) ja todella nautinnollisesta sillä ei ole edes käsitystä, koska se ei ole sitä maistanut.",
-     "en": "for it is not the nature of the many to obey a sense of shame (αἰδώς), but fear, nor to abstain from base things because of what is shameful (αἰσχρός) in them, but because of the retributions (τιμωρία). For, living by passion (πάθος), they pursue their own proper (οἰκεῖος) pleasures and the things through which these will come about, and flee the opposite pains, but of the noble (καλός) and what is truly pleasant they do not even have a notion, since they have never tasted it."
+     "fi": "se ei näet luonnostaan tottele häveliäisyyttä (αἰδώς) vaan pelkoa, eikä se pidättäydy kehnoista teoista siksi, että ne ovat häpeällisiä (αἰσχρός), vaan rangaistusten (τιμωρία) vuoksi. Koska se elää tunteen (πάθος) varassa, se tavoittelee omia (οἰκεῖος) nautintojaan ja sitä, mistä niitä saa, ja välttää niille vastakkaisia tuskia, mutta kauniista (καλός) ja todella nautinnollisesta sillä ei ole edes käsitystä, koska se ei ole sitä maistanut.",
+     "en": "for it is not the nature of the many to obey a sense of shame (αἰδώς), but fear, nor to abstain from base things because of what is shameful (αἰσχρός) in them, but because of the retributions (τιμωρία). For, living by passion (πάθος), they pursue their own proper (οἰκεῖος) pleasures and the things through which these will come about, and avoid the opposite pains, but of the noble (καλός) and what is truly pleasant they do not even have a notion, since they have never tasted it."
     },
     {
      "id": "1179b20",
@@ -10884,7 +10884,7 @@
      "viite": "EN 1180b20",
      "alku": "οὐ μὴν ἀλλʼ ἑνός τινος οὐδὲν ἴσως κωλύει καλῶς ἐπιμεληθῆναι καὶ ἀνεπιστήμονα ὄντα, τεθεαμένον δʼ ἀκριβῶς τὰ συμβαίνοντα ἐφʼ ἑκάστῳ διʼ ἐμπειρίαν, καθάπερ καὶ ἰατροὶ ἔνιοι δοκοῦσιν ἑαυτῶν ἄριστοι εἶναι, ἑτέρῳ οὐδὲν ἂν δυνάμενοι ἐπαρκέσαι.",
      "fi": "mikään ei silti ehkä estä ketään pitämästä jostakusta yhdestä hyvää huolta (ἐπιμελεῖσθαι) ilman tietoakin (ἀνεπιστήμων), jos hän on kokemuksen (ἐμπειρία) kautta katsonut tarkasti, mitä kussakin tapauksessa tapahtuu, niin kuin joidenkin katsotaan olevan itselleen parhaita lääkäreitä, vaikka he eivät pystyisi lainkaan auttamaan toista.",
-     "en": "nevertheless, perhaps nothing prevents a person from taking good care (ἐπιμελεῖσθαι) of some one individual even if he is without scientific knowledge (ἀνεπιστήμων), but has observed precisely, through experience (ἐμπειρία), what happens in each case, just as some people seem to be their own best doctors, though they would be unable to give any help to another."
+     "en": "nevertheless, perhaps nothing prevents a person from taking good care (ἐπιμελεῖσθαι) of some one individual even if he is without knowledge (ἀνεπιστήμων), but has observed precisely, through experience (ἐμπειρία), what happens in each case, just as some people seem to be their own best doctors, though they would be unable to give any help to another."
     },
     {
      "id": "1180b25",
