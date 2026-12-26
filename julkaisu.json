@@ -81,10 +81,10 @@
    "pdf_sha256": "081ece8695a7945ece1bd774303f6e96cd77b1cedc9e6f5365af73da773ab9e8"
   },
   "aristoteles/nikomakhoksen-etiikka": {
-   "kohtia": 160,
+   "kohtia": 1264,
    "kohtia_teoksessa": 1264,
-   "sisältö_sha256": "6b63d8dcefcd7aaf1195c3b08de0e43112b19c9ca98aaf7c08e83fc823013e77",
-   "pdf_sha256": "6b63d8dcefcd7aaf1195c3b08de0e43112b19c9ca98aaf7c08e83fc823013e77"
+   "sisältö_sha256": "85f8f18f8b8f5b51d81909e2f20ed54996b07baecf379724bc52d1eedb6a47e0",
+   "pdf_sha256": "85f8f18f8b8f5b51d81909e2f20ed54996b07baecf379724bc52d1eedb6a47e0"
   },
   "aristoteles/politiikka": {
    "kohtia": 182,

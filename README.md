@@ -24,7 +24,7 @@ Lähteet alkuperäisessä muodossaan ja käännettyinä eri kielille. Luettava v
 | [Philebus](platon/filebos/) | Plato | 20 of 282 (excerpt) | Platonis Opera, ed. John Burnet, Clarendon Press, Oxford, 1910 |
 | [On Interpretation](aristoteles/tulkinnasta/) | Aristotle | 16 of 125 (excerpt) | Aristotelis Opera, ed. Immanuel Bekker, Oxford University Press, Oxford, 1837 |
 | [Rhetoric](aristoteles/retoriikka/) | Aristotle | 58 of 954 (excerpt) | Aristotelis Ars Rhetorica, ed. William David Ross, Clarendon Press, Oxford, 1959 |
-| [Nicomachean Ethics](aristoteles/nikomakhoksen-etiikka/) | Aristotle | 160 of 1264 (excerpt) | Aristotelis Ethica Nicomachea, ed. Ingram Bywater, Clarendon Press, Oxford, 1894 |
+| [Nicomachean Ethics](aristoteles/nikomakhoksen-etiikka/) | Aristotle | 1264 | Aristotelis Ethica Nicomachea, ed. Ingram Bywater, Clarendon Press, Oxford, 1894 |
 | [Politics](aristoteles/politiikka/) | Aristotle | 182 of 1399 (excerpt) | Aristotelis Politica, ed. William David Ross, Clarendon Press, Oxford, 1957 |
 | [Metaphysics](aristoteles/metafysiikka/) | Aristotle | 16 of 1615 (excerpt) | Aristotle's Metaphysics, ed. William David Ross, Clarendon Press, Oxford, 1924 |
 | [Katha Upanishad](upanisadit/katha/) | Anonymous | 7 of 120 (excerpt) | कठोपनिषत् |
