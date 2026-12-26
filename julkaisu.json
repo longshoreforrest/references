@@ -27,10 +27,10 @@
    "pdf_sha256": "7b5816016158edc931dfa4dc5267b49f93d70b840dc58459b1402b66215fa155"
   },
   "platon/gorgias": {
-   "kohtia": 339,
+   "kohtia": 369,
    "kohtia_teoksessa": 404,
-   "sisältö_sha256": "3da402eaae9ae4d501e8e97c4e8fd6a104fc8b6482cfde4ccc2353ac9a6a4b04",
-   "pdf_sha256": "3da402eaae9ae4d501e8e97c4e8fd6a104fc8b6482cfde4ccc2353ac9a6a4b04"
+   "sisältö_sha256": "1af9da4682aca02bc1bf65542c41aa0e512038cdfdd2a687bf10b7f7f20cb6e7",
+   "pdf_sha256": "1af9da4682aca02bc1bf65542c41aa0e512038cdfdd2a687bf10b7f7f20cb6e7"
   },
   "platon/menon": {
    "kohtia": 151,
@@ -47,8 +47,8 @@
   "platon/faidros": {
    "kohtia": 261,
    "kohtia_teoksessa": 261,
-   "sisältö_sha256": "7fd1b71154f1091dac54d79c1bb9d345048ff3d3873768d2419141d84ff41f25",
-   "pdf_sha256": "7fd1b71154f1091dac54d79c1bb9d345048ff3d3873768d2419141d84ff41f25"
+   "sisältö_sha256": "aab8515d226885443c71ec11bab3fc059849a36405dae39c643ecaa0ceae6583",
+   "pdf_sha256": "aab8515d226885443c71ec11bab3fc059849a36405dae39c643ecaa0ceae6583"
   },
   "ksenofon/oikonomikos": {
    "kohtia": 397,
