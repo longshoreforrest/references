@@ -15,15 +15,15 @@ Lähteet alkuperäisessä muodossaan ja käännettyinä eri kielille. Luettava v
 | [The Analects](kungfutse/keskustelut/) | Confucius | 4 of 501 (excerpt) | 論語 |
 | [Apology](platon/sokrateen-puolustuspuhe/) | Plato | 125 | Platonis Opera, ed. John Burnet, Clarendon Press, Oxford, 1905 |
 | [Euthyphro](platon/euthyfron/) | Plato | 70 | Platonis Opera, ed. John Burnet, Clarendon Press, Oxford, 1905 |
-| [Gorgias](platon/gorgias/) | Plato | 224 of 404 (excerpt) | Platonis Opera, ed. John Burnet, Clarendon Press, Oxford, 1903 |
+| [Gorgias](platon/gorgias/) | Plato | 254 of 404 (excerpt) | Platonis Opera, ed. John Burnet, Clarendon Press, Oxford, 1903 |
 | [Meno](platon/menon/) | Plato | 151 | Platonis Opera, ed. John Burnet, Clarendon Press, Oxford, 1903 |
 | [Republic](platon/valtio/) | Plato | 1355 | Platonis Opera, ed. John Burnet, Clarendon Press, Oxford, 1905 |
-| [Phaedrus](platon/faidros/) | Plato | 233 of 261 (excerpt) | Platonis Opera, ed. John Burnet, Clarendon Press, Oxford, 1910 |
+| [Phaedrus](platon/faidros/) | Plato | 261 | Platonis Opera, ed. John Burnet, Clarendon Press, Oxford, 1910 |
 | [Oeconomicus (Estate Management)](ksenofon/oikonomikos/) | Xenophon | 397 | Xenophontis opera omnia, ed. Edgar Carew Marchant, Clarendon Press, Oxford, 1921 |
 | [Statesman](platon/valtiomies/) | Plato | 20 of 272 (excerpt) | Platonis Opera, ed. John Burnet, Clarendon Press, Oxford, 1905 |
 | [Philebus](platon/filebos/) | Plato | 20 of 282 (excerpt) | Platonis Opera, ed. John Burnet, Clarendon Press, Oxford, 1910 |
 | [On Interpretation](aristoteles/tulkinnasta/) | Aristotle | 16 of 125 (excerpt) | Aristotelis Opera, ed. Immanuel Bekker, Oxford University Press, Oxford, 1837 |
-| [Rhetoric](aristoteles/retoriikka/) | Aristotle | 865 of 954 (excerpt) | Aristotelis Ars Rhetorica, ed. William David Ross, Clarendon Press, Oxford, 1959 |
+| [Rhetoric](aristoteles/retoriikka/) | Aristotle | 954 | Aristotelis Ars Rhetorica, ed. William David Ross, Clarendon Press, Oxford, 1959 |
 | [Nicomachean Ethics](aristoteles/nikomakhoksen-etiikka/) | Aristotle | 1264 | Aristotelis Ethica Nicomachea, ed. Ingram Bywater, Clarendon Press, Oxford, 1894 |
 | [Politics](aristoteles/politiikka/) | Aristotle | 182 of 1399 (excerpt) | Aristotelis Politica, ed. William David Ross, Clarendon Press, Oxford, 1957 |
 | [Metaphysics](aristoteles/metafysiikka/) | Aristotle | 16 of 1615 (excerpt) | Aristotle's Metaphysics, ed. William David Ross, Clarendon Press, Oxford, 1924 |

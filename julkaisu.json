@@ -27,16 +27,16 @@
    "pdf_sha256": "7b5816016158edc931dfa4dc5267b49f93d70b840dc58459b1402b66215fa155"
   },
   "platon/gorgias": {
-   "kohtia": 224,
+   "kohtia": 254,
    "kohtia_teoksessa": 404,
-   "sisältö_sha256": "9bd16723b55bca7e48fcb9feb9db21b92a9777aedb6c6ebece2f5c02da2c705f",
-   "pdf_sha256": "9bd16723b55bca7e48fcb9feb9db21b92a9777aedb6c6ebece2f5c02da2c705f"
+   "sisältö_sha256": "fdeeed9254ba98af5f2a84e9575177d26c6513df1d149ab741eb2c8a47fc3c70",
+   "pdf_sha256": "fdeeed9254ba98af5f2a84e9575177d26c6513df1d149ab741eb2c8a47fc3c70"
   },
   "platon/menon": {
    "kohtia": 151,
    "kohtia_teoksessa": 151,
-   "sisältö_sha256": "7bbe89df90d9ffd4dc8d40ce611157f41935474039acc834e0774cd890a59e85",
-   "pdf_sha256": "7bbe89df90d9ffd4dc8d40ce611157f41935474039acc834e0774cd890a59e85"
+   "sisältö_sha256": "6a3ea64d0b8d822d9eabc19627ab171bf58fb9dcdb71353092ce32219c5d94b6",
+   "pdf_sha256": "6a3ea64d0b8d822d9eabc19627ab171bf58fb9dcdb71353092ce32219c5d94b6"
   },
   "platon/valtio": {
    "kohtia": 1355,
@@ -45,10 +45,10 @@
    "pdf_sha256": "4287a392dfdcbe43ac6e8eebff85bb8df4433802bc2751e758cc689889bc41ca"
   },
   "platon/faidros": {
-   "kohtia": 233,
+   "kohtia": 261,
    "kohtia_teoksessa": 261,
-   "sisältö_sha256": "da3dc23255c96957de5c0217890dbda31d5dc074956da903b7754dc4298e5ddd",
-   "pdf_sha256": "da3dc23255c96957de5c0217890dbda31d5dc074956da903b7754dc4298e5ddd"
+   "sisältö_sha256": "d32a59746bf92d60d00a2d62b5cb3c51e485ab009d47614572886f31eb65f795",
+   "pdf_sha256": "d32a59746bf92d60d00a2d62b5cb3c51e485ab009d47614572886f31eb65f795"
   },
   "ksenofon/oikonomikos": {
    "kohtia": 397,
@@ -75,10 +75,10 @@
    "pdf_sha256": "280bc7bbc5639fd5cbbed3387fe1c031f8a21235b161aeeb69086bf154fa85e4"
   },
   "aristoteles/retoriikka": {
-   "kohtia": 865,
+   "kohtia": 954,
    "kohtia_teoksessa": 954,
-   "sisältö_sha256": "94d445d13239f51be5469920bf3485b424c0d58fd9110e658db814eb12797267",
-   "pdf_sha256": "94d445d13239f51be5469920bf3485b424c0d58fd9110e658db814eb12797267"
+   "sisältö_sha256": "d4c899d35ec20f9410b87257486165a279dcc72d57e4a1a795c5baec578a76a3",
+   "pdf_sha256": "d4c899d35ec20f9410b87257486165a279dcc72d57e4a1a795c5baec578a76a3"
   },
   "aristoteles/nikomakhoksen-etiikka": {
    "kohtia": 1264,
