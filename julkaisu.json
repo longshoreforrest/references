@@ -29,8 +29,8 @@
   "platon/gorgias": {
    "kohtia": 404,
    "kohtia_teoksessa": 404,
-   "sisältö_sha256": "8fba9f11ffb04915b752c3cec7045933f06e97fdbde08905e1c16e4314049537",
-   "pdf_sha256": "8fba9f11ffb04915b752c3cec7045933f06e97fdbde08905e1c16e4314049537"
+   "sisältö_sha256": "3656d91eebc0970876ecd36d7f2e8065eb097c575edbcdc3fbfc18964ed786aa",
+   "pdf_sha256": "3656d91eebc0970876ecd36d7f2e8065eb097c575edbcdc3fbfc18964ed786aa"
   },
   "platon/menon": {
    "kohtia": 151,
@@ -87,10 +87,10 @@
    "pdf_sha256": "bc62b079842100750a14e17181fd606f35befac73276b58f469b01b51164c5bf"
   },
   "aristoteles/politiikka": {
-   "kohtia": 182,
+   "kohtia": 330,
    "kohtia_teoksessa": 1399,
-   "sisältö_sha256": "9f95e19d31973321f6c72c1c5fa03c2d7e84317233f7873a159a5d175715a265",
-   "pdf_sha256": "9f95e19d31973321f6c72c1c5fa03c2d7e84317233f7873a159a5d175715a265"
+   "sisältö_sha256": "f7c9823b7a391a62fcd39cb3348d3c43c45542441f08e67b04719894fd82bb47",
+   "pdf_sha256": "f7c9823b7a391a62fcd39cb3348d3c43c45542441f08e67b04719894fd82bb47"
   },
   "aristoteles/metafysiikka": {
    "kohtia": 16,
