@@ -15,10 +15,10 @@
    "pdf_sha256": "b3af52ba52535519995e99f99707c581580c8be4592bb1d09712353a740c9962"
   },
   "platon/sokrateen-puolustuspuhe": {
-   "kohtia": 34,
+   "kohtia": 125,
    "kohtia_teoksessa": 125,
-   "sisältö_sha256": "d2534b526ea8eb3cc1ea6a174d64dbfff8bf77c67d04623527108fc7d996df9f",
-   "pdf_sha256": "d2534b526ea8eb3cc1ea6a174d64dbfff8bf77c67d04623527108fc7d996df9f"
+   "sisältö_sha256": "b2b10a0de262f591a794e446d2e3339cc7602c778a6e9b1b8a3f2ec9c574eaa8",
+   "pdf_sha256": "b2b10a0de262f591a794e446d2e3339cc7602c778a6e9b1b8a3f2ec9c574eaa8"
   },
   "platon/euthyfron": {
    "kohtia": 70,
@@ -27,16 +27,16 @@
    "pdf_sha256": "7b5816016158edc931dfa4dc5267b49f93d70b840dc58459b1402b66215fa155"
   },
   "platon/gorgias": {
-   "kohtia": 40,
+   "kohtia": 224,
    "kohtia_teoksessa": 404,
-   "sisältö_sha256": "feeaf670907b477f9fd89e966d387a583130dd1aa387518b5b107ea5f4d73c9f",
-   "pdf_sha256": "feeaf670907b477f9fd89e966d387a583130dd1aa387518b5b107ea5f4d73c9f"
+   "sisältö_sha256": "9bd16723b55bca7e48fcb9feb9db21b92a9777aedb6c6ebece2f5c02da2c705f",
+   "pdf_sha256": "9bd16723b55bca7e48fcb9feb9db21b92a9777aedb6c6ebece2f5c02da2c705f"
   },
   "platon/menon": {
-   "kohtia": 25,
+   "kohtia": 151,
    "kohtia_teoksessa": 151,
-   "sisältö_sha256": "b0f482709668491588f57a4f428c7323ea4215c8692bc871f44903b6375ba760",
-   "pdf_sha256": "b0f482709668491588f57a4f428c7323ea4215c8692bc871f44903b6375ba760"
+   "sisältö_sha256": "7bbe89df90d9ffd4dc8d40ce611157f41935474039acc834e0774cd890a59e85",
+   "pdf_sha256": "7bbe89df90d9ffd4dc8d40ce611157f41935474039acc834e0774cd890a59e85"
   },
   "platon/valtio": {
    "kohtia": 1355,
@@ -45,10 +45,10 @@
    "pdf_sha256": "4287a392dfdcbe43ac6e8eebff85bb8df4433802bc2751e758cc689889bc41ca"
   },
   "platon/faidros": {
-   "kohtia": 65,
+   "kohtia": 233,
    "kohtia_teoksessa": 261,
-   "sisältö_sha256": "edc540df4a36f38464f223e374c22753accc6d7646e902df950fa73638e813bb",
-   "pdf_sha256": "edc540df4a36f38464f223e374c22753accc6d7646e902df950fa73638e813bb"
+   "sisältö_sha256": "da3dc23255c96957de5c0217890dbda31d5dc074956da903b7754dc4298e5ddd",
+   "pdf_sha256": "da3dc23255c96957de5c0217890dbda31d5dc074956da903b7754dc4298e5ddd"
   },
   "ksenofon/oikonomikos": {
    "kohtia": 397,
@@ -75,10 +75,10 @@
    "pdf_sha256": "280bc7bbc5639fd5cbbed3387fe1c031f8a21235b161aeeb69086bf154fa85e4"
   },
   "aristoteles/retoriikka": {
-   "kohtia": 58,
+   "kohtia": 865,
    "kohtia_teoksessa": 954,
-   "sisältö_sha256": "081ece8695a7945ece1bd774303f6e96cd77b1cedc9e6f5365af73da773ab9e8",
-   "pdf_sha256": "081ece8695a7945ece1bd774303f6e96cd77b1cedc9e6f5365af73da773ab9e8"
+   "sisältö_sha256": "94d445d13239f51be5469920bf3485b424c0d58fd9110e658db814eb12797267",
+   "pdf_sha256": "94d445d13239f51be5469920bf3485b424c0d58fd9110e658db814eb12797267"
   },
   "aristoteles/nikomakhoksen-etiikka": {
    "kohtia": 1264,
