@@ -247,7 +247,7 @@
     },
     "en": {
      "päivä": "2026-12-23",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     }
    },
@@ -488,7 +488,7 @@
      "viite": "Rhet. 1358a10",
      "alku": "διὸ καὶ λανθάνουσίν τε τοὺς ἀκροατὰς καὶ [μᾶλλον] ἁπτόμενοι κατὰ τρόπον μεταβαίνουσιν ἐξ αὐτῶν. μᾶλλον δὲ σαφὲς ἔσται τὸ λεγόμενον διὰ πλειόνων ῥηθέν. λέγω γὰρ διαλεκτικούς τε καὶ ῥητορικοὺς συλλογισμοὺς εἶναι περὶ ὧν τοὺς τόπους λέγομεν·",
      "fi": "siksi puhujat myös siirtyvät kuulijoiden huomaamatta, kun he tarttuvat aiheeseensa [enemmän] sen vaatimalla tavalla, ⟦?: pois puhetaidon ja dialektiikan alalta | pois näille ominaisista enthymeemoista⟧. Sanottu selvenee, kun se esitetään laajemmin. Tarkoitan, että dialektisia ja puhetaidollisia päätelmiä (συλλογισμός) ovat ne, joiden yhteydessä puhumme topoksista (τόπος);",
-     "en": "which is also why speakers both escape the notice of their hearers and, [the more] they fasten on their subject in the proper manner, ⟦?: step outside rhetoric and dialectic | move away from the enthymemes proper to these⟧. What is meant will be clearer when stated at greater length. I mean that dialectical and rhetorical syllogisms (συλλογισμός) are those concerning which we state the topics (τόπος);"
+     "en": "which is also why speakers both escape the notice of their hearers and, fastening on their subject [more] in the proper manner, ⟦?: step outside rhetoric and dialectic | move away from the enthymemes proper to these⟧. What is meant will be clearer when stated at greater length. I mean that dialectical and rhetorical syllogisms (συλλογισμός) are those concerning which we state the topics (τόπος);"
     },
     {
      "id": "1358a15",
@@ -1467,12 +1467,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 6,
+     "versio": 7,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 5,
+     "versio": 6,
      "tila": "tarkistettu"
     }
    },
@@ -1488,21 +1488,21 @@
      "id": "1366a30",
      "viite": "Rhet. 1366a30",
      "alku": "ἐκ τῶν αὐτῶν γὰρ ἡμᾶς τε καὶ ἄλλον ἀξιόπιστον δυνησόμεθα ποιεῖν πρὸς ἀρετήν. ἐπεὶ δὲ συμβαίνει καὶ χωρὶς σπουδῆς καὶ μετὰ σπουδῆς ἐπαινεῖν πολλάκις οὐ μόνον ἄνθρωπον ἢ θεὸν ἀλλὰ καὶ ἄψυχα καὶ τῶν ἄλλων ζῴων τὸ τυχόν, τὸν αὐτὸν τρόπον καὶ περὶ τούτων ληπτέον τὰς προτάσεις, ὥστε ὅσον παραδείγματος χάριν εἴπωμεν καὶ περὶ τούτων.",
-     "fi": "samoista lähtökohdista näet pystymme tekemään sekä itsestämme että toisesta uskottavan (ἀξιόπιστος) hyveen (ἀρετή) suhteen. Koska niin leikillään kuin tosissaankin (σπουδή) kiitetään (ἐπαινεῖν) usein paitsi ihmistä tai jumalaa myös elottomia asioita ja mitä tahansa muuta eläintä, premissit (πρότασις) on hankittava samalla tavalla näistäkin. Puhukaamme siis niistäkin sen verran, mitä esimerkiksi tarvitaan.",
+     "fi": "samoista lähtökohdista näet pystymme tekemään sekä itsestämme että toisesta uskottavan (ἀξιόπιστος) hyveen (ἀρετή) suhteen. Koska niin leikillään kuin tosissaankin (σπουδή) kiitetään (ἐπαινεῖν) usein paitsi ihmistä tai jumalaa myös elottomia asioita ja mitä tahansa muuta eläintä, premissit (πρότασις) on hankittava samalla tavalla näistäkin. Puhukaamme siis niistäkin sen verran, että niistä saadaan esimerkki.",
      "en": "for it is from the same things that we shall be able to make both ourselves and another worthy of trust (ἀξιόπιστος) with regard to virtue (ἀρετή). And since it happens that people often praise (ἐπαινεῖν), both without seriousness and in seriousness, not only a human being or a god but also lifeless things and any chance one of the other animals, premises (πρότασις) must be taken about these too in the same way; so let us speak about them as well, just so far as to give an example."
     },
     {
      "id": "1366a35",
      "viite": "Rhet. 1366a35",
      "alku": "καλὸν μὲν οὖν ἐστιν ὃ ἂν διʼ αὑτὸ αἱρετὸν ὂν ἐπαινετὸν ᾖ, ἢ ὃ ἂν ἀγαθὸν ὂν ἡδὺ ᾖ, ὅτι ἀγαθόν· εἰ δὲ τοῦτό ἐστι τὸ καλόν, ἀνάγκη τὴν ἀρετὴν καλὸν εἶναι·",
-     "fi": "Jaloa (τὸ καλόν) on siis se, mikä on itsensä vuoksi valittavaa (αἱρετός) ja samalla kiitettävää (ἐπαινετός), tai se, mikä on hyvää ja miellyttävää (ἡδύς) siksi, että se on hyvää. Jos jalo on tätä, hyve (ἀρετή) on välttämättä jalo,",
+     "fi": "Jaloa (τὸ καλόν) on siis se, mikä on itsensä vuoksi valittavaa (αἱρετός) ja samalla kiitettävää (ἐπαινετός), tai se, mikä hyvää ollessaan on miellyttävää (ἡδύς) siksi, että se on hyvää. Jos jalo on tätä, hyve (ἀρετή) on välttämättä jalo,",
      "en": "The noble (τὸ καλόν), then, is whatever, being choiceworthy (αἱρετός) on account of itself, is praiseworthy (ἐπαινετός), or whatever, being good, is pleasant because it is good. And if this is the noble, then virtue (ἀρετή) must of necessity be noble;"
     },
     {
      "id": "1366b1",
      "viite": "Rhet. 1366b1",
      "alku": "ἀγαθὸν γὰρ ὂν ἐπαινετόν ἐστιν. ἀρετὴ δʼ ἐστὶ μὲν δύναμις ὡς δοκεῖ ποριστικὴ ἀγαθῶν καὶ φυλακτική, καὶ δύναμις εὐεργετικὴ πολλῶν καὶ μεγάλων, καὶ πάντων περὶ πάντα· μέρη δὲ ἀρετῆς δικαιοσύνη, ἀνδρεία, σωφροσύνη, μεγαλοπρέπεια, μεγαλοψυχία, ἐλευθεριότης, φρόνησις, σοφία.",
-     "fi": "sillä se on hyvä ja siksi kiitettävä (ἐπαινετός). Hyve (ἀρετή) on, kuten näyttää, kyky (δύναμις) hankkia ja säilyttää hyviä asioita ja kyky tehdä monia suuria hyviä tekoja, jopa kaikkea hyvää kaikissa asioissa. Hyveen osia ovat oikeudenmukaisuus, rohkeus, kohtuullisuus, suurenmoisuus, suurisieluisuus, anteliaisuus, käytännöllinen järki (φρόνησις) ja viisaus (σοφία).",
+     "fi": "sillä se on hyvä ja siksi kiitettävä (ἐπαινετός). Hyve (ἀρετή) on, niin kuin katsotaan, kyky (δύναμις) hankkia ja säilyttää hyviä asioita ja kyky tehdä monia suuria hyviä tekoja, jopa kaikkea hyvää kaikissa asioissa. Hyveen osia ovat oikeudenmukaisuus, rohkeus, kohtuullisuus, suurenmoisuus, suurisieluisuus, anteliaisuus, käytännöllinen järki (φρόνησις) ja viisaus (σοφία).",
      "en": "for, being good, it is praiseworthy. Virtue (ἀρετή) is, it is thought, a capacity (δύναμις) for providing and preserving goods, and a capacity for conferring many great benefits, and all benefits in all matters. The parts of virtue are justice, courage, self-control (σωφροσύνη), magnificence, greatness of soul (μεγαλοψυχία), generosity, practical wisdom (φρόνησις) and wisdom (σοφία)."
     },
     {
@@ -1551,7 +1551,7 @@
      "id": "1366b35",
      "viite": "Rhet. 1366b35",
      "alku": "ἐν μόνῃ γὰρ ταύτῃ τῶν ἀρετῶν οὐκ ἀεὶ τὸ δικαίως καλόν, ἀλλʼ ἐπὶ τοῦ ζημιοῦσθαι αἰσχρὸν τὸ δικαίως μᾶλλον ἢ τὸ ἀδίκως), καὶ κατὰ τὰς ἄλλας δὲ ἀρετὰς ὡσαύτως. καὶ ἐφʼ ὅσοις τὰ ἆθλα τιμή, καλά.",
-     "fi": "yksin tässä hyveessä (ἀρετή) se, mikä tapahtuu oikeudenmukaisesti (δικαίως), ei näet ole aina jaloa (καλός), vaan oikeudenmukaisesti kärsitty rangaistus (ζημιοῦσθαι) on häpeällisempi (αἰσχρός) kuin epäoikeudenmukaisesti kärsitty), ja muiden hyveiden laita on samoin. Jaloa on myös kaikki, minkä palkintona on kunnia (τιμή).",
+     "fi": "yksin tässä hyveessä (ἀρετή) se, mikä tapahtuu oikeudenmukaisesti (δικαίως), ei näet ole aina jaloa (καλός), vaan oikeudenmukaisesti kärsitty rangaistus (ζημιοῦσθαι) on häpeällisempi (αἰσχρός) kuin epäoikeudenmukaisesti kärsitty), ja samoin jaloa on se, mikä on muiden hyveiden mukaista. Jaloa on myös kaikki, minkä palkintona on kunnia (τιμή).",
      "en": "for in this one alone of the virtues (ἀρετή) is what happens justly not always noble (καλός); rather, in the case of being punished (ζημιοῦσθαι), to suffer it justly is more shameful (αἰσχρός) than to suffer it unjustly), and in the same way in accordance with the other virtues too. And all things for which the prize is honour (τιμή) are noble."
     },
     {
@@ -1565,8 +1565,8 @@
      "id": "1367a5",
      "viite": "Rhet. 1367a5",
      "alku": "καὶ ὅσα τεθνεῶτι ἐνδέχεται ὑπάρχειν μᾶλλον ἢ ζῶντι· τὸ γὰρ αὑτοῦ ἕνεκα μᾶλλον ἔχει τὰ ζῶντι. καὶ ὅσα ἔργα τῶν ἄλλων ἕνεκα· ἧττον γὰρ αὑτοῦ. καὶ ὅσαι εὐπραγίαι περὶ ἄλλους ἀλλὰ μὴ περὶ αὑτόν, καὶ ⟨αἱ⟩ περὶ τοὺς εὖ ποιήσαντας·",
-     "fi": "Samoin kaikki, mikä voi kuulua pikemmin kuolleelle kuin elävälle, sillä elävälle kuuluvaa tavoitellaan enemmän itsensä vuoksi. Samoin kaikki teot (ἔργον), jotka tehdään muiden vuoksi, sillä niitä tehdään vähemmän itsensä vuoksi. Samoin kaikki menestys (εὐπραγία), joka koskee toisia eikä ihmistä itseään, ja se, joka koskee hyväntekijöitä,",
-     "en": "And all things that can belong to a man when he is dead rather than when he is alive; for what belongs to him when alive is more for his own sake. And all works (ἔργον) that are for the sake of others; for they are less for one’s own sake. And all prosperity (εὐπραγία) that concerns others but not oneself, and that which concerns one’s benefactors;"
+     "fi": "Samoin kaikki, mikä voi kuulua pikemmin kuolleelle kuin elävälle, sillä elävälle kuuluvaa tavoitellaan enemmän itsensä vuoksi. Samoin kaikki teot (ἔργον), jotka tehdään muiden vuoksi, sillä niitä tehdään vähemmän itsensä vuoksi. Samoin kaikki onnistumiset (εὐπραγία), jotka koituvat toisten eikä ihmisen itsensä hyväksi, ja ne, jotka koituvat hänen hyväntekijöidensä hyväksi,",
+     "en": "And all things that can belong to a man when he is dead rather than when he is alive; for what belongs to him when alive is more for his own sake. And all works (ἔργον) that are for the sake of others; for they are less for one’s own sake. And all successes (εὐπραγία) achieved for others and not for oneself, and those achieved for one’s benefactors;"
     },
     {
      "id": "1367a10",
@@ -1600,7 +1600,7 @@
      "id": "1367a35",
      "viite": "Rhet. 1367a35–1367b1",
      "alku": "ἐλευθέρου γὰρ σημεῖον· οὐ γάρ ἐστιν κομῶντα ῥᾴδιον οὐδὲν ποιεῖν ἔργον θητικόν. καὶ τὸ μηδεμίαν ἐργάζεσθαι βάναυσον τέχνην· ἐλευθέρου γὰρ τὸ μὴ πρὸς ἄλλον ζῆν. ληπτέον δὲ καὶ τὰ σύνεγγυς τοῖς ὑπάρχουσιν ὡς ταὐτὰ ὄντα καὶ πρὸς ἔπαινον καὶ πρὸς ψόγον, οἷον τὸν εὐλαβῆ ψυχρὸν καὶ ἐπίβουλον καὶ τὸν ἠλίθιον χρηστὸν ἢ τὸν ἀνάλγητον πρᾶον, καὶ ἕκαστον δʼ ἐκ τῶν παρακολουθούντων ἀεὶ κατὰ τὸ βέλτιστον, οἷον τὸν ὀργίλον καὶ τὸν μανικὸν ἁπλοῦν καὶ τὸν αὐθάδη μεγαλοπρεπῆ καὶ σεμνόν, καὶ τοὺς ἐν ταῖς ὑπερβολαῖς ὡς ἐν ταῖς ἀρεταῖς ὄντας, οἷον τὸν θρασὺν ἀνδρεῖον καὶ τὸν ἄσωτον ἐλευθέριον·",
-     "fi": "sillä se on vapaan (ἐλεύθερος) merkki: pitkätukkaisen ei ole lainkaan helppo tehdä palkkalaisen työtä. Samoin se, ettei harjoita mitään käsityöläisen ammattia (βάναυσος τέχνη), sillä vapaalle kuuluu, ettei hän elä toisesta riippuvaisena. Sekä kiitosta (ἔπαινος) että moitetta (ψόγος) varten on myös otettava ihmisen todellisia ominaisuuksia lähellä olevat ominaisuudet ikään kuin ne olisivat samoja: esimerkiksi varovainen kylmänä ja juonittelevana, typerä kelpo ihmisenä tai tunnoton lempeänä. Kukin on otettava aina parhain päin niiden ominaisuuksien perusteella, jotka liittyvät hänen omiinsa: esimerkiksi herkästi vihastuva suorana, samoin raivokas, ja ylimielinen (αὐθάδης) suurenmoisena ja ylevänä. Myös liiallisuuksiin (ὑπερβολή) menevät on otettava ikään kuin heillä olisi vastaavat hyveet: esimerkiksi uhkarohkea rohkeana ja tuhlaavainen anteliaana.",
+     "fi": "sillä se on vapaan (ἐλεύθερος) merkki: pitkätukkaisen ei ole helppo tehdä mitään palkkalaisen työtä. Samoin se, ettei harjoita mitään käsityöläisen ammattia (βάναυσος τέχνη), sillä vapaalle kuuluu, ettei hän elä toisesta riippuvaisena. Sekä kiitosta (ἔπαινος) että moitetta (ψόγος) varten on myös otettava ihmisen todellisia ominaisuuksia lähellä olevat ominaisuudet ikään kuin ne olisivat samoja: esimerkiksi varovainen kylmänä ja juonittelevana, typerä kelpo ihmisenä tai tunnoton lempeänä. Kukin on otettava aina parhain päin niiden ominaisuuksien perusteella, jotka liittyvät hänen omiinsa: esimerkiksi herkästi vihastuva suorana, samoin raivokas, ja ylimielinen (αὐθάδης) suurenmoisena ja ylevänä. Myös liiallisuuksiin (ὑπερβολή) menevät on otettava ikään kuin heillä olisi vastaavat hyveet: esimerkiksi uhkarohkea rohkeana ja tuhlaavainen anteliaana.",
      "en": "for it is a sign (σημεῖον) of a free man (ἐλεύθερος); for it is not easy to do any hired labourer’s work when one wears one’s hair long. And not to practise any banausic (βάναυσος) art; for it belongs to a free man not to live in dependence on another. One must also take qualities that lie close to those a person has as being the same, both for praise (ἔπαινος) and for blame (ψόγος): for instance, the cautious person as cold and scheming, and the foolish one as good-hearted, or the one insensible to pain as gentle; and each person in the light of the accompanying qualities, always in the direction of what is best: for instance, the irascible person and the frenzied one as straightforward, and the arrogant one as magnificent and dignified, and those who are in the excesses (ὑπερβολή) as being in the virtues, for instance the rash person as courageous and the wasteful one as generous;"
     },
     {
@@ -1608,7 +1608,7 @@
      "viite": "Rhet. 1367b5",
      "alku": "δόξει τε γὰρ τοῖς πολλοῖς, καὶ ἅμα παραλογιστικὸν [ἐκ] τῆς αἰτίας. εἰ γὰρ οὗ μὴ ἀνάγκη κινδυνευτικός, πολλῷ μᾶλλον ἂν δόξειεν ὅπου καλόν, καὶ εἰ προετικὸς τοῖς τυχοῦσι, καὶ τοῖς φίλοις·",
      "fi": "Siltä se näet useimmista näyttää, ja samalla se johtaa virhepäätelmään (παραλογιστικός) syystä (αἰτία) [lähtien]: jos joku antautuu vaaraan silloin, kun ei ole pakko, hän näyttäisi tekevän niin paljon ennemmin silloin, kun se on jaloa (καλός), ja jos hän antaa auliisti (προετικός) kenelle tahansa, silloin myös ystävilleen,",
-     "en": "for it will seem so to the many, and at the same time it lends itself to false reasoning (παραλογιστικός) [from] the cause. For if a man is ready to run risks where there is no necessity, he would seem much more so where it is noble (καλός), and if he gives freely (προετικός) to chance comers, then to his friends too;"
+     "en": "for it will seem so to the many, and at the same time it lends itself to false reasoning (παραλογιστικός) about the cause [from it]. For if a man is ready to run risks where there is no necessity, he would seem much more so where it is noble (καλός), and if he gives freely (προετικός) to chance comers, then to his friends too;"
     },
     {
      "id": "1367b10",
@@ -1621,7 +1621,7 @@
      "id": "1367b15",
      "viite": "Rhet. 1367b15",
      "alku": "καὶ ὅλως δὲ τὸ τίμιον ἄγειν εἰς τὸ καλόν, ἐπείπερ γε δοκεῖ γειτνιᾶν. καὶ ὅσα κατὰ τὸ προσῆκον, οἷον εἰ ἄξια τῶν προγόνων καὶ τῶν προϋπηργμένων· εὐδαιμονικὸν γὰρ καὶ καλὸν καὶ τὸ προσεπικτᾶσθαι τιμήν. καὶ εἰ παρὰ τὸ προσῆκον ἐπὶ δὲ τὸ βέλτιον καὶ τὸ κάλλιον, οἷον εἰ εὐτυχῶν μὲν μέτριος, ἀτυχῶν δὲ μεγαλόψυχος, ἢ μείζων γιγνόμενος βελτίων καὶ καταλλακτικώτερος.",
-     "fi": "Ylipäätään se, mitä pidetään arvossa (τὸ τίμιον), on johdettava jaloon (τὸ καλόν), koska ne näyttävät olevan naapureita. Jaloa on myös kaikki, mikä vastaa sitä, mitä joltakulta sopii odottaa (τὸ προσῆκον), esimerkiksi jos teot ovat esi-isien ja omien aiempien saavutusten arvoisia, sillä lisäkunnian (τιμή) hankkiminen on sekin onnellisuuteen kuuluvaa ja jaloa. Samoin se, mikä poikkeaa odotettavasta mutta parempaan ja jalompaan suuntaan, esimerkiksi jos joku on hyvän onnen aikana maltillinen (μέτριος) mutta vastoinkäymisissä suurisieluinen (μεγαλόψυχος) tai jos hän mahtavammaksi tullessaan muuttuu paremmaksi ja sovinnollisemmaksi.",
+     "fi": "Ylipäätään se, mitä pidetään arvossa (τὸ τίμιον), on vietävä jalon (τὸ καλόν) puolelle, koska ne näyttävät olevan naapureita. Jaloa on myös kaikki, mikä vastaa sitä, mitä joltakulta sopii odottaa (τὸ προσῆκον), esimerkiksi jos teot ovat esi-isien ja omien aiempien saavutusten arvoisia, sillä lisäkunnian (τιμή) hankkiminen on sekin onnellisuuteen kuuluvaa ja jaloa. Samoin se, mikä poikkeaa odotettavasta mutta parempaan ja jalompaan suuntaan, esimerkiksi jos joku on hyvän onnen aikana maltillinen (μέτριος) mutta vastoinkäymisissä suurisieluinen (μεγαλόψυχος) tai jos hän mahtavammaksi tullessaan muuttuu paremmaksi ja sovinnollisemmaksi.",
      "en": "And in general one must bring what is held in honour (τὸ τίμιον) over to the noble (τὸ καλόν), since the two are indeed thought to be neighbours. And all things that accord with what is to be expected (τὸ προσῆκον) of a man, for instance if they are worthy of his ancestors and of his earlier achievements; for acquiring further honour too has the character of happiness (εὐδαιμονικός) and is noble. And if they are contrary to what is to be expected, but in the direction of the better and the nobler, for instance if he is measured (μέτριος) in good fortune but great-souled (μεγαλόψυχος) in misfortune, or, as he becomes greater, becomes better and more ready to be reconciled."
     },
     {
@@ -1670,8 +1670,8 @@
      "id": "1368a10",
      "viite": "Rhet. 1368a10",
      "alku": "καὶ ὅταν ὑποθέσθαι, ὅρα τί ἂν ἐπαινέσειας. ἡ δὲ λέξις ἔσται ἀντικειμένη ἐξ ἀνάγκης ὅταν τὸ μὲν κωλῦον τὸ δὲ μὴ κωλῦον μετατεθῇ. ¶ χρηστέον δὲ καὶ τῶν αὐξητικῶν πολλοῖς, οἷον εἰ μόνος ἢ πρῶτος ἢ μετʼ ὀλίγων ἢ καὶ [ὃ] μάλιστα πεποίηκεν·",
-     "fi": "ja kun haluat antaa ohjeen (ὑποτίθεσθαι), katso, mitä kiittäisit (ἐπαινεῖν). Ilmaus (λέξις) on välttämättä vastakkainen, kun kieltävä muoto vaihdetaan sellaiseen, joka ei kiellä.\n\nOn käytettävä myös monia suurentamisen keinoja (τὸ αὐξητικόν), esimerkiksi jos joku on tehnyt jotakin yksin tai ensimmäisenä tai harvojen kanssa tai jopa [sen, minkä] hän on tehnyt kaikkein eniten,",
-     "en": "and whenever you wish to recommend, look to what you would praise (ἐπαινεῖν). The expression (λέξις) will of necessity be opposite, whenever what forbids and what does not forbid are changed over.\n\nOne must also use many of the means of amplification (τὸ αὐξητικόν), for instance if he has done something alone, or first, or with few others, or even [what] he has done most of all;"
+     "fi": "ja kun haluat antaa ohjeen (ὑποτίθεσθαι), katso, mitä kiittäisit (ἐπαινεῖν). Ilmaus (λέξις) on välttämättä vastakkainen, kun kieltävä muoto vaihdetaan sellaiseen, joka ei kiellä.\n\nOn käytettävä myös monia suurentamisen keinoja (τὸ αὐξητικόν), esimerkiksi jos joku on tehnyt jotakin yksin tai ensimmäisenä tai harvojen kanssa tai on ollut teossa jopa suurimpana tekijänä,",
+     "en": "and whenever you wish to recommend, look to what you would praise (ἐπαινεῖν). The expression (λέξις) will of necessity be opposite, whenever what forbids and what does not forbid are changed over.\n\nOne must also use many of the means of amplification (τὸ αὐξητικόν), for instance if he has done something alone, or first, or with few others, or has even had the chief part in doing it;"
     },
     {
      "id": "1368a15",
@@ -1716,12 +1716,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 6,
+     "versio": 7,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     }
    },
@@ -1842,8 +1842,8 @@
      "id": "1369b5",
      "viite": "Rhet. 1369b5",
      "alku": "δόξειε δʼ ἂν καὶ ἡ τύχη αἰτία εἶναι τῶν τοιούτων. βίᾳ δὲ ὅσα παρʼ ἐπιθυμίαν ἢ τοὺς λογισμοὺς γίγνεται [διʼ] αὐτῶν τῶν πραττόντων. ἔθει δὲ ὅσα διὰ τὸ πολλάκις πεποιηκέναι ποιοῦσιν.",
-     "fi": "sattumankin (τύχη) voisi katsoa olevan tällaisten asioiden syy (αἰτία). Pakosta (βία) tapahtuu kaikki se, mikä tapahtuu vastoin halua (ἐπιθυμία) tai laskelmointia (λογισμός), toimijoiden itsensä [kautta]. Tottumuksesta (ἔθος) ihmiset tekevät kaiken sen, minkä he tekevät siksi, että ovat tehneet sitä usein.",
-     "en": "and chance (τύχη) too would seem to be a cause of such things. By force (βία) come about all the things that come about, contrary to appetite (ἐπιθυμία) or to calculations (λογισμός), [through] the very people who do them. By habit (ἔθος) come all the things that people do because they have done them often."
+     "fi": "sattumankin (τύχη) voisi katsoa olevan tällaisten asioiden syy (αἰτία). Pakosta (βία) tapahtuu kaikki se, mikä tapahtuu vastoin toimijoiden omaa halua (ἐπιθυμία) tai laskelmointia (λογισμός) [heidän kauttaan]. Tottumuksesta (ἔθος) ihmiset tekevät kaiken sen, minkä he tekevät siksi, että ovat tehneet sitä usein.",
+     "en": "and chance (τύχη) too would seem to be a cause of such things. By force (βία) come about all the things that come about contrary to the appetite (ἐπιθυμία) or the calculations (λογισμός) of the very people who do them [through them]. By habit (ἔθος) come all the things that people do because they have done them often."
     },
     {
      "id": "1369b10",
@@ -2302,12 +2302,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 5,
+     "versio": 6,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     }
    },
@@ -2428,8 +2428,8 @@
      "id": "1374b10",
      "viite": "Rhet. 1374b10",
      "alku": "[ἔστιν] ἀτυχήματα μὲν ⟨γὰρ⟩ ὅσα παράλογα καὶ μὴ ἀπὸ μοχθηρίας, ἁμαρτήματα δὲ ὅσα μὴ παράλογα καὶ μὴ ἀπὸ πονηρίας, ἀδικήματα δὲ ὅσα μήτε παράλογα ἀπὸ πονηρίας τέ ἐστιν· τὰ γὰρ διʼ ἐπιθυμίαν ἀπὸ πονηρίας.",
-     "fi": "Onnettomuuksia (ἀτύχημα) [ovat] näet ne teot, jotka ovat odottamattomia (παράλογος) eivätkä johdu kelvottomuudesta (μοχθηρία), virheitä (ἁμάρτημα) ne, jotka eivät ole odottamattomia eivätkä johdu pahuudesta (πονηρία), ja vääryyksiä (ἀδίκημα) ne, jotka eivät ole odottamattomia mutta johtuvat pahuudesta, sillä halun aiheuttamat teot johtuvat pahuudesta.",
-     "en": "for misfortunes (ἀτύχημα) [are] all those things that are contrary to expectation (παράλογος) and do not come from depravity (μοχθηρία), mistakes (ἁμάρτημα) all those that are not contrary to expectation and do not come from wickedness (πονηρία), and unjust acts (ἀδίκημα) all those that are not contrary to expectation and do come from wickedness; for what is done because of appetite comes from wickedness."
+     "fi": "Onnettomuuksia (ἀτύχημα) ovat näet ne teot, jotka ovat odottamattomia (παράλογος) eivätkä johdu kelvottomuudesta (μοχθηρία), virheitä (ἁμάρτημα) ne, jotka eivät ole odottamattomia eivätkä johdu pahuudesta (πονηρία), ja vääryyksiä (ἀδίκημα) ne, jotka eivät ole odottamattomia mutta johtuvat pahuudesta, sillä halun aiheuttamat teot johtuvat pahuudesta.",
+     "en": "for misfortunes (ἀτύχημα) are all those things that are contrary to expectation (παράλογος) and do not come from depravity (μοχθηρία), mistakes (ἁμάρτημα) all those that are not contrary to expectation and do not come from wickedness (πονηρία), and unjust acts (ἀδίκημα) all those that are not contrary to expectation and do come from wickedness; for what is done because of appetite comes from wickedness."
     },
     {
      "id": "1374b15",
@@ -3057,12 +3057,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 5,
+     "versio": 6,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     }
    },
@@ -3099,8 +3099,8 @@
      "id": "1380a30",
      "viite": "Rhet. 1380a30",
      "alku": "καὶ τοῖς σπουδάζουσι πρὸς [τοὺς] σπουδάζοντας· δοκεῖ γὰρ σπουδάζεσθαι ἀλλʼ οὐ καταφρονεῖσθαι. καὶ τοῖς μείζω κεχαρισμένοις. καὶ τοῖς δεομένοις καὶ παραιτουμένοις· ταπεινότεροι γάρ. καὶ τοῖς μὴ ὑβρισταῖς μηδὲ χλευασταῖς μηδʼ ὀλιγώροις εἰς μηδένα ἢ μὴ εἰς χρηστοὺς μηδʼ εἰς τοιούτους οἷοί περ αὐτοί·",
-     "fi": "Samoin niitä kohtaan, jotka ovat vakavissaan (σπουδάζειν) vakavissaan olevien [ihmisten] kanssa: silloin näet katsotaan, että ihminen otetaan vakavasti eikä häntä halveksuta (καταφρονεῖν). Samoin niitä kohtaan, jotka ovat tehneet heille suurempia palveluksia (χαρίζεσθαι). Samoin niitä kohtaan, jotka pyytävät ja anovat anteeksi, sillä nämä ovat nöyrempiä (ταπεινός). Samoin niitä kohtaan, jotka eivät ole röyhkeitä (ὑβριστής), ivallisia eivätkä väheksyviä (ὀλίγωρος) ketään kohtaan tai eivät ainakaan kelpo ihmisiä eivätkä heidän itsensä kaltaisia kohtaan.",
-     "en": "And towards those who are in earnest (σπουδάζειν) with [those] who are in earnest; for one is thought to be taken in earnest and not held in contempt (καταφρονεῖσθαι). And towards those who have done them greater favours (χαρίζεσθαι). And towards those who beg and ask for pardon; for they are humbler (ταπεινός). And towards those who are not given to outrage (ὑβριστής) or jeering or slighting (ὀλίγωρος) towards anyone, or not towards good people, nor towards such as they are themselves;"
+     "fi": "Samoin niitä kohtaan, jotka ovat vakavissaan (σπουδάζειν) vakavissaan olevien kanssa: silloin näet katsotaan, että ihminen otetaan vakavasti eikä häntä halveksuta (καταφρονεῖν). Samoin niitä kohtaan, jotka ovat tehneet heille suurempia palveluksia (χαρίζεσθαι). Samoin niitä kohtaan, jotka pyytävät ja anovat anteeksi, sillä nämä ovat nöyrempiä (ταπεινός). Samoin niitä kohtaan, jotka eivät ole röyhkeitä (ὑβριστής), ivallisia eivätkä väheksyviä (ὀλίγωρος) ketään kohtaan tai eivät ainakaan kelpo ihmisiä eivätkä heidän itsensä kaltaisia kohtaan.",
+     "en": "And towards those who are in earnest (σπουδάζειν) with those who are in earnest; for one is thought to be taken in earnest and not held in contempt (καταφρονεῖσθαι). And towards those who have done them greater favours (χαρίζεσθαι). And towards those who beg and ask for pardon; for they are humbler (ταπεινός). And towards those who are not given to outrage (ὑβριστής) or jeering or slighting (ὀλίγωρος) towards anyone, or not towards good people, nor towards such as they are themselves;"
     },
     {
      "id": "1380a35",
@@ -3310,12 +3310,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 6,
+     "versio": 7,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 5,
+     "versio": 6,
      "tila": "tarkistettu"
     }
    },
@@ -3402,13 +3402,13 @@
      "viite": "Rhet. 1383a1–1383a5",
      "alku": "ἀνάγκη τοίνυν φοβεῖσθαι τοὺς οἰομένους τι παθεῖν ἄν, καὶ τοὺς ὑπὸ τούτων καὶ ταῦτα καὶ τότε. οὐκ οἴονται δὲ παθεῖν ἂν οὔτε οἱ ἐν εὐτυχίαις μεγάλαις ὄντες καὶ δοκοῦντες (διὸ ὑβρισταὶ καὶ ὀλίγωροι καὶ θρασεῖς, ποιεῖ δὲ τοιούτους πλοῦτος ἰσχὺς πολυφιλία δύναμις), οὔτε οἱ ἤδη πεπονθέναι πάντα νομίζοντες τὰ δεινὰ καὶ ἀπεψυγμένοι πρὸς τὸ μέλλον, ὥσπερ οἱ ἀποτυμπανιζόμενοι ἤδη·",
      "fi": "Välttämättä siis pelkäävät ne, jotka uskovat, että heille voisi tapahtua jotakin, ja he pelkäävät juuri niitä ihmisiä, niitä asioita ja silloin, kun he niin uskovat. Siihen, että heille voisi tapahtua jotakin, eivät usko ne, joita hyvä onni (εὐτυχία) suuresti suosii ja jotka myös itse katsovat niin olevan (siksi he ovat röyhkeitä (ὑβριστής), väheksyviä (ὀλίγωρος) ja uhkarohkeita (θρασύς), ja tällaisiksi heidät tekevät rikkaus, voima, ystävien paljous ja valta (δύναμις)), eivätkä ne, jotka katsovat jo kokeneensa kaiken kauhean (τὸ δεινόν) ja ovat kylmenneet tulevaisuudelle, kuten ne, joita jo ollaan teloittamassa;",
-     "en": "It is necessary, then, that those fear who think that they would suffer something, and that they fear the persons at whose hands they think so, and the things they think so of, and at the time when they think so. But those who do not think that they would suffer are those who are, and think they are, in great good fortune (εὐτυχία) (that is why they are insolent (ὑβριστής), slighting (ὀλίγωρος) and rash (θρασύς), and what makes them so is wealth, strength, an abundance of friends, power), and those who believe that they have already suffered everything terrible (τὸ δεινόν) and have grown cold towards the future, like those who are already being put to death (ἀποτυμπανίζειν);"
+     "en": "Those who think that they would suffer something must, then, be afraid, and afraid of the persons at whose hands they think they would suffer, of the things they think they would suffer, and at the time when they think so. But those who do not think that they would suffer are those who are, and think they are, in great good fortune (εὐτυχία) (that is why they are insolent (ὑβριστής), slighting (ὀλίγωρος) and rash (θρασύς), and what makes them so is wealth, strength, an abundance of friends, power), and those who believe that they have already suffered everything terrible (τὸ δεινόν) and have grown cold towards the future, like those who are already being put to death (ἀποτυμπανίζειν);"
     },
     {
      "id": "1383a10",
      "viite": "Rhet. 1383a10",
      "alku": "ἀλλὰ δεῖ τινα ἐλπίδα ὑπεῖναι σωτηρίας, περὶ οὗ ἀγωνιῶσιν. σημεῖον δέ· ὁ γὰρ φόβος βουλευτικοὺς ποιεῖ, καίτοι οὐδεὶς βουλεύεται περὶ τῶν ἀνελπίστων· ὥστε δεῖ τοιούτους παρασκευάζειν, ὅταν ᾖ βέλτιον τὸ φοβεῖσθαι αὐτούς, ὅτι τοιοῦτοί εἰσιν οἷον παθεῖν (καὶ γὰρ ἄλλοι μείζους ἔπαθον), καὶ τοὺς τοιούτους δεικνύναι πάσχοντας ἢ πεπονθότας, καὶ ὑπὸ τοιούτων ὑφʼ ὧν οὐκ ᾤοντο, καὶ ταῦτα ⟨ἃ⟩ καὶ τότε ὅτε οὐκ ᾤοντο.",
-     "fi": "pelkääjällä täytyy sen sijaan olla pohjalla jokin toivo (ἐλπίς) pelastumisesta siinä asiassa, josta hän on ahdistunut. Merkkinä (σημεῖον) tästä on se, että pelko (φόβος) saa ihmiset harkitsemaan (βουλευτικός), eikä kukaan kuitenkaan harkitse toivottomia asioita. Kun siis on parempi, että kuulijat pelkäävät, heidät on saatava siihen käsitykseen, että he ovat sellaisia, joille voi tapahtua jotakin (onhan suuremmillekin tapahtunut), ja heille on osoitettava, että heidän kaltaisilleen tapahtuu tai on tapahtunut, vieläpä sellaisten taholta, joilta he eivät sitä odottaneet, sellaista, mitä he eivät odottaneet, ja silloin, kun he eivät sitä odottaneet.",
+     "fi": "pelkääjällä täytyy sen sijaan olla pohjalla jokin toivo (ἐλπίς) pelastumisesta siinä asiassa, josta hän on ahdistunut. Merkkinä (σημεῖον) tästä on se, että pelko (φόβος) saa ihmiset harkitsemaan (βουλευτικός), eikä kukaan kuitenkaan harkitse toivottomia asioita. Kun siis on parempi, että kuulijat pelkäävät, heidät on saatava siihen käsitykseen, että he ovat sellaisia, joille voi tapahtua jotakin (onhan suuremmillekin tapahtunut), ja heille on näytettävä heidän kaltaisiaan, jotka kärsivät tai ovat kärsineet, vieläpä sellaisten taholta, joilta he eivät sitä odottaneet, sellaista, mitä he eivät odottaneet, ja silloin, kun he eivät sitä odottaneet.",
      "en": "rather, there must be some underlying hope (ἐλπίς) of being saved (σωτηρία) in the matter about which they are in anguish. A sign (σημεῖον) of this is that fear (φόβος) makes people inclined to deliberate (βουλευτικός), and yet no one deliberates about what is hopeless; so that, when it is better that they should fear, one must bring them into the frame of mind that they are such as to suffer (for others too, greater than they, have suffered), and one must show people like them suffering or having suffered, and at the hands of such persons as they did not expect it from, and things they did not expect, and at a time when they did not expect them."
     },
     {
@@ -3436,7 +3436,7 @@
      "id": "1383a35",
      "viite": "Rhet. 1383a35",
      "alku": "καὶ ὅταν τοῖς ὁμοίοις φοβερὸν μὴ ᾖ, μηδὲ τοῖς ἥττοσι καὶ ὧν κρείττους οἴονται εἶναι· οἴονται δὲ ὧν κεκρατήκασιν ἢ αὐτῶν ἢ τῶν κρειττόνων ἢ τῶν ὁμοίων. καὶ ἂν ὑπάρχειν αὑτοῖς οἴωνται πλείω καὶ μείζω, οἷς ὑπερέχοντες φοβεροί εἰσιν·",
-     "fi": "Samoin silloin, kun asia ei ole pelottava (φοβερός) heidän kaltaisilleen eikä heikommille eikä niille, joita vahvempia (κρείττων) he uskovat olevansa; vahvempia he taas uskovat olevansa kuin ne, jotka he ovat voittaneet, joko nämä itse tai näitä vahvemmat tai näiden vertaiset. Samoin jos he uskovat, että heillä on enemmän ja suurempina niitä asioita, joissa ylivoimaiset ovat pelottavia:",
+     "fi": "Samoin silloin, kun asia ei ole pelottava (φοβερός) heidän kaltaisilleen eikä heikommille eikä niille, joita vahvempia (κρείττων) he uskovat olevansa; vahvempia he taas uskovat olevansa kuin ne, jotka he ovat voittaneet, joko nämä itse tai näitä vahvemmat tai näiden vertaiset. Samoin jos he uskovat, että heillä on enemmän ja suurempina niitä asioita, joissa ylivoima tekee ihmisestä pelottavan:",
      "en": "And when the thing is not frightening (φοβερός) to those who are like them (ὅμοιος), nor to those who are weaker and those than whom they think they are stronger; and they think this of those whom they have overcome, whether the people themselves or those stronger than these or those like them. And if they think that they have, in greater number and to a greater degree, the things by superiority in which people are frightening;"
     },
     {
@@ -3451,7 +3451,7 @@
      "viite": "Rhet. 1383b10",
      "alku": "θαρραλέον γὰρ ἡ ὀργή, τὸ δὲ μὴ ἀδικεῖν ἀλλʼ ἀδικεῖσθαι ὀργῆς ποιητικόν, τὸ δὲ θεῖον ὑπολαμβάνεται βοηθεῖν τοῖς ἀδικουμένοις. καὶ ὅταν ἐπιχειροῦντες ἢ μηδὲν ἂν παθεῖν [μηδὲ πείσεσθαι] ἢ κατορθώσειν οἴωνται. καὶ περὶ μὲν τῶν φοβερῶν καὶ θαρραλέων εἴρηται.",
      "fi": "viha (ὀργή) antaa näet uskallusta (θαρραλέος), ja vihaa synnyttää se, ettei itse tee vääryyttä vaan kärsii sitä (ἀδικεῖσθαι), ja jumaluuden (τὸ θεῖον) oletetaan auttavan vääryyttä kärsiviä. Samoin silloin, kun he johonkin ryhtyessään uskovat, ettei heille voisi tapahtua mitään [eikä tule tapahtumaan], tai että he onnistuvat. Pelottavista (τὸ φοβερόν) ja uskallusta antavista asioista on siis puhuttu.",
-     "en": "for anger (ὀργή) is something that gives confidence (θαρραλέος), and it is not doing wrong but being wronged (ἀδικεῖσθαι) that produces anger, and the divine (τὸ θεῖον) is supposed to help those who are wronged. And when, in undertaking something, they think either that they would suffer nothing [and will suffer nothing] or that they will succeed. About the things that are frightening (τὸ φοβερόν) and the things that give confidence, then, enough has been said."
+     "en": "for anger (ὀργή) is something that gives confidence (θαρραλέος), and it is not doing wrong but being wronged (ἀδικεῖσθαι) that produces anger, and the divine (τὸ θεῖον) is supposed to help those who are wronged. And when, in undertaking something, they think either that they would suffer nothing [and will suffer nothing] or that they will succeed. About the things that are frightening (τὸ φοβερόν) and the things that give confidence, then, we have spoken."
     }
    ]
   },
@@ -4521,12 +4521,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 6,
+     "versio": 7,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 5,
+     "versio": 6,
      "tila": "tarkistettu"
     }
    },
@@ -4605,8 +4605,8 @@
      "id": "1392b25",
      "viite": "Rhet. 1392b25",
      "alku": "ἐμποδὼν γὰρ οὐδέν. ἔτι εἰ ἐβούλετο καὶ μηδὲν τῶν ἔξω ἐκώλυεν, καὶ εἰ ἐδύνατο καὶ ὠργίζετο, καὶ εἰ ἐδύνατο καὶ ἐπεθύμει· ὡς γὰρ ἐπὶ τὸ πολὺ ὧν ὀρέγονται, ἂν δύνωνται, ποιοῦσιν, οἱ μὲν φαῦλοι διʼ ἀκρασίαν, οἱ δʼ ἐπιεικεῖς ὅτι τῶν ἐπιεικῶν ἐπιθυμοῦσιν. καὶ εἰ ἔμελλε [γίγνεσθαι], καὶ ποιεῖν·",
-     "fi": "koska mitään estettä ei ole. Samoin on, jos joku tahtoi (βούλεσθαι) eikä mikään ulkoinen estänyt, ja jos hän pystyi ja oli vihainen (ὀργίζεσθαι), ja jos hän pystyi ja halusi (ἐπιθυμεῖν), sillä useimmiten ihmiset tekevät sen, mihin pyrkivät (ὀρέγεσθαι), jos pystyvät: kehnot hillittömyyttään (ἀκρασία), kunnon ihmiset (ἐπιεικής) siksi, että he haluavat kunnollisia asioita. Ja jos jokin oli tulossa [tapahtumaan] ja joku oli aikeissa tehdä sen, se on myös tehty,",
-     "en": "for nothing is in the way. Further, he has done it if he wished (βούλεσθαι) to and nothing external prevented him, and if he was able (δύνασθαι) to and was angry, and if he was able to and had an appetite (ἐπιθυμεῖν) for it; for people for the most part do what they desire (ὀρέγεσθαι) if they are able to, the base through lack of self-mastery (ἀκρασία), the decent (ἐπιεικής) because they have an appetite for decent things. And if it was about [to come about], and someone was about to do it, then it has been done;"
+     "fi": "koska mitään estettä ei ole. Samoin on, jos joku tahtoi (βούλεσθαι) eikä mikään ulkoinen estänyt, ja jos hän pystyi ja oli vihainen (ὀργίζεσθαι), ja jos hän pystyi ja halusi (ἐπιθυμεῖν), sillä useimmiten ihmiset tekevät sen, mihin pyrkivät (ὀρέγεσθαι), jos pystyvät: kehnot hillittömyyttään (ἀκρασία), kunnon ihmiset (ἐπιεικής) siksi, että he haluavat kunnollisia asioita. Ja jos joku oli aikeissa tehdä jotakin [jokin oli tulossa tapahtumaan], hän on myös tehnyt sen,",
+     "en": "for nothing is in the way. Further, he has done it if he wished (βούλεσθαι) to and nothing external prevented him, and if he was able (δύνασθαι) to and was angry, and if he was able to and had an appetite (ἐπιθυμεῖν) for it; for people for the most part do what they desire (ὀρέγεσθαι) if they are able to, the base through lack of self-mastery (ἀκρασία), the decent (ἐπιεικής) because they have an appetite for decent things. And if someone was about to do a thing [a thing was about to come about], he has also done it;"
     },
     {
      "id": "1392b30",
@@ -5053,7 +5053,7 @@
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 5,
+     "versio": 6,
      "tila": "tarkistettu"
     }
    },
@@ -5084,7 +5084,7 @@
      "viite": "Rhet. 1397a30",
      "alku": "καὶ εἰ τῷ πεπονθότι τὸ καλῶς ἢ δικαίως ὑπάρχει, καὶ τῷ ποιήσαντι. ἔστι δʼ ἐν τούτῳ παραλογίσασθαι· εἰ γὰρ δικαίως ἔπαθέν τι, [δικαίως πέπονθεν,] ἀλλʼ ἴσως οὐχ ὑπὸ σοῦ·",
      "fi": "Ja jos jalosti tai oikeudenmukaisesti pätee siihen, joka on kokenut jotakin, se pätee myös tekijään. Tässä voi kuitenkin tehdä virhepäätelmän (παραλογίζεσθαι): jos näet joku koki jotakin oikeudenmukaisesti, [hän on kokenut sen oikeudenmukaisesti,] niin ehkä ei kuitenkaan sinun tekemänäsi.",
-     "en": "And if “nobly” (καλῶς) or “justly” (δικαίως) holds of the one who has suffered, it holds also of the one who did it. But it is possible to reason falsely (παραλογίζεσθαι) in this; for if he suffered something justly, [he has suffered justly,] but perhaps not at your hands;"
+     "en": "And if “nobly” (καλῶς) or “justly” (δικαίως) holds of the one who has suffered, it holds also of the one who did it. But it is possible to reason falsely (παραλογίζεσθαι) in this; for if he suffered something justly, [he has suffered justly,] then perhaps it was still not at your hands;"
     },
     {
      "id": "1397b1",
@@ -5588,12 +5588,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 5,
+     "versio": 6,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     }
    },
@@ -5637,8 +5637,8 @@
      "id": "1402b15",
      "viite": "Rhet. 1402b15–1402b20",
      "alku": "οὐ γὰρ ἂν μείζους ζημίας ἐνομοθέτησεν ἐάν τις μεθύων ἁμαρτάνῃ. ¶ ἐπεὶ δὲ τὰ ἐνθυμήματα λέγεται ἐκ τεττάρων, τὰ δὲ τέτταρα ταῦτʼ ἐστίν, εἰκὸς παράδειγμα τεκμήριον σημεῖον, ἔστι δὲ τὰ μὲν ἐκ τῶν ὡς ἐπὶ τὸ πολὺ ἢ ὄντων ἢ δοκούντων συνηγμένα ἐνθυμήματα ἐκ τῶν εἰκότων, τὰ δὲ διʼ ἐπαγωγῆς ἐκ τοῦ ὁμοίου, ἢ ἑνὸς ἢ πλειόνων, ὅταν λαβὼν τὸ καθόλου εἶτα συλλογίσηται τὰ κατὰ μέρος, διὰ παραδείγματος, τὰ δὲ διὰ ἀναγκαίου καὶ ⟨ἀεὶ⟩ ὄντος διὰ τεκμηρίου, τὰ δὲ διὰ τοῦ καθόλου [ἢ] τοῦ ἐν μέρει ὄντος, ἐάν τε ὂν ἐάν τε μή, διὰ σημείων, τὸ δὲ εἰκὸς οὐ τὸ ἀεὶ ἀλλὰ τὸ ὡς ἐπὶ τὸ πολύ, φανερὸν ὅτι τὰ τοιαῦτα μὲν τῶν ἐνθυμημάτων ἀεὶ ἔστι λύειν φέροντα ἔνστασιν, ἡ δὲ λύσις φαινομένη ἀλλʼ οὐκ ἀληθὴς ἀεί·",
-     "fi": "”sillä muuten hän ei olisi säätänyt suurempia rangaistuksia sille, joka tekee virheen juopuneena.”\n\nEnthymeemat muodostetaan neljästä lähtökohdasta, ja nämä neljä ovat todennäköinen (εἰκός), esimerkki (παράδειγμα), varma merkki (τεκμήριον) ja merkki (σημεῖον). Todennäköiseen perustuvat ne enthymeemat, jotka johdetaan siitä, mikä useimmiten joko on tai näyttää olevan niin. Esimerkin avulla muodostetaan ne, jotka saadaan induktiolla (ἐπαγωγή) samankaltaisesta, yhdestä tai useammasta tapauksesta, kun puhuja ottaa ensin yleisen ja päättelee siitä sitten erityisen. Varman merkin avulla muodostetaan ne, jotka perustuvat välttämättömään ja aina olevaan, merkkien avulla taas ne, jotka perustuvat yleiseen [tai] erityiseen, olipa asia niin tai ei. Koska todennäköinen ei ole sitä, mikä pätee aina, vaan sitä, mikä pätee useimmiten, on ilmeistä, että tällaiset enthymeemat voi aina kumota (λύειν) esittämällä vastaväitteen, mutta kumoaminen on näennäinen eikä aina todellinen.",
-     "en": "“for otherwise he would not have laid down greater penalties for a person who goes wrong when drunk.”\n\nEnthymemes are stated from four things, and these four are probability (εἰκός), example (παράδειγμα), conclusive sign (τεκμήριον) and sign (σημεῖον). Those drawn from what either is so or is thought to be so for the most part are enthymemes from probabilities; those that proceed by induction from what is similar, whether one case or more, when one takes the universal and then syllogizes the particulars, are through example; those that proceed through what is necessary and always so are through a conclusive sign; and those that proceed through the universal [or] the particular, whether it is so or not, are through signs. And since the probable is not what is always so but what is so for the most part, it is evident that enthymemes of this sort can always be refuted (λύειν) by bringing an objection (ἔνστασις), but the refutation is an apparent one and not always a true one;"
+     "fi": "”sillä muuten hän ei olisi säätänyt suurempia rangaistuksia sille, joka tekee virheen juopuneena.”\n\nEnthymeemat muodostetaan neljästä lähtökohdasta, ja nämä neljä ovat todennäköinen (εἰκός), esimerkki (παράδειγμα), varma merkki (τεκμήριον) ja merkki (σημεῖον). Todennäköiseen perustuvat ne enthymeemat, jotka johdetaan siitä, mikä useimmiten joko on tai näyttää olevan niin. Esimerkin avulla muodostetaan ne, jotka saadaan induktiolla (ἐπαγωγή) samankaltaisesta, yhdestä tai useammasta tapauksesta, kun puhuja ottaa ensin yleisen ja päättelee siitä sitten erityisen. Varman merkin avulla muodostetaan ne, jotka perustuvat välttämättömään ja aina olevaan, merkkien avulla taas ne, jotka perustuvat erityistä koskevaan yleiseen [yleiseen tai erityiseen], olipa asia niin tai ei. Koska todennäköinen ei ole sitä, mikä pätee aina, vaan sitä, mikä pätee useimmiten, on ilmeistä, että tällaiset enthymeemat voi aina kumota (λύειν) esittämällä vastaväitteen, mutta kumoaminen on näennäinen eikä aina todellinen.",
+     "en": "“for otherwise he would not have laid down greater penalties for a person who goes wrong when drunk.”\n\nEnthymemes are stated from four things, and these four are probability (εἰκός), example (παράδειγμα), conclusive sign (τεκμήριον) and sign (σημεῖον). Those drawn from what either is so or is thought to be so for the most part are enthymemes from probabilities; those that proceed by induction from what is similar, whether one case or more, when one takes the universal and then syllogizes the particulars, are through example; those that proceed through what is necessary and always so are through a conclusive sign; and those that proceed through the universal of what is particular [through the universal or the particular], whether it is so or not, are through signs. And since the probable is not what is always so but what is so for the most part, it is evident that enthymemes of this sort can always be refuted (λύειν) by bringing an objection (ἔνστασις), but the refutation is an apparent one and not always a true one;"
     },
     {
      "id": "1402b25",
@@ -5702,7 +5702,7 @@
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     }
    },
@@ -5726,7 +5726,7 @@
      "viite": "Rhet. 1403a30",
      "alku": "δῆλον γὰρ ὅτι λύει μὲν ἢ δείξας ἢ ἔνστασιν ἐνεγκών, ἀνταποδείκνυσι δὲ τὸ ἀντικείμενον, οἷον εἰ ἔδειξε ὅτι γέγονεν, οὗτος ὅτι οὐ γέγονεν, εἰ δὲ ὅτι οὐ γέγονεν, οὗτος ὅτι γέγονεν· ὥστε αὕτη μὲν οὐκ ἂν εἴη [ἡ] διαφορά (τοῖς αὐτοῖς γὰρ χρῶνται ἀμφότεροι· ὅτι γὰρ οὐκ ἔστιν ἢ ἔστιν, ἐνθυμήματα φέρουσιν)·",
      "fi": "On näet selvää, että kumoaja (λύειν) joko osoittaa jotakin tai esittää vastaväitteen (ἔνστασις) ja että se, minkä hän todistaa vastaan (ἀνταποδεικνύναι), on vastakkaista (τὸ ἀντικείμενον): jos toinen esimerkiksi osoitti, että jotakin on tapahtunut, tämä osoittaa, ettei ole tapahtunut, ja jos toinen osoitti, ettei ole tapahtunut, tämä osoittaa, että on. Tämä ei siis voi olla ero (διαφορά) (kumpikin käyttää näet samoja keinoja: he esittävät enthymeemoja (ἐνθύμημα) siitä, ettei jokin ole niin tai että se on).",
-     "en": "for it is clear that one refutes (λύειν) either by showing something or by bringing an objection (ἔνστασις), and that what one demonstrates in return (ἀνταποδεικνύναι) is the opposite (τὸ ἀντικείμενον); for instance, if the other showed that something has happened, this one shows that it has not happened, and if the other showed that it has not happened, this one shows that it has. So this would not be [the] difference (διαφορά) (for both use the same means; for they bring enthymemes (ἐνθύμημα) to show that something is not so or that it is so);"
+     "en": "for it is clear that one refutes (λύειν) either by showing something or by bringing an objection (ἔνστασις), and that what one demonstrates in return (ἀνταποδεικνύναι) is the opposite (τὸ ἀντικείμενον); for instance, if the other showed that something has happened, this one shows that it has not happened, and if the other showed that it has not happened, this one shows that it has. So this would not be a difference (διαφορά) [the difference] (for both use the same means; for they bring enthymemes (ἐνθύμημα) to show that something is not so or that it is so);"
     },
     {
      "id": "1403a35",
@@ -6619,12 +6619,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 6,
+     "versio": 7,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     }
    },
@@ -6668,7 +6668,7 @@
      "id": "1410b35",
      "viite": "Rhet. 1410b35",
      "alku": "ἀντίκειται πόλεμος εἰρήνῃ· τοῖς δʼ ὀνόμασιν, ἐὰν ἔχῃ μεταφοράν, καὶ ταύτην μήτʼ ἀλλοτρίαν, χαλεπὸν γὰρ συνιδεῖν, μήτʼ ἐπιπόλαιον, οὐδὲν γὰρ ποιεῖ πάσχειν. ἔτι εἰ πρὸ ὀμμάτων ποιεῖ· ὁρᾶν γὰρ δεῖ [τὰ] πραττόμενα μᾶλλον ἢ μέλλοντα.",
-     "fi": "sota on rauhan vastakohta. Sanojensa (ὄνομα) ansiosta ne taas saavat hyväksyntää, jos niissä on metafora (μεταφορά), eikä se ole vieras (ἀλλότριος), sillä sellaista on vaikea käsittää, eikä pinnallinen (ἐπιπόλαιος), sillä sellainen ei saa tuntemaan mitään. Lisäksi hyväksyntää saa se, mikä tuo asian silmien eteen (πρὸ ὀμμάτων), sillä asiat on nähtävä pikemmin tapahtumassa kuin tulossa.",
+     "fi": "sota on rauhan vastakohta. Sanojensa (ὄνομα) ansiosta ne taas saavat hyväksyntää, jos niissä on metafora (μεταφορά), eikä se ole kaukaa haettu (ἀλλότριος), sillä sellaisesta on vaikea nähdä yhteyttä, eikä pinnallinen (ἐπιπόλαιος), sillä sellainen ei saa tuntemaan mitään. Lisäksi hyväksyntää saa se, mikä tuo asian silmien eteen (πρὸ ὀμμάτων), sillä asiat on nähtävä pikemmin tapahtumassa kuin tulossa.",
      "en": "war is opposed to peace; and by its words (ὄνομα), if they contain a metaphor (μεταφορά), and this neither far-fetched, for it is hard to see the connection, nor superficial, for it does not make one feel anything. Further, if they bring the matter before the eyes (πρὸ ὀμμάτων); for one must see things being done rather than things that are going to be."
     },
     {
@@ -6682,15 +6682,15 @@
      "id": "1411a5",
      "viite": "Rhet. 1411a5",
      "alku": "καὶ Λεπτίνης περὶ Λακεδαιμονίων, οὐκ ἂν περιιδεῖν τὴν Ἑλλάδα ἑτερόφθαλμον γενομένην. καὶ Κηφισόδοτος, σπουδάζοντος Χάρητος εὐθύνας δοῦναι περὶ τὸν Ὀλυνθιακὸν πόλεμον, ἠγανάκτει, φάσκων εἰς πνῖγμα τὸν δῆμον ἄγχοντα τὰς εὐθύνας πειρᾶσθαι δοῦναι.",
-     "fi": "Samoin Leptines sanoi lakedaimonilaisista, ettei hän voisi katsoa sivusta, kun Kreikasta tulee silmäpuoli. Ja kun Khares kiirehti tekemään tiliä (εὔθυνα) Olynthoksen sodasta, Kefisodotos närkästyi ja sanoi hänen yrittävän tehdä tiliä samalla kun kuristaa kansaa (δῆμος) tukehduksiin.",
+     "fi": "Samoin Leptines sanoi lakedaimonilaisista, ettei hän katsoisi sivusta, kun Kreikasta tulee silmäpuoli. Ja kun Khares kiirehti tekemään tiliä (εὔθυνα) Olynthoksen sodasta, Kefisodotos närkästyi ja sanoi hänen yrittävän tehdä tiliä samalla kun kuristaa kansaa (δῆμος) tukehduksiin.",
      "en": "And Leptines said about the Lacedaemonians that he would not stand by and see Greece become one-eyed. And Cephisodotus, when Chares was in haste to submit to his audit (εὔθυνα) concerning the Olynthian war, was indignant, saying that he was trying to submit to his audit while throttling the people (δῆμος) to the point of choking."
     },
     {
      "id": "1411a10",
      "viite": "Rhet. 1411a10",
      "alku": "καὶ παρακαλῶν ποτὲ τοὺς Ἀθηναίους εἰς Εὔβοιαν ἐπισιτισαμένους ἔφη δεῖν ἐξιέναι τὸ Μιλτιάδου ψήφισμα. καὶ Ἰφικράτης σπεισαμένων Ἀθηναίων πρὸς Ἐπίδαυρον καὶ τὴν παραλίαν ἠγανάκτει, φάσκων αὐτοὺς τὰ ἐφόδια τοῦ πολέμου παρῃρῆσθαι.",
-     "fi": "Kun hän kerran kehotti ateenalaisia lähtemään Euboiaan, hän sanoi, että heidän oli hankittava muonaa ja lähdettävä matkaan Miltiadeen kansanpäätöksen (ψήφισμα) mukaan. Ja kun ateenalaiset olivat tehneet aselevon Epidauroksen ja rannikon kanssa, Ifikrates närkästyi ja sanoi heidän riistäneen itseltään sodan matkaeväät.",
-     "en": "And once, when calling the Athenians to Euboea, he said that they must take in provisions and march out by the decree (ψήφισμα) of Miltiades. And Iphicrates, when the Athenians had made a truce with Epidaurus and the coastal region, was indignant, saying that they had stripped themselves of their travelling supplies for the war."
+     "fi": "Kun hän kerran kehotti ateenalaisia lähtemään Euboiaan, hän sanoi, että heidän oli lähdettävä matkaan muonanaan Miltiadeen kansanpäätös (ψήφισμα). Ja kun ateenalaiset olivat tehneet aselevon Epidauroksen ja rannikon kanssa, Ifikrates närkästyi ja sanoi heidän riistäneen itseltään sodan matkaeväät.",
+     "en": "And once, when calling the Athenians to Euboea, he said that they must march out with the decree (ψήφισμα) of Miltiades as their provisions. And Iphicrates, when the Athenians had made a truce with Epidaurus and the coastal region, was indignant, saying that they had stripped themselves of their travelling supplies for the war."
     },
     {
      "id": "1411a15",
@@ -6752,7 +6752,7 @@
      "id": "1411b20",
      "viite": "Rhet. 1411b20",
      "alku": "καὶ τὸ τὰς συνθήκας φάναι τρόπαιον εἶναι πολὺ κάλλιον τῶν ἐν τοῖς πολέμοις γινομένων· τὰ μὲν γὰρ ὑπὲρ μικρῶν καὶ μιᾶς τύχης, αὗται δʼ ὑπὲρ παντὸς τοῦ πολέμου· ἄμφω γὰρ νίκης σημεῖα. καὶ ὅτι αἱ πόλεις τῷ ψόγῳ τῶν ἀνθρώπων μεγάλας εὐθύνας διδόασιν· ἡ γὰρ εὔθυνα βλάβη τις δικαία ἐστίν.",
-     "fi": "Samoin se, kun sanotaan, että sopimus (συνθήκη) on ”paljon jalompi (καλός) voitonmerkki kuin ne, jotka syntyvät sodissa: nämä näet pystytetään pienten asioiden ja yhden onnenkäänteen (τύχη) vuoksi, sopimus taas koko sodan vuoksi”. Kumpikin on näet voiton merkki (σημεῖον). Samoin se, että kaupungit joutuvat ihmisten moitteen (ψόγος) myötä raskaaseen tilintekoon (εὔθυνα), sillä tilinteko on eräänlainen oikeudenmukainen vahinko.",
+     "fi": "Samoin se, kun sanotaan, että sopimus (συνθήκη) on ”paljon jalompi (καλός) voitonmerkki kuin ne, jotka syntyvät sodissa: nämä näet pystytetään pienten asioiden ja yhden onnenkäänteen (τύχη) vuoksi, sopimus taas koko sodan vuoksi”. Kumpikin on näet voiton merkki (σημεῖον). Samoin se, että kaupungit tekevät raskaan tilin (εὔθυνα) ihmisten moitteessa (ψόγος), sillä tilinteko on eräänlainen oikeudenmukainen vahinko.",
      "en": "And to say that the treaty (συνθήκη) is “a trophy far nobler (καλός) than those that are won in wars; for these are for small things and a single turn of fortune (τύχη), but the treaty is for the whole war”; for both are signs (σημεῖον) of victory. And that cities submit to a heavy audit (εὔθυνα) in the blame (ψόγος) of mankind; for an audit is a kind of harm that is just."
     }
    ]
@@ -6763,12 +6763,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 6,
+     "versio": 7,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 5,
+     "versio": 6,
      "tila": "tarkistettu"
     }
    },
@@ -6889,8 +6889,8 @@
      "id": "1412b30",
      "viite": "Rhet. 1412b30",
      "alku": "δεῖ δʼ ἀεὶ προσεῖναι [ἢ] τὸ πρὸς ὃν λέγεται [ἢ] ὀρθῶς λέγεσθαι, εἰ τὸ λεγόμενον ἀληθὲς καὶ μὴ ἐπιπόλαιον ⟨ἔσται⟩· ἔστιν γὰρ ταῦτα χωρὶς ἔχειν, οἷον ἀποθνῄσκειν δεῖ μηθὲν ἁμαρτάνοντα [ἀλλʼ οὐκ ἀστεῖον], τὴν ἀξίαν δεῖ γαμεῖν τὸν ἄξιον, ἀλλʼ οὐκ ἀστεῖον, ἀλλʼ ⟨ἢ⟩ ἐὰν ἅμα ἄμφω ἔχῃ·",
-     "fi": "Mukana on kuitenkin aina oltava [joko] se, kehen sanat kohdistuvat, [tai] se, että sanotaan oikein (ὀρθῶς), jos sanotun on määrä olla totta eikä pinnallista (ἐπιπόλαιος). Nämä voivat näet esiintyä erikseen, esimerkiksi ”on kuoltava tekemättä mitään väärää” [mutta se ei ole nokkelaa] ja ”arvollisen (ἄξιος) miehen on otettava vaimokseen arvollinen nainen”; mutta se ei ole nokkelaa (ἀστεῖος), ellei siinä ole molempia yhtä aikaa:",
-     "en": "There must always be present as well [either] the person at whom it is directed [or] its being correctly said, if what is said is to be true and not superficial (ἐπιπόλαιος); for it is possible to have these separately, for instance “One must die while at fault (ἁμαρτάνειν) in nothing” [but it is not urbane], “The worthy man (ἄξιος) must marry the worthy woman”, but it is not urbane (ἀστεῖος), unless it has both at once:"
+     "fi": "Mukana on kuitenkin aina oltava se, että sanat sanotaan oikein (ὀρθῶς) siihen nähden, kehen ne kohdistuvat [joko tämä henkilö tai se, että sanotaan oikein], jos sanotun on määrä olla totta eikä pinnallista (ἐπιπόλαιος). Nämä voivat näet esiintyä erikseen, esimerkiksi ”on kuoltava tekemättä mitään väärää” [mutta se ei ole nokkelaa] ja ”arvollisen (ἄξιος) miehen on otettava vaimokseen arvollinen nainen”; mutta se ei ole nokkelaa (ἀστεῖος), ellei siinä ole molempia yhtä aikaa:",
+     "en": "What must always be present as well is its being correctly said with regard to the person at whom it is directed [either that person or its being correctly said], if what is said is to be true and not superficial (ἐπιπόλαιος); for it is possible to have these separately, for instance “One must die while at fault (ἁμαρτάνειν) in nothing” [but it is not urbane], “The worthy man (ἄξιος) must marry the worthy woman”, but it is not urbane (ἀστεῖος), unless it has both at once:"
     },
     {
      "id": "1412b35",
@@ -7118,12 +7118,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 6,
+     "versio": 7,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 5,
+     "versio": 6,
      "tila": "tarkistettu"
     }
    },
@@ -7181,8 +7181,8 @@
      "id": "1415a15",
      "viite": "Rhet. 1415a15",
      "alku": "διὰ σὲ καὶ τεὰ δῶρα εἴτε σκῦλα. ἐν δὲ προλόγοις καὶ ἔπεσι δεῖγμά ἐστιν τοῦ λόγου, ἵνα προειδῶσι περὶ οὗ [ᾖ] ὁ λόγος καὶ μὴ κρέμηται ἡ διάνοια· τὸ γὰρ ἀόριστον πλανᾷ· ὁ δοὺς οὖν ὥσπερ εἰς τὴν χεῖρα τὴν ἀρχὴν ποιεῖ ἐχόμενον ἀκολουθεῖν τῷ λόγῳ.",
-     "fi": "”sinun tähtesi ja sinun lahjojesi, tai saaliiden”. Prologeissa (πρόλογος) ja eepoksissa sen sijaan on näyte (δεῖγμα) puheesta (λόγος), jotta kuulijat tietäisivät ennalta, mitä puhe [koskee], eikä heidän ajatuksensa (διάνοια) jäisi riippumaan ilmaan, sillä rajaamaton (τὸ ἀόριστον) johtaa harhaan. Joka siis antaa alun ikään kuin käteen, saa kuulijan pitämään siitä kiinni ja seuraamaan puhetta.",
-     "en": "“Because of you and your gifts, or be they spoils”. In prologues (πρόλογος) and in epic, by contrast, there is a sample (δεῖγμα) of the speech (λόγος), so that people may know beforehand what the speech [is] about and their thought (διάνοια) may not be left hanging; for what is indefinite (τὸ ἀόριστον) leads astray. So the one who puts the beginning into the hearer’s hand, as it were, enables him to hold on to it and follow the speech."
+     "fi": "”sinun tähtesi ja sinun lahjojesi, tai saaliiden”. Prologeissa (πρόλογος) ja eepoksissa sen sijaan on näyte (δεῖγμα) puheesta (λόγος), jotta kuulijat tietäisivät ennalta, mitä puhe koskee, eikä heidän ajatuksensa (διάνοια) jäisi riippumaan ilmaan, sillä rajaamaton (τὸ ἀόριστον) johtaa harhaan. Joka siis antaa alun ikään kuin käteen, saa kuulijan pitämään siitä kiinni ja seuraamaan puhetta.",
+     "en": "“Because of you and your gifts, or be they spoils”. In prologues (πρόλογος) and in epic, by contrast, there is a sample (δεῖγμα) of the speech (λόγος), so that people may know beforehand what the speech is about and their thought (διάνοια) may not be left hanging; for what is indefinite (τὸ ἀόριστον) leads astray. So the one who puts the beginning into the hearer’s hand, as it were, enables him to hold on to it and follow the speech."
     },
     {
      "id": "1415a20",
@@ -7288,7 +7288,7 @@
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     }
    },
@@ -7347,7 +7347,7 @@
      "viite": "Rhet. 1416b1",
      "alku": "κοινὸς δʼ ἀμφοῖν [ὁ] τόπος τὸ σύμβολα λέγειν, οἷον ἐν τῷ Τεύκρῳ ὁ Ὀδυσσεὺς ὅτι οἰκεῖος τῷ Πριάμῳ· ἡ γὰρ Ἡσιόνη ἀδελφή· ὁ δὲ ὅτι ὁ πατὴρ ἐχθρὸς τῷ Πριάμῳ, ὁ Τελαμών, καὶ ὅτι οὐ κατεῖπε τῶν κατασκόπων.",
      "fi": "Kummallekin yhteinen (κοινός) topos (τόπος) on tunnusmerkkien (σύμβολον) esittäminen. Esimerkiksi Teukroksessa Odysseus sanoo, että Teukros on Priamoksen sukulainen (οἰκεῖος), sillä Hesione on tämän sisar; Teukros taas sanoo, että hänen isänsä Telamon oli Priamoksen vihamies (ἐχθρός) ja ettei hän itse ilmiantanut vakoojia.",
-     "en": "Common to both sides is the topic (τόπος) of stating tokens (σύμβολον), as when, in the Teucer, Odysseus says that Teucer is kin (οἰκεῖος) to Priam, for Hesione is Priam’s sister; while Teucer says that his father, Telamon, was an enemy (ἐχθρός) to Priam, and that he himself did not inform against the spies."
+     "en": "A topic (τόπος) common to both sides is stating tokens (σύμβολον), as when, in the Teucer, Odysseus says that Teucer is kin (οἰκεῖος) to Priam, for Hesione is Priam’s sister; while Teucer says that his father, Telamon, was an enemy (ἐχθρός) to Priam, and that he himself did not inform against the spies."
     },
     {
      "id": "1416b5",

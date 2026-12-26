@@ -41,8 +41,8 @@
   "platon/valtio": {
    "kohtia": 1355,
    "kohtia_teoksessa": 1355,
-   "sisältö_sha256": "4287a392dfdcbe43ac6e8eebff85bb8df4433802bc2751e758cc689889bc41ca",
-   "pdf_sha256": "4287a392dfdcbe43ac6e8eebff85bb8df4433802bc2751e758cc689889bc41ca"
+   "sisältö_sha256": "be7fd51637e336cb530b53a1ae401188f936700d93261a26e51958007b994ffc",
+   "pdf_sha256": "be7fd51637e336cb530b53a1ae401188f936700d93261a26e51958007b994ffc"
   },
   "platon/faidros": {
    "kohtia": 261,
@@ -77,20 +77,20 @@
   "aristoteles/retoriikka": {
    "kohtia": 954,
    "kohtia_teoksessa": 954,
-   "sisältö_sha256": "88817d1ccb9ec8324d55db866e050998e2f3dace88659886d8e43810f00229c9",
-   "pdf_sha256": "88817d1ccb9ec8324d55db866e050998e2f3dace88659886d8e43810f00229c9"
+   "sisältö_sha256": "2c48be6c4221279d7bb25dc504d0cc71950b532610ff0a120e376930dda96dd7",
+   "pdf_sha256": "2c48be6c4221279d7bb25dc504d0cc71950b532610ff0a120e376930dda96dd7"
   },
   "aristoteles/nikomakhoksen-etiikka": {
    "kohtia": 1264,
    "kohtia_teoksessa": 1264,
-   "sisältö_sha256": "bc62b079842100750a14e17181fd606f35befac73276b58f469b01b51164c5bf",
-   "pdf_sha256": "bc62b079842100750a14e17181fd606f35befac73276b58f469b01b51164c5bf"
+   "sisältö_sha256": "70831f055e95eadf316736e8bf6352c1022c7144d617e6d856b811c50455d963",
+   "pdf_sha256": "70831f055e95eadf316736e8bf6352c1022c7144d617e6d856b811c50455d963"
   },
   "aristoteles/politiikka": {
-   "kohtia": 330,
+   "kohtia": 919,
    "kohtia_teoksessa": 1399,
-   "sisältö_sha256": "f7c9823b7a391a62fcd39cb3348d3c43c45542441f08e67b04719894fd82bb47",
-   "pdf_sha256": "f7c9823b7a391a62fcd39cb3348d3c43c45542441f08e67b04719894fd82bb47"
+   "sisältö_sha256": "b9ffd6a085d973028686da4f50c7e9651aa65a8b1112cfea97f3540326091025",
+   "pdf_sha256": "b9ffd6a085d973028686da4f50c7e9651aa65a8b1112cfea97f3540326091025"
   },
   "aristoteles/metafysiikka": {
    "kohtia": 16,

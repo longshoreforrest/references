@@ -2373,7 +2373,7 @@
     },
     "en": {
      "päivä": "2026-12-23",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     }
    },
@@ -2383,7 +2383,7 @@
      "viite": "EN 1113a15",
      "alku": "ἡ δὲ βούλησις ὅτι μὲν τοῦ τέλους ἐστὶν εἴρηται, δοκεῖ δὲ τοῖς μὲν τἀγαθοῦ εἶναι, τοῖς δὲ τοῦ φαινομένου ἀγαθοῦ. συμβαίνει δὲ τοῖς μὲν [τὸ] βουλητὸν τἀγαθὸν λέγουσι μὴ εἶναι βουλητὸν ὃ βούλεται ὁ μὴ ὀρθῶς αἱρούμενος (εἰ γὰρ ἔσται βουλητόν, καὶ ἀγαθόν·",
      "fi": "Toiveen (βούλησις) on sanottu kohdistuvan päämäärään (τέλος), mutta toisten mielestä se kohdistuu hyvään (ἀγαθόν), toisten mielestä siihen, mikä näyttää hyvältä. Niiden kannasta, jotka sanovat hyvän olevan toiveen kohde (βουλητός), seuraa, ettei se, mitä väärin valitseva toivoo, ole toiveen kohde (sillä jos se on toiveen kohde, se on myös hyvä;",
-     "en": "That wish (βούλησις) is for the end (τέλος) has been said, but some think it is for the good (ἀγαθόν), others for the apparent good. Now for those who say that [the] object of wish (βουλητός) is the good, it follows that what a person wishes for who does not choose correctly is not an object of wish (for if it is to be an object of wish, it will also be good;"
+     "en": "That wish (βούλησις) is for the end (τέλος) has been said, but some think it is for the good (ἀγαθόν), others for the apparent good. Now for those who say that the good is the object of wish (βουλητός) [that the object of wish is the good], it follows that what a person wishes for who does not choose correctly is not an object of wish (for if it is to be an object of wish, it will also be good;"
     },
     {
      "id": "1113a20",
@@ -2945,12 +2945,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 5,
+     "versio": 6,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     }
    },
@@ -3008,8 +3008,8 @@
      "id": "1118a25",
      "viite": "EN 1118a25",
      "alku": "ὅτι δʼ ἐγγύς ἐστι, διὰ τῆς φωνῆς ᾔσθετο, καὶ χαίρειν δὴ ταύτῃ φαίνεται· ὁμοίως δʼ οὐδʼ ἰδὼν ἢ [εὑρὼν] ἔλαφον ἢ ἄγριον αἶγα, ἀλλʼ ὅτι βορὰν ἕξει. περὶ τὰς τοιαύτας δʼ ἡδονὰς ἡ σωφροσύνη καὶ ἡ ἀκολασία ἐστὶν ὧν καὶ τὰ λοιπὰ ζῷα κοινωνεῖ, ὅθεν ἀνδραποδώδεις καὶ θηριώδεις φαίνονται·",
-     "fi": "Äänestä se havaitsi, että härkä on lähellä, ja siksi se näyttää iloitsevan äänestä. Samoin se ei iloitse siitä, että näkee tai [löytää] peuran tai villivuohen, vaan siitä, että saa ruokaa. Kohtuullisuus (σωφροσύνη) ja kurittomuus (ἀκολασία) koskevat siis sellaisia nautintoja, joista muutkin eläimet ovat osallisia, ja siksi nämä nautinnot näyttävät orjamaisilta (ἀνδραποδώδης) ja petomaisilta (θηριώδης).",
-     "en": "that the ox is near he perceived through its voice, and so he appears to delight in that; and likewise he does not delight because he has seen or [found] a deer or a wild goat, but because he will have a meal. But it is with pleasures (ἡδονή) of this kind that self-control (σωφροσύνη) and licentiousness (ἀκολασία) are concerned, those in which the other animals share (κοινωνεῖν) as well, and hence these pleasures appear slavish (ἀνδραποδώδης) and brutish (θηριώδης);"
+     "fi": "Äänestä se havaitsi, että härkä on lähellä, ja siksi se näyttää iloitsevan äänestä. Samoin se ei iloitse siitä, että näkee [tai löytää] joko peuran tai villivuohen, vaan siitä, että saa ruokaa. Kohtuullisuus (σωφροσύνη) ja kurittomuus (ἀκολασία) koskevat siis sellaisia nautintoja, joista muutkin eläimet ovat osallisia, ja siksi nämä nautinnot näyttävät orjamaisilta (ἀνδραποδώδης) ja petomaisilta (θηριώδης).",
+     "en": "that the ox is near he perceived through its voice, and so he appears to delight in that; and likewise he does not delight because he has seen [or found] either a deer or a wild goat, but because he will have a meal. But it is with pleasures (ἡδονή) of this kind that self-control (σωφροσύνη) and licentiousness (ἀκολασία) are concerned, those in which the other animals share (κοινωνεῖν) as well, and hence these pleasures appear slavish (ἀνδραποδώδης) and brutish (θηριώδης);"
     },
     {
      "id": "1118a30",
@@ -4499,7 +4499,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 6,
+     "versio": 7,
      "tila": "tarkistettu"
     },
     "en": {
@@ -4541,7 +4541,7 @@
      "id": "1131a30",
      "viite": "EN 1131a30",
      "alku": "τὸ γὰρ δίκαιον ἐν ταῖς νομαῖς ὁμολογοῦσι πάντες κατʼ ἀξίαν τινὰ δεῖν εἶναι, τὴν μέντοι ἀξίαν οὐ τὴν αὐτὴν λέγουσι πάντες [ὑπάρχειν], ἀλλʼ οἱ μὲν δημοκρατικοὶ ἐλευθερίαν, οἱ δʼ ὀλιγαρχικοὶ πλοῦτον, οἳ δʼ εὐγένειαν, οἱ δʼ ἀριστοκρατικοὶ ἀρετήν. ἔστιν ἄρα τὸ δίκαιον ἀνάλογόν τι. τὸ γὰρ ἀνάλογον οὐ μόνον ἐστὶ μοναδικοῦ ἀριθμοῦ ἴδιον, ἀλλʼ ὅλως ἀριθμοῦ·",
-     "fi": "kaikki ovat yhtä mieltä siitä, että oikeudenmukaisen (τὸ δίκαιον) on jaoissa (νομή) oltava jonkin arvon (ἀξία) mukaista, mutta kaikki eivät sano arvon [olevan] samaa, vaan demokratian kannattajat sanovat sitä vapaudeksi, oligarkian kannattajat rikkaudeksi, toiset jalosyntyisyydeksi ja aristokratian kannattajat hyveeksi (ἀρετή). Oikeudenmukainen on siis jotakin verrannollista (ἀνάλογον). Verrannollisuus ei näet ole ominaista vain ykkösistä koostuvalle luvulle vaan luvulle ylipäänsä,",
+     "fi": "kaikki ovat yhtä mieltä siitä, että oikeudenmukaisen (τὸ δίκαιον) on jaoissa (νομή) oltava jonkin arvon (ἀξία) mukaista, mutta kaikki eivät sano arvoa samaksi [arvon olevan samaa], vaan demokratian kannattajat sanovat sitä vapaudeksi, oligarkian kannattajat rikkaudeksi, toiset jalosyntyisyydeksi ja aristokratian kannattajat hyveeksi (ἀρετή). Oikeudenmukainen on siis jotakin verrannollista (ἀνάλογον). Verrannollisuus ei näet ole ominaista vain ykkösistä koostuvalle luvulle vaan luvulle ylipäänsä,",
      "en": "for everyone agrees that the just (τὸ δίκαιον) in allotments (νομή) must be according to some worth (ἀξία), yet they do not all declare the same thing [to be] worth, but supporters of democracy declare it to be freedom (ἐλευθερία), supporters of oligarchy wealth, others good birth, and supporters of aristocracy virtue (ἀρετή). The just, then, is something proportionate (ἀνάλογον). For the proportionate is not peculiar only to number made up of units, but belongs to number in general;"
     },
     {
@@ -7312,12 +7312,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     }
    },
@@ -7340,8 +7340,8 @@
      "id": "1153a1",
      "viite": "EN 1153a1",
      "alku": "ἔστι δʼ ἡ ἐνέργεια ἐν ταῖς ἐπιθυμίαις τῆς ὑπολοίπου ἕξεως καὶ φύσεως, ἐπεὶ καὶ ἄνευ λύπης καὶ ἐπιθυμίας εἰσὶν ἡδοναί, οἷον αἱ τοῦ θεωρεῖν [ἐνέργειαι], τῆς φύσεως οὐκ ἐνδεοῦς οὔσης.",
-     "fi": "Haluissa (ἐπιθυμία) toiminta (ἐνέργεια) on sen pysyvän tilan (ἕξις) ja luonnon (φύσις) toimintaa, joka on vielä jäljellä; onhan myös nautintoja, joihin ei liity tuskaa (λύπη) eikä halua, esimerkiksi tarkastelun (θεωρεῖν) [toiminnat], kun luonnolta ei puutu mitään.",
-     "en": "and the activity (ἐνέργεια) in the appetites (ἐπιθυμία) is that of the state (ἕξις) and nature (φύσις) that remains, since there are also pleasures without pain and appetite, such as the [activities] of contemplating (θεωρεῖν), where our nature is not in want."
+     "fi": "Haluissa (ἐπιθυμία) toiminta (ἐνέργεια) on sen pysyvän tilan (ἕξις) ja luonnon (φύσις) toimintaa, joka on vielä jäljellä; onhan myös nautintoja, joihin ei liity tuskaa (λύπη) eikä halua, esimerkiksi tarkastelun (θεωρεῖν) nautinnot [tarkastelun toiminnat], kun luonnolta ei puutu mitään.",
+     "en": "and the activity (ἐνέργεια) in the appetites (ἐπιθυμία) is that of the state (ἕξις) and nature (φύσις) that remains, since there are also pleasures without pain and appetite, such as those of contemplating (θεωρεῖν) [the activities of contemplating], where our nature is not in want."
     },
     {
      "id": "1153a5",
@@ -7488,12 +7488,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 5,
+     "versio": 6,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     }
    },
@@ -7537,8 +7537,8 @@
      "id": "1154b1",
      "viite": "EN 1154b1",
      "alku": "καὶ οὐ σπουδαῖον δὴ δοκεῖ ἡ ἡδονὴ διὰ δύο ταῦτα, ὥσπερ εἴρηται, ὅτι αἳ μὲν φαύλης φύσεώς εἰσι πράξεις (ἢ ἐκ γενετῆς, ὥσπερ θηρίου, ἢ διʼ ἔθος, οἷον αἱ τῶν φαύλων ἀνθρώπων), αἳ δʼ ἰατρεῖαι [ὅτι] ἐνδεοῦς, καὶ ἔχειν βέλτιον ἢ γίνεσθαι· αἳ δὲ συμβαίνουσι τελεουμένων·",
-     "fi": "Nautintoa (ἡδονή) ei siis pidetä kunnollisena (σπουδαῖος) näistä kahdesta syystä, niin kuin on sanottu: toiset nautinnot ovat kehnon (φαῦλος) luonnon tekoja (πρᾶξις) – joko syntymästä asti, niin kuin eläimellä, tai tottumuksesta (ἔθος), niin kuin kehnojen ihmisten nautinnot –, toiset taas ovat parannuskeinoja (ἰατρεία), [koska] ne kuuluvat luonnolle, jolta puuttuu jotakin, ja on parempi olla jossakin tilassa kuin olla tulossa siihen. Jälkimmäiset kuitenkin ilmenevät, kun ihmiset ovat täydellistymässä,",
-     "en": "And indeed pleasure (ἡδονή) is thought not to be good (σπουδαῖος) for these two reasons, as has been said: that some pleasures are actions (πρᾶξις) of a base (φαῦλος) nature (either from birth, like a beast’s, or through habit (ἔθος), like those of base human beings), while others are cures (ἰατρεία), [because] they belong to a nature in want, and it is better to be in a state than to be coming into it; but these occur in the course of our being completed;"
+     "fi": "Nautintoa (ἡδονή) ei siis pidetä kunnollisena (σπουδαῖος) näistä kahdesta syystä, niin kuin on sanottu: toiset nautinnot ovat kehnon (φαῦλος) luonnon tekoja (πρᾶξις) – joko syntymästä asti, niin kuin eläimellä, tai tottumuksesta (ἔθος), niin kuin kehnojen ihmisten nautinnot –, toiset taas ovat sellaisen luonnon parannuskeinoja (ἰατρεία), jolta puuttuu jotakin [koska ne kuuluvat luonnolle, jolta puuttuu jotakin], ja on parempi olla jossakin tilassa kuin olla tulossa siihen. Jälkimmäiset kuitenkin ilmenevät, kun ihmiset ovat täydellistymässä,",
+     "en": "And indeed pleasure (ἡδονή) is thought not to be good (σπουδαῖος) for these two reasons, as has been said: that some pleasures are actions (πρᾶξις) of a base (φαῦλος) nature (either from birth, like a beast’s, or through habit (ἔθος), like those of base human beings), while others are cures (ἰατρεία) of a nature in want [because they belong to a nature in want], and it is better to be in a state than to be coming into it; but these occur in the course of our being completed;"
     },
     {
      "id": "1154b5",
@@ -9649,12 +9649,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 6,
+     "versio": 7,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     }
    },
@@ -9670,8 +9670,8 @@
      "id": "1170b25",
      "viite": "EN 1170b25",
      "alku": "τοῖς μὲν δὴ πρὸς χρῆσιν κἂν πάνυ δόξειεν ἁρμόζειν τὸ λεχθέν· πολλοῖς γὰρ ἀνθυπηρετεῖν ἐπίπονον, καὶ οὐχ ἱκανὸς ὁ βίος αὐτὸ [τοῦτο] πράττειν. οἱ πλείους δὴ τῶν πρὸς τὸν οἰκεῖον βίον ἱκανῶν περίεργοι καὶ ἐμπόδιοι πρὸς τὸ καλῶς ζῆν·",
-     "fi": "Niihin, joiden ystävyys tähtää hyötyyn (χρῆσις), sanottu näyttäisi sopivan oikein hyvin, sillä monen palvelusten korvaaminen vastapalveluksin on työlästä, eikä elämä riitä juuri [tämän] tekemiseen. Ystävät, joita on enemmän kuin omaan elämään riittää, ovat siis ylimääräisiä (περίεργος) ja esteenä sille, että eletään kauniisti (καλῶς),",
-     "en": "To those who are friends with a view to use (χρῆσις) the saying would seem to be very fitting indeed; for it is laborious to return the services of many people, and life is not sufficient for doing [this] very thing. More friends, then, than are sufficient for one’s own (οἰκεῖος) life are superfluous (περίεργος) and an impediment to living nobly (καλῶς);"
+     "fi": "Niihin, joiden ystävyys tähtää hyötyyn (χρῆσις), sanottu näyttäisi sopivan oikein hyvin, sillä monen palvelusten korvaaminen vastapalveluksin on työlästä, eikä elämä riitä sen [juuri tämän] tekemiseen. Ystävät, joita on enemmän kuin omaan elämään riittää, ovat siis ylimääräisiä (περίεργος) ja esteenä sille, että eletään kauniisti (καλῶς),",
+     "en": "To those who are friends with a view to use (χρῆσις) the saying would seem to be very fitting indeed; for it is laborious to return the services of many people, and life is not sufficient for doing it [this very thing]. More friends, then, than are sufficient for one’s own (οἰκεῖος) life are superfluous (περίεργος) and an impediment to living nobly (καλῶς);"
     },
     {
      "id": "1170b30",
@@ -9728,7 +9728,7 @@
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 2,
+     "versio": 3,
      "tila": "tarkistettu"
     }
    },
@@ -9787,7 +9787,7 @@
      "viite": "EN 1171b20",
      "alku": "μεταδιδόναι γὰρ ὡς ἥκιστα δεῖ τῶν κακῶν, ὅθεν τὸ ἅλις ἐγὼ δυστυχῶν. μάλιστα δὲ παρακλητέον ὅταν μέλλωσιν ὀλίγα ὀχληθέντες μεγάλʼ αὐτὸν ὠφελήσειν. ἰέναι δʼ ἀνάπαλιν ἴσως ἁρμόζει πρὸς μὲν τοὺς ἀτυχοῦντας ἄκλητον καὶ προθύμως (φίλου γὰρ εὖ ποιεῖν, καὶ μάλιστα τοὺς ἐν χρείᾳ καὶ [τὸ] μὴ ἀξιώσαντας·",
      "fi": "sillä pahaa on jaettava muille mahdollisimman vähän; siitä sanonta ”riittää, että minä olen onneton (δυστυχεῖν)”. Ennen muuta ystävät on kutsuttava avuksi silloin, kun on odotettavissa, että he pienellä vaivalla hyödyttävät (ὠφελεῖν) meitä paljon. Päinvastoin taas sopii ehkä itse mennä vastoinkäymisiä kokevien (ἀτυχεῖν) luo kutsumatta ja auliisti (ystävän asia on näet tehdä hyvää, ja varsinkin niille, jotka ovat hädässä eivätkä ole [sitä] pyytäneet,",
-     "en": "for one ought to give others as small a share as possible in what is bad (κακός), hence the saying “it is enough that I am unfortunate”. But one ought to call them in most of all when they are likely, at the cost of a little trouble, to benefit (ὠφελεῖν) one greatly. Conversely, it is perhaps fitting to go to those in misfortune uninvited and eagerly (for it is the mark of a friend (φίλος) to do good, and most of all to those who are in need (χρεία) and have not asked for [it];"
+     "en": "for one ought to give others as small a share as possible in what is bad (κακός), hence the saying “it is enough that I am unfortunate”. But one ought to call them in most of all when they are likely, at the cost of a little trouble, to benefit (ὠφελεῖν) one greatly. Conversely, it is perhaps fitting to go to those in misfortune uninvited and eagerly (for it is the mark of a friend (φίλος) to do good, and most of all to those who are in need (χρεία) and have not asked [for it];"
     },
     {
      "id": "1171b25",
