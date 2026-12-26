@@ -27,10 +27,10 @@
    "pdf_sha256": "7b5816016158edc931dfa4dc5267b49f93d70b840dc58459b1402b66215fa155"
   },
   "platon/gorgias": {
-   "kohtia": 254,
+   "kohtia": 309,
    "kohtia_teoksessa": 404,
-   "sisältö_sha256": "fdeeed9254ba98af5f2a84e9575177d26c6513df1d149ab741eb2c8a47fc3c70",
-   "pdf_sha256": "fdeeed9254ba98af5f2a84e9575177d26c6513df1d149ab741eb2c8a47fc3c70"
+   "sisältö_sha256": "ab9a563cea2e1b0555fc3cf294f2ba91f3f7c901b55f7070032d5870cd3fbf7e",
+   "pdf_sha256": "ab9a563cea2e1b0555fc3cf294f2ba91f3f7c901b55f7070032d5870cd3fbf7e"
   },
   "platon/menon": {
    "kohtia": 151,
@@ -47,8 +47,8 @@
   "platon/faidros": {
    "kohtia": 261,
    "kohtia_teoksessa": 261,
-   "sisältö_sha256": "d32a59746bf92d60d00a2d62b5cb3c51e485ab009d47614572886f31eb65f795",
-   "pdf_sha256": "d32a59746bf92d60d00a2d62b5cb3c51e485ab009d47614572886f31eb65f795"
+   "sisältö_sha256": "f5d07899d825280c8aabf4c2e690448f7f36c42f30c53c20622393651c3ffa71",
+   "pdf_sha256": "f5d07899d825280c8aabf4c2e690448f7f36c42f30c53c20622393651c3ffa71"
   },
   "ksenofon/oikonomikos": {
    "kohtia": 397,
@@ -77,8 +77,8 @@
   "aristoteles/retoriikka": {
    "kohtia": 954,
    "kohtia_teoksessa": 954,
-   "sisältö_sha256": "d4c899d35ec20f9410b87257486165a279dcc72d57e4a1a795c5baec578a76a3",
-   "pdf_sha256": "d4c899d35ec20f9410b87257486165a279dcc72d57e4a1a795c5baec578a76a3"
+   "sisältö_sha256": "111fcd398083478175313263ebbd7b2afb23437dd8a6d58220f6a679a706bedb",
+   "pdf_sha256": "111fcd398083478175313263ebbd7b2afb23437dd8a6d58220f6a679a706bedb"
   },
   "aristoteles/nikomakhoksen-etiikka": {
    "kohtia": 1264,

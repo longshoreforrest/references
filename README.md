@@ -15,7 +15,7 @@ Lähteet alkuperäisessä muodossaan ja käännettyinä eri kielille. Luettava v
 | [The Analects](kungfutse/keskustelut/) | Confucius | 4 of 501 (excerpt) | 論語 |
 | [Apology](platon/sokrateen-puolustuspuhe/) | Plato | 125 | Platonis Opera, ed. John Burnet, Clarendon Press, Oxford, 1905 |
 | [Euthyphro](platon/euthyfron/) | Plato | 70 | Platonis Opera, ed. John Burnet, Clarendon Press, Oxford, 1905 |
-| [Gorgias](platon/gorgias/) | Plato | 254 of 404 (excerpt) | Platonis Opera, ed. John Burnet, Clarendon Press, Oxford, 1903 |
+| [Gorgias](platon/gorgias/) | Plato | 309 of 404 (excerpt) | Platonis Opera, ed. John Burnet, Clarendon Press, Oxford, 1903 |
 | [Meno](platon/menon/) | Plato | 151 | Platonis Opera, ed. John Burnet, Clarendon Press, Oxford, 1903 |
 | [Republic](platon/valtio/) | Plato | 1355 | Platonis Opera, ed. John Burnet, Clarendon Press, Oxford, 1905 |
 | [Phaedrus](platon/faidros/) | Plato | 261 | Platonis Opera, ed. John Burnet, Clarendon Press, Oxford, 1910 |
