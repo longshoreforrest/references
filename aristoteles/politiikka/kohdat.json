@@ -1304,7 +1304,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     },
     "en": {
@@ -1325,7 +1325,7 @@
      "id": "1260b40",
      "viite": "Pol. 1260b40",
      "alku": "ἀρχὴν δὲ πρῶτον ποιητέον ἥπερ πέφυκεν ἀρχὴ ταύτης τῆς σκέψεως. ἀνάγκη γὰρ ἤτοι πάντας πάντων κοινωνεῖν τοὺς πολίτας, ἢ μηδενός, ἢ τινῶν μὲν τινῶν δὲ μή. τὸ μὲν οὖν μηδενὸς κοινωνεῖν φανερὸν ὡς ἀδύνατον (ἡ γὰρ πολιτεία κοινωνία τίς ἐστι, καὶ πρῶτον ἀνάγκη τοῦ τόπου κοινωνεῖν·",
-     "fi": "Ensin on aloitettava siitä, mikä on tämän tarkastelun luonnollinen lähtökohta (ἀρχή). Täytyy näet olla niin, että kaikki kansalaiset (πολίτης) ovat yhteisesti osallisia (κοινωνεῖν) joko kaikesta tai eivät mistään tai joistakin asioista mutta toisista eivät. Se, etteivät he olisi yhteisesti osallisia mistään, on ilmeisen mahdotonta (valtiomuoto (πολιτεία) on näet eräänlainen yhteisö (κοινωνία), ja ensiksikin paikasta täytyy olla yhteisesti osallinen;",
+     "fi": "Ensin on aloitettava siitä, mikä on tämän tarkastelun luonnollinen lähtökohta (ἀρχή). Täytyy näet olla niin, että kaikki kansalaiset (πολίτης) ovat yhteisesti osallisia (κοινωνεῖν) joko kaikkeen tai eivät mihinkään tai joihinkin asioihin mutta toisiin eivät. Se, etteivät he olisi yhteisesti osallisia mihinkään, on ilmeisen mahdotonta (valtiomuoto (πολιτεία) on näet eräänlainen yhteisö (κοινωνία), ja ensiksikin paikkaan täytyy olla yhteisesti osallinen;",
      "en": "We must first make the beginning (ἀρχή) that is the natural beginning of this examination. For necessarily either all the citizens (πολίτης) share in (κοινωνεῖν) all things, or in none, or in some but not in others. Now that they should share in none is evidently impossible (for the constitution (πολιτεία) is a kind of community (κοινωνία), and first of all they must share in the place;"
     }
    ]
@@ -1336,7 +1336,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
@@ -1350,14 +1350,14 @@
      "id": "1261a1",
      "viite": "Pol. 1261a1",
      "alku": "ὁ μὲν γὰρ τόπος εἷς ὁ τῆς μιᾶς πόλεως, οἱ δὲ πολῖται κοινωνοὶ τῆς μιᾶς πόλεως)· ἀλλὰ πότερον ὅσων ἐνδέχεται κοινωνῆσαι, πάντων βέλτιον κοινωνεῖν τὴν μέλλουσαν οἰκήσεσθαι πόλιν καλῶς, ἢ τινῶν μὲν τινῶν δʼ οὒ βέλτιον;",
-     "fi": "yhden kaupunkivaltion (πόλις) paikka on näet yksi, ja kansalaiset (πολίτης) ovat osakkaita (κοινωνός) yhdessä kaupunkivaltiossa). Mutta onko kaupunkivaltiossa, jota on määrä hoitaa hyvin, parempi olla yhteisesti osallisia (κοινωνεῖν) kaikesta, mistä se on mahdollista, vai onko parempi olla osallisia joistakin asioista mutta toisista ei?",
+     "fi": "yhden kaupunkivaltion (πόλις) paikka on näet yksi, ja kansalaiset (πολίτης) ovat osakkaita (κοινωνός) yhdessä kaupunkivaltiossa). Mutta onko kaupunkivaltiossa, jota on määrä hoitaa hyvin, parempi olla yhteisesti osallisia (κοινωνεῖν) kaikkeen, mihin se on mahdollista, vai onko parempi olla osallisia joihinkin asioihin mutta toisiin ei?",
      "en": "for the place of a single city (πόλις) is a single place, and the citizens are partners (κοινωνός) in the single city). But is it better for the city that is going to be well managed to share in (κοινωνεῖν) all the things in which sharing is possible, or is it better to share in some but not in others?"
     },
     {
      "id": "1261a5",
      "viite": "Pol. 1261a5",
      "alku": "ἐνδέχεται γὰρ καὶ τέκνων καὶ γυναικῶν καὶ κτημάτων κοινωνεῖν τοὺς πολίτας ἀλλήλοις, ὥσπερ ἐν τῇ Πολιτείᾳ τῇ Πλάτωνος· ἐκεῖ γὰρ ὁ Σωκράτης φησὶ δεῖν κοινὰ τὰ τέκνα καὶ τὰς γυναῖκας εἶναι καὶ τὰς κτήσεις.",
-     "fi": "Kansalaisten on näet mahdollista olla keskenään yhteisesti osallisia (κοινωνεῖν) niin lapsista ja naisista kuin omaisuusesineistäkin (κτῆμα), niin kuin Platonin Valtiossa; siinä näet Sokrates sanoo, että lasten, naisten ja omaisuuden (κτῆσις) pitää olla yhteisiä (κοινός).",
+     "fi": "Kansalaisten on näet mahdollista olla keskenään yhteisesti osallisia (κοινωνεῖν) niin lapsiin ja naisiin kuin omaisuusesineisiinkin (κτῆμα), niin kuin Platonin Valtiossa; siinä näet Sokrates sanoo, että lasten, naisten ja omaisuuden (κτῆσις) pitää olla yhteisiä (κοινός).",
      "en": "For it is possible for the citizens to share (κοινωνεῖν) children and women and possessions (κτῆμα) with one another, as in the Republic of Plato; for there Socrates says that the children and the women and property (κτῆσις) ought to be common (κοινός)."
     },
     {
@@ -1410,7 +1410,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     },
     "en": {
@@ -1431,7 +1431,7 @@
      "id": "1261b5",
      "viite": "Pol. 1261b5",
      "alku": "πάντας αὐτοῦ μετέχειν, τοῦτό γε μιμεῖται τὸ ἐν μέρει τοὺς ἴσους εἴκειν τό ἀνομοίους εἶναι ἔξω ἀρχῆς· οἱ μὲν γὰρ ἄρχουσιν οἱ δʼ ἄρχονται κατὰ μέρος ὥσπερ ἂν ἄλλοι γενόμενοι.",
-     "fi": "että kaikki ovat siitä osallisia (μετέχειν), siellä se, että yhtäläiset (ἴσος) väistyvät vuorotellen, jäljittelee (μιμεῖσθαι) ainakin tätä: sitä, että he ovat erilaisia (ἀνόμοιος) ⟦?: viran (ἀρχή) ulkopuolella | virasta riippumatta⟧. Toiset näet hallitsevat ja toiset ovat hallittavina vuorotellen, ikään kuin heistä olisi tullut toisia ihmisiä.",
+     "fi": "että kaikki ovat siihen osallisia (μετέχειν), siellä se, että yhtäläiset (ἴσος) väistyvät vuorotellen, jäljittelee (μιμεῖσθαι) ainakin tätä: sitä, että he ovat erilaisia (ἀνόμοιος) ⟦?: viran (ἀρχή) ulkopuolella | virasta riippumatta⟧. Toiset näet hallitsevat ja toiset ovat hallittavina vuorotellen, ikään kuin heistä olisi tullut toisia ihmisiä.",
      "en": "that all should have a share in it, there the yielding of equals (ἴσος) in turn at least imitates (μιμεῖσθαι) this: their being unlike (ἀνόμοιος) ⟦?: when out of office (ἀρχή) | irrespective of office⟧. For some rule and others are ruled in turn, as if they had become other people."
     },
     {
@@ -1565,7 +1565,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
@@ -1593,7 +1593,7 @@
      "id": "1262b10",
      "viite": "Pol. 1262b10",
      "alku": "φιλίαν τε γὰρ οἰόμεθα μέγιστον εἶναι τῶν ἀγαθῶν ταῖς πόλεσιν (οὕτως γὰρ ἂν ἥκιστα στασιάζοιεν), καὶ τὸ μίαν εἶναι τὴν πόλιν ἐπαινεῖ μάλισθʼ ὁ Σωκράτης, ὃ καὶ δοκεῖ κἀκεῖνος εἶναί φησι τῆς φιλίας ἔργον, καθάπερ ἐν τοῖς ἐρωτικοῖς λόγοις ἴσμεν λέγοντα τὸν Ἀριστοφάνην ὡς τῶν ἐρώντων διὰ τὸ σφόδρα φιλεῖν ἐπιθυμούντων συμφῦναι καὶ γενέσθαι ἐκ δύο ὄντων ἀμφοτέρους ἕνα·",
-     "fi": "Katsomme näet, että ystävyys (φιλία) on kaupunkivaltioille (πόλις) hyvistä asioista suurin (sillä näin niissä olisi vähiten puolueriitoja (στασιάζειν)), ja Sokrates ylistää ennen kaikkea sitä, että kaupunkivaltio on yksi (εἷς). Tämä taas näyttää olevan, ja hänkin sanoo sen olevan, ystävyyden aikaansaannos (ἔργον), aivan niin kuin tiedämme Aristofaneen sanovan rakkautta koskevissa puheissa, että rakastuneet (ἐρᾶν) haluavat kiihkeän rakkautensa vuoksi kasvaa yhteen ja molemmat tulla kahdesta yhdeksi;",
+     "fi": "Katsomme näet, että ystävyys (φιλία) on kaupunkivaltioille (πόλις) hyvistä asioista suurin (sillä näin niissä olisi vähiten puolueriitoja (στασιάζειν)), ja Sokrates kiittää ennen kaikkea sitä, että kaupunkivaltio on yksi (εἷς). Tämä taas näyttää olevan, ja hänkin sanoo sen olevan, ystävyyden aikaansaannos (ἔργον), aivan niin kuin tiedämme Aristofaneen sanovan rakkautta koskevissa puheissa, että rakastuneet (ἐρᾶν) haluavat kiihkeän rakkautensa vuoksi kasvaa yhteen ja molemmat tulla kahdesta yhdeksi;",
      "en": "For we think that friendship (φιλία) is the greatest of goods for cities (πόλις) (for in this way they would be least likely to engage in faction (στασιάζειν)), and Socrates praises above all the city’s being one, which both is thought to be, and he says is, the work (ἔργον) of friendship, just as in the speeches on love (ἐρωτικός) we know that Aristophanes says that lovers, because of the intensity of their love, desire (ἐπιθυμεῖν) to grow together and both to become one out of the two that they were;"
     },
     {
@@ -1646,12 +1646,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     }
    },
@@ -1660,7 +1660,7 @@
      "id": "1263a1",
      "viite": "Pol. 1263a1–1263a5",
      "alku": "τοῦτο δʼ ἄν τις καὶ χωρὶς σκέψαιτο ἀπὸ τῶν περὶ τὰ τέκνα καὶ τὰς γυναῖκας νενομοθετημένων, λέγω δὲ τὰ περὶ τὴν κτῆσιν πότερον κἂν ᾖ ἐκεῖνα χωρίς, καθʼ ὃν νῦν τρόπον ἔχει πᾶσι, τάς γε κτήσεις κοινὰς εἶναι βέλτιον καὶ τὰς χρήσεις, οἷον τὰ μὲν γήπεδα χωρίς, τοὺς δὲ καρποὺς εἰς τὸ κοινὸν φέροντας ἀναλίσκειν (ὅπερ ἔνια ποιεῖ τῶν ἐθνῶν), ἢ τοὐναντίον τὴν μὲν γῆν κοινὴν εἶναι καὶ γεωργεῖν κοινῇ, τοὺς δὲ καρποὺς διαιρεῖσθαι πρὸς τὰς ἰδίας χρήσεις (λέγονται δέ τινες καὶ τοῦτον τὸν τρόπον κοινωνεῖν τῶν βαρβάρων), ἢ καὶ τὰ γήπεδα καὶ τοὺς καρποὺς κοινούς.",
-     "fi": "Tätä voisi tarkastella myös erillään siitä, mitä lapsista ja naisista on säädetty. Tarkoitan omaisuutta (κτῆσις) koskevaa kysymystä. Vaikka lapset ja naiset olisivat erikseen, sillä tavoin kuin nyt kaikilla on, onko parempi, että ainakin omaisuus ja sen käyttö (χρῆσις) ovat yhteisiä (κοινός): esimerkiksi niin, että maapalstat ovat erikseen mutta sato tuodaan yhteiseen varastoon ja kulutetaan siitä (juuri näin tekevät eräät kansat (ἔθνος)), tai päinvastoin niin, että maa on yhteistä ja sitä viljellään yhteisesti mutta sato jaetaan yksityiseen (ἴδιος) käyttöön (myös tällä tavoin sanotaan joidenkin barbaarien (βάρβαρος) olevan omaisuudesta yhteisesti osallisia), tai niin, että sekä palstat että sato ovat yhteisiä?",
+     "fi": "Tätä voisi tarkastella myös erillään siitä, mitä lapsista ja naisista on säädetty. Tarkoitan omaisuutta (κτῆσις) koskevaa kysymystä. Vaikka lapset ja naiset olisivat erikseen, sillä tavoin kuin nyt kaikilla on, onko parempi, että ainakin omaisuus ja sen käyttö (χρῆσις) ovat yhteisiä (κοινός): esimerkiksi niin, että maapalstat ovat erikseen mutta sato tuodaan yhteiseen varastoon ja kulutetaan siitä (juuri näin tekevät eräät kansat (ἔθνος)), tai päinvastoin niin, että maa on yhteistä ja sitä viljellään yhteisesti mutta sato jaetaan yksityiseen (ἴδιος) käyttöön (myös tällä tavoin sanotaan joidenkin barbaarien (βάρβαρος) olevan omaisuuteen yhteisesti osallisia), tai niin, että sekä palstat että sato ovat yhteisiä?",
      "en": "One might examine this even apart from what has been legislated about the children and the women. I mean, as regards property (κτῆσις), whether, even if children and women are held separately, in the way that now obtains among all people, it is better that possessions at least should be common (κοινός), and the uses (χρῆσις) of them: for instance, that the plots of land should be separate, but that people should bring the crops into the common stock and consume them there (which some of the peoples (ἔθνος) do); or, on the contrary, that the land should be common and be farmed in common, but the crops be divided for private (ἴδιος) uses (and some of the barbarians (βάρβαρος) are said to share in this way too); or that both the plots and the crops should be common."
     },
     {
@@ -1674,8 +1674,8 @@
      "id": "1263a20",
      "viite": "Pol. 1263a20",
      "alku": "ὅλως δὲ τὸ συζῆν καὶ κοινωνεῖν τῶν ἀνθρωπικῶν πάντων χαλεπόν, καὶ μάλιστα τῶν τοιούτων. δηλοῦσι δʼ αἱ τῶν συναποδήμων κοινωνίαι· σχεδὸν γὰρ οἱ πλεῖστοι διαφέρονται ἐκ τῶν ἐν ποσὶ καὶ ἐκ μικρῶν προσκρούοντες ἀλλήλοις. ἔτι δὲ τῶν θεραπόντων τούτοις μάλιστα προσκρούομεν οἷς πλεῖστα προσχρώμεθα πρὸς τὰς διακονίας τὰς ἐγκυκλίους.",
-     "fi": "Ylipäätään on vaikeaa elää yhdessä (συζῆν) ja olla yhteisesti osallisia (κοινωνεῖν) kaikista inhimillisistä asioista, ja varsinkin tällaisista. Sen osoittavat matkatoverien yhteisöt (κοινωνία): jokseenkin suurin osa heistä näet joutuu riitoihin arkisista asioista ja ottaa yhteen toistensa kanssa pikkuseikkojen vuoksi. Lisäksi palvelijoistamme (θεράπων) otamme eniten yhteen niiden kanssa, joita käytämme eniten jokapäiväisiin tehtäviin.",
-     "en": "In general, to live together (συζῆν) and to share in (κοινωνεῖν) all human things is hard, and especially in things of this sort. The partnerships (κοινωνία) of fellow travellers make this clear; for more or less the majority of them quarrel, coming into collision with one another over everyday matters and over small ones. Further, among servants (θεράπων) too we come into collision most with those whom we use most for the routine services."
+     "fi": "Ylipäätään on vaikeaa elää yhdessä (συζῆν) ja olla yhteisesti osallisia (κοινωνεῖν) kaikkiin inhimillisiin asioihin, ja varsinkin tällaisiin. Sen osoittavat matkatoverien yhteisöt (κοινωνία): jokseenkin suurin osa heistä näet joutuu riitoihin arkisista asioista ja ottaa yhteen toistensa kanssa pikkuseikkojen vuoksi. Lisäksi palvelijoistamme (θεράπων) otamme eniten yhteen niiden kanssa, joita käytämme eniten jokapäiväisiin tehtäviin.",
+     "en": "In general, to live together (συζῆν) and to share in (κοινωνεῖν) all human things is hard, and especially in things of this sort. The partnerships (κοινωνία) of fellow travellers make this clear; for just about the greatest number of them quarrel, coming into collision with one another over everyday matters and over small ones. Further, among servants (θεράπων) too we come into collision most with those whom we use most for the routine services."
     },
     {
      "id": "1263a25",
@@ -1713,7 +1713,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
@@ -1755,7 +1755,7 @@
      "id": "1263b25",
      "viite": "Pol. 1263b25",
      "alku": "ὧν οὐδὲν γίνεται διὰ τὴν ἀκοινωνησίαν ἀλλὰ διὰ τὴν μοχθηρίαν, ἐπεὶ καὶ τοὺς κοινὰ κεκτημένους καὶ κοινωνοῦντας πολλῷ διαφερομένους μᾶλλον ὁρῶμεν ἢ τοὺς χωρὶς τὰς οὐσίας ἔχοντας·",
-     "fi": "Mikään näistä ei synny yhteisyyden puutteesta (ἀκοινωνησία) vaan kelvottomuudesta (μοχθηρία), sillä näemme, että nekin, jotka omistavat asioita yhteisesti (κοινός) ja ovat niistä osallisia (κοινωνεῖν), riitelevät keskenään paljon enemmän kuin ne, joiden omaisuudet (οὐσία) ovat erillään;",
+     "fi": "Mikään näistä ei synny yhteisyyden puutteesta (ἀκοινωνησία) vaan kelvottomuudesta (μοχθηρία), sillä näemme, että nekin, jotka omistavat asioita yhteisesti (κοινός) ja ovat niihin osallisia (κοινωνεῖν), riitelevät keskenään paljon enemmän kuin ne, joiden omaisuudet (οὐσία) ovat erillään;",
      "en": "but none of these comes about because of the absence of community (ἀκοινωνησία), but because of depravity (μοχθηρία), since we see that even those who possess things in common (κοινός) and share in (κοινωνεῖν) them quarrel far more than those who hold their property (οὐσία) separately;"
     },
     {
@@ -1787,12 +1787,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     }
    },
@@ -1815,7 +1815,7 @@
      "id": "1264a15",
      "viite": "Pol. 1264a15",
      "alku": "ὅπερ καὶ νῦν Λακεδαιμόνιοι ποιεῖν ἐπιχειροῦσιν. ¶ οὐ μὴν ἀλλʼ οὐδὲ ὁ τρόπος τῆς ὅλης πολιτείας τίς ἔσται τοῖς κοινωνοῦσιν, οὔτʼ εἴρηκεν ὁ Σωκράτης οὔτε ῥᾴδιον εἰπεῖν. καίτοι σχεδὸν τό γε πλῆθος τῆς πόλεως τὸ τῶν ἄλλων πολιτῶν γίνεται πλῆθος, περὶ ὧν οὐδὲν διώρισται, πότερον καὶ τοῖς γεωργοῖς κοινὰς εἶναι δεῖ τὰς κτήσεις ἢ καὶ καθʼ ἕκαστον ἰδίας, ἔτι δὲ καὶ γυναῖκας καὶ παῖδας ἰδίους ἢ κοινούς.",
-     "fi": "ja juuri näin lakedaimonilaiset yrittävät tehdä nytkin.\n\nSokrates ei kuitenkaan ole sanonut sitäkään, millainen koko valtiomuoto (πολιτεία) tulee olemaan siitä osallisille (κοινωνεῖν), eikä sitä ole helppo sanoa. Ja kuitenkin kaupunkivaltion joukko (πλῆθος) on miltei sama kuin muiden kansalaisten (πολίτης) joukko, ja näistä ei ole määritetty mitään: pitääkö myös maanviljelijöillä (γεωργός) omaisuuden olla yhteistä vai kullakin yksityistä (ἴδιος), ja lisäksi, pitääkö naisten ja lasten olla kunkin omia vai yhteisiä.",
+     "fi": "ja juuri näin lakedaimonilaiset yrittävät tehdä nytkin.\n\nSokrates ei kuitenkaan ole sanonut sitäkään, millainen koko valtiomuoto (πολιτεία) tulee olemaan siihen osallisille (κοινωνεῖν), eikä sitä ole helppo sanoa. Ja kuitenkin kaupunkivaltion joukko (πλῆθος) on miltei sama kuin muiden kansalaisten (πολίτης) joukko, ja näistä ei ole määritetty mitään: pitääkö myös maanviljelijöillä (γεωργός) omaisuuden olla yhteistä vai kullakin yksityistä (ἴδιος), ja lisäksi, pitääkö naisten ja lasten olla kunkin omia vai yhteisiä.",
      "en": "and this is just what the Lacedaemonians attempt to do even now.\n\nHowever, Socrates has not said, either, what the manner of the constitution (πολιτεία) as a whole will be for those who share in (κοινωνεῖν) it, nor is it easy to say. And yet the multitude (πλῆθος) of the city turns out to be practically the multitude of the other citizens (πολίτης), about whom nothing has been determined: whether among the farmers (γεωργός) too property ought to be common, or private (ἴδιος) to each individually, and further whether women and children too ought to be private or common."
     },
     {
@@ -1837,7 +1837,7 @@
      "viite": "Pol. 1264a30",
      "alku": "ποιεῖ γὰρ τοὺς μὲν φύλακας οἷον φρουρούς, τοὺς δὲ γεωργοὺς καὶ τοὺς τεχνίτας καὶ τοὺς ἄλλους πολίτας· ἐγκλήματα δὲ καὶ δίκαι, καὶ ὅσα ἄλλα ταῖς πόλεσιν ὑπάρχειν φησὶ κακά, πάνθʼ ὑπάρξει καὶ τούτοις. καίτοι λέγει ὁ Σωκράτης ὡς οὐ πολλῶν δεήσονται νομίμων διὰ τὴν παιδείαν, οἷον ἀστυνομικῶν καὶ ἀγορανομικῶν καὶ τῶν ἄλλων τῶν τοιούτων, ἀποδιδοὺς μόνον τὴν παιδείαν τοῖς φύλαξιν.",
      "fi": "Hän näet tekee vartijoista (φύλαξ) ikään kuin varusväen (φρουρός) ja maanviljelijöistä, taitajista (τεχνίτης) ja muista kansalaisia (πολίτης). Valitukset, oikeudenkäynnit ja muut epäkohdat, joita hän sanoo kaupunkivaltioissa olevan, tulevat kaikki olemaan näilläkin. Ja kuitenkin Sokrates sanoo, etteivät he kasvatuksen (παιδεία) ansiosta tarvitse monia säännöksiä (νόμιμον), kuten kaupungin ja torin valvontaa koskevia ja muita sellaisia, vaikka hän antaa kasvatuksen vain vartijoille.",
-     "en": "For he makes the guardians (φύλαξ) a sort of garrison, and makes citizens (πολίτης) of the farmers (γεωργός), the artisans (τεχνίτης) and the others. And complaints and lawsuits (δίκη), and all the other evils that he says exist in cities, will all exist among these people too. And yet Socrates says that because of their education (παιδεία) they will not need many regulations, such as those for the policing of the city and of the market and others of this sort, though he assigns the education only to the guardians."
+     "en": "For he makes the guardians (φύλαξ) a sort of garrison, and makes citizens (πολίτης) of the farmers (γεωργός), the artisans (τεχνίτης) and the others. And complaints and lawsuits (δίκη), and all the other evils that he says exist in cities, will all exist among these people too. And yet Socrates says that because of their education (παιδεία) they will not need many regulations, such as those for city-wardenship and market-wardenship and others of this sort, though he assigns the education only to the guardians."
     },
     {
      "id": "1264a35",
@@ -1861,7 +1861,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     },
     "en": {
@@ -1924,7 +1924,7 @@
      "id": "1264b35",
      "viite": "Pol. 1264b35–1265a1",
      "alku": "τρίτον δʼ ἐκ τούτων τὸ βουλευόμενον καὶ κύριον τῆς πόλεως), περὶ δὲ τῶν γεωργῶν καὶ τῶν τεχνιτῶν, πότερον οὐδεμιᾶς μεθέξουσιν ἤ τινος ἀρχῆς, καὶ πότερον ὅπλα δεῖ κεκτῆσθαι καὶ τούτους καὶ συμπολεμεῖν ἢ μή, περὶ τούτων οὐδὲν διώρικεν ὁ Σωκράτης, ἀλλὰ τὰς μὲν γυναῖκας οἴεται δεῖν συμπολεμεῖν καὶ παιδείας μετέχειν τῆς αὐτῆς τοῖς φύλαξιν, τὰ δʼ ἄλλα τοῖς ἔξωθεν πεπλήρωκε τὸν λόγον καὶ περὶ τῆς παιδείας, ποίαν τινὰ δεῖ γίνεσθαι τῶν φυλάκων.",
-     "fi": "näistä muodostuu kolmas, kaupunkivaltion harkitseva (βουλεύεσθαι) ja määräävä (κύριος) osa.) Mutta maanviljelijöistä ja taitajista (τεχνίτης) Sokrates ei ole määrittänyt mitään: ovatko he vailla kaikkia virkoja (ἀρχή) vai osallisia jostakin virasta, ja pitääkö heidänkin omistaa aseita ja sotia muiden mukana vai ei. Naisten pitää hänen mielestään kyllä sotia mukana ja saada samaa kasvatusta (παιδεία) kuin vartijat, mutta muuten hän on täyttänyt esityksensä (λόγος) asiaan kuulumattomilla puheilla ja sillä, millaista vartijoiden kasvatuksen pitää olla.",
+     "fi": "näistä muodostuu kolmas, kaupunkivaltion harkitseva (βουλεύεσθαι) ja määräävä (κύριος) osa.) Mutta maanviljelijöistä ja taitajista (τεχνίτης) Sokrates ei ole määrittänyt mitään: ovatko he vailla kaikkia virkoja (ἀρχή) vai osallisia johonkin virkaan, ja pitääkö heidänkin omistaa aseita ja sotia muiden mukana vai ei. Naisten pitää hänen mielestään kyllä sotia mukana ja saada samaa kasvatusta (παιδεία) kuin vartijat, mutta muuten hän on täyttänyt esityksensä (λόγος) asiaan kuulumattomilla puheilla ja sillä, millaista vartijoiden kasvatuksen pitää olla.",
      "en": "and a third, drawn from these, is the part that deliberates (βουλεύεσθαι) and is sovereign (κύριος) over the city). But about the farmers and the artisans (τεχνίτης), whether they will share in no office (ἀρχή) or in some, and whether these too ought to possess arms and fight alongside the others or not, about these matters Socrates has determined nothing. He does think that the women ought to fight alongside the guardians (φύλαξ) and share in the same education (παιδεία) as they do; but for the rest he has filled up the discussion with extraneous matters, and with the question of education, what sort the education of the guardians ought to be."
     }
    ]
@@ -1940,7 +1940,7 @@
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 2,
+     "versio": 3,
      "tila": "tarkistettu"
     }
    },
@@ -1999,7 +1999,7 @@
      "viite": "Pol. 1265a40–1265b1",
      "alku": "ἄτοπον δὲ καὶ τὸ τὰς κτήσεις ἰσάζοντα τὸ περὶ τὸ πλῆθος τῶν πολιτῶν μὴ κατασκευάζειν, ἀλλʼ ἀφεῖναι τὴν τεκνοποιίαν ἀόριστον ὡς ἱκανῶς ἀνομαλισθησομένην εἰς τὸ αὐτὸ πλῆθος διὰ τὰς ἀτεκνίας ὁσωνοῦν γεννωμένων, ὅτι δοκεῖ τοῦτο καὶ νῦν συμβαίνειν περὶ τὰς πόλεις.",
      "fi": "Outoa on myös, että vaikka hän tasaa omaisuudet (κτῆσις), hän ei järjestä sitä, mikä koskee kansalaisten (πολίτης) lukumäärää (πλῆθος), vaan jättää lastenhankinnan (τεκνοποιία) rajaamatta (ἀόριστος) sillä perusteella, että lukumäärä tasoittuu lapsettomuuden (ἀτεκνία) vuoksi riittävästi samaksi, syntyipä lapsia kuinka paljon tahansa, koska näin näyttää nykyäänkin kaupunkivaltioissa käyvän.",
-     "en": "It is absurd (ἄτοπος), too, that while he equalizes (ἰσάζειν) properties (κτῆσις) he makes no arrangement about the number (πλῆθος) of the citizens (πολίτης), but leaves the begetting of children (τεκνοποιία) unlimited, on the ground that it will be sufficiently levelled out to the same number through cases of childlessness, however many are born, because this is thought to happen in cities now as well."
+     "en": "It is absurd (ἄτοπος), too, that while he equalizes (ἰσάζειν) properties (κτῆσις) he makes no arrangement about the number (πλῆθος) of the citizens (πολίτης), but leaves the procreation of children (τεκνοποιία) unlimited, on the ground that it will be sufficiently levelled out to the same number through cases of childlessness, however many are born, because this is thought to happen in cities now as well."
     }
    ]
   },
@@ -2009,12 +2009,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 2,
+     "versio": 3,
      "tila": "tarkistettu"
     }
    },
@@ -2031,7 +2031,7 @@
      "viite": "Pol. 1265b10",
      "alku": "μᾶλλον δὲ δεῖν ὑπολάβοι τις ἂν ὡρίσθαι τῆς οὐσίας τὴν τεκνοποιίαν, ὥστε ἀριθμοῦ τινὸς μὴ πλείονα γεννᾶν, τοῦτο δὲ τιθέναι τὸ πλῆθος ἀποβλέποντα πρὸς τὰς τύχας, ἂν συμβαίνῃ τελευτᾶν τινας τῶν γεννηθέντων, καὶ πρὸς τὴν τῶν ἄλλων ἀτεκνίαν.",
      "fi": "Voisi katsoa, että lastenhankinta (τεκνοποιία) pitää rajata ennemmin kuin omaisuus (οὐσία), niin ettei lapsia hankita tiettyä lukua enempää, ja että tätä määrää (πλῆθος) asetettaessa pitää ottaa huomioon sattumat (τύχη), siltä varalta että jotkut syntyneistä kuolevat, ja muiden lapsettomuus (ἀτεκνία).",
-     "en": "One might suppose that it is the begetting of children (τεκνοποιία), rather than property (οὐσία), that ought to be limited, so that no more than a certain number (ἀριθμός) are begotten, and that one ought to fix this quantity (πλῆθος) with an eye to the chances (τύχη), in case some of those born should die, and to the childlessness of the others."
+     "en": "One might suppose that it is the procreation of children (τεκνοποιία), rather than property (οὐσία), that ought to be limited, so that no more than a certain number (ἀριθμός) are begotten, and that one ought to fix this quantity (πλῆθος) with an eye to the chances (τύχη), in case some of those born should die, and to the childlessness of the others."
     },
     {
      "id": "1265b15",
@@ -2065,7 +2065,7 @@
      "id": "1265b35",
      "viite": "Pol. 1265b35–1265b40",
      "alku": "εἰ δʼ ὡς ἀρίστην μετὰ τὴν πρώτην πολιτείαν, οὐ καλῶς. τάχα γὰρ τὴν τῶν Λακώνων ἄν τις ἐπαινέσειε μᾶλλον, ἢ κἂν ἄλλην τινὰ ἀριστοκρατικωτέραν. ἔνιοι μὲν οὖν λέγουσιν ὡς δεῖ τὴν ἀρίστην πολιτείαν ἐξ ἁπασῶν εἶναι τῶν πολιτειῶν μεμειγμένην, διὸ καὶ τὴν τῶν Λακεδαιμονίων ἐπαινοῦσιν (εἶναι γὰρ αὐτὴν οἱ μὲν ἐξ ὀλιγαρχίας καὶ μοναρχίας καὶ δημοκρατίας φασίν, λέγοντες τὴν μὲν βασιλείαν μοναρχίαν, τὴν δὲ τῶν γερόντων ἀρχὴν ὀλιγαρχίαν, δημοκρατεῖσθαι δὲ κατὰ τὴν τῶν ἐφόρων ἀρχὴν διὰ τὸ ἐκ τοῦ δήμου εἶναι τοὺς ἐφόρους·",
-     "fi": "mutta jos siinä mielessä, että se on paras ensimmäisen valtiomuodon (πολιτεία) jälkeen, ei hyvin. Joku voisi näet kenties kiittää enemmän lakonialaisten valtiomuotoa tai jotakin muuta, aristokraattisempaa. Jotkut taas sanovat, että parhaan valtiomuodon pitää olla kaikista valtiomuodoista sekoitettu, ja siksi he kiittävät myös lakedaimonilaisten valtiomuotoa (toiset heistä näet sanovat sen koostuvan harvainvallasta, yksinvallasta (μοναρχία) ja kansanvallasta: kuninkuutta (βασιλεία) he sanovat yksinvallaksi ja vanhinten (γέρων) hallitusvaltaa (ἀρχή) harvainvallaksi, ja kansanvalta toteutuu heidän mukaansa eforien (ἔφορος) hallitusvallan kautta, koska eforit ovat kansasta;",
+     "fi": "mutta jos siinä mielessä, että se on paras ensimmäisen valtiomuodon (πολιτεία) jälkeen, ei hyvin. Joku voisi näet kenties kiittää enemmän lakonialaisten valtiomuotoa tai jotakin muuta, aristokraattisempaa. Jotkut taas sanovat, että parhaan valtiomuodon pitää olla kaikista valtiomuodoista sekoitettu, ja siksi he kiittävät myös lakedaimonilaisten valtiomuotoa (toiset heistä näet sanovat sen koostuvan harvainvallasta, yksinvallasta (μοναρχία) ja kansanvallasta: kuninkuutta (βασιλεία) he sanovat yksinvallaksi ja vanhinten (γέρων) hallitusvaltaa (ἀρχή) harvainvallaksi, ja kansanvalta toteutuu heidän mukaansa eforien (ἔφοροι) hallitusvallan kautta, koska eforit ovat kansasta;",
      "en": "but if as the best after the first constitution (πολιτεία), not well. For one might perhaps praise that of the Laconians more, or even some other that is more aristocratic. Now some say that the best constitution ought to be a mixture of all the constitutions, and that is why they praise that of the Lacedaemonians (for some say that it is made up of oligarchy (ὀλιγαρχία), monarchy (μοναρχία) and democracy (δημοκρατία), calling the kingship (βασιλεία) monarchy and the rule of the elders oligarchy, and saying that it is democratically governed by virtue of the rule of the ephors, because the ephors come from the people (δῆμος);"
     }
    ]
@@ -2310,7 +2310,7 @@
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     }
    },
@@ -2320,7 +2320,7 @@
      "viite": "Pol. 1267b1",
      "alku": "ἔτι δʼ ἡ πονηρία τῶν ἀνθρώπων ἄπληστον, καὶ τὸ πρῶτον μὲν ἱκανὸν διωβελία μόνον, ὅταν δʼ ἤδη τοῦτʼ ᾖ πάτριον, ἀεὶ δέονται τοῦ πλείονος, ἕως εἰς ἄπειρον ἔλθωσιν.",
      "fi": "Lisäksi ihmisten pahuus (πονηρία) on kyltymätöntä: ensin riittää pelkkä kahden obolin avustus (διωβελία), mutta kun siitä on jo tullut isiltä peritty tapa (πάτριος), he tarvitsevat aina enemmän, kunnes päätyvät rajattomuuteen (ἄπειρος).",
-     "en": "further, the wickedness (πονηρία) of human beings is insatiable, and at first a mere two-obol allowance (διωβελία) is enough, but once this has become traditional, they always want more, until they go on without limit (ἄπειρον)."
+     "en": "further, the wickedness (πονηρία) of human beings is insatiable, and at first a mere two-obol allowance (διωβελία) is enough, but once this has become an ancestral custom (πάτριος), they always want more, until they go on without limit (ἄπειρον)."
     },
     {
      "id": "1267b5",
@@ -2379,7 +2379,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     },
     "en": {
@@ -2414,21 +2414,21 @@
      "id": "1268a20",
      "viite": "Pol. 1268a20",
      "alku": "ἀπορήσειε δʼ ἄν τις πρῶτον μὲν τὴν διαίρεσιν τοῦ πλήθους τῶν πολιτῶν. οἵ τε γὰρ τεχνῖται καὶ οἱ γεωργοὶ καὶ οἱ τὰ ὅπλα ἔχοντες κοινωνοῦσι τῆς πολιτείας πάντες, οἱ μὲν γεωργοὶ οὐκ ἔχοντες ὅπλα, οἱ δὲ τεχνῖται οὔτε γῆν οὔτε ὅπλα, ὥστε γίνονται σχεδὸν δοῦλοι τῶν τὰ ὅπλα κεκτημένων.",
-     "fi": "Ensimmäiseksi voisi pitää pulmallisena (ἀπορεῖν) kansalaisten joukon (πλῆθος) jakoa. Taitajat (τεχνίτης), maanviljelijät ja ne, joilla on aseet, ovat näet kaikki osallisia (κοινωνεῖν) valtiomuodosta (πολιτεία), vaikka maanviljelijöillä ei ole aseita eikä taitajilla maata eikä aseita, niin että heistä tulee miltei aseiden omistajien orjia (δοῦλος).",
+     "fi": "Ensimmäiseksi voisi pitää pulmallisena (ἀπορεῖν) kansalaisten joukon (πλῆθος) jakoa. Taitajat (τεχνίτης), maanviljelijät ja ne, joilla on aseet, ovat näet kaikki osallisia (κοινωνεῖν) valtiomuotoon (πολιτεία), vaikka maanviljelijöillä ei ole aseita eikä taitajilla maata eikä aseita, niin että heistä tulee miltei aseiden omistajien orjia (δοῦλος).",
      "en": "but someone might raise a difficulty (ἀπορεῖν), first, about the division of the multitude (πλῆθος) of the citizens. For the artisans (τεχνίτης), the farmers and those who possess arms all share (κοινωνεῖν) in the constitution (πολιτεία), though the farmers have no arms, and the artisans neither land nor arms, so that they become virtually slaves (δοῦλος) of those who possess the arms."
     },
     {
      "id": "1268a25",
      "viite": "Pol. 1268a25",
      "alku": "μετέχειν μὲν οὖν πασῶν τῶν τιμῶν ἀδύνατον (ἀνάγκη γὰρ ἐκ τῶν τὰ ὅπλα ἐχόντων καθίστασθαι καὶ στρατηγοὺς καὶ πολιτοφύλακας καὶ τὰς κυριωτάτας ἀρχὰς ὡς εἰπεῖν)· μὴ μετέχοντας δὲ τῆς πολιτείας πῶς οἷόν τε φιλικῶς ἔχειν πρὸς τὴν πολιτείαν;",
-     "fi": "Heidän on siis mahdotonta olla osallisia (μετέχειν) kaikista kunniaviroista (τιμή) (niiden joukosta, joilla on aseet, täytyy näet asettaa sotapäälliköt (στρατηγός), kansalaisten vartijat (πολιτοφύλαξ) ja niin sanoakseni määräävimmät virat (ἀρχή)). Mutta jos he eivät ole osallisia valtiomuodosta (πολιτεία), miten he voivat suhtautua siihen ystävällisesti?",
+     "fi": "Heidän on siis mahdotonta olla osallisia (μετέχειν) kaikkiin kunniavirkoihin (τιμή) (niiden joukosta, joilla on aseet, täytyy näet asettaa sotapäälliköt (στρατηγός), kansalaisten vartijat (πολιτοφύλαξ) ja niin sanoakseni määräävimmät virat (ἀρχή)). Mutta jos he eivät ole osallisia valtiomuotoon (πολιτεία), miten he voivat suhtautua siihen ystävällisesti?",
      "en": "Now for them to share in all the offices of honour (τιμή) is impossible (for it is from those who possess the arms that generals (στρατηγός) and guardians of the citizens (πολιτοφύλαξ) and, so to speak, the most sovereign (κύριος) offices must be appointed); but if they do not share in the constitution (πολιτεία), how can they be friendly in their attitude towards the constitution?"
     },
     {
      "id": "1268a30",
      "viite": "Pol. 1268a30",
      "alku": "ἀλλὰ δεῖ καὶ κρείττους εἶναι τοὺς τὰ ὅπλα γε κεκτημένους ἀμφοτέρων τῶν μερῶν. τοῦτο δʼ οὐ ῥᾴδιον μὴ πολλοὺς ὄντας· εἰ δὲ τοῦτʼ ἔσται, τί δεῖ τοὺς ἄλλους μετέχειν τῆς πολιτείας καὶ κυρίους εἶναι τῆς τῶν ἀρχόντων καταστάσεως; ἔτι οἱ γεωργοὶ τί χρήσιμοι τῇ πόλει; τεχνίτας μὲν γὰρ ἀναγκαῖον εἶναι (πᾶσα γὰρ δεῖται πόλις τεχνιτῶν), καὶ δύνανται διαγίγνεσθαι καθάπερ ἐν ταῖς ἄλλαις πόλεσιν ἀπὸ τῆς τέχνης·",
-     "fi": "Mutta aseiden omistajien pitää myös olla vahvempia (κρείττων) kuin molemmat muut osat (μέρος). Se taas ei ole helppoa, ellei heitä ole paljon; ja jos niin on, miksi muiden pitää olla osallisia (μετέχειν) valtiomuodosta (πολιτεία) ja määrääviä (κύριος) viranhaltijoiden asettamisessa? Lisäksi: mitä hyötyä (χρήσιμος) maanviljelijöistä on kaupunkivaltiolle? Taitajia näet täytyy olla (jokainen kaupunkivaltio tarvitsee taitajia), ja he voivat tulla toimeen taidollaan niin kuin muissakin kaupunkivaltioissa.",
+     "fi": "Mutta aseiden omistajien pitää myös olla vahvempia (κρείττων) kuin molemmat muut osat (μέρος). Se taas ei ole helppoa, ellei heitä ole paljon; ja jos niin on, miksi muiden pitää olla osallisia (μετέχειν) valtiomuotoon (πολιτεία) ja määrääviä (κύριος) viranhaltijoiden asettamisessa? Lisäksi: mitä hyötyä (χρήσιμος) maanviljelijöistä on kaupunkivaltiolle? Taitajia näet täytyy olla (jokainen kaupunkivaltio tarvitsee taitajia), ja he voivat tulla toimeen taidollaan niin kuin muissakin kaupunkivaltioissa.",
      "en": "But then those who possess the arms must also be stronger than both the other parts (μέρος). And this is not easy unless they are many; but if this is to be so, why should the others share in the constitution (πολιτεία) and be sovereign (κύριος) over the appointment of the officials? Further, what use are the farmers (γεωργός) to the city? For there must be artisans (τεχνίτης) (for every city needs artisans), and they can support themselves from their art (τέχνη), as in the other cities;"
     },
     {
@@ -2442,7 +2442,7 @@
      "id": "1268a40",
      "viite": "Pol. 1268a40",
      "alku": "εἰ δʼ ἕτεροί τινες ἔσονται τῶν τε τὰ ἴδια γεωργούντων καὶ τῶν μαχίμων, τέταρτον αὖ μόριον ἔσται τοῦτο τῆς πόλεως, οὐδενὸς μετέχον, ἀλλὰ ἀλλότριον τῆς πολιτείας·",
-     "fi": "jos taas viljelemässä on joitakin muita kuin yksityisen (ἴδιος) maan viljelijät ja sotijat (μάχιμος), tästä tulee vielä neljäs kaupunkivaltion osa (μόριον), joka ei ole osallinen (μετέχειν) mistään vaan on valtiomuodolle (πολιτεία) vieras (ἀλλότριος).",
+     "fi": "jos taas viljelemässä on joitakin muita kuin yksityisen (ἴδιος) maan viljelijät ja sotijat (μάχιμος), tästä tulee vielä neljäs kaupunkivaltion osa (μόριον), joka ei ole osallinen (μετέχειν) mihinkään vaan on valtiomuodolle (πολιτεία) vieras (ἀλλότριος).",
      "en": "and if there are to be some others, different both from those who farm the private (ἴδιος) land and from the fighters, this will again be a fourth part (μόριον) of the city, one that shares (μετέχειν) in nothing but is alien (ἀλλότριος) to the constitution (πολιτεία);"
     }
    ]
@@ -2539,7 +2539,7 @@
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     }
    },
@@ -2598,7 +2598,7 @@
      "viite": "Pol. 1269a40–1269b1",
      "alku": "περὶ δὲ τοὺς Κρῆτας οὐδέν πω τοιοῦτον συμβέβηκεν. αἴτιον δʼ ἴσως τὸ τὰς γειτνιώσας πόλεις, καίπερ πολεμούσας ἀλλήλαις, μηδεμίαν εἶναι σύμμαχον τοῖς ἀφισταμένοις διὰ τὸ μὴ συμφέρειν ⟨ταῖς⟩ καὶ αὐταῖς κεκτημέναις περιοίκους, τοῖς δὲ Λάκωσιν οἱ γειτνιῶντες ἐχθροὶ πάντες ἦσαν, Ἀργεῖοι καὶ Μεσήνιοι καὶ Ἀρκάδες·",
      "fi": "Kreetalaisille taas ei ole vielä tapahtunut mitään tällaista. Syynä on ehkä se, että vaikka naapurikaupunkivaltiot sotivat keskenään, mikään niistä ei ole kapinaan nousevien (ἀφίστασθαι) liittolainen, koska siitä ei ole hyötyä (συμφέρειν) niille, joilla itselläänkin on perioikkeja (περίοικοι). Lakonialaisille sen sijaan kaikki naapurit olivat vihollisia, argoslaiset, messenialaiset ja arkadialaiset;",
-     "en": "but with the Cretans nothing of the kind has yet happened. The cause is perhaps that, of the neighbouring cities, even though they are at war with one another, none is an ally to those who revolt (ἀφίστασθαι), because this is not advantageous (συμφέρειν) to them, since they too possess perioikoi (περίοικος) themselves; whereas for the Laconians their neighbours were all enemies, the Argives, the Messenians and the Arcadians;"
+     "en": "but with the Cretans nothing of the kind has yet happened. The cause is perhaps that, of the neighbouring cities, even though they are at war with one another, none is an ally to those who revolt (ἀφίστασθαι), because this is not advantageous (συμφέρειν) to them, since they too possess perioikoi (περίοικοι) themselves; whereas for the Laconians their neighbours were all enemies, the Argives, the Messenians and the Arcadians;"
     }
    ]
   },
@@ -2608,7 +2608,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     },
     "en": {
@@ -2671,7 +2671,7 @@
      "id": "1269b40",
      "viite": "Pol. 1269b40–1270a1",
      "alku": "ἐδήλωσαν δʼ ἐπὶ τῆς τῶν Θηβαίων ἐμβολῆς· χρήσιμοι μὲν γὰρ οὐδὲν ἦσαν, ὥσπερ ἐν ἑτέραις πόλεσιν, θόρυβον δὲ παρεῖχον πλείω τῶν πολεμίων. ἐξ ἀρχῆς μὲν οὖν ἔοικε συμβεβηκέναι τοῖς Λάκωσιν εὐλόγως ἡ τῶν γυναικῶν ἄνεσις.",
-     "fi": "He osoittivat sen thebalaisten hyökkäyksen aikana: heistä ei ollut lainkaan sellaista hyötyä (χρήσιμος) kuin naisista muissa kaupunkivaltioissa (πόλις), vaan he aiheuttivat enemmän sekasortoa kuin viholliset. Alun perin naisten höllyys (ἄνεσις) näyttää siis syntyneen lakonialaisille ymmärrettävästä syystä.",
+     "fi": "He osoittivat sen thebalaisten hyökkäyksen aikana: heistä ei ollut lainkaan sellaista hyötyä (χρήσιμος) kuin naisista muissa kaupunkivaltioissa (πόλις), vaan he aiheuttivat enemmän sekasortoa kuin viholliset. Alun perin naisten höllyys (ἄνεσις) näyttää siis syntyneen lakonialaisille hyvällä syyllä.",
      "en": "They showed this at the time of the Thebans’ invasion; for they were not at all useful (χρήσιμος), as women are in other cities, but caused more uproar than the enemy. Now from the beginning the laxity (ἄνεσις) of the women seems to have come about among the Laconians with good reason (εὐλόγως)."
     }
    ]
@@ -2682,12 +2682,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 2,
+     "versio": 3,
      "tila": "tarkistettu"
     }
    },
@@ -2745,8 +2745,8 @@
      "id": "1270a40",
      "viite": "Pol. 1270a40",
      "alku": "οὐ μὴν ἀλλʼ, εἴτʼ ἐστὶν ἀληθῆ ταῦτα εἴτε μή, βέλτιον τὸ διὰ τῆς κτήσεως ὡμαλισμένης πληθύειν ἀνδρῶν τὴν πόλιν. ὑπεναντίος δὲ καὶ ὁ περὶ τὴν τεκνοποιίαν νόμος πρὸς ταύτην τὴν διόρθωσιν.",
-     "fi": "Olipa tämä totta tai ei, on kuitenkin parempi, että kaupunkivaltiossa (πόλις) on runsaasti miehiä omaisuuden (κτῆσις) tasaamisen ansiosta. Tätä korjausta (διόρθωσις) vastaan sotii myös lastensaantia (τεκνοποιία) koskeva laki (νόμος).",
-     "en": "nevertheless, whether this is true or not, it is better for the city to be full of men through a levelling (ὁμαλίζειν) of property (κτῆσις). But the law (νόμος) about the begetting of children (τεκνοποιία) is also contrary to this correction (διόρθωσις)."
+     "fi": "Olipa tämä totta tai ei, on kuitenkin parempi, että kaupunkivaltiossa (πόλις) on runsaasti miehiä omaisuuden (κτῆσις) tasaamisen ansiosta. Tätä korjausta (διόρθωσις) vastaan sotii myös lastenhankintaa (τεκνοποιία) koskeva laki (νόμος).",
+     "en": "nevertheless, whether this is true or not, it is better for the city to be full of men through a levelling (ὁμαλίζειν) of property (κτῆσις). But the law (νόμος) about the procreation of children (τεκνοποιία) is also contrary to this correction (διόρθωσις)."
     }
    ]
   },
@@ -2756,12 +2756,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     }
    },
@@ -2778,7 +2778,7 @@
      "viite": "Pol. 1270b5–1270b10",
      "alku": "καίτοι φανερὸν ὅτι πολλῶν γινομένων, τῆς δὲ χώρας οὕτω διῃρημένης, ἀναγκαῖον πολλοὺς γίνεσθαι πένητας. ¶ ἀλλὰ μὴν καὶ τὰ περὶ τὴν ἐφορείαν ἔχει φαύλως. ἡ γὰρ ἀρχὴ κυρία μὲν αὐτὴ τῶν μεγίστων αὐτοῖς ἐστιν, γίνονται δʼ ἐκ τοῦ δήμου παντός, ὥστε πολλάκις ἐμπίπτουσιν ἄνθρωποι σφόδρα πένητες εἰς τὸ ἀρχεῖον, οἳ διὰ τὴν ἀπορίαν ὤνιοι ἦσαν.",
      "fi": "On kuitenkin ilmeistä, että kun lapsia syntyy paljon ja maa on jaettu näin, monista tulee väistämättä köyhiä (πένης).\n\nHuonosti on myös eforinviran (ἐφορεία) laita. Tämä virka on näet itsessään määräävä (κύριος) heidän suurimmissa asioissaan, mutta eforit tulevat koko kansan (δῆμος) keskuudesta, niin että virkakuntaan (ἀρχεῖον) joutuu usein hyvin köyhiä ihmisiä, jotka varattomuutensa (ἀπορία) vuoksi olivat ostettavissa.",
-     "en": "And yet it is evident that, if many are born and the land is divided in this way, many must necessarily become poor (πένης).\n\nMoreover, the arrangements concerning the ephorate (ἐφορεία) are bad too. For this office is by itself sovereign (κύριος) over their greatest affairs, but the ephors come from the whole people (δῆμος), so that very poor people often find their way into the office (ἀρχεῖον), who because of their lack of means (ἀπορία) could be bought."
+     "en": "And yet it is evident that, if many are born and the land is divided in this way, many must necessarily become poor (πένης).\n\nMoreover, the arrangements concerning the ephorate (ἐφορεία) are bad too. For this office is by itself sovereign (κύριος) over their greatest affairs, but the ephors come from the whole people (δῆμος), so that very poor people often find their way into the official board (ἀρχεῖον), who because of their lack of means (ἀπορία) could be bought."
     },
     {
      "id": "1270b15",
@@ -2791,8 +2791,8 @@
      "id": "1270b20",
      "viite": "Pol. 1270b20",
      "alku": "δημοκρατία γὰρ ἐξ ἀριστοκρατίας συνέβαινεν. συνέχει μὲν οὖν τὴν πολιτείαν τὸ ἀρχεῖον τοῦτο—ἡσυχάζει γὰρ ὁ δῆμος διὰ τὸ μετέχειν τῆς μεγίστης ἀρχῆς, ὥστʼ εἴτε διὰ τὸν νομοθέτην εἴτε διὰ τύχην τοῦτο συμπέπτωκεν, συμφερόντως ἔχει τοῖς πράγμασιν·",
-     "fi": "aristokratiasta (ἀριστοκρατία) oli näet tulossa kansanvalta (δημοκρατία). Tämä virkakunta (ἀρχεῖον) kuitenkin pitää valtiomuotoa (πολιτεία) koossa – kansa (δῆμος) näet pysyy rauhallisena, koska se on osallinen suurimmasta virasta (ἀρχή). Olipa tämä siis lainsäätäjän ansiota tai sattuman tulosta, se on asioiden kannalta hyödyllistä,",
-     "en": "for a democracy (δημοκρατία) was coming about out of an aristocracy (ἀριστοκρατία). Now this office (ἀρχεῖον) does hold the constitution (πολιτεία) together—for the people (δῆμος) keep quiet because they have a share in the greatest office, so that, whether this has come about because of the lawgiver or by chance (τύχη), it is advantageous for their affairs;"
+     "fi": "aristokratiasta (ἀριστοκρατία) oli näet tulossa kansanvalta (δημοκρατία). Tämä virkakunta (ἀρχεῖον) kuitenkin pitää valtiomuotoa (πολιτεία) koossa – kansa (δῆμος) näet pysyy rauhallisena, koska se on osallinen suurimpaan virkaan (ἀρχή). Olipa tämä siis lainsäätäjän ansiota tai sattuman tulosta, se on asioiden kannalta hyödyllistä,",
+     "en": "for a democracy (δημοκρατία) was coming about out of an aristocracy (ἀριστοκρατία). Now this official board (ἀρχεῖον) does hold the constitution (πολιτεία) together—for the people (δῆμος) keep quiet because they have a share in the greatest office, so that, whether this has come about because of the lawgiver or by chance (τύχη), it is advantageous for their affairs;"
     },
     {
      "id": "1270b25",
@@ -2830,7 +2830,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     },
     "en": {
@@ -2844,7 +2844,7 @@
      "id": "1271a1",
      "viite": "Pol. 1271a1–1271a5",
      "alku": "τὸν τρόπον δὲ τοῦτον πεπαιδευμένων ὥστε καὶ τὸν νομοθέτην αὐτὸν ἀπιστεῖν ὡς οὐκ ἀγαθοῖς ἀνδράσιν, οὐκ ἀσφαλές. φαίνονται δὲ καὶ καταδωροδοκούμενοι καὶ καταχαριζόμενοι πολλὰ τῶν κοινῶν οἱ κεκοινωνηκότες τῆς ἀρχῆς ταύτης.",
-     "fi": "mutta kun heidät on kasvatettu (παιδεύειν) sillä tavoin, että lainsäätäjä (νομοθέτης) itsekin epäilee, etteivät he ole hyviä miehiä, se ei ole turvallista. Tästä virasta (ἀρχή) osalliset ovat myös ilmeisesti ottaneet lahjuksia (καταδωροδοκεῖν) ja uhranneet monia yhteisiä asioita suosionosoituksille (καταχαρίζεσθαι).",
+     "fi": "mutta kun heidät on kasvatettu (παιδεύειν) sillä tavoin, että lainsäätäjä (νομοθέτης) itsekin epäilee, etteivät he ole hyviä miehiä, se ei ole turvallista. Tähän virkaan (ἀρχή) osalliset ovat myös ilmeisesti ottaneet lahjuksia (καταδωροδοκεῖν) ja uhranneet monia yhteisiä asioita suosionosoituksille (καταχαρίζεσθαι).",
      "en": "but when they have been educated (παιδεύειν) in such a way that even the lawgiver (νομοθέτης) himself distrusts them as not being good men, it is not safe. And those who have shared in this office (ἀρχή) are evidently both corrupted by bribes and given to sacrificing many of the common affairs to favours."
     },
     {
@@ -2909,7 +2909,7 @@
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 2,
+     "versio": 3,
      "tila": "tarkistettu"
     }
    },
@@ -2926,7 +2926,7 @@
      "viite": "Pol. 1271b5",
      "alku": "αὕτη γὰρ χρησίμη πρὸς τὸ κρατεῖν. τοιγαροῦν ἐσῴζοντο μὲν πολεμοῦντες, ἀπώλλυντο δὲ ἄρξαντες διὰ τὸ μὴ ἐπίστασθαι σχολάζειν μηδὲ ἠσκηκέναι μηδεμίαν ἄσκησιν ἑτέραν κυριωτέραν τῆς πολεμικῆς.",
      "fi": "sillä se on hyödyllinen (χρήσιμος) herruuden saavuttamisessa. Niinpä he säilyivät (σῴζειν) niin kauan kuin sotivat mutta tuhoutuivat päästyään valtaan (ἄρχειν), koska eivät osanneet olla joutilaina (σχολάζειν) eivätkä olleet hankkineet mitään muuta harjoitusta (ἄσκησις), joka olisi sotaista tärkeämpi (κύριος).",
-     "en": "for this is useful (χρήσιμος) for gaining mastery. That is just why they were preserved (σῴζειν) as long as they were at war, but perished once they had come to rule (ἄρχειν), because they did not know how to be at leisure (σχολάζειν) and had practised no other training more important (κύριος) than that for war."
+     "en": "for this is useful (χρήσιμος) for gaining domination. That is just why they were preserved (σῴζειν) as long as they were at war, but perished once they had come to rule (ἄρχειν), because they did not know how to be at leisure (σχολάζειν) and had practised no other training more important (κύριος) than that for war."
     },
     {
      "id": "1271b10",
@@ -2985,12 +2985,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 2,
+     "versio": 3,
      "tila": "tarkistettu"
     }
    },
@@ -3027,7 +3027,7 @@
      "id": "1272a20",
      "viite": "Pol. 1272a20",
      "alku": "ἀπὸ πάντων γὰρ τῶν γινομένων καρπῶν τε καὶ βοσκημάτων δημοσίων, καὶ ἐκ τῶν φόρων οὓς φέρουσιν οἱ περίοικοι, τέτακται μέρος τὸ μὲν πρὸς τοὺς θεοὺς καὶ τὰς κοινὰς λειτουργίας, τὸ δὲ τοῖς συσσιτίοις, ὥστʼ ἐκ κοινοῦ τρέφεσθαι πάντας, καὶ γυναῖκας καὶ παῖδας καὶ ἄνδρας·",
-     "fi": "kaikesta yhteisestä (δημόσιος) sadosta ja karjasta, mitä saadaan, sekä veroista (φόρος), joita perioikit (περίοικοι) maksavat, on näet määrätty yksi osa jumalille ja yhteisiin julkisiin palveluksiin (λειτουργία), toinen yhteisaterioille (συσσίτια), joten kaikki, niin naiset ja lapset kuin miehetkin, elätetään yhteisistä varoista (τὸ κοινόν).",
+     "fi": "kaikesta julkisesta (δημόσιος) sadosta ja karjasta, mitä saadaan, sekä veroista (φόρος), joita perioikit (περίοικοι) maksavat, on näet määrätty yksi osa jumalille ja yhteisiin julkisiin palveluksiin (λειτουργία), toinen yhteisaterioille (συσσίτια), joten kaikki, niin naiset ja lapset kuin miehetkin, elätetään yhteisistä varoista (τὸ κοινόν).",
      "en": "for from all the public (δημόσιος) crops and livestock that are produced, and from the tributes (φόρος) that the perioikoi (περίοικοι) pay, one part has been assigned to the gods and the common public services (λειτουργία), and the other to the common meals (συσσίτια), so that all are maintained from common resources, women and children and men."
     },
     {
@@ -3042,13 +3042,13 @@
      "viite": "Pol. 1272a30",
      "alku": "ὅτι δὴ τὰ περὶ τὰ συσσίτια βέλτιον τέτακται τοῖς Κρησὶν ἢ τοῖς Λάκωσι, φανερόν· τὰ δὲ περὶ τοὺς κόσμους ἔτι χεῖρον τῶν ἐφόρων. ὃ μὲν γὰρ ἔχει κακὸν τὸ τῶν ἐφόρων ἀρχεῖον, ὑπάρχει καὶ τούτοις (γίνονται γὰρ οἱ τυχόντες), ὃ δʼ ἐκεῖ συμφέρει πρὸς τὴν πολιτείαν, ἐνταῦθʼ οὐκ ἔστιν.",
      "fi": "On siis ilmeistä, että yhteisateriat (συσσίτια) on järjestetty kreetalaisilla paremmin kuin lakonialaisilla. Kosmoiden (κόσμοι) laita taas on vielä huonommin kuin eforien (ἔφοροι). Se huono puoli, joka eforien virkakunnalla (ἀρχεῖον) on, on näilläkin (virkaan tulee näet keitä tahansa), mutta se, mikä siellä on valtiomuodolle (πολιτεία) hyödyllistä (συμφέρειν), täältä puuttuu.",
-     "en": "That the matter of the common meals (συσσίτια), then, is better ordered among the Cretans than among the Laconians is evident; but the matter of the kosmoi (κόσμοι) is still worse than that of the ephors (ἔφοροι). For the evil that belongs to the office (ἀρχεῖον) of the ephors is found in these too (for just anyone comes to hold it), but what is advantageous (συμφέρειν) there to the constitution (πολιτεία) is not present here."
+     "en": "That the matter of the common meals (συσσίτια), then, is better ordered among the Cretans than among the Laconians is evident; but the matter of the kosmoi (κόσμοι) is still worse than that of the ephors (ἔφοροι). For the evil that belongs to the official board (ἀρχεῖον) of the ephors is found in these too (for just anyone comes to hold office), but what is advantageous (συμφέρειν) there to the constitution (πολιτεία) is not present here."
     },
     {
      "id": "1272a35",
      "viite": "Pol. 1272a35",
      "alku": "ἐκεῖ μὲν γάρ, διὰ τὸ τὴν αἵρεσιν ἐκ πάντων εἶναι, μετέχων ὁ δῆμος τῆς μεγίστης ἀρχῆς βούλεται μένειν τὴν πολιτείαν· ἐνταῦθα δʼ οὐκ ἐξ ἁπάντων αἱροῦνται τοὺς κόσμους ἀλλʼ ἐκ τινῶν γενῶν, καὶ τοὺς γέροντας ἐκ τῶν κεκοσμηκότων, περὶ ὧν τοὺς αὐτοὺς ἄν τις εἴπειε λόγους καὶ περὶ τῶν ἐν Λακεδαίμονι γινομένων·",
-     "fi": "Siellä näet vaali (αἵρεσις) tehdään kaikkien joukosta, ja koska kansa (δῆμος) siten on osallinen suurimmasta virasta (ἀρχή), se tahtoo valtiomuodon (πολιτεία) pysyvän. Täällä kosmoita (κόσμοι) sen sijaan ei valita kaikkien joukosta vaan tietyistä suvuista (γένος), ja vanhimmat valitaan kosmoina olleista. Heistä voisi sanoa samaa kuin niistä, jotka tulevat vanhimmiksi Lakedaimonissa:",
+     "fi": "Siellä näet vaali (αἵρεσις) tehdään kaikkien joukosta, ja koska kansa (δῆμος) siten on osallinen suurimpaan virkaan (ἀρχή), se tahtoo valtiomuodon (πολιτεία) pysyvän. Täällä kosmoita (κόσμοι) sen sijaan ei valita kaikkien joukosta vaan tietyistä suvuista (γένος), ja vanhimmat valitaan kosmoina olleista. Heistä voisi sanoa samaa kuin niistä, jotka tulevat vanhimmiksi Lakedaimonissa:",
      "en": "For there, because the election (αἵρεσις) is from all, the people (δῆμος), having a share in the greatest office (ἀρχή), wish the constitution (πολιτεία) to endure; but here they elect the kosmoi not from all but from certain families (γένος), and the elders (γέρων) from those who have been kosmoi. About these one might say the same things as about those who become elders in Lacedaemon;"
     },
     {
@@ -3066,7 +3066,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
@@ -3101,14 +3101,14 @@
      "id": "1272b15",
      "viite": "Pol. 1272b15",
      "alku": "εἰώθασι δὲ διαλαμβάνοντες τὸν δῆμον καὶ τοὺς φίλους ἀναρχίαν ποιεῖν καὶ στασιάζειν καὶ μάχεσθαι πρὸς ἀλλήλους· καίτοι τί διαφέρει τὸ τοιοῦτον ἢ διά τινος χρόνου μηκέτι πόλιν εἶναι τὴν τοιαύτην, ἀλλὰ λύεσθαι τὴν πολιτικὴν κοινωνίαν;",
-     "fi": "Heillä on tapana jakaa kansa (δῆμος) ja ystävänsä leireihin, saada aikaan anarkia (ἀναρχία), ryhtyä puolueriitaan (στασιάζειν) ja taistella toisiaan vastaan. Mutta mitä eroa on tällaisella ja sillä, että tällainen kaupunkivaltio (πόλις) lakkaa joksikin aikaa olemasta kaupunkivaltio ja valtiollinen yhteisö (κοινωνία πολιτική) hajoaa?",
+     "fi": "Heillä on tapana jakaa kansa (δῆμος) ja ystävänsä leireihin, saada aikaan hallitsemattomuutta (ἀναρχία), ryhtyä puolueriitaan (στασιάζειν) ja taistella toisiaan vastaan. Mutta mitä eroa on tällaisella ja sillä, että tällainen kaupunkivaltio (πόλις) lakkaa joksikin aikaa olemasta kaupunkivaltio ja valtiollinen yhteisö (κοινωνία πολιτική) hajoaa?",
      "en": "They are accustomed to divide the people (δῆμος) and their friends into parties and so to create anarchy (ἀναρχία), engage in faction (στασιάζειν) and fight against one another; and yet how does such a state of affairs differ from such a city’s ceasing for a certain time to be a city (πόλις) any longer, and the political community (κοινωνία) being dissolved (λύειν)?"
     },
     {
      "id": "1272b20",
      "viite": "Pol. 1272b20",
      "alku": "ἔστι δʼ ἐπικίνδυνος οὕτως ἔχουσα πόλις, τῶν βουλομένων ἐπιτίθεσθαι καὶ δυναμένων. ἀλλά, καθάπερ εἴρηται, σῴζεται διὰ τὸν τόπον· ξενηλασίας γὰρ τὸ πόρρω πεποίηκεν. διὸ καὶ τὸ τῶν περιοίκων μένει τοῖς Κρησίν, οἱ δʼ εἵλωτες ἀφίστανται πολλάκις. οὔτε γὰρ ἐξωτερικῆς ἀρχῆς κοινωνοῦσιν οἱ Κρῆτες, νεωστί τε πόλεμος ξενικὸς διαβέβηκεν εἰς τὴν νῆσον, ὃς πεποίηκε φανερὰν τὴν ἀσθένειαν τῶν ἐκεῖ νόμων.",
-     "fi": "Tällaisessa tilassa oleva kaupunkivaltio on vaarassa, kun on niitä, jotka sekä tahtovat että kykenevät käymään sen kimppuun (ἐπιτίθεσθαι). Mutta kuten on sanottu, se säilyy sijaintinsa ansiosta, sillä kaukaisuus on hoitanut muukalaisten karkotuksen (ξενηλασία). Siksi kreetalaisten perioikitkin (περίοικοι) pysyvät paikoillaan, kun taas helootit (εἵλωτες) nousevat usein kapinaan (ἀφίστασθαι). Kreetalaiset eivät näet ole osallisia mistään ulkoisesta valta-asemasta (ἀρχή), ja vasta äskettäin saarelle on siirtynyt ulkomainen sota, joka on tehnyt ilmeiseksi sikäläisten lakien heikkouden.",
+     "fi": "Tällaisessa tilassa oleva kaupunkivaltio on vaarassa, kun on niitä, jotka sekä tahtovat että kykenevät käymään sen kimppuun (ἐπιτίθεσθαι). Mutta kuten on sanottu, se säilyy sijaintinsa ansiosta, sillä kaukaisuus on hoitanut muukalaisten karkotuksen (ξενηλασία). Siksi kreetalaisten perioikitkin (περίοικοι) pysyvät paikoillaan, kun taas helootit (εἵλωτες) nousevat usein kapinaan (ἀφίστασθαι). Kreetalaiset eivät näet ole osallisia mihinkään ulkoiseen valta-asemaan (ἀρχή), ja vasta äskettäin saarelle on siirtynyt ulkomainen sota, joka on tehnyt ilmeiseksi sikäläisten lakien heikkouden.",
      "en": "A city in this condition is in danger, when there are those who wish to attack (ἐπιτίθεσθαι) it and are able to. But, as has been said, it is preserved because of its location; for the distance has done the work of expulsions of foreigners (ξενηλασία). That is why the perioikoi (περίοικοι) too stay as they are among the Cretans, whereas the helots (εἵλωτες) often revolt (ἀφίστασθαι). For the Cretans have no share in any external empire (ἀρχή), and it is only recently that a foreign war has crossed over to the island, which has made evident the weakness of the laws there."
     },
     {
@@ -3129,7 +3129,7 @@
      "id": "1272b35",
      "viite": "Pol. 1272b35",
      "alku": "σημεῖον δὲ πολιτείας συντεταγμένης τὸ τὸν δῆμον ἑκουσίον διαμένειν ἐν τῇ τάξει τῆς πολιτείας, καὶ μήτε στάσιν, ὅ τι καὶ ἄξιον εἰπεῖν, γεγενῆσθαι μήτε τύραννον. ἔχει δὲ παραπλήσια τῇ Λακωνικῇ πολιτείᾳ τὰ μὲν συσσίτια τῶν ἑταιριῶν τοῖς φιδιτίοις, τὴν δὲ τῶν ἑκατὸν καὶ τεττάρων ἀρχὴν τοῖς ἐφόροις (πλὴν ὃ οὐ χεῖρον·",
-     "fi": "ja järjestyneen valtiomuodon (πολιτεία) merkki on se, että kansa (δῆμος) pysyy vapaaehtoisesti valtiomuodon järjestyksessä eikä ole syntynyt mainitsemisen arvoista puolueriitaa (στάσις) eikä ketään tyrannia (τύραννος). Lakonialaisen valtiomuodon kanssa samankaltaista on, että toveriseurojen (ἑταιρία) yhteisateriat vastaavat fiditia-aterioita (φιδίτια) ja sadan neljän miehen virka eforeja (paitsi eräässä suhteessa, joka ei ole huonompi:",
+     "fi": "ja järjestyneen valtiomuodon (πολιτεία) merkki on se, että kansa (δῆμος) pysyy vapaaehtoisesti valtiomuodon järjestyksessä eikä ole syntynyt mainitsemisen arvoista puolueriitaa (στάσις) eikä ketään tyrannia (τύραννος). Lakonialaisen valtiomuodon kanssa samankaltaista on, että toveriseurojen (ἑταιρία) yhteisateriat vastaavat fiditia-aterioita (φιδίτια) ja sadanneljän miehen virka eforeja (paitsi eräässä suhteessa, joka ei ole huonompi:",
      "en": "and it is a sign of an organized constitution (πολιτεία) that the people (δῆμος) voluntarily abide in the order of the constitution, and that neither any faction (στάσις) worth mentioning nor a tyrant (τύραννος) has arisen. It has features similar to the Laconian constitution: the common meals of the associations (ἑταιρία) similar to the phiditia (φιδίτια), and the office of the Hundred and Four to the ephors (except for one thing that is no worse:"
     },
     {
@@ -3152,7 +3152,7 @@
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     }
    },
@@ -3183,7 +3183,7 @@
      "viite": "Pol. 1273a15–1273a20",
      "alku": "τὸ δὲ τὰς πενταρχίας κυρίας οὔσας πολλῶν καὶ μεγάλων ὑφʼ αὑτῶν αἱρετὰς εἶναι, καὶ τὴν τῶν ἑκατὸν ταύτας αἱρεῖσθαι, τὴν μεγίστην ἀρχήν, ἔτι δὲ ταύτας πλείονα ἄρχειν χρόνον τῶν ἄλλων (καὶ γὰρ ἐξεληλυθότες ἄρχουσι καὶ μέλλοντες) ὀλιγαρχικόν, τὸ δὲ ἀμίσθους καὶ μὴ κληρωτὰς ἀριστοκρατικὸν θετέον, καὶ εἴ τι τοιοῦτον ἕτερον, καὶ τὸ τὰς δίκας ὑπὸ τῶν ἀρχείων δικάζεσθαι πάσας (καὶ μὴ ἄλλας ὑπʼ ἄλλων, καθάπερ ἐν Λακεδαίμονι).",
      "fi": "Harvainvaltaista (ὀλιγαρχικός) on se, että pentarkiat (πενταρχία), jotka ovat määrääviä (κύριος) monissa ja suurissa asioissa, valitsevat itse omat jäsenensä, että ne valitsevat sadan miehen viran, joka on suurin virka, ja lisäksi että ne ovat vallassa pidemmän aikaa kuin muut (ne ovat näet vallassa sekä virasta lähdettyään että ennen siihen tuloaan). Aristokraattisena (ἀριστοκρατικός) taas on pidettävä sitä, että ne ovat palkattomia eikä niitä täytetä arvalla (κληρωτός), ja kaikkea muuta sellaista, samoin sitä, että virkakunnat (ἀρχεῖον) jakavat oikeutta kaikissa oikeudenkäynneissä (eivätkä eri virkakunnat eri oikeudenkäynneissä, niin kuin Lakedaimonissa).",
-     "en": "But that the pentarchies (πενταρχία), which are sovereign (κύριος) over many great matters, should be elected (αἱρετός) by themselves, and that these should elect the office of the Hundred, the greatest office, and further that these should rule for a longer time than the others (for they rule both when they have gone out of office and when they are about to enter it), is oligarchic; but that they are without pay and not chosen by lot (κληρωτός) must be set down as aristocratic, and anything else of this kind, and that all lawsuits (δίκη) are tried by the boards of officials (ἀρχεῖον) (and not some by some and others by others, as in Lacedaemon)."
+     "en": "But that the pentarchies (πενταρχία), which are sovereign (κύριος) over many great matters, should be elected (αἱρετός) by themselves, and that these should elect the office of the Hundred, the greatest office, and further that these should rule for a longer time than the others (for they rule both when they have gone out of office and when they are about to enter it), is oligarchic; but that they are without pay and not chosen by lot (κληρωτός) must be set down as aristocratic, and anything else of this kind, and that all lawsuits (δίκη) are tried by the official boards (ἀρχεῖον) (and not some by some and others by others, as in Lacedaemon)."
     },
     {
      "id": "1273a25",
@@ -3221,7 +3221,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-23",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
@@ -3235,7 +3235,7 @@
      "id": "1273b1",
      "viite": "Pol. 1273b1",
      "alku": "ὅπου δὲ μὴ μάλιστα ἀρετὴ τιμᾶται, ταύτην οὐχ οἷόν τε βεβαίως ἀριστοκρατεῖσθαι τὴν πολιτείαν. ἐθίζεσθαι δʼ εὔλογον κερδαίνειν τοὺς ὠνουμένους, ὅταν δαπανήσαντες ἄρχωσιν· ἄτοπον γὰρ εἰ πένης μὲν ὢν ἐπιεικὴς δὲ βουλήσεται κερδαίνειν, φαυλότερος δʼ ὢν οὐ βουλήσεται δαπανήσας.",
-     "fi": "Missä hyvettä (ἀρετή) ei kunnioiteta eniten, siellä valtiomuoto (πολιτεία) ei voi olla varmalla pohjalla aristokraattinen. On myös ymmärrettävää, että viran ostaneet tottuvat hankkimaan voittoa, kun he ovat virassa rahaa käytettyään; olisihan nurinkurista, jos köyhä mutta kunnollinen (ἐπιεικής) mies haluaisi hankkia voittoa mutta kehnompi ei rahaa käytettyään haluaisi.",
+     "fi": "Missä hyvettä (ἀρετή) ei kunnioiteta eniten, siellä valtiomuoto (πολιτεία) ei voi olla varmalla pohjalla aristokraattinen. On myös järkeenkäypää, että viran ostaneet tottuvat hankkimaan voittoa (κερδαίνειν), kun he ovat virassa rahaa käytettyään; olisihan nurinkurista, jos köyhä mutta kunnollinen (ἐπιεικής) mies haluaisi hankkia voittoa mutta kehnompi ei rahaa käytettyään haluaisi.",
      "en": "And where virtue (ἀρετή) is not honoured most of all, that constitution (πολιτεία) cannot be securely aristocratic. And it is reasonable that those who buy office should become accustomed to making a gain (κερδαίνειν), when they hold office after having spent money; for it would be strange if a man who is poor but decent (ἐπιεικής) will want to make a gain, while a worse man who has spent money will not want to."
     },
     {
@@ -3256,7 +3256,7 @@
      "id": "1273b15",
      "viite": "Pol. 1273b15",
      "alku": "ὥσθʼ ὅπου μὴ μικρὰ ⟨ἡ⟩ πόλις, πολιτικώτερον πλείονας μετέχειν τῶν ἀρχῶν, καὶ δημοτικώτερον· κοινότερόν τε γὰρ καθάπερ εἴπομεν καὶ κάλλιον ἕκαστον ἀποτελεῖται τῶν αὐτῶν καὶ θᾶττον.",
-     "fi": "Siksi siellä, missä kaupunkivaltio (πόλις) ei ole pieni, on valtiotaidon kannalta parempaa ja myös kansanvaltaisempaa, että useammat ovat osallisia viroista (ἀρχή); se on näet, kuten sanoimme, yhteisempää, ja kukin samoista tehtävistä tulee suoritetuksi paremmin ja nopeammin.",
+     "fi": "Siksi siellä, missä kaupunkivaltio (πόλις) ei ole pieni, on valtiotaidon kannalta parempaa ja myös kansanvaltaisempaa, että useammat ovat osallisia virkoihin (ἀρχή); se on näet, kuten sanoimme, yhteisempää, ja kukin samoista tehtävistä tulee suoritetuksi paremmin ja nopeammin.",
      "en": "So where the city (πόλις) is not small, it is more statesmanlike that a larger number share in the offices (ἀρχή), and more democratic; for it is more widely shared, as we said, and each of the same tasks is accomplished better and more quickly."
     },
     {
@@ -7279,7 +7279,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
@@ -7293,7 +7293,7 @@
      "id": "1301b1",
      "viite": "Pol. 1301b1",
      "alku": "μάλιστα γὰρ εὔλογον ἀνίσους ἁπλῶς εἶναι τούτους μόνον. εἰσὶ δέ τινες οἳ κατὰ γένος ὑπερέχοντες οὐκ ἀξιοῦσι τῶν ἴσων αὑτοὺς διὰ τὴν ἀνισότητα ταύτην· εὐγενεῖς γὰρ εἶναι δοκοῦσιν οἷς ὑπάρχει προγόνων ἀρετὴ καὶ πλοῦτος.",
-     "fi": "on näet järkevintä, että vain he ovat varauksetta epäyhtäläisiä (ἄνισος). On myös joitakin, jotka ovat syntyperältään muita ylempänä (ὑπερέχειν) eivätkä tämän epäyhtäläisyyden vuoksi pidä yhtäläistä (ἴσος) osuutta arvoisenaan; jalosukuisina (εὐγενής) näet pidetään niitä, joiden esivanhemmilla on ollut hyvettä (ἀρετή) ja rikkautta.",
+     "fi": "on näet järkeenkäyvintä, että vain he ovat varauksetta epäyhtäläisiä (ἄνισος). On myös joitakin, jotka ovat syntyperältään muita ylempänä (ὑπερέχειν) eivätkä tämän epäyhtäläisyyden vuoksi pidä yhtäläistä (ἴσος) osuutta arvoisenaan; jalosukuisina (εὐγενής) näet pidetään niitä, joiden esivanhemmilla on ollut hyvettä (ἀρετή) ja rikkautta.",
      "en": "for it is most reasonable that these alone be unequal (ἄνισος) without qualification. And there are some who, being superior in descent, do not, because of this inequality, think equal shares worthy of them; for those are thought to be of noble birth (εὐγενής) who have the virtue (ἀρετή) and wealth of ancestors behind them."
     },
     {
@@ -7427,7 +7427,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     },
     "en": {
@@ -7469,7 +7469,7 @@
      "id": "1302b25",
      "viite": "Pol. 1302b25–1302b30",
      "alku": "—διὰ δὲ φόβον στασιάζουσιν οἵ τε ἠδικηκότες, δεδιότες μὴ δῶσι δίκην, καὶ οἱ μέλλοντες ἀδικεῖσθαι, βουλόμενοι φθάσαι πρὶν ἀδικηθῆναι, ὥσπερ ἐν Ῥόδῳ συνέστησαν οἱ γνώριμοι ἐπὶ τὸν δῆμον διὰ τὰς ἐπιφερομένας δίκας. —διὰ καταφρόνησιν δὲ καὶ στασιάζουσι καὶ ἐπιτίθενται, οἷον ἔν τε ταῖς ὀλιγαρχίαις, ὅταν πλείους ὦσιν οἱ μὴ μετέχοντες τῆς πολιτείας (κρείττους γὰρ οἴονται εἶναι), καὶ ἐν ταῖς δημοκρατίαις οἱ εὔποροι καταφρονήσαντες τῆς ἀταξίας καὶ ἀναρχίας, οἷον καὶ ἐν Θήβαις μετὰ τὴν ἐν Οἰνοφύτοις μάχην κακῶς πολιτευομένων ἡ δημοκρατία διεφθάρη, καὶ ἡ Μεγαρέων διʼ ἀταξίαν καὶ ἀναρχίαν ἡττηθέντων, καὶ ἐν Συρακούσαις πρὸ τῆς Γέλωνος τυραννίδος, καὶ ἐν Ῥόδῳ ὁ δῆμος πρὸ τῆς ἐπαναστάσεως.",
-     "fi": "Pelon (φόβος) vuoksi puolueriitaan ryhtyvät sekä vääryyttä tehneet, jotka pelkäävät joutuvansa rangaistuiksi, että ne, joille ollaan tekemässä vääryyttä ja jotka haluavat ehtiä ensin, ennen kuin vääryys tapahtuu. Niin Rhodoksella ylhäiset (γνώριμος) liittoutuivat kansaa (δῆμος) vastaan, koska heitä vastaan nostettiin oikeudenkäyntejä. Myös halveksunnan (καταφρόνησις) vuoksi ryhdytään puolueriitaan ja hyökätään: esimerkiksi harvainvalloissa, kun niitä, jotka eivät ole osallisia valtiomuotoon (πολιτεία), on enemmän (he näet luulevat olevansa vahvempia), ja kansanvalloissa, kun varakkaat alkavat halveksua epäjärjestystä ja hallitsemattomuutta (ἀναρχία). Esimerkiksi Thebassa kansanvalta tuhoutui Oinofytan taistelun jälkeen, kun valtiollisia asioita hoidettiin huonosti, megaralaisten kansanvalta taas, kun he olivat epäjärjestyksen ja hallitsemattomuuden vuoksi kärsineet tappion; samoin kävi Syrakusassa ennen Gelonin tyranniaa ja Rhodoksen kansanvallalle ennen kapinaa.",
+     "fi": "Pelon (φόβος) vuoksi puolueriitaan ryhtyvät sekä vääryyttä tehneet, jotka pelkäävät joutuvansa rangaistuiksi, että ne, joille ollaan tekemässä vääryyttä ja jotka haluavat ehtiä ensin, ennen kuin vääryys tapahtuu. Niin Rhodoksella ylhäiset (γνώριμος) liittoutuivat kansaa (δῆμος) vastaan, koska heitä vastaan nostettiin kanteita. Myös halveksunnan (καταφρόνησις) vuoksi ryhdytään puolueriitaan ja hyökätään: esimerkiksi harvainvalloissa, kun niitä, jotka eivät ole osallisia valtiomuotoon (πολιτεία), on enemmän (he näet luulevat olevansa vahvempia), ja kansanvalloissa, kun varakkaat alkavat halveksua epäjärjestystä ja hallitsemattomuutta (ἀναρχία). Esimerkiksi Thebassa kansanvalta tuhoutui Oinofytan taistelun jälkeen, kun valtiollisia asioita hoidettiin huonosti, megaralaisten kansanvalta taas, kun he olivat epäjärjestyksen ja hallitsemattomuuden vuoksi kärsineet tappion; samoin kävi Syrakusassa ennen Gelonin tyranniaa ja Rhodoksen kansanvallalle ennen kapinaa.",
      "en": "Because of fear (φόβος) faction is engaged in both by those who have done wrong, being afraid of paying the penalty, and by those who are about to be wronged, wishing to strike first before they are wronged, as in Rhodes the notables (γνώριμος) banded together against the people (δῆμος) because of the lawsuits that were being brought against them. Because of contempt (καταφρόνησις) too people engage in faction and make attacks (ἐπιτίθεσθαι), for instance in oligarchies when those who have no share in the constitution are more numerous (for they think that they are stronger), and in democracies when the well-off have come to feel contempt for the disorder and anarchy (ἀναρχία): in Thebes, for instance, the democracy was destroyed after the battle at Oenophyta because they were badly governed, and that of the Megarians when they had been defeated because of disorder and anarchy, and so too in Syracuse before the tyranny of Gelon, and in Rhodes the rule of the people before the uprising."
     },
     {
@@ -7614,12 +7614,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     }
    },
@@ -7628,7 +7628,7 @@
      "id": "1304a1",
      "viite": "Pol. 1304a1",
      "alku": "καὶ ἐν Δελφοῖς ἐκ κηδείας γενομένης διαφορᾶς ἀρχὴ πασῶν ἐγένετο τῶν στάσεων τῶν ὕστερον· ὁ μὲν γὰρ οἰωνισάμενός τι σύμπτωμα, ὡς ἦλθεν ἐπὶ τὴν νύμφην, οὐ λαβὼν ἀπῆλθεν, οἱ δʼ ὡς ὑβρισθέντες ἐνέβαλον τῶν ἱερῶν χρημάτων θύοντος, κἄπειτα ὡς ἱερόσυλον ἀπέκτειναν.",
-     "fi": "Delfoissa taas naimakaupasta syntynyt riita oli kaikkien myöhempien puolueriitojen (στάσις) alku (ἀρχή). Sulhanen näet tulkitsi erään sattuman enteeksi tullessaan noutamaan morsianta ja lähti pois ottamatta tätä, ja morsiamen omaiset, jotka katsoivat tulleensa röyhkeästi kohdelluiksi (ὑβρίζειν), sujauttivat hänen tavaroihinsa pyhää omaisuutta (χρήματα) hänen uhratessaan ja surmasivat hänet sitten temppelinryöstäjänä.",
+     "fi": "Delfoissa taas avioliittositeestä (κηδεία) syntynyt riita oli kaikkien myöhempien puolueriitojen (στάσις) alku (ἀρχή). Sulhanen näet tulkitsi erään sattuman enteeksi tullessaan noutamaan morsianta ja lähti pois ottamatta tätä, ja morsiamen omaiset, jotka katsoivat tulleensa röyhkeästi kohdelluiksi (ὑβρίζειν), sujauttivat hänen tavaroihinsa pyhää omaisuutta (χρήματα) hänen uhratessaan ja surmasivat hänet sitten temppelinryöstäjänä.",
      "en": "And in Delphi a quarrel that arose out of a marriage connection (κηδεία) was the beginning (ἀρχή) of all the later factions (στάσις). For the bridegroom, taking some chance occurrence as an omen when he came for the bride, went away without taking her; and her family, on the ground that they had been treated with outrage (ὑβρίζειν), planted some of the sacred property on him while he was sacrificing, and then killed him as a temple-robber."
     },
     {
@@ -7649,15 +7649,15 @@
      "id": "1304a15",
      "viite": "Pol. 1304a15",
      "alku": "καὶ ἐν Φωκεῦσιν ἐξ ἐπικλήρου στάσεως γενομένης περὶ Μνασέαν τὸν Μνάσωνος πατέρα καὶ Εὐθυκράτη τὸν Ὀνομάρχου, ἡ στάσις αὕτη ἀρχὴ τοῦ ἱεροῦ πολέμου κατέστη τοῖς Φωκεῦσιν. μετέβαλε δὲ καὶ ἐν Ἐπιδάμνῳ ἡ πολιτεία ἐκ γαμικῶν· ὑπομνηστευσάμενος γάρ τις θυγατέρα, ὡς ἐζημίωσεν αὐτὸν ὁ τοῦ ὑπομνηστευθέντος πατήρ, γενόμενος τῶν ἀρχόντων, ἅτερος συμπαρέλαβε τοὺς ἐκτὸς τῆς πολιτείας ὡς ἐπηρεασθείς.",
-     "fi": "Fokislaisten keskuudessa syntyi perijättären (ἐπίκληρος) vuoksi puolueriita (στάσις), jossa osallisina olivat Mnasonin isä Mnaseas ja Onomarkhoksen isä Euthykrates, ja tästä puolueriidasta tuli fokislaisille pyhän sodan alku (ἀρχή). Myös Epidamnoksessa valtiomuoto (πολιτεία) muuttui avioliittoasioiden vuoksi: eräs mies oli kihlannut tyttärensä, ja kun sulhasen isä, josta oli tullut yksi viranhaltijoista (ἄρχων), määräsi hänelle sakon, sakotettu katsoi tulleensa loukatuksi ja otti avukseen ne, jotka olivat valtiomuodon ulkopuolella.",
+     "fi": "Fokislaisten keskuudessa syntyi perijättären (ἐπίκληρος) vuoksi puolueriita (στάσις), jossa osallisina olivat Mnasonin isä Mnaseas ja Onomarkhoksen isä Euthykrates, ja tästä puolueriidasta tuli fokislaisille pyhän sodan alku (ἀρχή). Myös Epidamnoksessa valtiomuoto (πολιτεία) muuttui avioliittoasioiden vuoksi: eräs mies oli kihlannut tyttärensä, ja kun sulhasen isä, josta oli tullut yksi viranhaltijoista (ἄρχων), määräsi hänelle sakon, sakotettu katsoi joutuneensa kiusanteon kohteeksi (ἐπηρεάζειν) ja otti avukseen ne, jotka olivat valtiomuodon ulkopuolella.",
      "en": "And among the Phocians, when a faction (στάσις) arose over an heiress (ἐπίκληρος) and involved Mnaseas the father of Mnason and Euthycrates the father of Onomarchus, this faction proved to be the beginning (ἀρχή) of the sacred war for the Phocians. In Epidamnus too the constitution (πολιτεία) changed as a result of matters of marriage; for a man had betrothed his daughter, and when the father of the man to whom she was betrothed, having become one of the officials, fined him, the other took as allies those who were outside the constitution, on the ground that he had been spitefully treated (ἐπηρεάζειν)."
     },
     {
      "id": "1304a20",
      "viite": "Pol. 1304a20–1304a30",
      "alku": "μεταβάλλουσι δὲ καὶ εἰς ὀλιγαρχίαν καὶ εἰς δῆμον καὶ εἰς πολιτείαν ἐκ τοῦ εὐδοκιμῆσαί τι ἢ αὐξηθῆναι ἢ ἀρχεῖον ἢ μόριον τῆς πόλεως, οἷον ἡ ἐν Ἀρείῳ πάγῳ βουλὴ εὐδοκιμήσασα ἐν τοῖς Μηδικοῖς ἔδοξε συντονωτέραν ποιῆσαι τὴν πολιτείαν, καὶ πάλιν ὁ ναυτικὸς ὄχλος γενόμενος αἴτιος τῆς περὶ Σαλαμῖνα νίκης καὶ διὰ ταύτης τῆς ἡγεμονίας διὰ τὴν κατὰ θάλατταν δύναμιν τὴν δημοκρατίαν ἰσχυροτέραν ἐποίησεν, καὶ ἐν Ἄργει οἱ γνώριμοι εὐδοκιμήσαντες περὶ τὴν ἐν Μαντινείᾳ μάχην τὴν πρὸς Λακεδαιμονίους ἐπεχείρησαν καταλύειν τὸν δῆμον, καὶ ἐν Συρακούσαις ὁ δῆμος αἴτιος γενόμενος τῆς νίκης τοῦ πολέμου τοῦ πρὸς Ἀθηναίους ἐκ πολιτείας εἰς δημοκρατίαν μετέβαλεν, καὶ ἐν Χαλκίδι Φόξον τὸν τύραννον μετὰ τῶν γνωρίμων ὁ δῆμος ἀνελὼν εὐθὺς εἴχετο τῆς πολιτείας, καὶ ἐν Ἀμβρακίᾳ πάλιν ὡσαύτως Περίανδρον συνεκβαλὼν τοῖς ἐπιθεμένοις ὁ δῆμος τὸν τύραννον εἰς ἑαυτὸν περιέστησε τὴν πολιτείαν.",
-     "fi": "Valtiomuodot muuttuvat (μεταβάλλειν) harvainvallaksi, kansanvallaksi (δῆμος) ja politeiaksi (πολιτεία) myös sen vuoksi, että jokin viranomainen (ἀρχεῖον) tai kaupunkivaltion osa saavuttaa mainetta tai kasvaa. Esimerkiksi Areiopagin neuvosto oli saavuttanut mainetta Persian sodissa, ja sen katsottiin tehneen valtiomuodosta kireämmän; toisaalta taas laivaston väkijoukko (ὄχλος), jonka ansiota oli Salamiin voitto ja sen kautta merivoimaan perustuva johtoasema (ἡγεμονία), teki kansanvallasta vahvemman. Argoksessa ylhäiset, jotka olivat saavuttaneet mainetta Mantineian taistelussa lakedaimonilaisia vastaan, yrittivät kukistaa kansanvallan. Syrakusassa kansa, jonka ansiota oli voitto sodassa ateenalaisia vastaan, muutti politeian kansanvallaksi. Khalkiissa kansa surmasi yhdessä ylhäisten kanssa tyranni Foksoksen ja sai heti valtiomuodon käsiinsä. Samoin Ambrakiassa kansa karkotti tyranni Periandroksen yhdessä tämän kimppuun käyneiden kanssa ja siirsi valtiomuodon itselleen.",
-     "en": "Constitutions also change (μεταβάλλειν) into oligarchy and into rule of the people (δῆμος) and into polity (πολιτεία) as a result of some office (ἀρχεῖον) or part of the city gaining repute or growing. For instance, the council (βουλή) on the Areopagus, having gained repute in the Persian wars, was thought to have made the constitution tighter; and in turn the naval crowd (ὄχλος), having been the cause of the victory at Salamis and, through it, of the leadership that rested on power at sea, made the democracy stronger; and in Argos the notables, having gained repute in the battle at Mantinea against the Lacedaemonians, attempted to overthrow the rule of the people; and in Syracuse the people, having been the cause of the victory in the war against the Athenians, changed the constitution from a polity into a democracy; and in Chalcis the people, having together with the notables done away with the tyrant Phoxus, at once took hold of the constitution; and in Ambracia again, in the same way, the people, having joined with his attackers in expelling the tyrant Periander, brought the constitution round to themselves."
+     "fi": "Valtiomuodot muuttuvat (μεταβάλλειν) harvainvallaksi, kansanvallaksi (δῆμος) ja politeiaksi (πολιτεία) myös sen vuoksi, että jokin virkakunta (ἀρχεῖον) tai kaupunkivaltion osa saavuttaa mainetta tai kasvaa. Esimerkiksi Areiopagin neuvosto oli saavuttanut mainetta Persian sodissa, ja sen katsottiin tehneen valtiomuodosta kireämmän; toisaalta taas laivaston väkijoukko (ὄχλος), jonka ansiota oli Salamiin voitto ja sen kautta merivoimaan perustuva johtoasema (ἡγεμονία), teki kansanvallasta vahvemman. Argoksessa ylhäiset, jotka olivat saavuttaneet mainetta Mantineian taistelussa lakedaimonilaisia vastaan, yrittivät kukistaa kansanvallan. Syrakusassa kansa, jonka ansiota oli voitto sodassa ateenalaisia vastaan, muutti politeian kansanvallaksi. Khalkiissa kansa surmasi yhdessä ylhäisten kanssa tyranni Foksoksen ja sai heti valtiomuodon käsiinsä. Samoin Ambrakiassa kansa karkotti tyranni Periandroksen yhdessä tämän kimppuun käyneiden kanssa ja siirsi valtiomuodon itselleen.",
+     "en": "Constitutions also change (μεταβάλλειν) into oligarchy and into rule of the people (δῆμος) and into polity (πολιτεία) as a result of some official board (ἀρχεῖον) or part of the city gaining repute or growing. For instance, the council (βουλή) on the Areopagus, having gained repute in the Persian wars, was thought to have made the constitution tighter; and in turn the naval crowd (ὄχλος), having been the cause of the victory at Salamis and, through it, of the leadership that rested on power at sea, made the democracy stronger; and in Argos the notables, having gained repute in the battle at Mantinea against the Lacedaemonians, attempted to overthrow the rule of the people; and in Syracuse the people, having been the cause of the victory in the war against the Athenians, changed the constitution from a polity into a democracy; and in Chalcis the people, having together with the notables done away with the tyrant Phoxus, at once took hold of the constitution; and in Ambracia again, in the same way, the people, having joined with his attackers in expelling the tyrant Periander, brought the constitution round to themselves."
     },
     {
      "id": "1304a35",
@@ -7679,7 +7679,7 @@
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     }
    },
@@ -7731,7 +7731,7 @@
      "viite": "Pol. 1304b30",
      "alku": "καὶ γὰρ ἐν Κῷ ἡ δημοκρατία μετέβαλε πονηρῶν ἐγγενομένων δημαγωγῶν (οἱ γὰρ γνώριμοι συνέστησαν)· καὶ ἐν Ῥόδῳ· μισθοφοράν τε γὰρ οἱ δημαγωγοὶ ἐπόριζον, καὶ ἐκώλυον ἀποδιδόναι τὰ ὀφειλόμενα τοῖς τριηράρχοις, οἱ δὲ διὰ τὰς ἐπιφερομένας δίκας ἠναγκάσθησαν συστάντες καταλῦσαι τὸν δῆμον.",
      "fi": "Kosillahan kansanvalta muuttui (μεταβάλλειν), kun sinne ilmaantui pahoja kansanjohtajia (δημαγωγός) (ylhäiset (γνώριμος) näet liittoutuivat keskenään). Samoin kävi Rhodoksella: kansanjohtajat näet järjestivät palkkioita (μισθοφορά) ja estivät maksamasta trierarkeille (τριήραρχος) sitä, mitä näille oltiin velkaa, ja näiden oli heitä vastaan nostettujen kanteiden vuoksi pakko liittoutua ja kukistaa kansanvalta (δῆμος).",
-     "en": "For in Cos the democracy (δημοκρατία) changed when wicked demagogues (δημαγωγός) arose there (for the notables (γνώριμος) combined); and so too in Rhodes: for the demagogues provided pay, and prevented the trierarchs from being paid what was owed to them, and these, because of the lawsuits being brought against them, were compelled to combine and overthrow the rule of the people (δῆμος)."
+     "en": "For in Cos the democracy (δημοκρατία) changed when wicked demagogues (δημαγωγός) arose there (for the notables (γνώριμος) banded together); and so too in Rhodes: for the demagogues provided pay, and prevented the trierarchs from being paid what was owed to them, and these, because of the lawsuits being brought against them, were compelled to band together and overthrow the rule of the people (δῆμος)."
     },
     {
      "id": "1304b35",
@@ -7748,12 +7748,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 2,
+     "versio": 3,
      "tila": "tarkistettu"
     }
    },
@@ -7770,7 +7770,7 @@
      "viite": "Pol. 1305a5",
      "alku": "σχεδὸν δὲ καὶ ἐπὶ τῶν ἄλλων ἄν τις ἴδοι θεωρῶν τὰς μεταβολὰς τοῦτον ἐχούσας τὸν τρόπον. ὁτὲ μὲν γάρ, ἵνα χαρίζωνται, ἀδικοῦντες τοὺς γνωρίμους συνιστᾶσιν, ἢ τὰς οὐσίας ἀναδάστους ποιοῦντες ἢ τὰς προσόδους ταῖς λειτουργίαις, ὁτὲ δὲ διαβάλλοντες, ἵνʼ ἔχωσι δημεύειν τὰ κτήματα τῶν πλουσίων.",
      "fi": "Kun asiaa tarkastelee, voi nähdä, että muutokset ovat jokseenkin kaikissa muissakin tapauksissa tällaisia. Milloin kansanjohtajat ajavat ylhäiset (γνώριμος) yhteen kohtelemalla heitä kansan mieliksi väärin (ἀδικεῖν), joko panemalla heidän omaisuutensa (οὐσία) uuteen jakoon tai heidän tulonsa menemään julkisiin palveluksiin (λειτουργία), milloin taas panettelemalla (διαβάλλειν) heitä, jotta voisivat takavarikoida rikkaiden omaisuuden (κτῆμα).",
-     "en": "And in nearly all the other cases too one could see, on considering them, that the changes (μεταβολή) are of this kind. For sometimes, in order to win favour, they make the notables (γνώριμος) combine by treating them unjustly, subjecting either their properties (οὐσία) to redistribution or their revenues to public services (λειτουργία), and sometimes by slandering them, in order to be able to confiscate the possessions (κτῆμα) of the rich."
+     "en": "And in nearly all the other cases too one could see, on considering them, that the changes (μεταβολή) are of this kind. For sometimes, in order to win favour, they make the notables (γνώριμος) band together by treating them unjustly, subjecting either their properties (οὐσία) to redistribution or their revenues to public services (λειτουργία), and sometimes by slandering them, in order to be able to confiscate the possessions (κτῆμα) of the rich."
     },
     {
      "id": "1305a10",
@@ -7783,7 +7783,7 @@
      "id": "1305a20",
      "viite": "Pol. 1305a20",
      "alku": "ἐγίγνοντο δὲ τυραννίδες πρότερον μᾶλλον ἢ νῦν καὶ διὰ τὸ μεγάλας ἀρχὰς ἐγχειρίζεσθαί τισιν, ὥσπερ ἐν Μιλήτῳ ἐκ τῆς πρυτανείας (πολλῶν γὰρ ἦν καὶ μεγάλων κύριος ὁ πρύτανις). ἔτι δὲ διὰ τὸ μὴ μεγάλας εἶναι τότε τὰς πόλεις, ἀλλʼ ἐπὶ τῶν ἀγρῶν οἰκεῖν τὸν δῆμον ἄσχολον ὄντα πρὸς τοῖς ἔργοις, οἱ προστάται τοῦ δήμου, ὅτε πολεμικοὶ γένοιντο, τυραννίδι ἐπετίθεντο.",
-     "fi": "Tyrannioita syntyi aiemmin enemmän kuin nykyään myös siksi, että joillekuille uskottiin suuria virkoja (ἀρχή), kuten Miletoksessa, jossa tyrannia syntyi prytaanin virasta (prytaani (πρύτανις) oli näet määräävä (κύριος) monissa ja suurissa asioissa). Lisäksi koska kaupunkivaltiot (πόλις) eivät silloin olleet suuria vaan kansa (δῆμος) asui maalla omissa töissään kiinni, kansan johtomiehet (προστάτης) tavoittelivat tyranniaa aina, kun he olivat sotataitoisia.",
+     "fi": "Tyrannioita syntyi aiemmin enemmän kuin nykyään myös siksi, että joillekuille uskottiin suuria virkoja (ἀρχή), kuten Miletoksessa, jossa tyrannia syntyi prytaanin virasta (prytaani (πρύτανις) oli näet määräävä (κύριος) monissa ja suurissa asioissa). Lisäksi koska kaupunkivaltiot (πόλις) eivät silloin olleet suuria vaan kansa (δῆμος) asui maalla omissa töissään kiinni, kansan johtomiehet (προστάτης) kävivät tavoittelemaan tyranniaa aina, kun he olivat sotataitoisia.",
      "en": "Tyrannies (τυραννίς) also used to arise more often formerly than now because great offices (ἀρχή) were put into the hands of certain men, as in Miletus a tyranny arose from the office of prytanis (for the prytanis was sovereign (κύριος) over many great matters). Further, because the cities (πόλις) were not large then, and the people (δῆμος) lived on their land, occupied with their work, the champions (προστάτης) of the people, whenever they were men of war, would make an attempt on tyranny."
     },
     {
@@ -7822,12 +7822,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     }
    },
@@ -7871,8 +7871,8 @@
      "id": "1305b40",
      "viite": "Pol. 1305b40–1306a5",
      "alku": "οἱ γὰρ τὸ ἴσον ζητοῦντες ἀναγκάζονται βοηθὸν ἐπαγαγέσθαι τὸν δῆμον). γίνονται δὲ μεταβολαὶ τῆς ὀλιγαρχίας καὶ ὅταν ἀναλώσωσι τὰ ἴδια ζῶντες ἀσελγῶς· καὶ γὰρ οἱ τοιοῦτοι καινοτομεῖν ζητοῦσι, καὶ ἢ τυραννίδι ἐπιτίθενται αὐτοὶ ἢ κατασκευάζουσιν ἕτερον (ὥσπερ Ἱππαρῖνος Διονύσιον ἐν Συρακούσαις, καὶ ἐν Ἀμφιπόλει ᾧ ὄνομα ἦν Κλεότιμος τοὺς ἐποίκους τοὺς Χαλκιδέων ἤγαγε, καὶ ἐλθόντων διεστασίασεν αὐτοὺς πρὸς τοὺς εὐπόρους, καὶ ἐν Αἰγίνῃ ὁ τὴν πρᾶξιν τὴν πρὸς Χάρητα πράξας ἐνεχείρησε μεταβαλεῖν τὴν πολιτείαν διὰ τοιαύτην αἰτίαν)·",
-     "fi": "yhtäläisyyttä (τὸ ἴσον) vaativien on näet silloin pakko kutsua kansa (δῆμος) avuksi). Harvainvallan muutoksia syntyy myös silloin, kun jotkut tuhlaavat oman omaisuutensa elämällä holtittomasti (ἀσελγῶς). Tällaisetkin näet pyrkivät panemaan toimeen uudistuksia (καινοτομεῖν) ja joko tavoittelevat itse tyranniaa tai nostavat tyranniksi jonkun toisen (kuten Hipparinos Dionysioksen Syrakusassa; Amfipoliissa taas eräs, jonka nimi oli Kleotimos, toi kaupunkiin khalkislaisia uudisasukkaita (ἔποικος) ja näiden tultua yllytti heidät puolueriitaan varakkaita vastaan, ja Aiginassa se, joka hoiti hankkeen Khareen kanssa, yritti muuttaa valtiomuodon (πολιτεία) tällaisesta syystä);",
-     "en": "for those who seek equality (τὸ ἴσον) are compelled to bring in the people (δῆμος) as their helper). Changes (μεταβολή) of oligarchy also come about when men use up their private means by living wantonly; for such men too seek to make innovations, and either make an attempt on tyranny (τυραννίς) themselves or set up someone else (as Hipparinus set up Dionysius in Syracuse; and in Amphipolis a man whose name was Cleotimus brought in the later settlers (ἔποικος), the Chalcidians, and, when they had come, set them at faction against the well-off; and in Aegina the man who carried out the dealing with Chares attempted to change the constitution (πολιτεία) for a reason of this kind);"
+     "fi": "yhtäläisyyttä (τὸ ἴσον) vaativien on näet silloin pakko kutsua kansa (δῆμος) avuksi). Harvainvallan muutoksia syntyy myös silloin, kun jotkut tuhlaavat oman omaisuutensa elämällä holtittomasti (ἀσελγῶς). Tällaisetkin näet pyrkivät panemaan toimeen uudistuksia (καινοτομεῖν) ja joko käyvät itse tavoittelemaan tyranniaa tai nostavat tyranniksi jonkun toisen (kuten Hipparinos Dionysioksen Syrakusassa; Amfipoliissa taas eräs, jonka nimi oli Kleotimos, toi kaupunkiin khalkislaisia uudisasukkaita (ἔποικος) ja näiden tultua yllytti heidät puolueriitaan varakkaita vastaan, ja Aiginassa se, joka hoiti hankkeen Khareen kanssa, yritti muuttaa valtiomuodon (πολιτεία) tällaisesta syystä);",
+     "en": "for those who seek equality (τὸ ἴσον) are compelled to bring in the people (δῆμος) as their helper). Changes (μεταβολή) of oligarchy also come about when men use up their private means by living wantonly; for such men too seek to make innovations, and either make an attempt on tyranny (τυραννίς) themselves or set up someone else (as Hipparinus set up Dionysius in Syracuse; and in Amphipolis a man whose name was Cleotimus brought in the Chalcidian later settlers (ἔποικος) and, when they had come, set them at faction against the well-off; and in Aegina the man who carried out the dealing with Chares attempted to change the constitution (πολιτεία) for a reason of this kind);"
     }
    ]
   },
@@ -7882,7 +7882,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
@@ -7903,7 +7903,7 @@
      "id": "1306a15",
      "viite": "Pol. 1306a15",
      "alku": "σημεῖον δὲ ἡ ἐν Φαρσάλῳ πολιτεία· ἐκεῖνοι γὰρ ὀλίγοι ὄντες πολλῶν κύριοί εἰσι διὰ τὸ χρῆσθαι σφίσιν αὐτοῖς καλῶς. ¶ καταλύονται δὲ καὶ ὅταν ἐν τῇ ὀλιγαρχίᾳ ἑτέραν ὀλιγαρχίαν ἐμποιῶσιν. τοῦτο δʼ ἐστὶν ὅταν τοῦ παντὸς πολιτεύματος ὀλίγου ὄντος τῶν μεγίστων ἀρχῶν μὴ μετέχωσιν οἱ ὀλίγοι πάντες, ὅπερ ἐν Ἤλιδι συνέβη ποτέ·",
-     "fi": "Merkkinä (σημεῖον) tästä on Farsaloksen valtiomuoto (πολιτεία): siellä vallassa olevia on näet vähän, mutta he ovat määrääviä (κύριος) moniin nähden, koska kohtelevat toisiaan hyvin.\n\nHarvainvallat kukistuvat myös silloin, kun harvainvallan sisään muodostetaan toinen harvainvalta. Näin on silloin, kun koko hallitseva ryhmä (πολίτευμα) on pieni eivätkä nuo harvat kaikki ole osallisia suurimmista viroista (ἀρχή), kuten Eliissä kerran tapahtui;",
+     "fi": "Merkkinä (σημεῖον) tästä on Farsaloksen valtiomuoto (πολιτεία): siellä vallassa olevia on näet vähän, mutta he ovat määrääviä (κύριος) moniin nähden, koska kohtelevat toisiaan hyvin.\n\nHarvainvallat kukistuvat myös silloin, kun harvainvallan sisään muodostetaan toinen harvainvalta. Näin on silloin, kun koko hallitseva ryhmä (πολίτευμα) on pieni eivätkä nuo harvat kaikki ole osallisia suurimpiin virkoihin (ἀρχή), kuten Eliissä kerran tapahtui;",
      "en": "A sign of this is the constitution (πολιτεία) in Pharsalus: for the men there, though few, are sovereign (κύριος) over many because they treat one another well.\n\nOligarchies are also overthrown when people create another oligarchy (ὀλιγαρχία) within the oligarchy. This is when, although the whole governing body (πολίτευμα) is small, not all of the few have a share in the greatest offices (ἀρχή), which is what once happened in Elis;"
     },
     {
@@ -7935,7 +7935,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     },
     "en": {
@@ -7956,7 +7956,7 @@
      "id": "1306b10",
      "viite": "Pol. 1306b10–1306b15",
      "alku": "γίγνονται δὲ καὶ ἀπὸ συμπτώματος μεταβολαὶ καὶ τῆς καλουμένης πολιτείας καὶ τῶν ὀλιγαρχιῶν ἐν ὅσαις ἀπὸ τιμήματος βουλεύουσι καὶ δικάζουσι καὶ τὰς ἄλλας ἀρχὰς ἄρχουσιν. πολλάκις γὰρ τὸ ταχθὲν πρῶτον τίμημα πρὸς τοὺς παρόντας καιρούς, ὥστε μετέχειν ἐν μὲν τῇ ὀλιγαρχίᾳ ὀλίγους ἐν δὲ τῇ πολιτείᾳ τοὺς μέσους, εὐετηρίας γιγνομένης διʼ εἰρήνην ἢ διʼ ἄλλην τινʼ εὐτυχίαν συμβαίνει πολλαπλασίου γίγνεσθαι τιμήματος ἀξίας τὰς αὐτὰς κτήσεις, ὥστε πάντας πάντων μετέχειν, ὁτὲ μὲν ἐκ προσαγωγῆς καὶ κατὰ μικρὸν γινομένης τῆς μεταβολῆς καὶ λανθανούσης, ὁτὲ δὲ καὶ θᾶττον.",
-     "fi": "Muutoksia (μεταβολή) syntyy myös sattumalta (σύμπτωμα) sekä niin sanotussa politeiassa (πολιτεία) että niissä harvainvalloissa, joissa neuvostossa istutaan, oikeutta jaetaan ja muita virkoja hoidetaan varallisuusarvion (τίμημα) perusteella. Usein näet varallisuusarvio on alun perin määrätty silloisten olojen mukaan niin, että harvainvallassa osallisia ovat harvat ja politeiassa keskivaraiset (μέσος). Kun sitten rauhan tai jonkin muun hyvän onnen ansiosta tulee hyviä vuosia, käy niin, että samat omaisuudet (κτῆσις) nousevat moninkertaisen varallisuusarvion arvoisiksi, jolloin kaikki ovat osallisia kaikesta. Milloin muutos tapahtuu asteittain, vähän kerrallaan ja huomaamatta, milloin taas nopeamminkin.",
+     "fi": "Muutoksia (μεταβολή) syntyy myös sattumalta (σύμπτωμα) sekä niin sanotussa politeiassa (πολιτεία) että niissä harvainvalloissa, joissa neuvostossa istutaan, oikeutta jaetaan ja muita virkoja hoidetaan varallisuusarvion (τίμημα) perusteella. Usein näet varallisuusarvio on alun perin määrätty silloisten olojen mukaan niin, että harvainvallassa osallisia ovat harvat ja politeiassa keskivaraiset (μέσος). Kun sitten rauhan tai jonkin muun hyvän onnen ansiosta tulee hyviä vuosia, käy niin, että samat omaisuudet (κτῆσις) nousevat moninkertaisen varallisuusarvion arvoisiksi, jolloin kaikki ovat osallisia kaikkeen. Milloin muutos tapahtuu asteittain, vähän kerrallaan ja huomaamatta, milloin taas nopeamminkin.",
      "en": "Changes (μεταβολή) also come about by accident (σύμπτωμα), both of what is called polity (πολιτεία) and of those oligarchies (ὀλιγαρχία) in which people serve on the council, sit as jurors and hold the other offices on the basis of a property assessment (τίμημα). For often the assessment was first fixed with a view to the circumstances of the time, so that in the oligarchy few would have a share and in the polity the middle people (οἱ μέσοι); but when a time of plenty comes about through peace or through some other good fortune, it happens that the same properties come to be worth many times the assessment, so that all have a share in everything, the change sometimes coming about gradually, little by little and unnoticed, but sometimes also more quickly."
     },
     {
@@ -7988,12 +7988,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 2,
+     "versio": 3,
      "tila": "tarkistettu"
     }
    },
@@ -8030,7 +8030,7 @@
      "id": "1307a20",
      "viite": "Pol. 1307a20",
      "alku": "διόπερ ἀσφαλέστεραι αἱ τοιαῦται τῶν ἑτέρων εἰσίν· κρεῖττόν τε γὰρ τὸ πλεῖον, καὶ μᾶλλον ἀγαπῶσιν ἴσον ἔχοντες, οἱ δʼ ἐν ταῖς εὐπορίαις, ἂν ἡ πολιτεία διδῷ τὴν ὑπεροχήν, ὑβρίζειν ζητοῦσι καὶ πλεονεκτεῖν.",
-     "fi": "siksi jälkimmäiset ovat varmempia kuin edelliset. Suurempi osa on näet vahvempi, ja ihmiset ovat tyytyväisempiä, kun heillä on yhtäläinen (ἴσος) osuus, kun taas varakkuudessa (εὐπορία) elävät pyrkivät röyhkeyteen (ὑβρίζειν) ja tavoittelevat liikaosuutta (πλεονεκτεῖν), jos valtiomuoto (πολιτεία) antaa heille ylemmyyden (ὑπεροχή).",
+     "fi": "siksi jälkimmäiset ovat vakaampia kuin edelliset. Suurempi osa on näet vahvempi, ja ihmiset ovat tyytyväisempiä, kun heillä on yhtäläinen (ἴσος) osuus, kun taas varakkuudessa (εὐπορία) elävät pyrkivät röyhkeyteen (ὑβρίζειν) ja tavoittelevat liikaosuutta (πλεονεκτεῖν), jos valtiomuoto (πολιτεία) antaa heille ylemmyyden (ὑπεροχή).",
      "en": "that is why constitutions of the latter kind are safer than the others; for the greater number is the stronger, and people are more content when they have an equal share (ἴσος), whereas those who live in prosperity (εὐπορία), if the constitution (πολιτεία) gives them superiority (ὑπεροχή), seek to commit outrage (ὑβρίζειν) and to take more than their share (πλεονεκτεῖν)."
     },
     {
@@ -8044,8 +8044,8 @@
      "id": "1307a30",
      "viite": "Pol. 1307a30",
      "alku": "συνέβη δὲ τὸ εἰρημένον ἐν Θουρίοις. διὰ μὲν γὰρ τὸ ἀπὸ πλείονος τιμήματος εἶναι τὰς ἀρχὰς εἰς ἔλαττον μετέβη καὶ εἰς ἀρχεῖα πλείω, διὰ δὲ τὸ τὴν χώραν ὅλην τοὺς γνωρίμους συγκτήσασθαι παρὰ τὸν νόμον (ἡ γὰρ πολιτεία ὀλιγαρχικωτέρα ἦν, ὥστε ἐδύναντο πλεονεκτεῖν) ὁ δὲ δῆμος γυμνασθεὶς ἐν τῷ πολέμῳ τῶν φρουρῶν ἐγένετο κρείττων, ἕως ἀφεῖσαν τῆς χώρας ὅσοι πλείω ἦσαν ἔχοντες.",
-     "fi": "edellä mainittu tapahtui Thurioissa. Koska virat (ἀρχή) perustuivat siellä liian suureen varallisuusarvioon (τίμημα), siirryttiin pienempään arvioon ja useampiin viranomaisiin (ἀρχεῖον). Ja koska ylhäiset (γνώριμος) olivat lain vastaisesti hankkineet haltuunsa koko maan (valtiomuoto (πολιτεία) oli näet varsin harvainvaltainen, niin että he pystyivät tavoittelemaan liikaosuutta (πλεονεκτεῖν)), kansa puolestaan, joka oli harjaantunut sodassa, tuli vartijoita vahvemmaksi, kunnes ne, joilla oli maata liikaa, luopuivat siitä.",
-     "en": "What has been stated happened in Thurii. For because the offices (ἀρχή) were held on the basis of too high a property assessment (τίμημα), there was a shift to a lower one and to a larger number of official posts (ἀρχεῖον); but because the notables (γνώριμος) had acquired the whole of the land (χώρα) contrary to the law (for the constitution was rather oligarchic, so that they were able to take more than their share (πλεονεκτεῖν)), the people, having been trained in the war, became stronger than the guards, until those who had more of the land than was right gave it up."
+     "fi": "edellä mainittu tapahtui Thurioissa. Koska virat (ἀρχή) perustuivat siellä liian suureen varallisuusarvioon (τίμημα), siirryttiin pienempään arvioon ja useampiin virkakuntiin (ἀρχεῖον). Ja koska ylhäiset (γνώριμος) olivat lain vastaisesti hankkineet haltuunsa koko maan (valtiomuoto (πολιτεία) oli näet varsin harvainvaltainen, niin että he pystyivät ottamaan liikaosuuden (πλεονεκτεῖν)), kansa puolestaan, joka oli harjaantunut sodassa, tuli vartijoita vahvemmaksi, kunnes ne, joilla oli maata liikaa, luopuivat siitä.",
+     "en": "What has been stated happened in Thurii. For because the offices (ἀρχή) were held on the basis of too high a property assessment (τίμημα), there was a shift to a lower one and to a larger number of official boards (ἀρχεῖον); but because the notables (γνώριμος) had acquired the whole of the land (χώρα) contrary to the law (for the constitution was rather oligarchic, so that they were able to take more than their share (πλεονεκτεῖν)), the people, having been trained in the war, became stronger than the guards, until those who had more of the land than was right gave it up."
     },
     {
      "id": "1307a35",
@@ -8062,12 +8062,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 2,
+     "versio": 3,
      "tila": "tarkistettu"
     }
    },
@@ -8132,8 +8132,8 @@
      "id": "1307b40",
      "viite": "Pol. 1307b40",
      "alku": "παραλογίζεται γὰρ ἡ διάνοια ὑπʼ αὐτῶν, ὥσπερ ὁ σοφιστικὸς λόγος εἰ ἕκαστον μικρόν, καὶ πάντα· τοῦτο δʼ ἔστι μὲν ὥς, ἔστι δʼ ὡς οὔ· τὸ γὰρ ὅλον καὶ τὰ πάντα οὐ μικρόν, ἀλλὰ σύγκειται ἐκ μικρῶν. ¶ μίαν μὲν οὖν φυλακὴν ταύτην πρὸς τὴν ἀρχὴν δεῖ ποιεῖσθαι·",
-     "fi": "pienet kulut näet johtavat ajattelun (διάνοια) virhepäätelmään (παραλογίζεσθαι), niin kuin sofistisessa päätelmässä (σοφιστικὸς λόγος): jos kukin on pieni, niin ovat kaikkikin. Tämä pitää tavallaan paikkansa, tavallaan taas ei, sillä kokonaisuus ja kaikki yhdessä eivät ole mitään pientä, vaan ne koostuvat pienistä.\n\nTämä on siis yksi varokeino (φυλακή), joka on suunnattava alkuun (ἀρχή);",
-     "en": "for the mind (διάνοια) is misled by such things, like the sophistical (σοφιστικός) argument that if each is small, all are small too. This is so in one way, but in another way it is not; for the whole and all the things together are not small, but are composed of small things.\n\nThis, then, is one safeguard (φυλακή) that must be kept, with a view to the beginning (ἀρχή);"
+     "fi": "tällaiset asiat näet johtavat ajattelun (διάνοια) virhepäätelmään (παραλογίζεσθαι), niin kuin sofistisessa päätelmässä (σοφιστικὸς λόγος): jos kukin on pieni, niin ovat kaikkikin. Tämä pitää tavallaan paikkansa, tavallaan taas ei, sillä kokonaisuus ja kaikki yhdessä eivät ole mitään pientä, vaan ne koostuvat pienistä.\n\nTämä on siis yksi varokeino (φυλακή), joka on suunnattava alkuun (ἀρχή);",
+     "en": "for thought (διάνοια) is misled by such things, like the sophistical (σοφιστικός) argument that if each is small, all are small too. This is so in one way, but in another way it is not; for the whole and all the things together are not small, but are composed of small things.\n\nThis, then, is one safeguard (φυλακή) that must be kept, with a view to the beginning (ἀρχή);"
     }
    ]
   },
@@ -8215,7 +8215,7 @@
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     }
    },
@@ -8246,7 +8246,7 @@
      "viite": "Pol. 1308b25–1308b30",
      "alku": "καὶ τὸ εὐημεροῦν δὲ τῆς πόλεως ἀνὰ μέρος φυλάττεσθαι διὰ τὰς αὐτὰς αἰτίας· τούτου δʼ ἄκος τὸ αἰεὶ τοῖς ἀντικειμένοις μορίοις ἐγχειρίζειν τὰς πράξεις καὶ τὰς ἀρχάς (λέγω δʼ ἀντικεῖσθαι τοὺς ἐπιεικεῖς τῷ πλήθει, καὶ τοὺς ἀπόρους τοῖς εὐπόροις), καὶ τὸ πειρᾶσθαι ἢ συμμιγνύναι τὸ τῶν ἀπόρων πλῆθος καὶ τὸ τῶν εὐπόρων ἢ τὸ μέσον αὔξειν (τοῦτο γὰρ διαλύει τὰς διὰ τὴν ἀνισότητα στάσεις).",
      "fi": "Samoista syistä on varottava (φυλάττειν) myös kaupunkivaltion kulloinkin kukoistavaa osaa. Lääke tähän on, että toimet ja virat (ἀρχή) uskotaan aina vastakkaisille osille (tarkoitan, että kunnolliset (ἐπιεικής) ovat joukon (πλῆθος) vastakohta ja varattomat varakkaiden) ja että yritetään joko sekoittaa keskenään varattomien joukko ja varakkaiden joukko tai kasvattaa keskivaraisten osaa (τὸ μέσον) (tämä näet tekee lopun epäyhtäläisyydestä syntyvistä puolueriidoista (στάσις)).",
-     "en": "One must also guard, for the same reasons, against whichever part of the city is prospering in its turn; and a cure for this is always to put the conduct of affairs and the offices (ἀρχή) into the hands of the opposite parts (by opposite I mean the decent (ἐπιεικής) as against the multitude (πλῆθος), and the poor (ἄπορος) as against the well-off (εὔπορος)), and to try either to mix together the multitude of the poor and that of the well-off or to increase the middle element (τὸ μέσον) (for this puts an end to the factions that arise because of inequality)."
+     "en": "One must also guard, for the same reasons, against whichever part of the city is prospering in its turn; and a remedy for this is always to put the conduct of affairs and the offices (ἀρχή) into the hands of the opposite parts (by opposite I mean the decent (ἐπιεικής) as against the multitude (πλῆθος), and the poor (ἄπορος) as against the well-off (εὔπορος)), and to try either to mix together the multitude of the poor and that of the well-off or to increase the middle element (τὸ μέσον) (for this puts an end to the factions that arise because of inequality)."
     },
     {
      "id": "1308b35",
@@ -8337,12 +8337,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 2,
+     "versio": 3,
      "tila": "tarkistettu"
     }
    },
@@ -8365,8 +8365,8 @@
      "id": "1309b15",
      "viite": "Pol. 1309b15",
      "alku": "ἁπλῶς δέ, ὅσα ἐν τοῖς νόμοις ὡς συμφέροντα λέγομεν ταῖς πολιτείαις, ἅπαντα ταῦτα σῴζει τὰς πολιτείας, καὶ τὸ πολλάκις εἰρημένον μέγιστον στοιχεῖον, τὸ τηρεῖν ὅπως κρεῖττον ἔσται τὸ βουλόμενον τὴν πολιτείαν πλῆθος τοῦ μὴ βουλομένου.",
-     "fi": "Yleisesti ottaen (ἁπλῶς) kaikki se laeissa (νόμος), minkä sanomme olevan valtiomuodoille (πολιτεία) hyödyllistä, säilyttää (σῴζειν) valtiomuodot, ja samoin tekee tärkein, usein mainittu perustekijä (στοιχεῖον): on pidettävä silmällä, että valtiomuotoa tahtova joukko (πλῆθος) on vahvempi kuin se, joka ei sitä tahdo.",
-     "en": "In general (ἁπλῶς), whatever things in the laws (νόμος) we say are advantageous to constitutions (πολιτεία), all these preserve (σῴζειν) constitutions, and so does the greatest element (στοιχεῖον), which has often been stated: to watch that the multitude (πλῆθος) that wants the constitution shall be stronger than the one that does not want it."
+     "fi": "Yleisesti sanottuna (ἁπλῶς) kaikki se laeissa (νόμος), minkä sanomme olevan valtiomuodoille (πολιτεία) hyödyllistä, säilyttää (σῴζειν) valtiomuodot, ja samoin tekee tärkein, usein mainittu perustekijä (στοιχεῖον): on pidettävä silmällä, että valtiomuotoa tahtova joukko (πλῆθος) on vahvempi kuin se, joka ei sitä tahdo.",
+     "en": "Speaking generally (ἁπλῶς), whatever things in the laws (νόμος) we say are advantageous to constitutions (πολιτεία), all these preserve (σῴζειν) constitutions, and so does the greatest element (στοιχεῖον), which has often been stated: to watch that the multitude (πλῆθος) that wants the constitution shall be stronger than the one that does not want it."
     },
     {
      "id": "1309b20",
@@ -8478,7 +8478,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
@@ -8520,14 +8520,14 @@
      "id": "1310b25",
      "viite": "Pol. 1310b25",
      "alku": "πᾶσι γὰρ ὑπῆρχε τοῖς τρόποις τούτοις τὸ κατεργάζεσθαι ῥᾳδίως, εἰ μόνον βουληθεῖεν, διὰ τὸ δύναμιν προϋπάρχειν τοῖς μὲν βασιλικῆς ἀρχῆς τοῖς δὲ τὴν τῆς τιμῆς·",
-     "fi": "Kaikilla näillä tavoilla asia oli näet helppo saada aikaan, jos vain tahtoi, koska valta (δύναμις) oli jo ennestään olemassa, toisilla kuninkaan hallitusvallan (ἀρχή), toisilla viran (τιμή) tuoma.",
+     "fi": "Kaikilla näillä tavoilla asia oli näet helppo saada aikaan, jos vain tahtoi, koska valta (δύναμις) oli jo ennestään olemassa, toisilla kuninkaan hallitusvallan (ἀρχή), toisilla kunniaviran (τιμή) tuoma.",
      "en": "For in all these ways it was open to them to accomplish the thing easily, if only they wished it, because they already had power (δύναμις) beforehand, some that of kingly (βασιλικός) rule, others that of their office (τιμή);"
     },
     {
      "id": "1310b30",
      "viite": "Pol. 1310b30",
      "alku": "οἷον Φείδων μὲν περὶ Ἄργος καὶ ἕτεροι τύραννοι κατέστησαν βασιλείας ὑπαρχούσης, οἱ δὲ περὶ τὴν Ἰωνίαν καὶ Φάλαρις ἐκ τῶν τιμῶν, Παναίτιος δʼ ἐν Λεοντίνοις καὶ Κύψελος ἐν Κορίνθῳ καὶ Πεισίστρατος Ἀθήνησι καὶ Διονύσιος ἐν Συρακούσαις καὶ ἕτεροι τὸν αὐτὸν τρόπον ἐκ δημαγωγίας.",
-     "fi": "Esimerkiksi Feidon Argoksessa ja eräät muut tyrannit nousivat valtaan kuninkuuden (βασιλεία) ollessa jo olemassa, Joonian tyrannit ja Falaris taas viroista (τιμή), ja Panaitios Leontinoissa, Kypselos Korintissa, Peisistratos Ateenassa, Dionysios Syrakusassa ja eräät muut samalla tavoin kansanjohtajan asemasta (δημαγωγία).",
+     "fi": "Esimerkiksi Feidon Argoksessa ja eräät muut tyrannit nousivat valtaan kuninkuuden (βασιλεία) ollessa jo olemassa, Joonian tyrannit ja Falaris taas kunniaviroista (τιμή), ja Panaitios Leontinoissa, Kypselos Korintissa, Peisistratos Ateenassa, Dionysios Syrakusassa ja eräät muut samalla tavoin kansanjohtajan asemasta (δημαγωγία).",
      "en": "for instance, Pheidon at Argos and other tyrants (τύραννος) established themselves when a kingship (βασιλεία) already existed, while those in Ionia and Phalaris did so from offices (τιμή), and Panaetius in Leontini and Cypselus in Corinth and Pisistratus at Athens and Dionysius in Syracuse and others in the same way from acting as demagogues (δημαγωγία)."
     },
     {
@@ -8545,7 +8545,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
@@ -8566,7 +8566,7 @@
      "id": "1311a5",
      "viite": "Pol. 1311a5",
      "alku": "ἔστι δὲ σκοπὸς τυραννικὸς μὲν τὸ ἡδύ, βασιλικὸς δὲ τὸ καλόν. διὸ καὶ τῶν πλεονεκτημάτων τὰ μὲν χρήματα τυραννικὰ, τὰ δʼ εἰς τιμὴν βασιλικὰ μᾶλλον·",
-     "fi": "Tyrannin tavoitteena (σκοπός) on se, mikä on miellyttävää (τὸ ἡδύ), kuninkaan se, mikä on jaloa (τὸ καλόν). Siksi etuosuuksistakin (πλεονέκτημα) varat (χρήματα) ovat tyrannille ominaisia, kunniaan (τιμή) liittyvät taas pikemminkin kuninkaalle.",
+     "fi": "Tyrannin maalina (σκοπός) on se, mikä on miellyttävää (τὸ ἡδύ), kuninkaan se, mikä on jaloa (τὸ καλόν). Siksi etuosuuksistakin (πλεονέκτημα) varat (χρήματα) ovat tyrannille ominaisia, kunniaan (τιμή) liittyvät taas pikemminkin kuninkaalle.",
      "en": "The target (σκοπός) of a tyrant is the pleasant (τὸ ἡδύ), that of a king the noble (τὸ καλόν). That is why, among the things in which they take the larger share (πλεονέκτημα), wealth (χρήματα) is a tyrant’s, while what bears on honour (τιμή) is rather a king’s;"
     },
     {
@@ -8765,7 +8765,7 @@
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     }
    },
@@ -8796,21 +8796,21 @@
      "viite": "Pol. 1312b25",
      "alku": "σημεῖον δέ· τῶν μὲν γὰρ κτησαμένων οἱ πλεῖστοι καὶ διεφύλαξαν τὰς ἀρχάς, οἱ δὲ παραλαβόντες εὐθὺς ὡς εἰπεῖν ἀπολλύασι πάντες. ἀπολαυστικῶς γὰρ ζῶντες εὐκαταφρόνητοί τε γίνονται καὶ πολλοὺς καιροὺς παραδιδόασι τοῖς ἐπιτιθεμένοις.",
      "fi": "Merkkinä (σημεῖον) tästä on se, että useimmat niistä, jotka ovat itse hankkineet hallitusvallan (ἀρχή), ovat myös säilyttäneet sen, kun taas sen perineet menettävät sen heti, niin sanoakseni kaikki. Koska he elävät nautinnoille (ἀπολαυστικός), heistä tulee helposti halveksittavia (εὐκαταφρόνητος), ja he tarjoavat hyökkääjille monia tilaisuuksia (καιρός).",
-     "en": "An indication of this is that most of those who acquired their rule (ἀρχή) also kept it to the end, while those who inherited it lose it straight away, one may say, all of them. For by living a life of enjoyment (ἀπολαυστικῶς) they become easy to despise (εὐκαταφρόνητος) and offer many opportunities to their attackers."
+     "en": "A sign of this is that most of those who acquired their rule (ἀρχή) also kept it to the end, while those who inherited it lose it straight away, one may say, all of them. For by living a life of enjoyment (ἀπολαυστικῶς) they become easy to despise (εὐκαταφρόνητος) and offer many opportunities to their attackers."
     },
     {
      "id": "1312b30",
      "viite": "Pol. 1312b30",
      "alku": "μόριον δέ τι τοῦ μίσους καὶ τὴν ὀργὴν δεῖ τιθέναι· τρόπον γάρ τινα τῶν αὐτῶν αἰτία γίνεται πράξεων. πολλάκις δὲ καὶ πρακτικώτερον τοῦ μίσους· συντονώτερον γὰρ ἐπιτίθενται διὰ τὸ μὴ χρῆσθαι λογισμῷ τὸ πάθος (μάλιστα δὲ συμβαίνει τοῖς θυμοῖς ἀκολουθεῖν διὰ τὴν ὕβριν, διʼ ἣν αἰτίαν ἥ τε τῶν Πεισιστρατιδῶν κατελύθη τυραννὶς καὶ πολλαὶ τῶν ἄλλων), ἀλλὰ μᾶλλον τὸ μῖσος·",
      "fi": "Myös viha (ὀργή) on katsottava eräänlaiseksi vihaamisen (μῖσος) osaksi, sillä siitä tulee tavallaan samojen tekojen syy. Usein se on vihaamistakin tehokkaampi yllyke tekoihin (πρακτικός): vihastuneet hyökkäävät kiivaammin, koska tunne (πάθος) ei käytä punnintaa (λογισμός) (kiivauden (θυμός) valtaan joudutaan ennen kaikkea röyhkeyden vuoksi, ja tästä syystä kukistui sekä Peisistratidien tyrannia että monet muista). Vihaaminen taas käyttää sitä enemmän,",
-     "en": "Anger (ὀργή) too must be counted as a part of hatred (μῖσος); for in a way it becomes the cause of the same actions. Often it is even more apt to lead to action than hatred; for people attack with greater intensity because the passion (πάθος) does not use reasoning (λογισμός) (and it happens most of all because of outrage (ὕβρις) that people follow their fits of anger (θυμός), which is the reason why the tyranny of the Pisistratids was overthrown, and many of the others too), but hatred uses reasoning more;"
+     "en": "Anger (ὀργή) too must be counted as a part of hatred (μῖσος); for in a way it becomes the cause of the same actions. Often it is even more apt to lead to action than hatred; for people attack with greater intensity because the passion (πάθος) does not use calculation (λογισμός) (and it happens most of all because of outrage (ὕβρις) that people follow their fits of anger (θυμός), which is the reason why the tyranny of the Pisistratids was overthrown, and many of the others too), but hatred uses calculation more;"
     },
     {
      "id": "1312b35",
      "viite": "Pol. 1312b35",
      "alku": "ἡ μὲν γὰρ ὀργὴ μετὰ λύπης πάρεστιν, ὥστε οὐ ῥᾴδιον λογίζεσθαι, ἡ δʼ ἔχθρα ἄνευ λύπης. ¶ ὡς δὲ ἐν κεφαλαίοις εἰπεῖν, ὅσας αἰτίας εἰρήκαμεν τῆς τε ὀλιγαρχίας τῆς ἀκράτου καὶ τελευταίας καὶ τῆς δημοκρατίας τῆς ἐσχάτης, τοσαύτας καὶ τῆς τυραννίδος θετέον·",
      "fi": "sillä vihaan (ὀργή) liittyy tuskaa (λύπη), niin ettei ole helppo punnita (λογίζεσθαι), mutta vihamielisyys (ἔχθρα) on tuskatonta.\n\nPääkohdittain sanottuna: kaikki ne syyt, jotka olemme maininneet sekoittamattoman (ἄκρατος) ja viimeisen harvainvallan ja äärimmäisen (ἔσχατος) kansanvallan kohdalla, on oletettava myös tyrannialle,",
-     "en": "for anger (ὀργή) is accompanied by pain (λύπη), so that it is not easy to reason, whereas enmity (ἔχθρα) is without pain.\n\nTo speak in summary, all the causes that we have mentioned in the case of unmixed (ἄκρατος) and last (τελευταῖος) oligarchy and of extreme (ἔσχατος) democracy must be posited in the case of tyranny too;"
+     "en": "for anger (ὀργή) is accompanied by pain (λύπη), so that it is not easy to calculate, whereas enmity (ἔχθρα) is without pain.\n\nTo speak in summary, all the causes that we have mentioned in the case of unmixed (ἄκρατος) and last (τελευταῖος) oligarchy and of extreme (ἔσχατος) democracy must be posited in the case of tyranny too;"
     },
     {
      "id": "1312b40",
@@ -8832,7 +8832,7 @@
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     }
    },
@@ -8898,7 +8898,7 @@
      "viite": "Pol. 1313a40–1313b5",
      "alku": "τούτων δὲ τὰ πολλά φασι καταστῆσαι Περίανδρον τὸν Κορίνθιον· πολλὰ δὲ καὶ παρὰ τῆς Περσῶν ἀρχῆς ἔστι τοιαῦτα λαβεῖν. ἔστι δὲ τά τε πάλαι λεχθέντα πρὸς σωτηρίαν, ὡς οἷόν τε, τῆς τυραννίδος, τὸ τοὺς ὑπερέχοντας κολούειν καὶ τοὺς φρονηματίας ἀναιρεῖν, καὶ μήτε συσσίτια ἐᾶν μήτε ἑταιρίαν μήτε παιδείαν μήτε ἄλλο μηθὲν τοιοῦτον, ἀλλὰ πάντα φυλάττειν ὅθεν εἴωθε γίγνεσθαι δύο, φρόνημά τε καὶ πίστις, καὶ μήτε σχολὰς μήτε ἄλλους συλλόγους ἐπιτρέπειν γίγνεσθαι σχολαστικούς, καὶ πάντα ποιεῖν ἐξ ὧν ὅτι μάλιστα ἀγνῶτες ἀλλήλοις ἔσονται πάντες (ἡ γὰρ γνῶσις πίστιν ποιεῖ μᾶλλον πρὸς ἀλλήλους)·",
      "fi": "Useimmat näistä keinoista sanotaan korinttilaisen Periandroksen ottaneen käyttöön, ja monia tällaisia voi omaksua myös persialaisten hallitusvallasta. Niihin kuuluvat ne, jotka jo aiemmin mainittiin tyrannian säilymiseksi, sikäli kuin se on mahdollista: muita ylempänä olevat on typistettävä ja ylpeämieliset raivattava pois; yhteisaterioita (συσσίτια), toveriseuroja (ἑταιρία), kasvatusta (παιδεία) tai mitään muutakaan tällaista ei pidä sallia, vaan on varottava kaikkea, mistä tavallisesti syntyy kaksi asiaa, ylpeä mieli (φρόνημα) ja luottamus (πίστις); joutilaisuuden (σχολή) seuroja tai muita joutilaiden kokoontumisia ei pidä antaa syntyä, ja on tehtävä kaikkea, millä kaikki saadaan pysymään toisilleen mahdollisimman tuntemattomina (tunteminen näet lisää keskinäistä luottamusta);",
-     "en": "Most of these devices, they say, were established by Periander of Corinth; and many such can also be taken from the rule of the Persians. They are the things mentioned some time ago for the preservation, as far as possible, of tyranny: lopping off those who stand out above the rest and doing away with men of proud spirit; and not allowing common meals (συσσίτια) or a club (ἑταιρία) or education (παιδεία) or anything else of this kind, but guarding against everything from which two things usually arise, proud spirit (φρόνημα) and trust (πίστις); and not permitting gatherings for leisure (σχολή) or other meetings of people at leisure to take place, and doing everything as a result of which all will be as unknown to one another as possible (for acquaintance creates more trust towards one another);"
+     "en": "Most of these devices, they say, were established by Periander of Corinth; and many such can also be taken from the rule of the Persians. They are the things mentioned some time ago for the preservation, as far as possible, of tyranny: lopping off those who stand out above the rest and doing away with men of proud spirit; and not allowing common meals (συσσίτια) or a political club (ἑταιρία) or education (παιδεία) or anything else of this kind, but guarding against everything from which two things usually arise, proud spirit (φρόνημα) and trust (πίστις); and not permitting gatherings for leisure (σχολή) or other meetings of people at leisure to take place, and doing everything as a result of which all will be as unknown to one another as possible (for acquaintance creates more trust towards one another);"
     }
    ]
   },
@@ -9116,12 +9116,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 2,
+     "versio": 3,
      "tila": "tarkistettu"
     }
    },
@@ -9138,7 +9138,7 @@
      "viite": "Pol. 1315a10",
      "alku": "κοινὴ δὲ φυλακὴ πάσης μοναρχίας τὸ μηθένα ποιεῖν ἕνα μέγαν, ἀλλʼ εἴπερ, πλείους (τηρήσουσι γὰρ ἀλλήλους), ἐὰν δʼ ἄρα τινὰ δέῃ ποιῆσαι μέγαν, μή τοι τό γε ἦθος θρασύν (ἐπιθετικώτατον γὰρ τὸ τοιοῦτον ἦθος περὶ πάσας τὰς πράξεις), κἂν τῆς δυνάμεώς τινα δοκῇ παραλύειν, ἐκ προσαγωγῆς τοῦτο δρᾶν καὶ μὴ πᾶσαν ἀθρόαν ἀφαιρεῖσθαι τὴν ἐξουσίαν.",
      "fi": "Kaikille yksinvalloille (μοναρχία) yhteinen varokeino (φυλακή) on se, ettei kenestäkään yksinään tehdä suurta vaan, jos kenestäkään, useammista (he näet pitävät toisiaan silmällä); ja jos jostakusta kuitenkin on tehtävä suuri, ei ainakaan luonteeltaan (ἦθος) uhkarohkeasta (θρασύς) (tällainen luonne näet hyökkää kaikessa toiminnassa kaikkein herkimmin). Jos taas päätetään syrjäyttää joku vallasta (δύναμις), se on tehtävä asteittain eikä kaikkea valtaa (ἐξουσία) pidä riistää yhdellä kertaa.",
-     "en": "A safeguard (φυλακή) common to every monarchy (μοναρχία) is to make no one person great, but, if anyone, several (for they will keep watch on one another); and if after all someone has to be made great, at any rate not one who is rash (θρασύς) in character (ἦθος) (for such a character is the most apt to attack in all actions); and if it is decided to remove someone from his power (δύναμις), to do this by gradual steps and not to take away the whole of his authority (ἐξουσία) at once."
+     "en": "A safeguard (φυλακή) common to every monarchy (μοναρχία) is to make no one person great, but, if anyone, several (for they will keep watch on one another); and if after all someone has to be made great, at any rate not one who is rash (θρασύς) in character (ἦθος) (for such a character is the most apt to attack in all actions); and if it is decided to remove someone from his power (δύναμις), to do this gradually and not to take away the whole of his authority (ἐξουσία) at once."
     },
     {
      "id": "1315a15",
@@ -9172,7 +9172,7 @@
      "id": "1315a40",
      "viite": "Pol. 1315a40–1315b1",
      "alku": "ἱκανὸν γὰρ θάτερον μέρος πρὸς τῇ δυνάμει προστιθέμενον ὥστε κρείττους εἶναι τῶν ἐπιτιθεμένων. περίεργον δὲ τὸ λέγειν καθʼ ἕκαστον τῶν τοιούτων· ὁ γὰρ σκοπὸς φανερός, ὅτι δεῖ μὴ τυραννικὸν ἀλλʼ οἰκονόμον καὶ βασιλικὸν εἶναι φαίνεσθαι τοῖς ἀρχομένοις καὶ μὴ σφετεριστὴν ἀλλʼ ἐπίτροπον, καὶ τὰς μετριότητας τοῦ βίου διώκειν, μὴ τὰς ὑπερβολάς, ἔτι δὲ τοὺς μὲν γνωρίμους καθομιλεῖν, τοὺς δὲ πολλοὺς δημαγωγεῖν.",
-     "fi": "toinen osa näet riittää, kun se liitetään valtaan (δύναμις), tekemään heistä hyökkääjiä vahvempia. On turhaa puhua tällaisista asioista yksitellen, sillä tavoite (σκοπός) on ilmeinen: hallittaville on näytettävä taloudenhoitajalta (οἰκονόμος) ja kuninkaalta eikä tyrannilta, tilanhoitajalta (ἐπίτροπος) eikä anastajalta, elämässä on tavoiteltava kohtuullisuutta eikä liiallisuuksia, ja lisäksi ylhäiset (γνώριμος) on voitettava puolelleen seurustelemalla ja monia on mielisteltävä (δημαγωγεῖν).",
+     "fi": "toinen osa näet riittää, kun se liitetään valtaan (δύναμις), tekemään heistä hyökkääjiä vahvempia. On turhaa puhua tällaisista asioista yksitellen, sillä maali (σκοπός) on ilmeinen: hallittaville on näytettävä taloudenhoitajalta (οἰκονόμος) ja kuninkaalta eikä tyrannilta, tilanhoitajalta (ἐπίτροπος) eikä anastajalta, elämässä on tavoiteltava kohtuullisuutta eikä liiallisuuksia, ja lisäksi ylhäiset (γνώριμος) on voitettava puolelleen seurustelemalla ja monia on mielisteltävä (δημαγωγεῖν).",
      "en": "for the one part, when added to his power (δύναμις), is enough to make them stronger than their attackers (ἐπιτίθεσθαι). But it is superfluous to speak of each such matter one by one; for the target is evident: he must appear to the ruled to be not tyrannical but a household manager (οἰκονόμος) and kingly (βασιλικός), and not one who appropriates what is theirs but a steward (ἐπίτροπος), and he must pursue the moderate things in life, not the excesses, and, further, win over the notables by his company, and court the many (δημαγωγεῖν)."
     }
    ]
