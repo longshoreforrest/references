@@ -1,8 +1,8 @@
-# References: original sources / alkulähteet
+# Ajatusteni lähteet / Sources of My Thinking
 
-Ancient and classical texts in the original language with parallel translations into Finnish and English. Read them at **https://longshoreforrest.github.io/references/**.
+The sources in their original form, with parallel translations into other languages. Read them at **https://longshoreforrest.github.io/references/**.
 
-Antiikin ja klassisia tekstejä alkukielellä sekä niiden suomen- ja englanninkieliset käännökset. Luettava versio: **https://longshoreforrest.github.io/references/**.
+Lähteet alkuperäisessä muodossaan ja käännettyinä eri kielille. Luettava versio: **https://longshoreforrest.github.io/references/**.
 
 - Every passage has a permanent anchor, e.g. `…/ksenofon/oikonomikos/#12.5`; add `?lang=fi` or `?lang=en`.
 - Each work also has `kohdat.json` (machine-readable) and PDFs per language.
