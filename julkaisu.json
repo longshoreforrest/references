@@ -87,10 +87,10 @@
    "pdf_sha256": "70831f055e95eadf316736e8bf6352c1022c7144d617e6d856b811c50455d963"
   },
   "aristoteles/politiikka": {
-   "kohtia": 1272,
+   "kohtia": 1399,
    "kohtia_teoksessa": 1399,
-   "sisältö_sha256": "9153073475f9753a25901eb55f39691f04ba1b783cb9cb464ac6eb07ba4b8d15",
-   "pdf_sha256": "9153073475f9753a25901eb55f39691f04ba1b783cb9cb464ac6eb07ba4b8d15"
+   "sisältö_sha256": "a66ffb8e039810efb857006a7043b43920a3924a125800601b42cc83e58824ba",
+   "pdf_sha256": "a66ffb8e039810efb857006a7043b43920a3924a125800601b42cc83e58824ba"
   },
   "aristoteles/metafysiikka": {
    "kohtia": 16,
