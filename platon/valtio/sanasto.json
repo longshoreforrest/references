@@ -1,0 +1,2677 @@
+{
+ "teos": "platon/valtio",
+ "nimi": {
+  "alku": "Πολιτεία",
+  "la": "Res publica",
+  "fi": "Valtio",
+  "en": "Republic",
+  "lyhenne": "Pl. Resp.",
+  "lyhenne_fi": "Valtio"
+ },
+ "alkukieli": "grc",
+ "lisenssi": "CC BY-SA 4.0",
+ "sanasto": [
+  {
+   "ryhmä": {
+    "fi": "Oikeudenmukaisuus ja hyveet",
+    "en": "Justice and the virtues"
+   },
+   "termit": [
+    {
+     "alku": "δικαιοσύνη",
+     "fi": "oikeudenmukaisuus",
+     "en": "justice",
+     "kohdat": [
+      "433a",
+      "433c",
+      "434c",
+      "443b",
+      "444a"
+     ],
+     "selite": {
+      "fi": "Teoksen pääkäsite. Sama vastine kaupungista ja sielusta: kukin osa hoitaa omaa tehtäväänsä.",
+      "en": "The central concept of the work. The same word is used of the city and of the soul: each part does its own work."
+     }
+    },
+    {
+     "alku": "τὸ δίκαιον",
+     "fi": "oikeudenmukainen",
+     "en": "the just",
+     "kohdat": [
+      "332c",
+      "338c",
+      "340c",
+      "347e",
+      "368e"
+     ]
+    },
+    {
+     "alku": "ἀδικία",
+     "fi": "epäoikeudenmukaisuus",
+     "en": "injustice",
+     "kohdat": [
+      "343c",
+      "358a",
+      "366a",
+      "444b"
+     ]
+    },
+    {
+     "alku": "ἀδικεῖν",
+     "fi": "tehdä vääryyttä",
+     "en": "to act unjustly",
+     "kohdat": [
+      "330d",
+      "358e",
+      "360c",
+      "392b",
+      "440c"
+     ],
+     "selite": {
+      "fi": "Verbin passiivi ἀδικεῖσθαι on ”kärsiä vääryyttä” (358e).",
+      "en": "The passive ἀδικεῖσθαι is “to be wronged” (358e)."
+     }
+    },
+    {
+     "alku": "ἀρετή",
+     "fi": "hyve",
+     "en": "virtue",
+     "kohdat": [
+      "335b",
+      "353b",
+      "353c",
+      "353d",
+      "353e"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "hyvyys",
+       "en": "virtue",
+       "kohdat": [
+        "618c"
+       ]
+      }
+     ]
+    },
+    {
+     "alku": "κακία",
+     "fi": "pahe",
+     "en": "vice",
+     "kohdat": [
+      "348c",
+      "353c",
+      "444e",
+      "445c",
+      "580b"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "pelkuruus",
+       "en": "cowardice",
+       "kohdat": [
+        "556d"
+       ]
+      }
+     ]
+    },
+    {
+     "alku": "σοφία",
+     "fi": "viisaus",
+     "en": "wisdom",
+     "kohdat": [
+      "338b",
+      "398a",
+      "428b",
+      "429a",
+      "493a"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "älykäs",
+       "en": "clever",
+       "kohdat": [
+        "519a"
+       ]
+      }
+     ],
+     "selite": {
+      "fi": "Pidetään erillään sanasta φρόνησις, ”ymmärrys”.",
+      "en": "Kept distinct from φρόνησις, “understanding”."
+     }
+    },
+    {
+     "alku": "ἀνδρεία",
+     "fi": "rohkeus",
+     "en": "courage",
+     "kohdat": [
+      "429a",
+      "429c",
+      "430b",
+      "430c",
+      "442b"
+     ]
+    },
+    {
+     "alku": "σωφροσύνη",
+     "fi": "kohtuullisuus",
+     "en": "self-control",
+     "kohdat": [
+      "430d",
+      "430e",
+      "431e",
+      "432a",
+      "442d"
+     ],
+     "selite": {
+      "fi": "Yksimielisyyttä siitä, kumman tulee hallita, sekä kaupungissa että sielussa (432a).",
+      "en": "Agreement about which is to rule, in the city and in the soul alike (432a)."
+     }
+    },
+    {
+     "alku": "φρόνησις",
+     "fi": "ymmärrys",
+     "en": "understanding",
+     "kohdat": [
+      "433b",
+      "505c",
+      "582a",
+      "582d",
+      "621c"
+     ],
+     "selite": {
+      "fi": "Pidetään erillään sanasta σοφία, ”viisaus”.",
+      "en": "Kept distinct from σοφία, “wisdom”."
+     }
+    },
+    {
+     "alku": "τὰ αὑτοῦ πράττειν",
+     "fi": "hoitaa omaa tehtäväänsä",
+     "en": "to do one’s own work",
+     "kohdat": [
+      "433a",
+      "433d",
+      "434c",
+      "442b",
+      "443b"
+     ],
+     "selite": {
+      "fi": "Oikeudenmukaisuuden määritelmä. Sama vastine muodolle τὸ αὑτοῦ πράττειν.",
+      "en": "The definition of justice. The same rendering serves for τὸ αὑτοῦ πράττειν."
+     }
+    },
+    {
+     "alku": "πολυπραγμοσύνη",
+     "fi": "sekaantuminen toisten tehtäviin",
+     "en": "meddling",
+     "kohdat": [
+      "434b",
+      "444b"
+     ]
+    },
+    {
+     "alku": "οἰκειοπραγία",
+     "fi": "omassa työssä pysyminen",
+     "en": "doing what is properly one’s own",
+     "kohdat": [
+      "434c"
+     ]
+    },
+    {
+     "alku": "πλεονεξία",
+     "fi": "halu saada enemmän",
+     "en": "the desire to have more",
+     "kohdat": [
+      "359c"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "päästä toisen edelle (πλεονεκτεῖν)",
+       "en": "get the better of",
+       "kohdat": [
+        "344a",
+        "349b",
+        "362b",
+        "365d"
+       ]
+      }
+     ]
+    },
+    {
+     "alku": "τὸ συμφέρον",
+     "fi": "etu",
+     "en": "advantage",
+     "kohdat": [
+      "336d",
+      "339c",
+      "341b",
+      "342d",
+      "347e"
+     ],
+     "selite": {
+      "fi": "Thrasymakhoksen määritelmässä ”vahvemman etu” (338c). Erotetaan sanoista ὠφελία ja κέρδος.",
+      "en": "In Thrasymachus’ definition “the advantage of the stronger” (338c). Distinguished from ὠφελία and κέρδος."
+     }
+    },
+    {
+     "alku": "ὠφελία",
+     "fi": "hyöty",
+     "en": "benefit",
+     "kohdat": [
+      "345e",
+      "346a",
+      "346c",
+      "346d"
+     ]
+    },
+    {
+     "alku": "κέρδος",
+     "fi": "hyöty",
+     "en": "gain",
+     "kohdat": [
+      "581a"
+     ],
+     "selite": {
+      "fi": "Suomeksi sama sana kuin ὠφελία; sulkeissa oleva kreikka erottaa ne.",
+      "en": "English separates it from ὠφελία, “benefit”; Finnish uses one word for both, with the Greek in parentheses."
+     }
+    },
+    {
+     "alku": "ἐπιεικής",
+     "fi": "kunnollinen",
+     "en": "decent",
+     "kohdat": [
+      "387d",
+      "603e",
+      "605c"
+     ]
+    },
+    {
+     "alku": "πονηρός",
+     "fi": "paha",
+     "en": "wicked",
+     "kohdat": [
+      "334c",
+      "334e",
+      "335a",
+      "490e",
+      "576b"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "puutteellinen",
+       "en": "defective",
+       "kohdat": [
+        "341e",
+        "408d",
+        "421d",
+        "601e"
+       ]
+      },
+      {
+       "fi": "puutteellisuus (πονηρία)",
+       "en": "defect",
+       "kohdat": [
+        "342b",
+        "609c"
+       ]
+      },
+      {
+       "fi": "huono",
+       "en": "bad",
+       "kohdat": [
+        "425e",
+        "551c",
+        "618c"
+       ]
+      }
+     ],
+     "selite": {
+      "fi": "Ihmisestä ”paha”; ruumiista, välineestä ja työn tuloksesta ”puutteellinen”.",
+      "en": "Of people “wicked”; of bodies, tools and products “defective”."
+     }
+    },
+    {
+     "alku": "κόσμιος",
+     "fi": "hillitty",
+     "en": "orderly",
+     "kohdat": [
+      "329d",
+      "331b",
+      "587b"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "järjestynyt",
+       "en": "orderly",
+       "kohdat": [
+        "500c"
+       ]
+      }
+     ]
+    },
+    {
+     "alku": "ἀκολασία",
+     "fi": "hillittömyys",
+     "en": "licentiousness",
+     "kohdat": [
+      "403a",
+      "404e",
+      "405a",
+      "425e",
+      "609c"
+     ]
+    },
+    {
+     "alku": "ἐχθρός",
+     "fi": "vihamies",
+     "en": "enemy",
+     "kohdat": [
+      "332b",
+      "334b",
+      "334e",
+      "335a",
+      "471a"
+     ],
+     "selite": {
+      "fi": "Henkilökohtainen vihamies; sodan vihollinen on πολέμιος.",
+      "en": "A personal enemy; the enemy in war is πολέμιος."
+     }
+    },
+    {
+     "alku": "μισθός",
+     "fi": "palkka",
+     "en": "wage",
+     "kohdat": [
+      "345e",
+      "346c",
+      "347a",
+      "347b",
+      "614a"
+     ]
+    },
+    {
+     "alku": "εὐδαιμονία",
+     "fi": "onnellisuus",
+     "en": "happiness",
+     "kohdat": [
+      "420d",
+      "421b",
+      "576c",
+      "577b",
+      "580b"
+     ]
+    },
+    {
+     "alku": "εὐδαίμων",
+     "fi": "onnellinen",
+     "en": "happy",
+     "kohdat": [
+      "352d",
+      "419a",
+      "420a",
+      "420b",
+      "421b"
+     ]
+    },
+    {
+     "alku": "ἄθλιος",
+     "fi": "kurja",
+     "en": "wretched",
+     "kohdat": [
+      "354a",
+      "571a",
+      "589e",
+      "613d"
+     ]
+    }
+   ]
+  },
+  {
+   "ryhmä": {
+    "fi": "Sielu, halut ja ihmistyypit",
+    "en": "The soul, the desires and the types of human being"
+   },
+   "termit": [
+    {
+     "alku": "ψυχή",
+     "fi": "sielu",
+     "en": "soul",
+     "kohdat": [
+      "435c",
+      "437c",
+      "439a",
+      "439e",
+      "441c"
+     ]
+    },
+    {
+     "alku": "λογιστικόν",
+     "fi": "harkitseva osa",
+     "en": "the reasoning part",
+     "kohdat": [
+      "439d",
+      "441a",
+      "442c",
+      "550b",
+      "605b"
+     ],
+     "selite": {
+      "fi": "Sielun kolmesta osasta se, jonka kuuluu hallita. Aina sama vastine.",
+      "en": "Of the three parts of the soul, the one whose place is to rule. Always the same rendering."
+     }
+    },
+    {
+     "alku": "θυμοειδές",
+     "fi": "kiivas osa",
+     "en": "the spirited part",
+     "kohdat": [
+      "440e",
+      "441a",
+      "581a"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "kiivas",
+       "en": "spirited",
+       "kohdat": [
+        "375a",
+        "375b",
+        "376c"
+       ]
+      },
+      {
+       "fi": "kiivas luonne",
+       "en": "spirited element",
+       "kohdat": [
+        "435e"
+       ]
+      }
+     ],
+     "selite": {
+      "fi": "Sielun osan nimenä ”kiivas osa”, luonteen ominaisuutena ”kiivas”.",
+      "en": "“The spirited part” as the name of a part of the soul; “spirited” as a quality of character."
+     }
+    },
+    {
+     "alku": "ἐπιθυμητικόν",
+     "fi": "haluava osa",
+     "en": "the desiring part",
+     "kohdat": [
+      "439d",
+      "439e",
+      "441a",
+      "571e",
+      "580e"
+     ],
+     "selite": {
+      "fi": "Johdettu sanasta ἐπιθυμία, ”halu”, ja yhteys on pidetty näkyvissä.",
+      "en": "Derived from ἐπιθυμία, “desire”, and the link is kept visible."
+     }
+    },
+    {
+     "alku": "θυμός",
+     "fi": "kiivaus",
+     "en": "spirit",
+     "kohdat": [
+      "439e",
+      "440b",
+      "440c",
+      "441a"
+     ]
+    },
+    {
+     "alku": "λογισμός",
+     "fi": "harkinta",
+     "en": "reasoning",
+     "kohdat": [
+      "439d",
+      "440b",
+      "441a",
+      "603a",
+      "604d"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "laskeminen",
+       "en": "calculation",
+       "kohdat": [
+        "522c"
+       ]
+      },
+      {
+       "fi": "laskelma",
+       "en": "calculation",
+       "kohdat": [
+        "546b",
+        "587e"
+       ]
+      }
+     ]
+    },
+    {
+     "alku": "ἐπιθυμία",
+     "fi": "halu",
+     "en": "desire",
+     "kohdat": [
+      "437b",
+      "440b",
+      "559c",
+      "572b",
+      "573e"
+     ]
+    },
+    {
+     "alku": "ἡδονή",
+     "fi": "nautinto",
+     "en": "pleasure",
+     "kohdat": [
+      "505b",
+      "582b",
+      "584a",
+      "585e",
+      "588a"
+     ]
+    },
+    {
+     "alku": "λύπη",
+     "fi": "tuska",
+     "en": "pain",
+     "kohdat": [
+      "584b",
+      "584c",
+      "584e",
+      "603e",
+      "604a"
+     ]
+    },
+    {
+     "alku": "ἡσυχία",
+     "fi": "lepo",
+     "en": "rest",
+     "kohdat": [
+      "583c",
+      "583d",
+      "583e",
+      "584a"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "rauha",
+       "en": "quiet",
+       "kohdat": [
+        "503c",
+        "566e"
+       ]
+      }
+     ]
+    },
+    {
+     "alku": "ἔρως",
+     "fi": "eroottinen rakkaus",
+     "en": "erotic love",
+     "kohdat": [
+      "572e"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "rakkaus",
+       "en": "love",
+       "kohdat": [
+        "403a",
+        "608a"
+       ]
+      },
+      {
+       "fi": "Eros",
+       "en": "Eros",
+       "kohdat": [
+        "573b",
+        "573d",
+        "575a"
+       ]
+      }
+     ]
+    },
+    {
+     "alku": "φιλόσοφος",
+     "fi": "filosofi",
+     "en": "philosopher",
+     "kohdat": [
+      "473c",
+      "475d",
+      "484b",
+      "499e",
+      "502a"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "viisautta rakastava",
+       "en": "wisdom-loving",
+       "kohdat": [
+        "376b",
+        "376c",
+        "581b",
+        "581c"
+       ]
+      }
+     ],
+     "selite": {
+      "fi": "Ihmistyyppien vertailussa ja koiran luonnosta puhuttaessa sanan osat ovat näkyvissä.",
+      "en": "Where types of human being are compared, and of the nature of dogs, the parts of the word are shown."
+     }
+    },
+    {
+     "alku": "φιλότιμος",
+     "fi": "kunniaa rakastava",
+     "en": "honour-loving",
+     "kohdat": [
+      "347b",
+      "545b",
+      "581b",
+      "582c",
+      "583a"
+     ],
+     "selite": {
+      "fi": "Samaa kaavaa noudattavat muutkin φιλ-alkuiset sanat: voittamista, hyötyä, rahaa ja oppimista rakastava.",
+      "en": "The other φιλ- compounds follow the same pattern: victory-, gain-, money- and learning-loving."
+     }
+    },
+    {
+     "alku": "φιλόνικος",
+     "fi": "voittamista rakastava",
+     "en": "victory-loving",
+     "kohdat": [
+      "545a",
+      "551a",
+      "581b",
+      "581c",
+      "586d"
+     ]
+    },
+    {
+     "alku": "φιλονικία",
+     "fi": "voitonhalu",
+     "en": "love of victory",
+     "kohdat": [
+      "548c",
+      "548d",
+      "555a",
+      "586c"
+     ]
+    },
+    {
+     "alku": "φιλοχρήματος",
+     "fi": "rahaa rakastava",
+     "en": "money-loving",
+     "kohdat": [
+      "551a",
+      "551e",
+      "553d",
+      "580e",
+      "581a"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "rahanhimo",
+       "en": "love of money",
+       "kohdat": [
+        "436a"
+       ]
+      }
+     ]
+    },
+    {
+     "alku": "φιλοκερδής",
+     "fi": "hyötyä rakastava",
+     "en": "gain-loving",
+     "kohdat": [
+      "581a",
+      "581c",
+      "582a",
+      "582d",
+      "583a"
+     ]
+    },
+    {
+     "alku": "φιλομαθής",
+     "fi": "oppimista rakastava",
+     "en": "learning-loving",
+     "kohdat": [
+      "376b",
+      "475c",
+      "485d",
+      "581b"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "opinhalu",
+       "en": "love of learning",
+       "kohdat": [
+        "435e"
+       ]
+      }
+     ]
+    },
+    {
+     "alku": "φιλοθεάμων",
+     "fi": "katselunhaluinen",
+     "en": "lover of sights",
+     "kohdat": [
+      "475d",
+      "476a",
+      "479a"
+     ]
+    },
+    {
+     "alku": "τιμή",
+     "fi": "kunnia",
+     "en": "honour",
+     "kohdat": [
+      "549c",
+      "581d",
+      "582c",
+      "620b"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "kunnianosoitus",
+       "en": "honours",
+       "kohdat": [
+        "516c",
+        "519d",
+        "620b"
+       ]
+      }
+     ]
+    },
+    {
+     "alku": "ἦθος",
+     "fi": "luonne",
+     "en": "character",
+     "kohdat": [
+      "400d",
+      "401a",
+      "401b",
+      "402d",
+      "544e"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "luonteenlaatu",
+       "en": "character",
+       "kohdat": [
+        "435e"
+       ]
+      }
+     ]
+    },
+    {
+     "alku": "φύσις",
+     "fi": "luonto",
+     "en": "nature",
+     "kohdat": [
+      "359c",
+      "453e",
+      "455a",
+      "456a",
+      "486b"
+     ]
+    },
+    {
+     "alku": "βίος",
+     "fi": "elämä",
+     "en": "life",
+     "kohdat": [
+      "344e",
+      "617e",
+      "618e",
+      "619c",
+      "620e"
+     ]
+    },
+    {
+     "alku": "ἀθάνατος",
+     "fi": "kuolematon",
+     "en": "immortal",
+     "kohdat": [
+      "608c",
+      "610c",
+      "611a",
+      "611b",
+      "621c"
+     ]
+    }
+   ]
+  },
+  {
+   "ryhmä": {
+    "fi": "Kaupunki ja valtiomuodot",
+    "en": "The city and its constitutions"
+   },
+   "termit": [
+    {
+     "alku": "πόλις",
+     "fi": "kaupunki",
+     "en": "city",
+     "kohdat": [
+      "369a",
+      "369b",
+      "369c",
+      "521b",
+      "592a"
+     ],
+     "selite": {
+      "fi": "Aina ”kaupunki”, myös silloin, kun puhutaan sen hallitsemisesta. Suomen ”valtio” on varattu teoksen nimeen ja sanaan ”valtiojärjestys”.",
+      "en": "Always “city”, also where its government is discussed; not “state”."
+     }
+    },
+    {
+     "alku": "πολιτεία",
+     "fi": "valtiojärjestys",
+     "en": "constitution",
+     "kohdat": [
+      "445c",
+      "497c",
+      "544d",
+      "551a",
+      "608b"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "valtio",
+       "en": "constitution",
+       "kohdat": [
+        "619c"
+       ]
+      }
+     ],
+     "selite": {
+      "fi": "Sama sana on teoksen nimi. Tekstissä se tarkoittaa sekä kaupungin että sielun järjestystä (591e).",
+      "en": "The same word is the title of the work. In the text it means the order of a city and also of a soul (591e)."
+     }
+    },
+    {
+     "alku": "ἀριστοκρατία",
+     "fi": "aristokratia",
+     "en": "aristocracy",
+     "kohdat": [
+      "445d",
+      "544e",
+      "545c",
+      "547c"
+     ]
+    },
+    {
+     "alku": "βασιλεία",
+     "fi": "kuninkuus",
+     "en": "kingship",
+     "kohdat": [
+      "445d",
+      "544d"
+     ]
+    },
+    {
+     "alku": "βασιλικός",
+     "fi": "kuninkaan kaltainen",
+     "en": "kingly",
+     "kohdat": [
+      "580b",
+      "580c",
+      "587b",
+      "587c"
+     ],
+     "selite": {
+      "fi": "Yksi viidestä ihmistyypistä.",
+      "en": "One of the five types of human being."
+     }
+    },
+    {
+     "alku": "τιμοκρατία",
+     "fi": "timokratia",
+     "en": "timocracy",
+     "kohdat": [
+      "545b",
+      "545c"
+     ]
+    },
+    {
+     "alku": "ὀλιγαρχία",
+     "fi": "oligarkia",
+     "en": "oligarchy",
+     "kohdat": [
+      "544c",
+      "550d",
+      "551d",
+      "553a",
+      "555b"
+     ]
+    },
+    {
+     "alku": "δημοκρατία",
+     "fi": "demokratia",
+     "en": "democracy",
+     "kohdat": [
+      "544c",
+      "555b",
+      "557a",
+      "558c",
+      "562a"
+     ]
+    },
+    {
+     "alku": "τυραννίς",
+     "fi": "tyranninvalta",
+     "en": "tyranny",
+     "kohdat": [
+      "338e",
+      "562a",
+      "563e",
+      "569b",
+      "618a"
+     ]
+    },
+    {
+     "alku": "ἄρχων",
+     "fi": "hallitsija",
+     "en": "ruler",
+     "kohdat": [
+      "339b",
+      "340a",
+      "341a",
+      "342d",
+      "414a"
+     ]
+    },
+    {
+     "alku": "ἄρχειν",
+     "fi": "hallita",
+     "en": "to rule",
+     "kohdat": [
+      "345e",
+      "347a",
+      "347b",
+      "487e",
+      "489c"
+     ]
+    },
+    {
+     "alku": "ἀρχή",
+     "fi": "hallitseminen",
+     "en": "rule",
+     "kohdat": [
+      "341d",
+      "342e",
+      "345d",
+      "346e"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "valta",
+       "en": "rule",
+       "kohdat": [
+        "550b"
+       ]
+      },
+      {
+       "fi": "virka",
+       "en": "office",
+       "kohdat": [
+        "521b",
+        "551a"
+       ]
+      },
+      {
+       "fi": "alku",
+       "en": "beginning",
+       "kohdat": [
+        "369b",
+        "377a"
+       ]
+      },
+      {
+       "fi": "alkuperuste",
+       "en": "first principle",
+       "kohdat": [
+        "510b",
+        "511b",
+        "533c"
+       ]
+      }
+     ]
+    },
+    {
+     "alku": "φύλαξ",
+     "fi": "vartija",
+     "en": "guardian",
+     "kohdat": [
+      "374d",
+      "376c",
+      "413e",
+      "417a",
+      "457c"
+     ]
+    },
+    {
+     "alku": "ἐπίκουρος",
+     "fi": "apujoukot",
+     "en": "auxiliary",
+     "kohdat": [
+      "414b",
+      "415a",
+      "440d",
+      "463b"
+     ],
+     "selite": {
+      "fi": "Vartijoista ne, jotka auttavat hallitsijoita.",
+      "en": "Those of the guardians who help the rulers."
+     }
+    },
+    {
+     "alku": "γένος",
+     "fi": "laji",
+     "en": "class",
+     "kohdat": [
+      "434b",
+      "435b",
+      "441a",
+      "441d",
+      "443d"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "suku",
+       "en": "race",
+       "kohdat": [
+        "546e"
+       ]
+      }
+     ],
+     "selite": {
+      "fi": "Kaupungin ja sielun kolme lajia; Hesiodoksen metallisuvuista ”suku”.",
+      "en": "The three classes in the city and in the soul; of Hesiod’s metals “race”."
+     }
+    },
+    {
+     "alku": "δημιουργός",
+     "fi": "ammattimies",
+     "en": "craftsman",
+     "kohdat": [
+      "340e",
+      "370d",
+      "371c",
+      "596b",
+      "597d"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "tekijä",
+       "en": "craftsman",
+       "kohdat": [
+        "500d",
+        "507c",
+        "530a",
+        "552d"
+       ]
+      }
+     ]
+    },
+    {
+     "alku": "ἔργον",
+     "fi": "tehtävä",
+     "en": "work",
+     "kohdat": [
+      "352d",
+      "353a",
+      "353c",
+      "353d",
+      "370b"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "työ",
+       "en": "work",
+       "kohdat": [
+        "370b"
+       ]
+      },
+      {
+       "fi": "teko",
+       "en": "deed",
+       "kohdat": [
+        "389d",
+        "563a"
+       ]
+      }
+     ]
+    },
+    {
+     "alku": "ἐπιτήδευμα",
+     "fi": "toimi",
+     "en": "pursuit",
+     "kohdat": [
+      "454b",
+      "454d",
+      "455a",
+      "487d",
+      "489c"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "elämäntapa",
+       "en": "pursuit",
+       "kohdat": [
+        "484b",
+        "501b"
+       ]
+      },
+      {
+       "fi": "tapa",
+       "en": "practice",
+       "kohdat": [
+        "389d"
+       ]
+      }
+     ]
+    },
+    {
+     "alku": "ἰδιώτης",
+     "fi": "yksityinen ihminen",
+     "en": "private individual",
+     "kohdat": [
+      "495b",
+      "536a",
+      "544e",
+      "564a",
+      "578d"
+     ]
+    },
+    {
+     "alku": "δῆμος",
+     "fi": "kansa",
+     "en": "the people",
+     "kohdat": [
+      "463a",
+      "565c",
+      "566e",
+      "568e",
+      "575c"
+     ],
+     "selite": {
+      "fi": "Erotetaan sanoista πλῆθος, ”kansanjoukko”, ja οἱ πολλοί, ”suuri yleisö”.",
+      "en": "Distinguished from πλῆθος, “multitude”, and οἱ πολλοί, “the many”."
+     }
+    },
+    {
+     "alku": "οἱ πολλοί",
+     "fi": "suuri yleisö",
+     "en": "the many",
+     "kohdat": [
+      "329e",
+      "358a",
+      "489b",
+      "527d",
+      "599a"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "useimmat",
+       "en": "most",
+       "kohdat": [
+        "489d",
+        "498c",
+        "554d",
+        "613d",
+        "619d"
+       ]
+      },
+      {
+       "fi": "enemmistö",
+       "en": "the many",
+       "kohdat": [
+        "567d"
+       ]
+      }
+     ]
+    },
+    {
+     "alku": "πλῆθος",
+     "fi": "kansanjoukko",
+     "en": "multitude",
+     "kohdat": [
+      "494a",
+      "500a",
+      "563b",
+      "564e",
+      "575b"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "määrä",
+       "en": "number",
+       "kohdat": [
+        "460a"
+       ]
+      },
+      {
+       "fi": "määrä",
+       "en": "multitude",
+       "kohdat": [
+        "525a"
+       ]
+      }
+     ]
+    },
+    {
+     "alku": "προστάτης",
+     "fi": "suojelija",
+     "en": "champion",
+     "kohdat": [
+      "565d",
+      "566c",
+      "607d"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "johto (προστατεῖν)",
+       "en": "leader",
+       "kohdat": [
+        "562d"
+       ]
+      }
+     ]
+    },
+    {
+     "alku": "κηφήν",
+     "fi": "kuhnuri",
+     "en": "drone",
+     "kohdat": [
+      "552c",
+      "556a",
+      "559d",
+      "564b",
+      "565c"
+     ]
+    },
+    {
+     "alku": "ἐλευθερία",
+     "fi": "vapaus",
+     "en": "freedom",
+     "kohdat": [
+      "557b",
+      "562b",
+      "562e",
+      "563b",
+      "564a"
+     ]
+    },
+    {
+     "alku": "νόμος",
+     "fi": "laki",
+     "en": "law",
+     "kohdat": [
+      "359a",
+      "359c",
+      "457b",
+      "457c"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "sävelmä",
+       "en": "song",
+       "kohdat": [
+        "531d",
+        "532d"
+       ]
+      }
+     ],
+     "selite": {
+      "fi": "Sana tarkoittaa sekä lakia että sävelmää; dialektiikkaa kuvattaessa on kyse sävelmästä.",
+      "en": "The word means both a law and a tune; where dialectic is described, the tune is meant."
+     }
+    },
+    {
+     "alku": "νομοθέτης",
+     "fi": "lainsäätäjä",
+     "en": "lawgiver",
+     "kohdat": [
+      "427a",
+      "458c",
+      "497d",
+      "530c"
+     ]
+    },
+    {
+     "alku": "παρανομία",
+     "fi": "laittomuus",
+     "en": "lawlessness",
+     "kohdat": [
+      "424d",
+      "537e",
+      "572e"
+     ]
+    },
+    {
+     "alku": "κοινωνία",
+     "fi": "yhteisyys",
+     "en": "community",
+     "kohdat": [
+      "449c",
+      "450c",
+      "462b",
+      "464b",
+      "466d"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "kumppanuus",
+       "en": "partnership",
+       "kohdat": [
+        "333b",
+        "343d"
+       ]
+      },
+      {
+       "fi": "yhteys",
+       "en": "communion",
+       "kohdat": [
+        "476a"
+       ]
+      }
+     ],
+     "selite": {
+      "fi": "Kirjassa V naisten ja lasten yhteisyys.",
+      "en": "In Book V, the community of women and children."
+     }
+    },
+    {
+     "alku": "στάσις",
+     "fi": "eripura",
+     "en": "civil strife",
+     "kohdat": [
+      "351d",
+      "440e",
+      "444b",
+      "470d",
+      "545d"
+     ],
+     "selite": {
+      "fi": "Sama vastine kaupungin ja sielun sisäisestä riidasta.",
+      "en": "The same rendering for conflict within a city and within a soul."
+     }
+    },
+    {
+     "alku": "ὁμόνοια",
+     "fi": "yksimielisyys",
+     "en": "concord",
+     "kohdat": [
+      "351d",
+      "432a"
+     ]
+    }
+   ]
+  },
+  {
+   "ryhmä": {
+    "fi": "Tieto ja oleminen",
+    "en": "Knowledge and being"
+   },
+   "termit": [
+    {
+     "alku": "φιλοσοφία",
+     "fi": "filosofia",
+     "en": "philosophy",
+     "kohdat": [
+      "487c",
+      "491a",
+      "495c",
+      "497a",
+      "619d"
+     ]
+    },
+    {
+     "alku": "ἐπιστήμη",
+     "fi": "tieto",
+     "en": "knowledge",
+     "kohdat": [
+      "438c",
+      "438e",
+      "477e",
+      "522c",
+      "533e"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "tiedonala",
+       "en": "kind of knowledge",
+       "kohdat": [
+        "342c",
+        "522c",
+        "527a"
+       ]
+      },
+      {
+       "fi": "tiedonala",
+       "en": "science",
+       "kohdat": [
+        "530d"
+       ]
+      }
+     ]
+    },
+    {
+     "alku": "γνῶσις",
+     "fi": "tietäminen",
+     "en": "knowing",
+     "kohdat": [
+      "476c",
+      "478c",
+      "480a",
+      "484c",
+      "527b"
+     ],
+     "selite": {
+      "fi": "Lähellä sanaa ἐπιστήμη, ”tieto”; sulkeissa oleva kreikka erottaa ne.",
+      "en": "Close to ἐπιστήμη, “knowledge”; the Greek in parentheses tells them apart."
+     }
+    },
+    {
+     "alku": "δόξα",
+     "fi": "käsitys",
+     "en": "opinion",
+     "kohdat": [
+      "364a",
+      "477b",
+      "478a",
+      "478d",
+      "534a"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "maine",
+       "en": "reputation",
+       "kohdat": [
+        "358a",
+        "361c",
+        "363a",
+        "367d",
+        "581b"
+       ]
+      }
+     ],
+     "selite": {
+      "fi": "Tiedon ja tietämättömyyden välissä (478d). Muiden mielipiteestä jonkun suhteen ”maine”.",
+      "en": "Lies between knowledge and ignorance (478d). “Reputation” when it is what others think of someone."
+     }
+    },
+    {
+     "alku": "δόγμα",
+     "fi": "näkemys",
+     "en": "belief",
+     "kohdat": [
+      "412e",
+      "414b",
+      "464d",
+      "503a",
+      "538c"
+     ]
+    },
+    {
+     "alku": "γνωστόν",
+     "fi": "tiedettävä",
+     "en": "the knowable",
+     "kohdat": [
+      "477a",
+      "478a",
+      "478b",
+      "510a",
+      "517b"
+     ]
+    },
+    {
+     "alku": "τὸ ὄν",
+     "fi": "oleva",
+     "en": "what is",
+     "kohdat": [
+      "476e",
+      "478b",
+      "515d",
+      "526e",
+      "533c"
+     ],
+     "selite": {
+      "fi": "Sanatarkasti ”se, mikä on”; vastineena ei käytetä sanaa ”todellisuus”.",
+      "en": "Literally “that which is”; it is not rendered “reality”."
+     }
+    },
+    {
+     "alku": "οὐσία",
+     "fi": "oleminen",
+     "en": "being",
+     "kohdat": [
+      "485b",
+      "509b",
+      "523a",
+      "525c",
+      "534b"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "omaisuus",
+       "en": "property",
+       "kohdat": [
+        "329e",
+        "330d",
+        "416c",
+        "551b"
+       ]
+      },
+      {
+       "fi": "olemus",
+       "en": "being",
+       "kohdat": [
+        "359a"
+       ]
+      }
+     ],
+     "selite": {
+      "fi": "Arkikielessä sana tarkoittaa omaisuutta.",
+      "en": "In everyday Greek the word means property."
+     }
+    },
+    {
+     "alku": "γένεσις",
+     "fi": "syntyminen",
+     "en": "becoming",
+     "kohdat": [
+      "485b",
+      "509b",
+      "519a",
+      "525c",
+      "526e"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "synty",
+       "en": "origin",
+       "kohdat": [
+        "359a"
+       ]
+      },
+      {
+       "fi": "syntymä",
+       "en": "birth",
+       "kohdat": [
+        "546c",
+        "621b"
+       ]
+      }
+     ]
+    },
+    {
+     "alku": "ἀλήθεια",
+     "fi": "totuus",
+     "en": "truth",
+     "kohdat": [
+      "485c",
+      "490a",
+      "490b",
+      "508d",
+      "597e"
+     ]
+    },
+    {
+     "alku": "εἶδος",
+     "fi": "muoto",
+     "en": "form",
+     "kohdat": [
+      "435b",
+      "435e",
+      "445d",
+      "510d",
+      "596a"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "laji",
+       "en": "kind",
+       "kohdat": [
+        "509d",
+        "580d"
+       ]
+      },
+      {
+       "fi": "luokka",
+       "en": "kind",
+       "kohdat": [
+        "434b",
+        "437c",
+        "437d"
+       ]
+      },
+      {
+       "fi": "ulkomuoto",
+       "en": "looks",
+       "kohdat": [
+        "618a"
+       ]
+      }
+     ],
+     "selite": {
+      "fi": "Sama sana Platonin ideoista, sielun muodoista ja arkisista lajeista.",
+      "en": "The same word for Plato’s forms, for forms in the soul and for ordinary kinds."
+     }
+    },
+    {
+     "alku": "ἰδέα",
+     "fi": "idea",
+     "en": "form",
+     "kohdat": [
+      "479a",
+      "505a",
+      "508e",
+      "517c",
+      "534c"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "hahmo",
+       "en": "character",
+       "kohdat": [
+        "369a",
+        "380d",
+        "544c",
+        "588c"
+       ]
+      }
+     ],
+     "selite": {
+      "fi": "Suomessa ”idea” erottaa sanan vastineesta ”muoto” (εἶδος); englannissa kumpikin on ”form”.",
+      "en": "In English both ἰδέα and εἶδος are “form”; the Greek in parentheses shows which one is used."
+     }
+    },
+    {
+     "alku": "τὸ ἀγαθόν",
+     "fi": "hyvä",
+     "en": "the good",
+     "kohdat": [
+      "357b",
+      "506b",
+      "507a",
+      "518d",
+      "534b"
+     ],
+     "selite": {
+      "fi": "”Hyvän idea” on ἡ τοῦ ἀγαθοῦ ἰδέα (505a, 508e, 517c).",
+      "en": "“The form of the good” is ἡ τοῦ ἀγαθοῦ ἰδέα (505a, 508e, 517c)."
+     }
+    },
+    {
+     "alku": "τὸ καλόν",
+     "fi": "kaunis",
+     "en": "the beautiful",
+     "kohdat": [
+      "476b",
+      "479e",
+      "493e"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "kaunis",
+       "en": "fine",
+       "kohdat": [
+        "444e"
+       ]
+      },
+      {
+       "fi": "jalo",
+       "en": "noble",
+       "kohdat": [
+        "376c",
+        "489e"
+       ]
+      }
+     ]
+    },
+    {
+     "alku": "αἰτία",
+     "fi": "syy",
+     "en": "cause",
+     "kohdat": [
+      "329d",
+      "464b",
+      "489d",
+      "490d",
+      "508e"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "vastuu",
+       "en": "responsibility",
+       "kohdat": [
+        "617e"
+       ]
+      }
+     ]
+    },
+    {
+     "alku": "δύναμις",
+     "fi": "kyky",
+     "en": "power",
+     "kohdat": [
+      "346a",
+      "477c",
+      "478a",
+      "508e",
+      "532a"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "voima",
+       "en": "power",
+       "kohdat": [
+        "351e",
+        "358b",
+        "359d",
+        "366e",
+        "423a",
+        "588b"
+       ]
+      },
+      {
+       "fi": "valta",
+       "en": "power",
+       "kohdat": [
+        "473d",
+        "494c"
+       ]
+      }
+     ]
+    },
+    {
+     "alku": "λόγος",
+     "fi": "perustelu",
+     "en": "argument",
+     "kohdat": [
+      "334a",
+      "345b",
+      "413b",
+      "487b",
+      "539a"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "keskustelu",
+       "en": "argument",
+       "kohdat": [
+        "336d",
+        "349a",
+        "357a"
+       ]
+      },
+      {
+       "fi": "järki",
+       "en": "reason",
+       "kohdat": [
+        "440b",
+        "440d",
+        "442c",
+        "549b",
+        "604a"
+       ]
+      },
+      {
+       "fi": "päättely",
+       "en": "reasoning",
+       "kohdat": [
+        "582a",
+        "582d",
+        "582e"
+       ]
+      },
+      {
+       "fi": "puhe",
+       "en": "speech",
+       "kohdat": [
+        "369a",
+        "369c"
+       ]
+      },
+      {
+       "fi": "selko",
+       "en": "account",
+       "kohdat": [
+        "531e",
+        "534b"
+       ]
+      },
+      {
+       "fi": "suhde",
+       "en": "ratio",
+       "kohdat": [
+        "509d"
+       ]
+      },
+      {
+       "fi": "suhde",
+       "en": "proportion",
+       "kohdat": [
+        "511e"
+       ]
+      }
+     ],
+     "selite": {
+      "fi": "Teoksen monimerkityksisin sana. Vastine valitaan yhteyden mukaan.",
+      "en": "The word with the widest range in the work. The rendering depends on the context."
+     }
+    },
+    {
+     "alku": "νοητόν",
+     "fi": "järjellä tavoitettava",
+     "en": "the intelligible",
+     "kohdat": [
+      "508c",
+      "510b",
+      "511b",
+      "517b",
+      "532b"
+     ]
+    },
+    {
+     "alku": "γραμμή",
+     "fi": "jana",
+     "en": "line",
+     "kohdat": [
+      "509d"
+     ]
+    },
+    {
+     "alku": "νοῦς",
+     "fi": "järki",
+     "en": "intellect",
+     "kohdat": [
+      "508c",
+      "508d",
+      "511d",
+      "517c",
+      "534b"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "olla järkeä",
+       "en": "have sense",
+       "kohdat": [
+        "518a"
+       ]
+      }
+     ],
+     "selite": {
+      "fi": "Suomen ”järki” kääntää myös sanaa λόγος, kun se hallitsee sielussa (440b).",
+      "en": "In the soul, “reason” is λόγος (440b), not νοῦς."
+     }
+    },
+    {
+     "alku": "νόησις",
+     "fi": "järjellä tavoittaminen",
+     "en": "intellection",
+     "kohdat": [
+      "511d",
+      "534a"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "ajattelu",
+       "en": "thought",
+       "kohdat": [
+        "523a",
+        "524b"
+       ]
+      },
+      {
+       "fi": "pelkkä järki",
+       "en": "intellection itself",
+       "kohdat": [
+        "525c",
+        "526b",
+        "532b"
+       ]
+      }
+     ],
+     "selite": {
+      "fi": "Janan ylin tila. Kohdassa 534a se kattaa kaksi ylintä.",
+      "en": "The highest condition on the line. At 534a it covers the two highest."
+     }
+    },
+    {
+     "alku": "διάνοια",
+     "fi": "ajattelu",
+     "en": "thought",
+     "kohdat": [
+      "511c",
+      "511d",
+      "533d",
+      "533e"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "mieli",
+       "en": "mind",
+       "kohdat": [
+        "395d",
+        "476b",
+        "486a"
+       ]
+      }
+     ],
+     "selite": {
+      "fi": "Janan toiseksi ylin tila, geometrian harjoittajien ajattelu. Arkikielessä ”mieli”.",
+      "en": "The second condition on the line, the thought of geometers. In ordinary use “mind”."
+     }
+    },
+    {
+     "alku": "πίστις",
+     "fi": "vakaumus",
+     "en": "conviction",
+     "kohdat": [
+      "505e",
+      "511e",
+      "534a",
+      "601e"
+     ],
+     "selite": {
+      "fi": "Janan kolmas tila. Ei uskoa uskonnollisessa merkityksessä.",
+      "en": "The third condition on the line. Not faith in the religious sense."
+     }
+    },
+    {
+     "alku": "εἰκασία",
+     "fi": "kuvittelu",
+     "en": "imagination",
+     "kohdat": [
+      "511e",
+      "534a"
+     ],
+     "selite": {
+      "fi": "Janan alin tila, joka kohdistuu kuviin, varjoihin ja heijastuksiin. Suomessa näkyy yhteys sanaan ”kuva” (εἰκών).",
+      "en": "The lowest condition on the line, directed at images, shadows and reflections; related to εἰκών, “image”."
+     }
+    },
+    {
+     "alku": "ὑπόθεσις",
+     "fi": "lähtöoletus",
+     "en": "hypothesis",
+     "kohdat": [
+      "510b",
+      "511b",
+      "533c"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "lähtökohta",
+       "en": "plan",
+       "kohdat": [
+        "550c"
+       ]
+      }
+     ]
+    },
+    {
+     "alku": "ἀνυπόθετος",
+     "fi": "oletukseton",
+     "en": "unhypothetical",
+     "kohdat": [
+      "510b",
+      "511b"
+     ]
+    },
+    {
+     "alku": "διαλεκτική",
+     "fi": "dialektiikka",
+     "en": "dialectic",
+     "kohdat": [
+      "532b",
+      "534e",
+      "536d"
+     ]
+    },
+    {
+     "alku": "μάθημα",
+     "fi": "oppi",
+     "en": "study",
+     "kohdat": [
+      "504d",
+      "522b",
+      "527c",
+      "535a",
+      "618c"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "oppiaine",
+       "en": "study",
+       "kohdat": [
+        "521c",
+        "527d"
+       ]
+      }
+     ]
+    },
+    {
+     "alku": "λογιστική",
+     "fi": "laskutaito",
+     "en": "calculation",
+     "kohdat": [
+      "525a",
+      "525c"
+     ]
+    },
+    {
+     "alku": "γεωμετρία",
+     "fi": "geometria",
+     "en": "geometry",
+     "kohdat": [
+      "510c",
+      "526c",
+      "527a",
+      "528a",
+      "528d"
+     ]
+    },
+    {
+     "alku": "ἀναλογία",
+     "fi": "verranto",
+     "en": "proportion",
+     "kohdat": [
+      "534a"
+     ]
+    },
+    {
+     "alku": "σπήλαιον",
+     "fi": "luola",
+     "en": "cave",
+     "kohdat": [
+      "514a",
+      "515a",
+      "539e"
+     ]
+    },
+    {
+     "alku": "περιαγωγή",
+     "fi": "kääntäminen",
+     "en": "turning around",
+     "kohdat": [
+      "518d",
+      "521c"
+     ],
+     "selite": {
+      "fi": "Kasvatus on koko sielun kääntämistä kohti olevaa (518c).",
+      "en": "Education is a turning around of the whole soul towards what is (518c)."
+     }
+    },
+    {
+     "alku": "σκιά",
+     "fi": "varjo",
+     "en": "shadow",
+     "kohdat": [
+      "510a",
+      "515a",
+      "515c",
+      "516e",
+      "532c"
+     ]
+    },
+    {
+     "alku": "εἰκών",
+     "fi": "kuva",
+     "en": "image",
+     "kohdat": [
+      "509e",
+      "515a",
+      "533a"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "vertaus",
+       "en": "image",
+       "kohdat": [
+        "487e",
+        "488a",
+        "489a"
+       ]
+      },
+      {
+       "fi": "vertauskuva",
+       "en": "image",
+       "kohdat": [
+        "517a",
+        "517d"
+       ]
+      }
+     ],
+     "selite": {
+      "fi": "Suomessa ”vertaus”, kun Sokrates puhuu omista vertauksistaan.",
+      "en": "Also used by Socrates of his own comparisons."
+     }
+    },
+    {
+     "alku": "εἴδωλον",
+     "fi": "kuva",
+     "en": "image",
+     "kohdat": [
+      "382b",
+      "534c",
+      "598b",
+      "599a",
+      "601b"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "heijastus",
+       "en": "image",
+       "kohdat": [
+        "516a"
+       ]
+      },
+      {
+       "fi": "heijastuskuva",
+       "en": "image",
+       "kohdat": [
+        "443c"
+       ]
+      }
+     ],
+     "selite": {
+      "fi": "Sama vastine kuin sanalla εἰκών; sulkeissa oleva kreikka erottaa ne.",
+      "en": "The same rendering as for εἰκών; the Greek in parentheses tells them apart."
+     }
+    },
+    {
+     "alku": "φάντασμα",
+     "fi": "kuvajainen",
+     "en": "appearance",
+     "kohdat": [
+      "510a",
+      "516b",
+      "532c",
+      "598b",
+      "599a"
+     ]
+    },
+    {
+     "alku": "θεωρία",
+     "fi": "katseleminen",
+     "en": "contemplation",
+     "kohdat": [
+      "486a",
+      "517d"
+     ]
+    }
+   ]
+  },
+  {
+   "ryhmä": {
+    "fi": "Kasvatus, runous ja musiikki",
+    "en": "Education, poetry and music"
+   },
+   "termit": [
+    {
+     "alku": "παιδεία",
+     "fi": "kasvatus",
+     "en": "education",
+     "kohdat": [
+      "376e",
+      "412b",
+      "445e",
+      "518b",
+      "537c"
+     ]
+    },
+    {
+     "alku": "μουσική",
+     "fi": "musiikki",
+     "en": "music",
+     "kohdat": [
+      "376e",
+      "401d",
+      "410a",
+      "411c",
+      "522a"
+     ],
+     "selite": {
+      "fi": "Laajempi kuin nykyinen musiikki: siihen luetaan myös kertomukset (376e).",
+      "en": "Wider than music today: it includes stories (376e)."
+     }
+    },
+    {
+     "alku": "γυμναστική",
+     "fi": "voimistelu",
+     "en": "gymnastics",
+     "kohdat": [
+      "376e",
+      "404e",
+      "410b",
+      "411c",
+      "521e"
+     ]
+    },
+    {
+     "alku": "ἁρμονία",
+     "fi": "harmonia",
+     "en": "harmony",
+     "kohdat": [
+      "591d",
+      "617b",
+      "617c"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "sävellaji",
+       "en": "mode",
+       "kohdat": [
+        "397b",
+        "398d",
+        "398e",
+        "399a",
+        "411a"
+       ]
+      },
+      {
+       "fi": "sävelkulku",
+       "en": "harmony",
+       "kohdat": [
+        "442a"
+       ]
+      },
+      {
+       "fi": "sävelasteikko",
+       "en": "musical scale",
+       "kohdat": [
+        "443d"
+       ]
+      },
+      {
+       "fi": "sopusointu",
+       "en": "harmony",
+       "kohdat": [
+        "430e",
+        "431e"
+       ]
+      },
+      {
+       "fi": "harmoniaoppi",
+       "en": "harmonics",
+       "kohdat": [
+        "531a",
+        "531b"
+       ]
+      }
+     ]
+    },
+    {
+     "alku": "μῦθος",
+     "fi": "taru",
+     "en": "story",
+     "kohdat": [
+      "377a",
+      "377c",
+      "381e",
+      "415a",
+      "621b"
+     ]
+    },
+    {
+     "alku": "ψεῦδος",
+     "fi": "valhe",
+     "en": "falsehood",
+     "kohdat": [
+      "376e",
+      "382a",
+      "382c",
+      "389b",
+      "414e"
+     ],
+     "selite": {
+      "fi": "”Jalo valhe” 414b–c.",
+      "en": "“Noble falsehood” 414b–c."
+     }
+    },
+    {
+     "alku": "φάρμακον",
+     "fi": "lääke",
+     "en": "drug",
+     "kohdat": [
+      "382c",
+      "389b",
+      "459c",
+      "459d"
+     ]
+    },
+    {
+     "alku": "τύπος",
+     "fi": "ääriviiva",
+     "en": "outline",
+     "kohdat": [
+      "377c",
+      "379a",
+      "380c",
+      "383a",
+      "383c"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "leima",
+       "en": "impression",
+       "kohdat": [
+        "377b"
+       ]
+      }
+     ]
+    },
+    {
+     "alku": "θεολογία",
+     "fi": "jumalista puhuminen",
+     "en": "speech about the gods",
+     "kohdat": [
+      "379a"
+     ]
+    },
+    {
+     "alku": "ποιητής",
+     "fi": "runoilija",
+     "en": "poet",
+     "kohdat": [
+      "377d",
+      "379d",
+      "392a",
+      "397c",
+      "605a"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "tekijä",
+       "en": "maker",
+       "kohdat": [
+        "596d",
+        "597d"
+       ]
+      }
+     ]
+    },
+    {
+     "alku": "τραγῳδία",
+     "fi": "tragedia",
+     "en": "tragedy",
+     "kohdat": [
+      "379a",
+      "394b",
+      "568a"
+     ]
+    },
+    {
+     "alku": "λέξις",
+     "fi": "esitystapa",
+     "en": "style",
+     "kohdat": [
+      "392c",
+      "396b",
+      "396e",
+      "397b",
+      "398b"
+     ]
+    },
+    {
+     "alku": "διήγησις",
+     "fi": "kerronta",
+     "en": "narration",
+     "kohdat": [
+      "392d",
+      "393c",
+      "394b",
+      "396c",
+      "397b"
+     ]
+    },
+    {
+     "alku": "μίμησις",
+     "fi": "jäljittely",
+     "en": "imitation",
+     "kohdat": [
+      "392d",
+      "394c",
+      "396e",
+      "598d",
+      "607c"
+     ],
+     "selite": {
+      "fi": "Sama vastine esitystavasta kirjassa III ja runouden arvostelusta kirjassa X.",
+      "en": "The same rendering for the manner of narration in Book III and the criticism of poetry in Book X."
+     }
+    },
+    {
+     "alku": "σκιαγραφία",
+     "fi": "varjomaalaus",
+     "en": "shadow-painting",
+     "kohdat": [
+      "365c",
+      "602d"
+     ]
+    },
+    {
+     "alku": "προοίμιον",
+     "fi": "alkusoitto",
+     "en": "prelude",
+     "kohdat": [
+      "531d",
+      "532d"
+     ]
+    },
+    {
+     "alku": "εὐσχημοσύνη",
+     "fi": "sulokkuus",
+     "en": "gracefulness",
+     "kohdat": [
+      "400c",
+      "401a",
+      "588a"
+     ]
+    }
+   ]
+  },
+  {
+   "ryhmä": {
+    "fi": "Jumalat, kohtalo ja muita sanoja",
+    "en": "Gods, fate and other words"
+   },
+   "termit": [
+    {
+     "alku": "θεός",
+     "fi": "jumala",
+     "en": "god",
+     "kohdat": [
+      "379a",
+      "379b",
+      "379c",
+      "381b",
+      "382a"
+     ]
+    },
+    {
+     "alku": "δαίμων",
+     "fi": "daimon",
+     "en": "daimon",
+     "kohdat": [
+      "392a",
+      "427b",
+      "469a",
+      "619c",
+      "620d"
+     ],
+     "selite": {
+      "fi": "Jätetty kääntämättä. Erin tarussa elämän mukana kulkeva suojelija (620d).",
+      "en": "Left untranslated. In the tale of Er, the protector that goes with a life (620d)."
+     }
+    },
+    {
+     "alku": "ἀνάγκη",
+     "fi": "välttämättömyys",
+     "en": "necessity",
+     "kohdat": [
+      "458d",
+      "616c",
+      "617b",
+      "617d",
+      "621a"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "pakko",
+       "en": "necessity",
+       "kohdat": [
+        "492d",
+        "493d"
+       ]
+      },
+      {
+       "fi": "pakko",
+       "en": "compulsion",
+       "kohdat": [
+        "554d"
+       ]
+      }
+     ],
+     "selite": {
+      "fi": "Erin tarussa henkilöitynä isolla alkukirjaimella (616c, 617b).",
+      "en": "Personified and capitalized in the tale of Er (616c, 617b)."
+     }
+    },
+    {
+     "alku": "μοῖρα",
+     "fi": "osa",
+     "en": "portion",
+     "kohdat": [
+      "472d",
+      "498c",
+      "533e"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "osa",
+       "en": "destiny",
+       "kohdat": [
+        "620e"
+       ]
+      },
+      {
+       "fi": "osa",
+       "en": "dispensation",
+       "kohdat": [
+        "493a"
+       ]
+      }
+     ],
+     "selite": {
+      "fi": "Monikossa Μοῖραι, kohtalottaret (617c).",
+      "en": "In the plural Μοῖραι, the Fates (617c)."
+     }
+    },
+    {
+     "alku": "κλῆρος",
+     "fi": "arpa",
+     "en": "lot",
+     "kohdat": [
+      "617d",
+      "617e",
+      "619d",
+      "619e"
+     ]
+    },
+    {
+     "alku": "αἵρεσις",
+     "fi": "valinta",
+     "en": "choice",
+     "kohdat": [
+      "618e",
+      "619b",
+      "619c",
+      "619e",
+      "620a"
+     ]
+    },
+    {
+     "alku": "Λήθη",
+     "fi": "Unohdus",
+     "en": "Forgetfulness",
+     "kohdat": [
+      "621a",
+      "621c"
+     ],
+     "selite": {
+      "fi": "Puhuva nimi on käännetty, samoin Huolettoman joki (Ἀμέλης, 621a).",
+      "en": "The meaningful name is translated, as is that of the river Heedless (Ἀμέλης, 621a)."
+     }
+    },
+    {
+     "alku": "σφόνδυλος",
+     "fi": "kehrä",
+     "en": "whorl",
+     "kohdat": [
+      "616c",
+      "616d",
+      "616e"
+     ],
+     "selite": {
+      "fi": "Värttinän paino; Erin tarussa taivaan kahdeksan sisäkkäistä kehrää.",
+      "en": "The weight on a spindle; in the tale of Er, the eight nested whorls of the heaven."
+     }
+    },
+    {
+     "alku": "τέχνη",
+     "fi": "taito",
+     "en": "art",
+     "kohdat": [
+      "332c",
+      "341e",
+      "342c",
+      "346d",
+      "518d"
+     ],
+     "selite": {
+      "fi": "Kattaa käsityön, lääkärin ja perämiehen ammatin ja hallitsemisen.",
+      "en": "Covers handicraft, the work of doctors and pilots, and ruling."
+     }
+    },
+    {
+     "alku": "κυβερνήτης",
+     "fi": "perämies",
+     "en": "pilot",
+     "kohdat": [
+      "341c",
+      "342d",
+      "488d",
+      "489b",
+      "489c"
+     ]
+    },
+    {
+     "alku": "θηρίον",
+     "fi": "peto",
+     "en": "beast",
+     "kohdat": [
+      "588c",
+      "588e"
+     ],
+     "poikkeukset": [
+      {
+       "fi": "eläin",
+       "en": "beast",
+       "kohdat": [
+        "376a",
+        "563c",
+        "571d"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
