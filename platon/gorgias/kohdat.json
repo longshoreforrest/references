@@ -1254,12 +1254,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 2,
+     "versio": 3,
      "tila": "tarkistettu"
     }
    },
@@ -1268,8 +1268,8 @@
      "id": "470a",
      "viite": "Grg. 470a",
      "alku": "ΣΩ. ἔχεις οὖν εἰπεῖν διʼ ὅτι μέμφῃ τὴν τοιαύτην δύναμιν; ¶ ΠΩΛ. ἔγωγε. ¶ ΣΩ. τί δή; λέγε. ¶ ΠΩΛ. ὅτι ἀναγκαῖον τὸν οὕτω πράττοντα ζημιοῦσθαί ἐστιν. ¶ ΣΩ. τὸ δὲ ζημιοῦσθαι οὐ κακόν; ¶ ΠΩΛ. πάνυ γε. ¶ ΣΩ. οὐκοῦν, ὦ θαυμάσιε, [τὸ μέγα δύνασθαι] πάλιν αὖ σοι φαίνεται, ἐὰν μὲν πράττοντι ἃ δοκεῖ ἕπηται τὸ ὠφελίμως πράττειν, ἀγαθόν τε εἶναι, καὶ τοῦτο, ὡς ἔοικεν, ἐστὶν τὸ μέγα δύνασθαι· εἰ δὲ μή, κακὸν καὶ σμικρὸν δύνασθαι.",
-     "fi": "Sokrates: Osaatko siis sanoa, miksi moitit tällaista valtaa (δύναμις)?\nPolos: Osaan.\nSokrates: Miksi sitten? Sano.\nPolos: Koska sen, joka toimii näin, on pakko saada rangaistus (ζημιοῦσθαι).\nSokrates: Eikö rangaistuksen saaminen ole pahaa?\nPolos: Aivan niin.\nSokrates: Sinusta siis, sinä ihmeellinen mies, näyttää taas siltä, että [suuri valta (μέγα δύνασθαι)] on hyvää, jos sille, joka tekee, minkä katsoo (δοκεῖν) parhaaksi, koituu siitä hyötyä (ὠφελίμως), ja että juuri tämä on ilmeisesti suurta valtaa; muuten se taas on pahaa ja vähäistä valtaa.",
-     "en": "Socrates: Can you say, then, why you find fault with that kind of power (δύναμις)?\nPolus: I can.\nSocrates: Why, then? Say.\nPolus: Because anyone who acts in that way is necessarily penalized (ζημιοῦσθαι).\nSocrates: And being penalized is bad, is it not?\nPolus: Certainly.\nSocrates: Then, my wonderful friend, [having great power (μέγα δύνασθαι)] once again appears to you like this: if acting beneficially (ὠφελίμως) goes along with doing what one sees fit (δοκεῖν), it is good, and this, it seems, is what having great power is; but if not, it is bad, and is having small power."
+     "fi": "Sokrates: Osaatko siis sanoa, miksi moitit tällaista valtaa (δύναμις)?\nPolos: Osaan.\nSokrates: Miksi sitten? Sano.\nPolos: Koska sen, joka toimii näin, on pakko saada rangaistus (ζημιοῦσθαι).\nSokrates: Eikö rangaistuksen saaminen ole pahaa?\nPolos: Aivan niin.\nSokrates: Sinusta siis, sinä ihmeellinen mies, näyttää taas siltä, että se [suuri valta] on hyvää, jos sille, joka tekee, minkä katsoo (δοκεῖν) parhaaksi, koituu siitä hyötyä (ὠφελίμως), ja että juuri tämä on ilmeisesti suurta valtaa (μέγα δύνασθαι); muuten se taas on pahaa ja vähäistä valtaa.",
+     "en": "Socrates: Can you say, then, why you find fault with that kind of power (δύναμις)?\nPolus: I can.\nSocrates: Why, then? Say.\nPolus: Because anyone who acts in that way is necessarily penalized (ζημιοῦσθαι).\nSocrates: And being penalized is bad, is it not?\nPolus: Certainly.\nSocrates: Then, my wonderful friend, it once again appears to you that, if acting beneficially (ὠφελίμως) goes along with doing what one sees fit (δοκεῖν), it [having great power] is good, and this, it seems, is what having great power (μέγα δύνασθαι) is; but if not, it is bad, and is having small power."
     },
     {
      "id": "470b",
@@ -1678,12 +1678,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     }
    },
@@ -1720,8 +1720,8 @@
      "id": "478e",
      "viite": "Grg. 478e",
      "alku": "μέγιστον τῶν κακῶν ἐφάνη. ¶ ΠΩΛ. δῆλον δή. ¶ ΣΩ. δεύτερος δέ που ὁ ἀπαλλαττόμενος. ¶ ΠΩΛ. ἔοικεν. ¶ ΣΩ. οὗτος δʼ ἦν ὁ νουθετούμενός τε καὶ ἐπιπληττόμενος καὶ δίκην διδούς. ¶ ΠΩΛ. ναί. ¶ ΣΩ. κάκιστα ἄρα ζῇ ὁ ἔχων [ἀδικίαν] καὶ μὴ ἀπαλλαττόμενος. ¶ ΠΩΛ. φαίνεται. ¶ ΣΩ. οὐκοῦν οὗτος τυγχάνει ὢν ὃς ἂν τὰ μέγιστα ἀδικῶν καὶ χρώμενος μεγίστῃ ἀδικίᾳ διαπράξηται ὥστε μήτε νουθετεῖσθαι",
-     "fi": "osoittautui pahoista suurimmaksi.\nPolos: Selvästi.\nSokrates: Ja toiseksi onnellisin kai se, joka siitä vapautuu.\nPolos: Siltä vaikuttaa.\nSokrates: Ja hän oli se, jota ojennetaan (νουθετεῖν) ja nuhdellaan ja joka kärsii rangaistuksen (δίκην διδόναι).\nPolos: Niin.\nSokrates: Pahimmin elää siis se, jossa on [epäoikeudenmukaisuutta (ἀδικία)] ja joka ei siitä vapaudu.\nPolos: Siltä näyttää.\nSokrates: Eikö hän siis ole juuri se, joka tekee suurimpia vääryyksiä (ἀδικεῖν), harjoittaa suurinta epäoikeudenmukaisuutta ja saa aikaan sen, ettei häntä ojenneta",
-     "en": "was shown to be the greatest of evils.\nPolus: Clearly.\nSocrates: And second, I suppose, is the one who is released from it.\nPolus: So it seems.\nSocrates: And this was the one who is admonished (νουθετεῖν) and rebuked and pays the penalty (δίκην διδόναι).\nPolus: Yes.\nSocrates: Then the one who has [injustice (ἀδικία)] and is not released from it lives worst.\nPolus: So it appears.\nSocrates: And is this not in fact whoever does the greatest injustices (ἀδικεῖν) and practises the greatest injustice and brings it about that he is neither admonished"
+     "fi": "osoittautui pahoista suurimmaksi.\nPolos: Selvästi.\nSokrates: Ja toiseksi onnellisin kai se, joka siitä vapautuu.\nPolos: Siltä vaikuttaa.\nSokrates: Ja hän oli se, jota ojennetaan (νουθετεῖν) ja nuhdellaan ja joka kärsii rangaistuksen (δίκην διδόναι).\nPolos: Niin.\nSokrates: Pahimmin elää siis se, jossa se on [epäoikeudenmukaisuus (ἀδικία)] ja joka ei siitä vapaudu.\nPolos: Siltä näyttää.\nSokrates: Eikö hän siis ole juuri se, joka tekee suurimpia vääryyksiä (ἀδικεῖν), harjoittaa suurinta epäoikeudenmukaisuutta ja saa aikaan sen, ettei häntä ojenneta",
+     "en": "was shown to be the greatest of evils.\nPolus: Clearly.\nSocrates: And second, I suppose, is the one who is released from it.\nPolus: So it seems.\nSocrates: And this was the one who is admonished (νουθετεῖν) and rebuked and pays the penalty (δίκην διδόναι).\nPolus: Yes.\nSocrates: Then the one who has it [injustice (ἀδικία)] and is not released from it lives worst.\nPolus: So it appears.\nSocrates: And is this not in fact whoever does the greatest injustices (ἀδικεῖν) and practises the greatest injustice and brings it about that he is neither admonished"
     }
    ]
   },
@@ -1837,12 +1837,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 5,
+     "versio": 6,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     }
    },
@@ -1865,8 +1865,8 @@
      "id": "481c",
      "viite": "Grg. 481c",
      "alku": "πότερόν σε θῶμεν νυνὶ σπουδάζοντα ἢ παίζοντα; εἰ μὲν γὰρ σπουδάζεις τε καὶ τυγχάνει ταῦτα ἀληθῆ ὄντα ἃ λέγεις, ἄλλο τι ἢ ἡμῶν ὁ βίος ἀνατετραμμένος ἂν εἴη τῶν ἀνθρώπων καὶ πάντα τὰ ἐναντία πράττομεν, ὡς ἔοικεν, ἢ ἃ δεῖ; ¶ ΣΩ. ὦ Καλλίκλεις, εἰ μή τι ἦν τοῖς ἀνθρώποις πάθος, τοῖς μὲν ἄλλο τι, τοῖς δὲ ἄλλο τι [ἢ] τὸ αὐτό, ἀλλά τις ἡμῶν ἴδιόν τι ἔπασχεν πάθος ἢ οἱ ἄλλοι, οὐκ ἂν ἦν ῥᾴδιον",
-     "fi": "pitääkö meidän katsoa, että olet nyt tosissasi (σπουδάζειν) vai että lasket leikkiä (παίζειν)? Sillä jos olet tosissasi ja se, mitä sanot, on todella totta, eikö silloin meidän ihmisten elämä (βίος) olisi käännetty ylösalaisin ja emmekö me näköjään tee kaikessa päinvastoin kuin pitää?\nSokrates: Kallikles, ellei ihmisillä olisi jotakin kokemusta (πάθος), toisilla yhtä, toisilla toista, [tai] samaa, vaan jollakulla meistä olisi jokin oma kokemuksensa, jota muilla ei ole, ei olisi helppoa",
-     "en": "are we to take you as being serious (σπουδάζειν) now, or joking (παίζειν)? For if you are serious and these things you say are in fact true, would not the life (βίος) of us human beings be turned upside down, and are we not doing, it seems, everything that is the opposite of what we should?\nSocrates: Callicles, if human beings did not have some feeling (πάθος), some of them one and others another [or] the same, but one of us had some feeling peculiar to himself, different from what the rest have, it would not be easy"
+     "fi": "pitääkö meidän katsoa, että olet nyt tosissasi (σπουδάζειν) vai että lasket leikkiä (παίζειν)? Sillä jos olet tosissasi ja se, mitä sanot, on todella totta, eikö silloin meidän ihmisten elämä (βίος) olisi käännetty ylösalaisin ja emmekö me näköjään tee kaikessa päinvastoin kuin pitää?\nSokrates: Kallikles, ellei ihmisillä olisi jotakin kokemusta (πάθος), toisilla yhtä, toisilla toista, mutta silti samaa [tai samaa], vaan jollakulla meistä olisi jokin oma kokemuksensa, jota muilla ei ole, ei olisi helppoa",
+     "en": "are we to take you as being serious (σπουδάζειν) now, or joking (παίζειν)? For if you are serious and these things you say are in fact true, would not the life (βίος) of us human beings be turned upside down, and are we not doing, it seems, everything that is the opposite of what we should?\nSocrates: Callicles, if human beings did not have some feeling (πάθος), some of them one and others another, yet the same [or the same], but one of us had some feeling peculiar to himself, different from what the rest have, it would not be easy"
     },
     {
      "id": "481d",
@@ -1943,12 +1943,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 4,
+     "versio": 5,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     }
    },
@@ -1958,34 +1958,34 @@
      "viite": "Grg. 483a",
      "alku": "καὶ μὴ τολμᾷ λέγειν ἅπερ νοεῖ, ἀναγκάζεται ἐναντία λέγειν. ὃ δὴ καὶ σὺ τοῦτο τὸ σοφὸν κατανενοηκὼς κακουργεῖς ἐν τοῖς λόγοις, ἐὰν μέν τις κατὰ νόμον λέγῃ, κατὰ φύσιν ὑπερωτῶν, ἐὰν δὲ τὰ τῆς φύσεως, τὰ τοῦ νόμου. ὥσπερ αὐτίκα ἐν τούτοις, τῷ ἀδικεῖν τε καὶ τῷ ἀδικεῖσθαι, Πώλου τὸ κατὰ νόμον αἴσχιον λέγοντος, σὺ τὸν λόγον ἐδιώκαθες κατὰ φύσιν. φύσει μὲν γὰρ πᾶν αἴσχιόν ἐστιν ὅπερ καὶ κάκιον, τὸ ἀδικεῖσθαι, νόμῳ δὲ τὸ ἀδικεῖν. οὐδὲ",
      "fi": "eikä uskalla sanoa, mitä ajattelee, hänen on pakko puhua itseään vastaan. Tämän nokkelan tempun sinäkin olet oivaltanut ja teet sillä puheissa vilppiä (κακουργεῖν): jos joku puhuu lain mukaan (νόμος), sinä kysytkin vaivihkaa luonnon mukaan (φύσις), ja jos hän puhuu luonnon asioista, sinä kysyt lain asioista. Otetaan esimerkiksi juuri tämä, vääryyden tekeminen (ἀδικεῖν) ja vääryyden kärsiminen (ἀδικεῖσθαι): kun Polos puhui siitä, mikä on häpeällisempää (αἰσχρός) lain mukaan, sinä ajoit väitettä takaa luonnon mukaan. Luonnostaan näet häpeällisempää on kaikki se, mikä on myös pahempaa, siis vääryyden kärsiminen, lain nojalla taas vääryyden tekeminen. Eihän",
-     "en": "and does not dare to say just what he thinks, he is forced to contradict himself. And this is the clever trick that you too have noticed, and with it you work mischief (κακουργεῖν) in the arguments: if someone speaks according to law (νόμος), you slip in a question according to nature (φύσις), and if he speaks of what belongs to nature, you ask about what belongs to law. Take, for instance, this very matter, doing injustice (ἀδικεῖν) and suffering injustice (ἀδικεῖσθαι): when Polus was speaking of what is more shameful (αἰσχρός) according to law, you pursued the argument according to nature. For by nature everything is more shameful that is also worse, namely suffering injustice, but by law doing injustice is. Nor indeed"
+     "en": "and does not dare to say just what he thinks, he is forced to contradict himself. And this is the clever trick that you too have noticed, and with it you work mischief (κακουργεῖν) in the arguments: if someone speaks according to law (νόμος), you slip in a question according to nature (φύσις), and if he speaks of what belongs to nature, you ask about what belongs to law. Take, for instance, this very matter, doing injustice (ἀδικεῖν) and suffering injustice (ἀδικεῖσθαι): when Polus was speaking of what is more shameful (αἰσχρός) according to law, you pursued the argument according to nature. For by nature everything is more shameful that is also worse, namely suffering injustice, but by law doing injustice is. For this"
     },
     {
      "id": "483b",
      "viite": "Grg. 483b",
      "alku": "γὰρ ἀνδρὸς τοῦτό γʼ ἐστὶν τὸ πάθημα, τὸ ἀδικεῖσθαι, ἀλλʼ ἀνδραπόδου τινὸς ᾧ κρεῖττόν ἐστιν τεθνάναι ἢ ζῆν, ὅστις ἀδικούμενος καὶ προπηλακιζόμενος μὴ οἷός τέ ἐστιν αὐτὸς αὑτῷ βοηθεῖν μηδὲ ἄλλῳ οὗ ἂν κήδηται. ἀλλʼ οἶμαι οἱ τιθέμενοι τοὺς νόμους οἱ ἀσθενεῖς ἄνθρωποί εἰσιν καὶ οἱ πολλοί. πρὸς αὑτοὺς οὖν καὶ τὸ αὑτοῖς συμφέρον τούς τε νόμους τίθενται καὶ τοὺς ἐπαίνους ἐπαινοῦσιν καὶ τοὺς",
-     "fi": "tällainen, vääryyden kärsiminen (ἀδικεῖσθαι), edes ole miehen osa vaan jonkun orjan, jonka on parempi olla kuollut kuin elää ja joka vääryyttä kärsiessään ja solvattuna ei kykene auttamaan itseään (βοηθεῖν) eikä ketään muuta, josta välittää. Mutta lakien (νόμος) säätäjiä ovat, luulen minä, voimattomat (ἀσθενής) ihmiset, siis useimmat (οἱ πολλοί). Itseään ja omaa etuaan (συμφέρον) silmällä pitäen he siis säätävät lakinsa, jakavat kiitoksensa ja",
-     "en": "is this something for a man to undergo, suffering injustice (ἀδικεῖσθαι), but for some slave for whom it is better to be dead than to live, who, when he suffers injustice and is insulted, is not able to help (βοηθεῖν) himself, nor anyone else he cares for. But, I think, those who lay down the laws (νόμος) are the feeble (ἀσθενής) people, the many (οἱ πολλοί). It is with a view to themselves and to their own advantage (συμφέρον), then, that they lay down the laws and praise what they praise and"
+     "fi": "tällainen, vääryyden kärsiminen (ἀδικεῖσθαι), edes ole miehen osa vaan jonkun orjan, jonka on parempi olla kuollut kuin elää ja joka vääryyttä kärsiessään ja solvattuna ei kykene auttamaan itseään (βοηθεῖν) eikä ketään muuta, josta välittää. Mutta lakien (νόμος) säätäjiä ovat, luulen minä, voimattomat (ἀσθενής) ihmiset, siis enemmistö (οἱ πολλοί). Itseään ja omaa etuaan (συμφέρον) silmällä pitäen he siis säätävät lakinsa, jakavat kiitoksensa ja",
+     "en": "is not even something for a man to undergo, suffering injustice (ἀδικεῖσθαι), but for some slave for whom it is better to be dead than to live, who, when he suffers injustice and is insulted, is not able to help (βοηθεῖν) himself, nor anyone else he cares for. But, I think, those who lay down the laws (νόμος) are the feeble (ἀσθενής) people, the many (οἱ πολλοί). It is with a view to themselves and to their own advantage (συμφέρον), then, that they lay down the laws and praise what they praise and"
     },
     {
      "id": "483c",
      "viite": "Grg. 483c",
      "alku": "ψόγους ψέγουσιν· ἐκφοβοῦντες τοὺς ἐρρωμενεστέρους τῶν ἀνθρώπων καὶ δυνατοὺς ὄντας πλέον ἔχειν, ἵνα μὴ αὐτῶν πλέον ἔχωσιν, λέγουσιν ὡς αἰσχρὸν καὶ ἄδικον τὸ πλεονεκτεῖν, καὶ τοῦτό ἐστιν τὸ ἀδικεῖν, τὸ πλέον τῶν ἄλλων ζητεῖν ἔχειν· ἀγαπῶσι γὰρ οἶμαι αὐτοὶ ἂν τὸ ἴσον ἔχωσιν φαυλότεροι ὄντες. διὰ ταῦτα δὴ νόμῳ μὲν τοῦτο ἄδικον καὶ αἰσχρὸν λέγεται, τὸ πλέον ζητεῖν ἔχειν τῶν πολλῶν, καὶ ἀδικεῖν αὐτὸ καλοῦσιν· ἡ δέ γε οἶμαι φύσις αὐτὴ ἀποφαίνει",
-     "fi": "lausuvat moitteensa. He pelottelevat väkevämpiä ihmisiä, jotka kykenevät saamaan enemmän (πλέον ἔχειν), jotteivät nämä saisi enemmän kuin he, ja sanovat, että on häpeällistä ja epäoikeudenmukaista (ἄδικος) ottaa enemmän kuin oma osuus (πλεονεκτεῖν) ja että juuri sitä vääryyden tekeminen (ἀδικεῖν) on, että pyrkii saamaan enemmän kuin muut. Itse he näet ovat, luulen minä, tyytyväisiä, jos saavat yhtä paljon, ovathan he kehnompia. Siksi lain nojalla (νόμος) sanotaan epäoikeudenmukaiseksi ja häpeälliseksi sitä, että pyrkii saamaan enemmän kuin useimmat ihmiset, ja sitä he kutsuvat vääryyden tekemiseksi. Mutta luonto (φύσις) itse, luulen minä, osoittaa,",
+     "fi": "lausuvat moitteensa. He pelottelevat väkevämpiä ihmisiä, jotka kykenevät saamaan enemmän (πλέον ἔχειν), jotteivät nämä saisi enemmän kuin he, ja sanovat, että on häpeällistä ja epäoikeudenmukaista (ἄδικος) ottaa enemmän kuin oma osuus (πλεονεκτεῖν) ja että juuri sitä vääryyden tekeminen (ἀδικεῖν) on, että pyrkii saamaan enemmän kuin muut. Itse he näet ovat, luulen minä, tyytyväisiä, jos saavat yhtä paljon, ovathan he kehnompia. Siksi lain nojalla (νόμος) sanotaan epäoikeudenmukaiseksi ja häpeälliseksi sitä, että pyrkii saamaan enemmän kuin enemmistö, ja sitä he kutsuvat vääryyden tekemiseksi. Mutta luonto (φύσις) itse, luulen minä, osoittaa,",
      "en": "blame what they blame; and frightening off the more robust human beings, those who are able to have more (πλέον ἔχειν), so that these may not have more than they themselves do, they say that taking more than one’s share (πλεονεκτεῖν) is shameful and unjust (ἄδικος), and that this is what doing injustice (ἀδικεῖν) is, seeking to have more than the others. For they themselves, I think, are content if they have an equal share, being inferior. That is why by law (νόμος) this is said to be unjust and shameful, seeking to have more than the many, and they call it doing injustice; but nature (φύσις) itself, I think, reveals"
     },
     {
      "id": "483d",
      "viite": "Grg. 483d",
      "alku": "αὐτό, ὅτι δίκαιόν ἐστιν τὸν ἀμείνω τοῦ χείρονος πλέον ἔχειν καὶ τὸν δυνατώτερον τοῦ ἀδυνατωτέρου. δηλοῖ δὲ ταῦτα πολλαχοῦ ὅτι οὕτως ἔχει, καὶ ἐν τοῖς ἄλλοις ζῴοις καὶ τῶν ἀνθρώπων ἐν ὅλαις ταῖς πόλεσι καὶ τοῖς γένεσιν, ὅτι οὕτω τὸ δίκαιον κέκριται, τὸν κρείττω τοῦ ἥττονος ἄρχειν καὶ πλέον ἔχειν. ἐπεὶ ποίῳ δικαίῳ χρώμενος Ξέρξης ἐπὶ τὴν Ἑλλάδα ἐστράτευσεν ἢ ὁ πατὴρ αὐτοῦ ἐπὶ Σκύθας; ἢ",
-     "fi": "että oikeudenmukaista (δίκαιος) on tämä: parempi (ἀμείνων) saa enemmän (πλέον ἔχειν) kuin huonompi ja mahtavampi (δυνατός) enemmän kuin vähemmän mahtava. Se näyttää monin paikoin, että näin on, sekä muiden eläinten keskuudessa että ihmisten kokonaisissa kaupungeissa ja suvuissa: oikeudenmukaiseksi on ratkaistu se, että vahvempi (κρείττων) hallitsee heikompaa (ἥττων) ja saa enemmän. Sillä millaiseen oikeudenmukaisuuteen nojaten Kserkses lähti sotaretkelle Kreikkaa vastaan tai hänen isänsä skyyttejä vastaan? Tai",
-     "en": "this, that it is just (δίκαιος) for the better (ἀμείνων) to have more (πλέον ἔχειν) than the worse, and the more powerful (δυνατός) than the less powerful. And it makes plain in many places that this is so, both among the other animals and in whole cities and races of human beings, that what is just has been judged to be this: that the stronger (κρείττων) should rule the weaker (ἥττων) and have more. For relying on what kind of justice did Xerxes march against Greece, or his father against the Scythians? Or"
+     "fi": "että oikeudenmukaista (δίκαιος) on tämä: parempi (ἀμείνων) saa enemmän (πλέον ἔχειν) kuin huonompi ja mahtavampi (δυνατός) enemmän kuin vähemmän mahtava. Se näyttää monin paikoin, että näin on, sekä muiden eläinten keskuudessa että ihmisten kesken kokonaisissa kaupungeissa ja kansoissa: oikeudenmukaiseksi on ratkaistu se, että vahvempi (κρείττων) hallitsee heikompaa (ἥττων) ja saa enemmän. Sillä mihin oikeuteen nojaten Kserkses lähti sotaretkelle Kreikkaa vastaan tai hänen isänsä skyyttejä vastaan? Tai",
+     "en": "this, that it is just (δίκαιος) for the better (ἀμείνων) to have more (πλέον ἔχειν) than the worse, and the more powerful (δυνατός) than the less powerful. And it makes plain in many places that this is so, both among the other animals and in whole cities and races of human beings, that what is just has been judged to be this: that the stronger (κρείττων) should rule the weaker (ἥττων) and have more. For on what principle of justice did Xerxes march against Greece, or his father against the Scythians? Or"
     },
     {
      "id": "483e",
      "viite": "Grg. 483e",
      "alku": "ἄλλα μυρία ἄν τις ἔχοι τοιαῦτα λέγειν. ἀλλʼ οἶμαι οὗτοι κατὰ φύσιν τὴν τοῦ δικαίου ταῦτα πράττουσιν, καὶ ναὶ μὰ Δία κατὰ νόμον γε τὸν τῆς φύσεως, οὐ μέντοι ἴσως κατὰ τοῦτον ὃν ἡμεῖς τιθέμεθα· πλάττοντες τοὺς βελτίστους καὶ ἐρρωμενεστάτους ἡμῶν αὐτῶν, ἐκ νέων λαμβάνοντες, ὥσπερ λέοντας, κατεπᾴδοντές τε καὶ γοητεύοντες καταδουλούμεθα",
-     "fi": "lukemattomia muita tällaisia voisi mainita. Mutta luulen, että nämä miehet toimivat näin oikeudenmukaisuuden (δίκαιος) luonnon (φύσις) mukaan ja, Zeuksen kautta, nimenomaan luonnon lain (νόμος) mukaan, vaikkei kenties tämän lain mukaan, jonka me säädämme. Me muovaamme (πλάττειν) parhaat ja väkevimmät joukostamme: otamme heidät nuorina, niin kuin leijonat otetaan, lumoamme heidät loitsuin (κατεπᾴδειν), taiomme (γοητεύειν) ja orjuutamme heidät,",
+     "fi": "lukemattomia muita tällaisia voisi mainita. Mutta luulen, että nämä miehet toimivat näin oikeudenmukaisuuden (δίκαιος) luonnon (φύσις) mukaan ja, Zeuksen kautta, nimenomaan luonnon lain (νόμος) mukaan, vaikkei kenties tämän lain mukaan, jonka me säädämme. Me muovaamme (πλάττειν) parhaat ja väkevimmät joukostamme: otamme heidät nuorina, niin kuin leijonat otetaan, ja orjuutamme heidät lumoamalla loitsuin (κατεπᾴδειν) ja taikakeinoin (γοητεύειν),",
      "en": "countless other such things one could mention. But these men, I think, do these things according to the nature (φύσις) of what is just (δίκαιος), and yes, by Zeus, according to the law (νόμος) of nature, though not, perhaps, according to this law that we lay down; moulding (πλάττειν) the best and most robust among us, taking them young, as one takes lions, charming them by incantation (κατεπᾴδειν) and bewitching (γοητεύειν) them, we enslave them,"
     }
    ]
@@ -1996,12 +1996,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     }
    },
@@ -2017,8 +2017,8 @@
      "id": "484b",
      "viite": "Grg. 484b",
      "alku": "ἐξέλαμψεν τὸ τῆς φύσεως δίκαιον. δοκεῖ δέ μοι καὶ Πίνδαρος ἅπερ ἐγὼ λέγω ἐνδείκνυσθαι ἐν τῷ ᾁσματι ἐν ᾧ λέγει ὅτι—νόμος ὁ πάντων βασιλεὺς / θνατῶν τε καὶ ἀθανάτων· οὗτος δὲ δή, φησίν,—ἄγει δικαιῶν τὸ βιαιότατον / ὑπερτάτᾳ χειρί· τεκμαίρομαι / ἔργοισιν Ἡρακλέος, ἐπεὶ—ἀπριάτας— λέγει οὕτω πως—τὸ γὰρ ᾆσμα οὐκ ἐπίσταμαι—λέγει δʼ ὅτι οὔτε πριάμενος οὔτε δόντος τοῦ Γηρυόνου ἠλάσατο τὰς βοῦς,",
-     "fi": "loistaa esiin (ἐκλάμπειν) luonnon (φύσις) oikeudenmukaisuus (δίκαιος). Minusta Pindaroskin tuo esiin juuri sen, mitä minä sanon, siinä laulussa, jossa hän sanoo: ”laki (νόμος), kaikkien kuningas, kuolevaisten ja kuolemattomien” – ja tämä siis, hän sanoo, ”vie pois ja oikeuttaa (δικαιοῦν) väkivaltaisimman teon (βίαιος) korkeimmalla kädellä; päättelen sen Herakleen teoista, sillä ostamatta” – jotenkin näin hän sanoo, sillä en osaa laulua – mutta hän sanoo, että Herakles ajoi pois Geryoneen naudat, vaikkei ollut niitä ostanut eikä Geryones niitä antanut,",
-     "en": "the justice (δίκαιος) of nature (φύσις) shines out (ἐκλάμπειν). It seems to me that Pindar too points to what I am saying, in the song in which he says that ‘law (νόμος), the king of all, of mortals and immortals’—and this, he says, ‘carries off, justifying (δικαιοῦν) the utmost violence (βίαιος), with supreme hand; I infer this from the deeds of Heracles, since, unbought’—he says something like that, for I do not know the song by heart—but he says that Heracles drove off the cattle of Geryon without having bought them and without Geryon’s giving them,"
+     "fi": "loistaa esiin (ἐκλάμπειν) luonnon (φύσις) oikeudenmukaisuus (δίκαιος). Minusta Pindaroskin tuo esiin juuri sen, mitä minä sanon, siinä laulussa, jossa hän sanoo: ”laki (νόμος), kaikkien kuningas, kuolevaisten ja kuolemattomien” – ja tämä siis, hän sanoo, ”johtaa oikeuttaen (δικαιοῦν) väkivaltaisimman teon (βίαιος) korkeimmalla kädellä; päättelen sen Herakleen teoista, sillä ostamatta” – jotenkin näin hän sanoo, sillä en osaa laulua – mutta hän sanoo, että Herakles ajoi pois Geryoneen naudat, vaikkei ollut niitä ostanut eikä Geryones niitä antanut,",
+     "en": "the justice (δίκαιος) of nature (φύσις) shines out (ἐκλάμπειν). It seems to me that Pindar too points to what I am saying, in the song in which he says that ‘law (νόμος), the king of all, of mortals and immortals’—and this, he says, ‘leads on, justifying (δικαιοῦν) the utmost violence (βίαιος), with supreme hand; I infer this from the deeds of Heracles, since, unbought’—he says something like that, for I do not know the song by heart—but he says that Heracles drove off the cattle of Geryon without having bought them and without Geryon’s giving them,"
     },
     {
      "id": "484c",
@@ -2031,7 +2031,7 @@
      "id": "484d",
      "viite": "Grg. 484d",
      "alku": "ἐστὶν ὧν χρὴ ἔμπειρον εἶναι τὸν μέλλοντα καλὸν κἀγαθὸν καὶ εὐδόκιμον ἔσεσθαι ἄνδρα. καὶ γὰρ τῶν νόμων ἄπειροι γίγνονται τῶν κατὰ τὴν πόλιν, καὶ τῶν λόγων οἷς δεῖ χρώμενον ὁμιλεῖν ἐν τοῖς συμβολαίοις τοῖς ἀνθρώποις καὶ ἰδίᾳ καὶ δημοσίᾳ, καὶ τῶν ἡδονῶν τε καὶ ἐπιθυμιῶν τῶν ἀνθρωπείων, καὶ συλλήβδην τῶν ἠθῶν παντάπασιν ἄπειροι γίγνονται. ἐπειδὰν οὖν ἔλθωσιν εἴς τινα ἰδίαν ἢ πολιτικὴν",
-     "fi": "missä miehen pitää olla harjaantunut (ἔμπειρος), jos hän aikoo olla jalo ja hyvä (καλὸς κἀγαθός) ja hyvässä maineessa. Sellaiset jäävät näet kokemattomiksi (ἄπειρος) kaupungin laeissa (νόμος), niissä puheissa, joita on käytettävä, kun ollaan ihmisten kanssa tekemisissä sopimusasioissa niin yksityisesti kuin julkisesti, ja ihmisten nautinnoissa (ἡδονή) ja haluissa (ἐπιθυμία) – sanalla sanoen he jäävät täysin kokemattomiksi ihmisten luonteiden tuntemisessa. Kun he sitten ryhtyvät johonkin yksityiseen tai valtiolliseen",
+     "fi": "mistä miehellä pitää olla kokemusta (ἔμπειρος), jos hän aikoo olla jalo ja hyvä (καλὸς κἀγαθός) ja hyvässä maineessa. Sellaiset jäävät näet kokemattomiksi (ἄπειρος) kaupungin laeissa (νόμος), niissä puheissa, joita on käytettävä, kun ollaan ihmisten kanssa tekemisissä sopimusasioissa niin yksityisesti kuin julkisesti, ja ihmisten nautinnoissa (ἡδονή) ja haluissa (ἐπιθυμία) – sanalla sanoen he jäävät täysin kokemattomiksi ihmisten luonteiden tuntemisessa. Kun he sitten ryhtyvät johonkin yksityiseen tai valtiolliseen",
      "en": "in which one must be experienced (ἔμπειρος) if one is to be a noble and good (καλὸς κἀγαθός) and well-reputed man. For they become inexperienced (ἄπειρος) in the laws (νόμος) of the city, and in the words one must use in associating with people in their dealings, both in private and in public, and in human pleasures (ἡδονή) and desires (ἐπιθυμία), and, in sum, they become altogether inexperienced in people’s characters. So whenever they come to some private or political"
     },
     {
@@ -2208,7 +2208,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     },
     "en": {
@@ -2243,14 +2243,14 @@
      "id": "488d",
      "viite": "Grg. 488d",
      "alku": "ὅρος ἐστὶν τοῦ βελτίονος καὶ τοῦ κρείττονος; τοῦτό μοι αὐτὸ σαφῶς διόρισον, ταὐτὸν ἢ ἕτερόν ἐστιν τὸ κρεῖττον καὶ τὸ βέλτιον καὶ τὸ ἰσχυρότερον; ¶ ΚΑΛ. ἀλλʼ ἐγώ σοι σαφῶς λέγω, ὅτι ταὐτόν ἐστιν. ¶ ΣΩ. οὐκοῦν οἱ πολλοὶ τοῦ ἑνὸς κρείττους εἰσὶν κατὰ φύσιν; οἳ δὴ καὶ τοὺς νόμους τίθενται ἐπὶ τῷ ἑνί, ὥσπερ καὶ σὺ ἄρτι ἔλεγες. ¶ ΚΑΛ. πῶς γὰρ οὔ; ¶ ΣΩ. τὰ τῶν πολλῶν ἄρα νόμιμα τὰ τῶν κρειττόνων ἐστίν. ¶ ΚΑΛ. πάνυ γε.",
-     "fi": "määritelmä (ὅρος) paremmalla (βελτίων) ja vahvemmalla (κρείττων)? Määrittele minulle selvästi juuri tämä: ovatko vahvempi, parempi ja voimakkaampi (ἰσχυρός) sama asia vai eri asioita?\nKallikles: No, minä sanon sinulle selvästi: ne ovat sama asia.\nSokrates: Eivätkö useimmat (οἱ πολλοί) siis ole luonnon mukaan vahvempia kuin yksi? Hehän myös säätävät lait tuon yhden varalle, kuten sinäkin juuri sanoit.\nKallikles: Kuinkas muuten?\nSokrates: Useimpien säännökset (νόμιμον) ovat siis vahvempien säännöksiä.\nKallikles: Aivan niin.",
+     "fi": "määritelmä (ὅρος) paremmalla (βελτίων) ja vahvemmalla (κρείττων)? Määrittele minulle selvästi juuri tämä: ovatko vahvempi, parempi ja voimakkaampi (ἰσχυρός) sama asia vai eri asioita?\nKallikles: No, minä sanon sinulle selvästi: ne ovat sama asia.\nSokrates: Eikö enemmistö (οἱ πολλοί) siis ole luonnon mukaan vahvempi kuin yksi? Sehän myös säätää lait tuon yhden varalle, kuten sinäkin juuri sanoit.\nKallikles: Kuinkas muuten?\nSokrates: Enemmistön säännökset (νόμιμον) ovat siis vahvempien säännöksiä.\nKallikles: Aivan niin.",
      "en": "definition (ὅρος) of the better (βελτίων) and of the stronger (κρείττων)? Define just this for me clearly: are the stronger and the better and the mightier (ἰσχυρός) the same thing or different?\nCallicles: Well, I tell you clearly that they are the same.\nSocrates: Then are not the many (οἱ πολλοί) stronger than the one according to nature? And it is they who lay down the laws against the one, as you too were saying just now.\nCallicles: Of course.\nSocrates: Then the lawful usages (νόμιμον) of the many are those of the stronger.\nCallicles: Certainly."
     },
     {
      "id": "488e",
      "viite": "Grg. 488e",
      "alku": "ΣΩ. οὐκοῦν τὰ τῶν βελτιόνων; οἱ γὰρ κρείττους βελτίους πολὺ κατὰ τὸν σὸν λόγον. ¶ ΚΑΛ. ναί. ¶ ΣΩ. οὐκοῦν τὰ τούτων νόμιμα κατὰ φύσιν καλά, κρειττόνων γε ὄντων; ¶ ΚΑΛ. φημί. ¶ ΣΩ. ἆρʼ οὖν οἱ πολλοὶ νομίζουσιν οὕτως, ὡς ἄρτι αὖ σὺ ἔλεγες, δίκαιον εἶναι τὸ ἴσον ἔχειν καὶ αἴσχιον τὸ ἀδικεῖν",
-     "fi": "Sokrates: Eivätkö siis myös parempien (βελτίων)? Vahvemmathan (κρείττων) ovat sinun väitteesi mukaan paljon parempia.\nKallikles: Ovat.\nSokrates: Eivätkö heidän säännöksensä (νόμιμον) siis ole luonnon mukaan (φύσις) kauniita (καλός), kun he kerran ovat vahvempia?\nKallikles: Niin sanon.\nSokrates: Katsovatko useimmat siis, kuten sinä taas juuri sanoit, että on oikeudenmukaista saada yhtä paljon ja että vääryyden tekeminen (ἀδικεῖν) on häpeällisempää",
+     "fi": "Sokrates: Eivätkö siis myös parempien (βελτίων)? Vahvemmathan (κρείττων) ovat sinun väitteesi mukaan paljon parempia.\nKallikles: Ovat.\nSokrates: Eivätkö näiden säännökset (νόμιμον) siis ole luonnon mukaan (φύσις) kauniita (καλός), kun nämä kerran ovat vahvempia?\nKallikles: Niin sanon.\nSokrates: Katsooko enemmistö siis, kuten sinä taas juuri sanoit, että on oikeudenmukaista saada yhtä paljon ja että vääryyden tekeminen (ἀδικεῖν) on häpeällisempää",
      "en": "Socrates: And so those of the better (βελτίων)? For the stronger (κρείττων) are better by far, according to your argument.\nCallicles: Yes.\nSocrates: And so the lawful usages (νόμιμον) of these people are fine (καλός) according to nature (φύσις), since they are stronger?\nCallicles: I do say so.\nSocrates: Well then, do the many hold, as you again were saying just now, that it is just to have an equal share, and that doing injustice (ἀδικεῖν) is more shameful"
     }
    ]
@@ -2261,7 +2261,7 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     },
     "en": {
@@ -2275,7 +2275,7 @@
      "id": "489a",
      "viite": "Grg. 489a",
      "alku": "τοῦ ἀδικεῖσθαι; ἔστιν ταῦτα ἢ οὔ; καὶ ὅπως μὴ ἁλώσῃ ἐνταῦθα σὺ αὖ αἰσχυνόμενος. νομίζουσιν, ἢ οὔ, οἱ πολλοὶ τὸ ἴσον ἔχειν ἀλλʼ οὐ τὸ πλέον δίκαιον εἶναι, καὶ αἴσχιον τὸ ἀδικεῖν τοῦ ἀδικεῖσθαι; μὴ φθόνει μοι ἀποκρίνασθαι τοῦτο, Καλλίκλεις, ἵνʼ, ἐάν μοι ὁμολογήσῃς, βεβαιώσωμαι ἤδη παρὰ σοῦ, ἅτε ἱκανοῦ ἀνδρὸς διαγνῶναι ὡμολογηκότος. ¶ ΚΑΛ. ἀλλʼ οἵ γε πολλοὶ νομίζουσιν οὕτως. ¶ ΣΩ. οὐ νόμῳ ἄρα μόνον ἐστὶν αἴσχιον τὸ ἀδικεῖν τοῦ",
-     "fi": "kuin vääryyden kärsiminen (ἀδικεῖσθαι)? Onko näin vai ei? Ja varo, ettet nyt sinä vuorostasi jää tässä kiinni häpeämisestä (αἰσχύνεσθαι). Katsovatko useimmat vai eivätkö katso, että on oikeudenmukaista (δίκαιος) saada yhtä paljon (ἴσος) eikä enemmän ja että vääryyden tekeminen on häpeällisempää (αἰσχρός) kuin vääryyden kärsiminen? Älä epää minulta vastausta tähän, Kallikles: jos myönnät sen minulle, saan sille nyt sinulta vahvistuksen, onhan sen silloin myöntänyt mies, joka pystyy arvioimaan asian.\nKallikles: No, useimmat kyllä katsovat niin.\nSokrates: Ei siis ole vain lain nojalla (νόμος) häpeällisempää tehdä vääryyttä kuin",
+     "fi": "kuin vääryyden kärsiminen (ἀδικεῖσθαι)? Onko näin vai ei? Ja varo, ettet nyt sinä vuorostasi jää tässä kiinni häpeämisestä (αἰσχύνεσθαι). Katsooko enemmistö vai eikö katso, että on oikeudenmukaista (δίκαιος) saada yhtä paljon (ἴσος) eikä enemmän ja että vääryyden tekeminen on häpeällisempää (αἰσχρός) kuin vääryyden kärsiminen? Älä epää minulta vastausta tähän, Kallikles: jos myönnät sen minulle, saan sille nyt sinulta vahvistuksen, onhan sen silloin myöntänyt mies, joka pystyy arvioimaan asian.\nKallikles: No, enemmistö kyllä katsoo niin.\nSokrates: Ei siis ole vain lain nojalla (νόμος) häpeällisempää tehdä vääryyttä kuin",
      "en": "than suffering injustice (ἀδικεῖσθαι)? Is that so or not? And see that you in your turn are not caught here being ashamed (αἰσχύνεσθαι). Do the many hold, or do they not, that it is just (δίκαιος) to have an equal share (ἴσος) and not to have more, and that doing injustice is more shameful (αἰσχρός) than suffering injustice? Do not begrudge me an answer to this, Callicles, so that, if you agree with me, I may now have it confirmed by you, since a man competent to discern it has agreed.\nCallicles: Well, the many do hold that.\nSocrates: Then it is not only by law (νόμος) that doing injustice is more shameful than"
     },
     {
@@ -3003,12 +3003,12 @@
    "käännös": {
     "fi": {
      "päivä": "2026-12-26",
-     "versio": 3,
+     "versio": 4,
      "tila": "tarkistettu"
     },
     "en": {
      "päivä": "2026-12-26",
-     "versio": 2,
+     "versio": 3,
      "tila": "tarkistettu"
     }
    },
@@ -3038,15 +3038,15 @@
      "id": "503d",
      "viite": "Grg. 503d",
      "alku": "ταύτας μὲν ἀποτελεῖν, αἳ δὲ χείρω, μή, τοῦτο δὲ τέχνη τις εἴη—τοιοῦτον ἄνδρα τούτων τινὰ [γεγονέναι] οὐκ ἔχω ἔγωγε πῶς εἴπω. ¶ ΚΑΛ. ἀλλʼ ἐὰν ζητῇς καλῶς, εὑρήσεις. ¶ ΣΩ. ἴδωμεν δὴ οὑτωσὶ ἀτρέμα σκοπούμενοι εἴ τις τούτων τοιοῦτος γέγονεν· φέρε γάρ, ὁ ἀγαθὸς ἀνὴρ καὶ ἐπὶ τὸ βέλτιστον λέγων, ἃ ἂν λέγῃ ἄλλο τι οὐκ εἰκῇ ἐρεῖ, ἀλλʼ",
-     "fi": "on toteutettava, mutta niitä, jotka tekevät hänet huonommaksi, ei, ja että tämä on jonkinlainen taito (τέχνη) – silloin minä en tiedä, miten voisin sanoa kenenkään heistä [olleen] sellainen mies.\nKallikles: Mutta jos etsit kunnolla, löydät.\nSokrates: Katsotaan siis näin, kaikessa rauhassa tutkien, onko joku heistä ollut sellainen. No niin: eihän hyvä (ἀγαθός) mies, joka puhuu parasta (τὸ βέλτιστον) tavoitellen, sano sitä, mitä sanoo, umpimähkään (εἰκῇ) vaan",
-     "en": "these one should fulfil, but those which make him worse, not, and that this is a kind of art (τέχνη)—then I for one do not see how I am to say that any of these [has been] a man of that kind.\nCallicles: But if you search well, you will find one.\nSocrates: Then let us see, examining it calmly, in this way, whether any of these has been such a man. Come now: the good (ἀγαθός) man, who speaks with a view to what is best (τὸ βέλτιστον), will surely not say what he says at random (εἰκῇ), but"
+     "fi": "on toteutettava, mutta niitä, jotka tekevät hänet huonommaksi, ei, ja että tämä on jonkinlainen taito (τέχνη) – silloin minä en tiedä, miten voisin sanoa ketään heistä sellaiseksi mieheksi [sanoa kenenkään olleen sellainen].\nKallikles: Mutta jos etsit kunnolla, löydät.\nSokrates: Katsotaan siis näin, kaikessa rauhassa tutkien, onko joku heistä ollut sellainen. No niin: eihän hyvä (ἀγαθός) mies, joka puhuu parasta (τὸ βέλτιστον) tavoitellen, sano sitä, mitä sanoo, umpimähkään (εἰκῇ) vaan",
+     "en": "these one should fulfil, but those which make him worse, not, and that this is a kind of art (τέχνη)—then I for one do not see how I am to call any of these a man of that kind [say that any has been one].\nCallicles: But if you search well, you will find one.\nSocrates: Then let us see, examining it calmly, in this way, whether any of these has been such a man. Come now: the good (ἀγαθός) man, who speaks with a view to what is best (τὸ βέλτιστον), will surely not say what he says at random (εἰκῇ), but"
     },
     {
      "id": "503e",
      "viite": "Grg. 503e",
      "alku": "ἀποβλέπων πρός τι; ὥσπερ καὶ οἱ ἄλλοι πάντες δημιουργοὶ [βλέποντες] πρὸς τὸ αὑτῶν ἔργον ἕκαστος οὐκ εἰκῇ ἐκλεγόμενος προσφέρει [πρὸς τὸ ἔργον τὸ αὑτῶν,] ἀλλʼ ὅπως ἂν εἶδός τι αὐτῷ σχῇ τοῦτο ὃ ἐργάζεται. οἷον εἰ βούλει ἰδεῖν τοὺς ζωγράφους, τοὺς οἰκοδόμους, τοὺς ναυπηγούς, τοὺς ἄλλους πάντας δημιουργούς, ὅντινα βούλει αὐτῶν, ὡς εἰς τάξιν τινὰ ἕκαστος ἕκαστον τίθησιν ὃ ἂν τιθῇ, καὶ προσαναγκάζει τὸ ἕτερον τῷ ἑτέρῳ πρέπον τε εἶναι καὶ ἁρμόττειν, ἕως ἂν τὸ",
      "fi": "jotakin silmällä pitäen? Niin tekevät kaikki muutkin ammattimiehet (δημιουργός): kukin omaa työtään (ἔργον) varten, [sitä katsoen,] valitsee sen, mitä käyttää [omaan työhönsä,] ei umpimähkään (εἰκῇ) vaan niin, että se, mitä hän valmistaa, saisi tietyn muodon (εἶδος). Katso, jos haluat, vaikka maalareita, rakentajia, laivanrakentajia ja kaikkia muita ammattimiehiä, ketä heistä tahansa: kukin asettaa jokaisen asettamansa osan tiettyyn järjestykseen (τάξις) ja pakottaa osat sopimaan ja liittymään (ἁρμόττειν) toisiinsa, kunnes",
-     "en": "looking to something? It is just as with all the other craftsmen (δημιουργός): each of them, [looking] to his own work (ἔργον), selects and applies what he applies not at random (εἰκῇ) [to his own work], but so that the thing he is working on may have a certain form (εἶδος). Look, if you like, at the painters, the builders, the shipwrights, all the other craftsmen, whichever of them you like, and see how each one sets each thing that he sets into a certain order (τάξις), and compels the one to suit and to fit (ἁρμόττειν) the other, until"
+     "en": "looking to something? It is just as with all the other craftsmen (δημιουργός): each of them applies to his own work (ἔργον) [looking to it] what he selects, not at random (εἰκῇ) [to his own work], but so that the thing he is working on may have a certain form (εἶδος). Look, if you like, at the painters, the builders, the shipwrights, all the other craftsmen, whichever of them you like, and see how each one sets each thing that he sets into a certain order (τάξις), and compels the one to suit and to fit (ἁρμόττειν) the other, until"
     }
    ]
   },
