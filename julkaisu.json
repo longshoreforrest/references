@@ -27,10 +27,10 @@
    "pdf_sha256": "7b5816016158edc931dfa4dc5267b49f93d70b840dc58459b1402b66215fa155"
   },
   "platon/gorgias": {
-   "kohtia": 369,
+   "kohtia": 404,
    "kohtia_teoksessa": 404,
-   "sisältö_sha256": "1af9da4682aca02bc1bf65542c41aa0e512038cdfdd2a687bf10b7f7f20cb6e7",
-   "pdf_sha256": "1af9da4682aca02bc1bf65542c41aa0e512038cdfdd2a687bf10b7f7f20cb6e7"
+   "sisältö_sha256": "8fba9f11ffb04915b752c3cec7045933f06e97fdbde08905e1c16e4314049537",
+   "pdf_sha256": "8fba9f11ffb04915b752c3cec7045933f06e97fdbde08905e1c16e4314049537"
   },
   "platon/menon": {
    "kohtia": 151,
@@ -77,8 +77,8 @@
   "aristoteles/retoriikka": {
    "kohtia": 954,
    "kohtia_teoksessa": 954,
-   "sisältö_sha256": "eddcd0d1b50dc8bd7056bfa2fef21a198a97cff45f3ae6c853f10c6a0cc95084",
-   "pdf_sha256": "eddcd0d1b50dc8bd7056bfa2fef21a198a97cff45f3ae6c853f10c6a0cc95084"
+   "sisältö_sha256": "88817d1ccb9ec8324d55db866e050998e2f3dace88659886d8e43810f00229c9",
+   "pdf_sha256": "88817d1ccb9ec8324d55db866e050998e2f3dace88659886d8e43810f00229c9"
   },
   "aristoteles/nikomakhoksen-etiikka": {
    "kohtia": 1264,
